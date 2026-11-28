@@ -43,6 +43,265 @@ export interface BlogPost {
 }
 
 const allBlogPosts: BlogPost[] = [
+  // 2026-11-28 — Dental website redesign: cost, timeline and 7 quote checks (Korea + US clinics).
+  {
+    slug: "dental-website-redesign-cost-timeline-quote-checklist-2026",
+    date: "2026-11-28",
+    updatedDate: "2026-11-28",
+    readTime: 8,
+    category: {
+      "en": "Industry Guide",
+      "ko": "업종별 가이드"
+    },
+    title: {
+      "en": "Dental Website Redesign Cost and Timeline: 7 Things to Check in the Quote (Korea and US Clinics, 2026)",
+      "ko": "치과 홈페이지 리뉴얼 비용과 기간: 한국 · 미국 병원이 견적서에서 확인할 7가지 (2026)"
+    },
+    metaDescription: {
+      "en": "Before you sign a dental website redesign quote: page scope, ownership, schedule, ad-law copy, SEO migration, GA4 tracking and upkeep. For clinics in Korea and the US.",
+      "ko": "치과 홈페이지 리뉴얼 견적서를 받았다면 계약 전에 확인하세요. 페이지 범위, 소유권, 일정, 의료광고 문구, 검색 이전, GA4 측정, 유지비까지 한국 · 미국 병원 기준 7가지."
+    },
+    author: "Steve Song",
+    image: "/blog/dental-website-redesign-cost-timeline-quote-checklist-2026.png",
+    faq: [
+      {
+        "q": {
+          "en": "How long does a dental website redesign take?",
+          "ko": "치과 홈페이지 리뉴얼은 얼마나 걸리나요?"
+        },
+        "a": {
+          "en": "It depends on the number of treatment pages and languages. A typical single-language clinic site takes about 2–3 weeks once the clinic's photos and information are ready. Multilingual sites need extra time for translation and review.",
+          "ko": "진료 페이지 수와 언어 수에 따라 다릅니다. 한 가지 언어의 일반적인 병원 홈페이지는 사진과 자료가 준비되면 보통 2~3주가 걸립니다. 여러 언어로 만들면 번역과 검수 시간이 더 듭니다."
+        }
+      },
+      {
+        "q": {
+          "en": "Why are two dental website quotes so different in price?",
+          "ko": "같은 치과 홈페이지인데 견적 금액이 왜 이렇게 차이 나나요?"
+        },
+        "a": {
+          "en": "Usually because the scope is different. One quote may include treatment-page copy, translation, redirects from the old site and conversion tracking, while another covers only the design. Put the quotes side by side item by item before comparing totals.",
+          "ko": "대부분 포함된 범위가 다르기 때문입니다. 한 곳은 진료 페이지 문구, 번역, 기존 주소 이전, 전환 측정까지 넣고, 다른 곳은 디자인만 넣었을 수 있습니다. 총액보다 항목을 하나씩 나란히 놓고 비교하세요."
+        }
+      },
+      {
+        "q": {
+          "en": "Will a redesign hurt our search rankings?",
+          "ko": "리뉴얼하면 검색 순위가 떨어지나요?"
+        },
+        "a": {
+          "en": "It can if old page addresses simply disappear. Ask the vendor to map every old URL to a new one with 301 redirects and to resubmit the sitemap in Google Search Console and Naver Search Advisor at launch.",
+          "ko": "예전 페이지 주소가 그냥 사라지면 떨어질 수 있습니다. 기존 주소를 새 주소로 하나씩 연결하는 301 리디렉션과, 오픈 때 구글 서치 콘솔 · 네이버 서치어드바이저에 사이트맵을 다시 제출하는 작업이 견적에 들어 있는지 확인하세요."
+        }
+      }
+    ],
+    sections: {
+      "ko": [
+        {
+          "type": "intro",
+          "content": "치과 홈페이지를 새로 만들려고 견적을 받아 보면 금액도, 기간도 업체마다 크게 다릅니다. 원장님 입장에서는 무엇이 들어 있고 무엇이 빠졌는지 알기 어렵습니다. 이 글은 한국 치과와 미국 한인 치과가 계약서에 사인하기 전에 견적서에서 확인할 7가지를 정리한 것입니다. 금액을 맞추는 법보다 같은 기준으로 비교하는 법에 초점을 둡니다."
+        },
+        {
+          "type": "h2",
+          "content": "비용과 기간은 무엇으로 정해지나"
+        },
+        {
+          "type": "p",
+          "content": "치과 홈페이지 비용은 대부분 세 가지로 정해집니다. 페이지가 몇 개인지, 언어가 몇 개인지, 문구와 사진을 누가 준비하는지입니다. 디자인 템플릿 가격 차이는 생각보다 작습니다. 진료마다 페이지를 따로 만들고, 그 페이지의 설명 문구를 업체가 직접 쓰고, 영어나 일본어로 옮기면 그만큼 일이 늘어납니다."
+        },
+        {
+          "type": "p",
+          "content": "기간도 비슷합니다. 한 가지 언어의 일반적인 병원 홈페이지는 사진과 자료가 준비되면 보통 2~3주 정도 걸립니다. 여러 언어로 만들거나 진료 페이지가 많으면 번역과 검수에 시간이 더 듭니다. 실제로 일정이 가장 자주 밀리는 이유는 제작이 아니라 병원 쪽 자료입니다. 원장님 사진, 장비 목록, 비급여 진료비 표가 늦게 오면 오픈도 늦어집니다."
+        },
+        {
+          "type": "h2",
+          "content": "견적서에서 확인할 7가지"
+        },
+        {
+          "type": "ul",
+          "content": "",
+          "items": [
+            "1. 페이지 범위가 숫자로 적혀 있는가. '홈페이지 제작 일체'보다 '진료 페이지 15개, 의료진 소개, 장비 소개, 오시는 길, 상담 예약, 비급여 진료비 안내'처럼 목록이 있어야 나중에 다툼이 없습니다. 언어가 여러 개라면 언어별 페이지 수도 적어 달라고 하세요.",
+            "2. 소유권이 병원에 있는가. 도메인(홈페이지 주소)은 병원 명의 계정으로 사고, 호스팅 계정, 디자인 파일, 사이트 코드나 관리자 계정을 계약이 끝나도 병원이 가져갈 수 있는지 확인하세요. 업체 명의로 도메인을 사면 나중에 옮기기 어렵습니다.",
+            "3. 일정이 단계별로 나뉘어 있는가. 시안 확인, 전체 페이지 제작, 병원 검수, 오픈 순서와 각 단계의 날짜가 있어야 합니다. 수정은 몇 번까지 포함인지, 그 이후는 어떻게 청구되는지도 함께 봅니다.",
+            "4. 문구를 누가 쓰고 누가 법 기준을 보는가. 한국 병원은 의료법 56조의 의료광고 기준을 지켜야 합니다. 치료 경험담, 전후 비교 사진, '최고' 같은 표현은 쓰면 안 되고, '전문'이라는 말은 해당 전문의만 쓸 수 있습니다. 의료법 45조에 따라 비급여 진료비도 홈페이지에서 환자가 찾기 쉽게 알려야 합니다. 미국 병원은 문의 폼이 HIPAA(미국 환자 정보 보호법) 기준에 맞는지, 웹 접근성(ADA)을 지키는지가 중요합니다.",
+            "5. 검색 이전 작업이 들어 있는가. 기존 홈페이지 주소를 새 주소로 연결하는 301 리디렉션, 네이버 서치어드바이저와 구글 서치 콘솔 등록, 사이트맵 제출, 치과 구조화 데이터(검색엔진이 병원 이름 · 주소 · 진료시간을 정확히 읽게 하는 코드)가 포함인지 보세요. 이 부분이 빠지면 오픈 후 검색 노출이 줄 수 있습니다.",
+            "6. 측정 설정이 포함인가. GA4(구글의 무료 방문자 분석 도구)를 연결하고, 전화 버튼과 예약 버튼 클릭을 '전환'으로 잡아야 홈페이지가 실제로 환자를 데려오는지 알 수 있습니다. 네이버 광고를 쓴다면 네이버 쪽 전환 측정도 함께 물어보세요.",
+            "7. 오픈 후 유지비에 무엇이 들어 있는가. 호스팅, 보안 업데이트, 백업, 작은 문구 수정이 월 비용에 포함인지, 진료시간이나 의료진이 바뀌면 누가 고치는지 확인하세요. 계약을 끝낼 때 데이터를 어떻게 넘겨받는지도 미리 적어 두는 것이 좋습니다."
+          ]
+        },
+        {
+          "type": "tip",
+          "content": "견적 두세 개를 받았다면 위 7가지를 표로 만들어 업체마다 '포함 / 별도 / 없음'을 적어 보세요. 총액이 낮은 견적이 사실은 문구 작성과 검색 이전이 빠진 경우가 많습니다."
+        },
+        {
+          "type": "h2",
+          "content": "병원이 미리 준비하면 기간이 줄어드는 것"
+        },
+        {
+          "type": "p",
+          "content": "견적을 받기 전에 병원 쪽에서 몇 가지를 정리해 두면 견적도 정확해지고 기간도 줄어듭니다. 업체는 이 자료를 보고 페이지 수와 작업량을 계산할 수 있습니다."
+        },
+        {
+          "type": "ul",
+          "content": "",
+          "items": [
+            "홈페이지에 올릴 진료 항목 목록과 우선순위",
+            "원장님과 의료진의 이름, 면허, 학력 · 경력 같은 사실 정보",
+            "실제 진료실, 대기실, 장비 사진 (스톡 사진보다 병원 사진이 낫습니다)",
+            "진료시간, 야간 · 주말 진료, 주차와 가까운 역 안내",
+            "비급여 진료비 표(한국) 또는 받는 보험 목록(미국)",
+            "지금 쓰는 도메인, 호스팅, 네이버 · 구글 계정의 로그인 정보를 누가 갖고 있는지"
+          ]
+        },
+        {
+          "type": "h2",
+          "content": "한국 치과와 미국 한인 치과가 다른 점"
+        },
+        {
+          "type": "p",
+          "content": "한국 치과는 네이버가 중요합니다. 네이버 플레이스(네이버 지도에 나오는 병원 정보)와 네이버 예약을 이미 쓰고 있다면, 홈페이지는 그 예약 경로로 바로 이어지게 만드는 것이 좋습니다. 홈페이지 진료시간과 네이버 플레이스 진료시간이 다르면 환자가 헷갈립니다."
+        },
+        {
+          "type": "p",
+          "content": "미국 한인 치과는 구글 비즈니스 프로필이 먼저 보입니다. 부모님 세대는 한국어로, 자녀 세대와 새 환자는 영어로 찾기 때문에 한국어 · 영어 페이지를 따로 두고 hreflang(검색엔진에 언어별 페이지를 알려주는 표시)으로 연결해야 합니다. 받는 보험 안내 페이지도 견적 범위에 들어 있는지 확인하세요."
+        },
+        {
+          "type": "h2",
+          "content": "계약 전에 업체에 물어볼 질문"
+        },
+        {
+          "type": "ul",
+          "content": "",
+          "items": [
+            "계약 전에 대표 화면 시안을 볼 수 있나요?",
+            "도메인과 호스팅 계정은 누구 명의로 만드나요?",
+            "기존 페이지 주소는 어떻게 옮기나요?",
+            "진료 페이지 문구는 누가 쓰고, 의료광고 기준은 누가 확인하나요?",
+            "오픈 후 수정은 어디까지 월 비용에 포함되나요?"
+          ]
+        },
+        {
+          "type": "p",
+          "content": "이 다섯 질문에 바로 답하지 못하는 업체라면 금액이 낮아도 다시 생각해 보는 것이 좋습니다. 반대로 답이 분명하다면, 금액이 조금 높더라도 나중에 드는 추가 비용과 시간이 줄어듭니다."
+        },
+        {
+          "type": "h2",
+          "content": "참고 사례"
+        },
+        {
+          "type": "p",
+          "content": "조이루모스는 뉴저지 포트리의 스튜디오로, 2026년 11월 서울 영등포의 서울초이스치과의원 홈페이지를 리뉴얼해 오픈했습니다. 기존 Wix 사이트를 진료별 안내 19개, 한국어 · 영어 · 일본어 · 중국어 132페이지로 다시 만들었고, 네이버 서치어드바이저 · 구글 서치 콘솔 등록, 사이트맵, 치과 구조화 데이터, 비급여 진료비 안내 페이지를 함께 넣었습니다."
+        },
+        {
+          "type": "cta",
+          "content": "받으신 홈페이지 견적서를 보내 주시면 7가지 기준으로 무엇이 포함되고 빠졌는지 무료로 정리해 드립니다. 한국어 또는 영어로 답해 드립니다."
+        }
+      ],
+      "en": [
+        {
+          "type": "intro",
+          "content": "Ask three vendors to quote a dental website redesign and you will get three very different prices and timelines. From the dentist's chair it is hard to tell what each one includes and what it leaves out. This post lists seven things clinics in Korea and Korean-American practices in the US should check in a quote before signing. The goal is to compare quotes on the same terms, not to haggle the price down."
+        },
+        {
+          "type": "h2",
+          "content": "What sets the cost and the timeline"
+        },
+        {
+          "type": "p",
+          "content": "Most of the cost comes from three things: how many pages, how many languages, and who prepares the copy and photos. The template itself matters less than people expect. A separate page for each treatment, copy written by the vendor and translation into English or Japanese all add work."
+        },
+        {
+          "type": "p",
+          "content": "The timeline works the same way. A typical single-language clinic site takes about 2–3 weeks once the photos and information are ready. More languages or more treatment pages mean more translation and review time. The most common reason a schedule slips is missing material from the clinic: the doctor's photo, the equipment list or the non-covered fee table."
+        },
+        {
+          "type": "h2",
+          "content": "Seven things to check in the quote"
+        },
+        {
+          "type": "ul",
+          "content": "",
+          "items": [
+            "1. Is the page scope written as a list? \"Full website build\" is vague. \"15 treatment pages, doctor profile, equipment, directions, appointment request, non-covered fee page\" prevents disputes later. For multilingual sites, ask for the page count per language.",
+            "2. Does the clinic own everything? Buy the domain under the clinic's own account, and confirm the clinic keeps the hosting account, design files and site code or admin login when the contract ends. A domain registered in the vendor's name is hard to move.",
+            "3. Is the schedule split into stages? Draft review, full build, clinic review and launch should each have a date. Check how many revision rounds are included and how extra rounds are billed.",
+            "4. Who writes the copy and who checks it against the law? Clinics in Korea must follow the medical advertising rules in Article 56 of the Medical Service Act: no patient testimonials, no before-and-after photos, no claims like \"best\", and the word for \"specialist\" only for licensed specialists. Article 45 requires non-covered fees to be easy to find on the website. In the US, check that the contact form fits HIPAA, the federal patient-privacy law, and that the site meets ADA web accessibility.",
+            "5. Is the search migration included? That means 301 redirects from every old page address to its new one, Naver Search Advisor and Google Search Console setup, sitemap submission, and Dentist structured data (code that helps search engines read the clinic's name, address and hours). Without it, search visibility can drop after launch.",
+            "6. Is tracking included? Connect GA4, Google's free analytics tool, and count taps on the call and booking buttons as conversions so you can see whether the site actually brings in patients. If you run Naver ads, ask about Naver conversion tracking too.",
+            "7. What does the monthly fee cover? Check whether hosting, security updates, backups and small text edits are included, and who updates the site when hours or doctors change. Write down how the data will be handed over if the contract ends."
+          ]
+        },
+        {
+          "type": "tip",
+          "content": "With two or three quotes in hand, put these seven items in a table and mark each vendor \"included\", \"extra\" or \"not offered\". The cheapest total often turns out to be missing copywriting and search migration."
+        },
+        {
+          "type": "h2",
+          "content": "What the clinic can prepare to shorten the schedule"
+        },
+        {
+          "type": "p",
+          "content": "A few things gathered before you ask for quotes make the quotes more accurate and the schedule shorter. Vendors use this material to estimate page count and workload."
+        },
+        {
+          "type": "ul",
+          "content": "",
+          "items": [
+            "The list of treatments to feature, in order of priority",
+            "Factual details on the doctors: names, licenses, education and experience",
+            "Real photos of the treatment rooms, waiting area and equipment (better than stock photos)",
+            "Hours, evening and weekend hours, parking and the nearest station",
+            "The non-covered fee table (Korea) or the list of accepted insurance plans (US)",
+            "Who currently holds the logins for the domain, hosting, and Naver and Google accounts"
+          ]
+        },
+        {
+          "type": "h2",
+          "content": "How clinics in Korea and the US differ"
+        },
+        {
+          "type": "p",
+          "content": "In Korea, Naver comes first. If the clinic already uses Naver Place (the clinic listing on Naver Maps) and Naver booking, the website should send patients straight into that booking path. Hours on the website and on Naver Place need to match."
+        },
+        {
+          "type": "p",
+          "content": "For Korean-American practices, the Google Business Profile shows first. Parents often search in Korean and their children and new patients in English, so keep separate Korean and English pages linked with hreflang, the tag that tells search engines which page is for which language. Make sure an accepted-insurance page is part of the scope."
+        },
+        {
+          "type": "h2",
+          "content": "Questions to ask before signing"
+        },
+        {
+          "type": "ul",
+          "content": "",
+          "items": [
+            "Can we see a draft of the key screens before we sign?",
+            "Whose name will the domain and hosting accounts be under?",
+            "How will you move our old page addresses?",
+            "Who writes the treatment-page copy, and who checks it against advertising rules?",
+            "Which edits after launch are covered by the monthly fee?"
+          ]
+        },
+        {
+          "type": "p",
+          "content": "If a vendor cannot answer these five questions clearly, think twice even if the price is low. If the answers are clear, a slightly higher quote usually costs less in extra fees and time later."
+        },
+        {
+          "type": "h2",
+          "content": "A reference project"
+        },
+        {
+          "type": "p",
+          "content": "Zoe Lumos is a studio in Fort Lee, NJ. In November 2026 it launched the redesigned website of Seoul Choice Dental in Yeongdeungpo, Seoul, turning a Wix site into 132 pages in Korean, English, Japanese and Chinese with 19 treatment pages, Naver Search Advisor and Google Search Console setup, a sitemap, Dentist structured data and a non-covered fee page."
+        },
+        {
+          "type": "cta",
+          "content": "Send us the website quote you received and we will map what it includes and leaves out against these seven points, for free, in English or Korean."
+        }
+      ]
+    },
+  },
   // 2026-11-23 — US Korean-American clinic website checklist (landing for clinic outreach).
   {
     slug: "korean-american-dental-clinic-website-checklist-2026",

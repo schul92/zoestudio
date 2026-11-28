@@ -149,6 +149,7 @@ export const PILLARS = {
     posts: [
       'korean-dental-practice-website-guide',
       'seoul-dental-clinic-website-case-study',
+      'dental-website-redesign-cost-timeline-quote-checklist-2026',
       'med-spa-website-case-study-duluth-ga',
       'korean-medical-clinic-online-booking-system-guide',
       'korean-law-firm-website-guide',
@@ -253,6 +254,7 @@ export const POST_TO_PILLAR: Record<string, PillarKey> = {
   'korean-medical-clinic-online-booking-system-guide': 'professional-services',
   // 2026-11-06 — Seoul Choice Dental launch case study (clinic in Seoul, Korea)
   'seoul-dental-clinic-website-case-study': 'professional-services',
+  'dental-website-redesign-cost-timeline-quote-checklist-2026': 'professional-services',
   // 2026-11-13 — TopSkin Clinic Med Spa launch case study (Duluth, Georgia)
   'med-spa-website-case-study-duluth-ga': 'professional-services',
   'korean-law-firm-website-guide': 'professional-services',
