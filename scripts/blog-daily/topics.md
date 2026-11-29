@@ -3,7 +3,7 @@ One post a day, top unchecked line first. The bot ticks the line and adds the da
 Audience: doctors and clinics in Korea and the US, Korean B2B / apparel brands selling in the US, Korean-American small businesses.
 
 - [x] 2026-11-28 dental-website-redesign-cost-timeline-quote-checklist-2026 — 치과 홈페이지 리뉴얼 비용과 기간: 한국 · 미국 병원이 견적서에서 확인할 7가지
-- [ ] 네이버 플레이스 순위는 어떻게 정해지나: 병원이 할 수 있는 것과 하면 안 되는 것 (의료법 기준)
+- [x] 2026-11-29 naver-place-ranking-clinic-medical-law-2026 — 네이버 플레이스 순위는 어떻게 정해지나: 병원이 할 수 있는 것과 하면 안 되는 것 (의료법 기준)
 - [ ] 의료광고 사전심의: 블로그 · 인스타 · 네이버 광고 중 무엇이 심의 대상인가 (2026)
 - [ ] 미국 한인 치과 구글 비즈니스 프로필 최적화 체크리스트
 - [ ] 외국인 환자를 위한 병원 다국어 홈페이지: 영어 · 일본어 · 중국어 페이지 만드는 법

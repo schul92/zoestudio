@@ -43,6 +43,283 @@ export interface BlogPost {
 }
 
 const allBlogPosts: BlogPost[] = [
+  // 2026-11-29 — How Naver Place ranks clinics, and what a clinic may and may not do under the Medical Service Act.
+  {
+    slug: "naver-place-ranking-clinic-medical-law-2026",
+    date: "2026-11-29",
+    updatedDate: "2026-11-29",
+    readTime: 7,
+    category: {
+      "en": "Industry Guide",
+      "ko": "업종별 가이드"
+    },
+    title: {
+      "en": "How Naver Place Ranks Clinics: What a Hospital Can Do and What It Must Not (Medical Service Act, 2026)",
+      "ko": "네이버 플레이스 순위는 어떻게 정해지나: 병원이 할 수 있는 것과 하면 안 되는 것 (의료법 기준, 2026)"
+    },
+    metaDescription: {
+      "en": "Naver's four Place ranking factors explained for clinics, plus what a hospital may change, which review tactics break Naver rules and Korean medical-ad law.",
+      "ko": "네이버가 밝힌 플레이스 순위 기준 4가지를 병원 입장에서 풀었습니다. 병원이 직접 바꿀 수 있는 것, 네이버 정책과 의료법 때문에 하면 안 되는 리뷰 방법까지 정리."
+    },
+    author: "Steve Song",
+    image: "/blog/naver-place-ranking-clinic-medical-law-2026.png",
+    faq: [
+      {
+        "q": {
+          "en": "Can a clinic ask patients to leave a Naver review?",
+          "ko": "병원이 환자에게 네이버 리뷰를 부탁해도 되나요?"
+        },
+        "a": {
+          "en": "Yes. Naver allows a business to ask customers for a review. What it forbids is giving money or benefits for reviews, handing over receipts, staff photographing receipts and demanding a score or wording. In Korea, rewarding reviews can also raise patient-inducement issues under the Medical Service Act.",
+          "ko": "부탁하는 것은 괜찮습니다. 네이버가 금지하는 것은 리뷰 대가로 돈이나 혜택을 주는 것, 영수증을 넘겨주는 것, 직원이 영수증을 찍어 올리는 것, 별점이나 문구를 정해 주는 것입니다. 한국에서는 리뷰에 보상을 주면 의료법의 환자 유인 문제도 생길 수 있습니다."
+        }
+      },
+      {
+        "q": {
+          "en": "Does running a Naver Place ad raise our normal ranking?",
+          "ko": "플레이스 광고를 하면 일반 순위도 올라가나요?"
+        },
+        "a": {
+          "en": "Naver has not said so. Place ads sit in their own slots, separate from the regular list, and are ordered by bid and business quality. Treat the ad and the organic rank as two different things.",
+          "ko": "네이버가 그렇게 밝힌 적은 없습니다. 플레이스 광고는 일반 목록과 따로 있는 광고 자리에 나오고, 입찰가와 업체 품질로 순서가 정해집니다. 광고와 일반 순위는 별개로 보시는 것이 맞습니다."
+        }
+      },
+      {
+        "q": {
+          "en": "A vendor guarantees a top Naver Place spot. Should we sign?",
+          "ko": "플레이스 상위노출을 보장한다는 업체가 있는데 맡겨도 되나요?"
+        },
+        "a": {
+          "en": "Be careful. Naver does not publish its ranking weights and says it does not adjust or guarantee hospital search results. Guarantees usually rely on click traffic or arranged reviews, which Naver treats as abuse and can penalize.",
+          "ko": "조심하셔야 합니다. 네이버는 순위의 세부 비중을 공개하지 않고, 병원 검색 결과 순위를 임의로 조정하거나 보장하지 않는다고 밝힙니다. 보장을 내세우는 방법은 대개 클릭 트래픽이나 리뷰 대행이고, 네이버는 이것을 어뷰징으로 보고 제재합니다."
+        }
+      }
+    ],
+    sections: {
+      "ko": [
+        {
+          "type": "intro",
+          "content": "\"옆 병원은 늘 위에 뜨는데 우리는 왜 안 보일까요?\" 원장님들께 가장 자주 듣는 질문입니다. 네이버 플레이스(네이버 지도와 검색에 나오는 업체 정보)의 순서는 네이버가 정합니다. 다만 네이버는 어떤 기준을 보는지 공개해 두었습니다. 이 글은 그 공식 기준을 병원 입장에서 풀고, 병원이 직접 바꿀 수 있는 것과 네이버 정책이나 의료법 때문에 하면 안 되는 것을 나눠 정리했습니다."
+        },
+        {
+          "type": "h2",
+          "content": "네이버가 밝힌 순위 기준 4가지"
+        },
+        {
+          "type": "p",
+          "content": "네이버 스마트플레이스 고객센터는 플레이스 검색 순위를 정할 때 유사도, 인기도, 거리, 정보의 충실성을 함께 본다고 안내합니다. 여기에 방문 리뷰의 글과 사진 같은 품질 요소, 그리고 네이버가 직접 모은 검색 데이터도 반영합니다. 각 기준의 비중은 공개하지 않았고, 순서는 수시로 바뀔 수 있다고 적혀 있습니다."
+        },
+        {
+          "type": "ul",
+          "content": "",
+          "items": [
+            "유사도: 검색어와 우리 병원 정보가 얼마나 맞는지입니다. 네이버는 업체 소개글과 리뷰 내용을 분석해 뜻으로 맞춰 본다고 설명합니다. '임플란트'로 검색하는 사람에게 임플란트 이야기가 소개글과 리뷰에 있는 병원이 유리합니다.",
+            "인기도: 업체가 얼마나 언급되고, 사진이 얼마나 있고, 얼마나 클릭되는지입니다. 네이버는 인기도가 높으면 검색한 사람과 거리가 더 멀어도 위에 나올 수 있다고 밝혔습니다.",
+            "거리: 검색하는 사람이 있는 위치와 병원 사이의 거리입니다. 같은 검색어라도 어디서 검색하느냐에 따라 순서가 다르게 보입니다.",
+            "정보의 충실성: 진료시간, 진료 항목, 사진, 찾아오는 길 같은 정보가 정확하고 빠짐없이 채워져 있는지입니다. 네이버는 정보가 충실하면 검색에 더 잘 맞고, 리뷰가 늘고, 다시 순위로 이어지는 흐름을 설명합니다."
+          ]
+        },
+        {
+          "type": "tip",
+          "content": "원장님 휴대폰으로 검색한 순위와 환자가 보는 순위는 다를 수 있습니다. 거리가 기준에 들어가기 때문입니다. 순위를 볼 때는 같은 검색어를 같은 조건에서 꾸준히 기록해야 변화가 보입니다."
+        },
+        {
+          "type": "h2",
+          "content": "2026년 11월에 바뀐 것: 증상 · 시술 검색"
+        },
+        {
+          "type": "p",
+          "content": "2026년 11월 12일부터 네이버는 증상, 질병, 시술, 검진 이름으로 검색해도 관련 병원이 나오도록 순차적으로 바꾸고 있습니다. 스마트플레이스(사장님이 플레이스 정보를 고치는 관리 도구)의 '우리병원 검색 키워드'에서 이 네 가지 분류로 키워드를 최대 30개까지 등록할 수 있습니다. 직접 입력하는 방식이 아니고, 네이버가 보여주는 목록에서 신고된 진료과목 안의 키워드를 고르는 방식입니다. 네이버는 이 기능으로 검색 순위를 임의로 조정하거나 보장하지 않는다고 함께 밝혔습니다."
+        },
+        {
+          "type": "p",
+          "content": "주의할 점이 하나 있습니다. 스마트플레이스의 '검색 제외 키워드'에 넣은 단어로는 우리 병원이 일반 검색 결과에서도 빠질 수 있습니다. 광고만 내보내고 싶지 않은 검색어라면 네이버 광고 관리 화면의 '제외 키워드'를 써야 합니다."
+        },
+        {
+          "type": "h2",
+          "content": "병원이 직접 바꿀 수 있는 것"
+        },
+        {
+          "type": "p",
+          "content": "거리는 바꿀 수 없습니다. 나머지 세 가지는 병원이 꾸준히 손댈 수 있는 부분입니다. 효과가 큰 순서대로 적었습니다."
+        },
+        {
+          "type": "ul",
+          "content": "",
+          "items": [
+            "1. 방문자 리뷰를 정당하게 늘리기. 진료가 끝난 뒤 데스크에서 말로 부탁하거나, 리뷰 화면으로 바로 가는 QR 안내판을 두는 정도면 충분합니다. 네이버 예약으로 온 환자에게는 이용 완료 후 네이버가 리뷰 작성 안내를 직접 보여주므로, 예약을 네이버 예약으로 받을수록 리뷰를 부탁받는 환자가 늘어납니다.",
+            "2. 리뷰마다 답글 달기. 답글은 짧고 정중하게, 진료 효과를 약속하는 말 없이 씁니다.",
+            "3. 사진 채우기. 밝은 진료실, 대기실, 건물 입구처럼 처음 오는 환자가 길을 찾고 분위기를 아는 데 필요한 사진을 올립니다. 치료 전후 비교 사진은 올리지 않습니다.",
+            "4. 소개글과 찾아오는 길 다듬기. 실제로 환자가 오는 동네 이름과 가까운 역 이름, 주로 하는 진료를 자연스러운 문장으로 적습니다. 키워드만 나열하면 읽는 환자에게도 좋지 않습니다.",
+            "5. 우리병원 검색 키워드 30개 채우기. 주로 하는 진료부터 고릅니다. 리뷰 키워드도 스마트플레이스의 리뷰 메뉴에서 병원이 목록 중에 고를 수 있습니다.",
+            "6. 예약과 톡톡 관리. 예약을 받았으면 지키고, 톡톡(네이버 채팅 상담) 문의에는 빨리 답합니다."
+          ]
+        },
+        {
+          "type": "h2",
+          "content": "네이버 정책상 하면 안 되는 것"
+        },
+        {
+          "type": "p",
+          "content": "네이버는 리뷰를 부탁하는 것 자체는 허용합니다. 대신 아래 행동은 어뷰징(순위를 인위적으로 조작하는 행위)으로 보고 제재합니다. 한 건만 걸려도 업체의 리뷰 전체가 노출되지 않는 등 불이익이 클 수 있습니다."
+        },
+        {
+          "type": "ul",
+          "content": "",
+          "items": [
+            "리뷰를 써 주면 할인, 사은품, 쿠폰 같은 대가를 주는 것",
+            "다른 사람에게 영수증을 넘겨 리뷰를 쓰게 하거나, 직원이 영수증을 찍어 올리는 것",
+            "별점이나 리뷰 문구를 정해 주는 것",
+            "특정 기간에 클릭을 몰아주는 트래픽 프로그램, 거짓 리뷰, 허위 예약",
+            "대행사에 스마트플레이스 아이디와 비밀번호를 넘기는 것. 네이버는 운영자 권한을 내부 직원에게만 주도록 안내합니다."
+          ]
+        },
+        {
+          "type": "h2",
+          "content": "의료법상 하면 안 되는 것"
+        },
+        {
+          "type": "p",
+          "content": "한국 병원은 네이버 정책에 더해 의료법도 지켜야 합니다. 의료법 56조는 환자의 치료 경험담처럼 치료 효과를 오해하게 할 수 있는 광고를 금지합니다. 보건복지부 점검에서는 치료 경험담을 로그인 없이 누구나 볼 수 있는 곳에 올리는 것을 의료광고 금지 기준 위반으로 보았습니다. 그래서 환자가 남긴 플레이스 리뷰를 병원 홈페이지, 블로그, 인스타그램에 옮겨 올리는 것은 피해야 합니다."
+        },
+        {
+          "type": "p",
+          "content": "리뷰 이벤트도 조심해야 합니다. 의료법 27조는 영리 목적으로 환자를 끌어들이는 행위를 금지하고, 리뷰 대가로 금품을 주는 것이 여기에 해당할 수 있다는 해석이 나와 있습니다. 소개글, 답글, 사진 설명에도 '최고', '1등' 같은 표현과 치료 전후 비교는 쓰지 않고, '전문'이라는 말은 해당 과목 전문의만 씁니다. 병원은 플레이스의 새소식 기능을 쓸 수 없고, 플레이스 광고를 할 때는 광고 소재에 의료광고 심의 번호가 들어가야 합니다."
+        },
+        {
+          "type": "h2",
+          "content": "광고와 '상위노출 보장'에 대해"
+        },
+        {
+          "type": "p",
+          "content": "병원도 플레이스 광고를 쓸 수 있습니다. 모바일 목록에서 광고는 일반 업체 사이의 정해진 자리에 따로 나오고, 입찰가와 업체 품질로 순서가 정해집니다. 광고를 하면 일반 순위가 오른다는 공식 안내는 없습니다. '상위노출 보장'을 내세우는 업체는 대부분 위에서 말한 금지 방법을 씁니다. 결과가 잠깐 오르더라도 제재를 받으면 그동안 쌓은 리뷰까지 잃을 수 있습니다."
+        },
+        {
+          "type": "tip",
+          "content": "순위가 떨어졌다면 먼저 숫자를 보세요. 위에 있는 병원들과 방문자 리뷰 수, 사진 수, 소개글, 위치를 나란히 놓으면 진짜 차이가 보이는 경우가 많습니다. 원인을 모른 채 광고비부터 늘리는 것은 순서가 거꾸로입니다."
+        },
+        {
+          "type": "p",
+          "content": "조이루모스는 뉴저지 포트리의 웹 · 검색 스튜디오로, 2026년 11월 서울초이스치과의원 홈페이지를 리뉴얼하면서 네이버 서치어드바이저 · 구글 서치 콘솔 등록을 함께 했습니다. 플레이스 작업은 병원 정보와 문구를 저희가 준비하고, 입력은 병원 직원이 직접 하는 방식으로 진행합니다."
+        },
+        {
+          "type": "cta",
+          "content": "우리 병원 플레이스가 왜 그 자리에 있는지 궁금하시면 검색어 하나를 알려 주세요. 위에 있는 병원들과 무엇이 다른지 숫자로 정리해 한국어 또는 영어로 보내 드립니다."
+        }
+      ],
+      "en": [
+        {
+          "type": "intro",
+          "content": "\"The clinic next door always shows up on top. Why can't patients find us?\" It is the question clinic owners ask us most. Naver decides the order of Naver Place, the business listings shown in Naver Map and search, but it has published the factors it looks at. This post explains those official factors from a clinic's point of view and separates what a clinic can change from what Naver's rules and the Korean Medical Service Act forbid."
+        },
+        {
+          "type": "h2",
+          "content": "The four ranking factors Naver names"
+        },
+        {
+          "type": "p",
+          "content": "The Naver Smart Place help center says Place search ranking weighs relevance, popularity, distance and completeness of information together. It also uses quality signals such as the text and photos in visitor reviews, plus search data Naver collects itself. Naver does not publish the weights, and it states that the order can change at any time."
+        },
+        {
+          "type": "ul",
+          "content": "",
+          "items": [
+            "Relevance: how well the search term matches your clinic. Naver says it analyzes the business description and reviews and matches them by meaning. Someone searching \"implant\" is more likely to see clinics whose description and reviews talk about implants.",
+            "Popularity: how often the business is mentioned, how many photos it has and how often it is clicked. Naver says a highly popular business can appear above ones that are closer to the searcher.",
+            "Distance: the distance between the searcher's location and the clinic. The same search can show a different order depending on where it is made.",
+            "Completeness: whether hours, treatments, photos and directions are accurate and filled in. Naver describes a cycle where complete information matches searches better, brings more reviews and feeds back into rank."
+          ]
+        },
+        {
+          "type": "tip",
+          "content": "The rank you see on your own phone may differ from what patients see, because distance is a factor. To track rank, record the same search terms under the same conditions over time."
+        },
+        {
+          "type": "h2",
+          "content": "What changed in November 2026: symptom and procedure searches"
+        },
+        {
+          "type": "p",
+          "content": "Since November 12, 2026, Naver has been rolling out results that show relevant clinics for symptom, disease, procedure and checkup searches. In Smart Place, the owner's tool for editing a Place listing, the \"hospital search keywords\" setting lets a clinic register up to 30 keywords across those four groups. Keywords are picked from a list Naver provides within the clinic's registered specialties, not typed in. Naver also states that it does not adjust or guarantee rankings through this feature."
+        },
+        {
+          "type": "p",
+          "content": "One caution: a word placed in Smart Place's \"search exclusion keywords\" can remove your clinic from the regular results for that word too. If you only want to stop ads from showing on a term, use the negative keywords in the Naver ads manager instead."
+        },
+        {
+          "type": "h2",
+          "content": "What a clinic can change"
+        },
+        {
+          "type": "p",
+          "content": "Distance is fixed. The other three factors are things a clinic can keep working on. Here they are, roughly in order of impact."
+        },
+        {
+          "type": "ul",
+          "content": "",
+          "items": [
+            "1. Grow visitor reviews honestly. A verbal request at the front desk after treatment, or a QR sign that opens the review screen, is enough. Patients who book through Naver Booking get a review prompt from Naver after the visit is marked complete, so more Naver bookings means more patients invited to review.",
+            "2. Reply to every review. Keep replies short and polite, with no promises about treatment results.",
+            "3. Add photos. Bright treatment rooms, the waiting area and the building entrance help first-time patients find you and get a feel for the clinic. Do not post before-and-after photos.",
+            "4. Refine the description and directions. Write the neighborhoods and nearest stations your patients actually come from, and your main treatments, in natural sentences. A list of keywords reads badly to patients.",
+            "5. Fill all 30 hospital search keywords, starting with your main treatments. Review keywords can also be chosen from a list in Smart Place's review menu.",
+            "6. Manage bookings and TalkTalk. Honor the bookings you accept and answer TalkTalk (Naver's chat) messages quickly."
+          ]
+        },
+        {
+          "type": "h2",
+          "content": "What Naver's rules forbid"
+        },
+        {
+          "type": "p",
+          "content": "Naver allows businesses to ask for reviews. It treats the following as abuse, meaning artificial rank manipulation, and penalizes it. A single case can lead to heavy penalties, such as all of the business's reviews being hidden."
+        },
+        {
+          "type": "ul",
+          "content": "",
+          "items": [
+            "Giving discounts, gifts or coupons in return for reviews",
+            "Handing receipts to other people to write reviews, or staff photographing receipts and posting",
+            "Telling patients what score or wording to use",
+            "Traffic programs that pile up clicks in a short period, fake reviews and fake bookings",
+            "Giving an agency your Smart Place login. Naver says operator access should go to internal staff only."
+          ]
+        },
+        {
+          "type": "h2",
+          "content": "What Korean medical-ad law forbids"
+        },
+        {
+          "type": "p",
+          "content": "Clinics in Korea must follow the Medical Service Act on top of Naver's rules. Article 56 bans advertising that can mislead people about treatment results, such as patient treatment stories. In Ministry of Health and Welfare inspections, posting treatment stories where anyone can read them without logging in was treated as a violation. So avoid copying patients' Place reviews onto the clinic website, blog or Instagram."
+        },
+        {
+          "type": "p",
+          "content": "Review events need care too. Article 27 bans inducing patients for profit, and legal commentary holds that paying for reviews can fall under it. In descriptions, replies and photo captions, avoid words like \"best\" or \"No. 1\" and before-and-after comparisons, and use \"specialist\" only for licensed specialists in that field. Hospitals cannot use Place's news posts, and Place ad creatives must carry a medical-ad review approval number."
+        },
+        {
+          "type": "h2",
+          "content": "About ads and \"guaranteed top spots\""
+        },
+        {
+          "type": "p",
+          "content": "Clinics can run Naver Place ads. On mobile, ads appear in fixed slots between the regular listings and are ordered by bid and business quality. Naver has not said that ads raise the organic rank. Vendors promising a guaranteed top spot mostly use the forbidden methods above. Even if rank jumps briefly, a penalty can cost you the reviews you have built."
+        },
+        {
+          "type": "tip",
+          "content": "If your rank dropped, look at the numbers first. Put your visitor reviews, photo count, description and location next to the clinics above you, and the real gap usually shows. Raising ad spend before knowing the cause is doing it backwards."
+        },
+        {
+          "type": "p",
+          "content": "Zoe Lumos is a web and search studio in Fort Lee, New Jersey. In November 2026 we relaunched the Seoul Choice Dental Clinic website and registered it with Naver Search Advisor and Google Search Console. For Place work, we prepare the clinic's information and copy, and the clinic's own staff enter it."
+        },
+        {
+          "type": "cta",
+          "content": "Wondering why your clinic sits where it does on Naver Place? Send us one search term and we will compare your listing with the clinics above you, in numbers, in English or Korean."
+        }
+      ]
+    }
+  },
   // 2026-11-28 — Dental website redesign: cost, timeline and 7 quote checks (Korea + US clinics).
   {
     slug: "dental-website-redesign-cost-timeline-quote-checklist-2026",
