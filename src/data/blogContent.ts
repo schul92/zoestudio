@@ -43,6 +43,349 @@ export interface BlogPost {
 }
 
 const allBlogPosts: BlogPost[] = [
+  // 2026-11-30 — Korean medical-ad pre-review (의료법 57조): which blog, Instagram and Naver ad posts need it.
+  {
+    slug: "medical-ad-pre-review-blog-instagram-naver-ads-2026",
+    date: "2026-11-30",
+    updatedDate: "2026-11-30",
+    readTime: 7,
+    category: {
+      "en": "Industry Guide",
+      "ko": "업종별 가이드"
+    },
+    title: {
+      "en": "Medical Ad Pre-Review in Korea: Which Blog, Instagram and Naver Ad Posts Need It (2026)",
+      "ko": "의료광고 사전심의: 블로그 · 인스타 · 네이버 광고 중 무엇이 심의 대상인가 (2026)"
+    },
+    metaDescription: {
+      "en": "Korea's Medical Service Act Article 57 explained for clinics: which media need ad pre-review, how blog and Instagram posts are judged, and what is exempt.",
+      "ko": "의료법 57조 사전심의를 원장님 눈높이로 정리했습니다. 심의 대상 매체, 블로그 · 인스타 게시물 판단 기준, 심의가 면제되는 내용, 네이버 광고 심의번호까지."
+    },
+    author: "Steve Song",
+    image: "/blog/medical-ad-pre-review-blog-instagram-naver-ads-2026.png",
+    faq: [
+      {
+        "q": {
+          "en": "Does every post on our clinic's Naver blog need pre-review?",
+          "ko": "병원 네이버 블로그 글은 전부 심의를 받아야 하나요?"
+        },
+        "a": {
+          "en": "No. According to a January 2025 Ministry of Health and Welfare reply reported by Korean law firms, review is judged post by post. A post made only of medical information, with nothing urging patients to your clinic, is not subject to review. A post that promotes your treatment is.",
+          "ko": "아닙니다. 법무법인들이 전한 2025년 1월 보건복지부 회신에 따르면 심의 대상은 게시물 하나하나로 판단합니다. 병원을 권하는 내용 없이 의학 정보만 담은 글은 심의 대상이 아니고, 우리 병원 진료를 권하는 글은 심의 대상입니다."
+        }
+      },
+      {
+        "q": {
+          "en": "Our Instagram account has few followers. Do we still need review?",
+          "ko": "인스타 팔로워가 적은데도 심의를 받아야 하나요?"
+        },
+        "a": {
+          "en": "The 100,000 daily user test is applied to the platform, not your account. Korean law firm guidance on the Ministry's 2024 guideline says Instagram, YouTube and blogs are in principle subject to pre-review whatever the size of the individual account.",
+          "ko": "일일 이용자 10만 명 기준은 우리 계정이 아니라 플랫폼 전체에 적용됩니다. 보건복지부의 2024년 가이드라인을 해설한 법률 자료는 인스타그램 · 유튜브 · 블로그를 계정 크기와 관계없이 원칙적으로 사전심의 대상으로 봅니다."
+        }
+      },
+      {
+        "q": {
+          "en": "How long does an approval last?",
+          "ko": "심의 승인은 얼마나 유효한가요?"
+        },
+        "a": {
+          "en": "Article 57(8) sets the validity at three years from the approval date. To keep running the same ad, you apply again to the review body six months before it expires.",
+          "ko": "의료법 57조 8항에 따라 승인일부터 3년입니다. 같은 광고를 계속 쓰려면 유효기간이 끝나기 6개월 전에 심의기구에 다시 신청해야 합니다."
+        }
+      }
+    ],
+    sections: {
+      "ko": [
+        {
+          "type": "intro",
+          "content": "\"블로그 글도 심의를 받아야 한다는데, 그럼 인스타 게시물은요? 네이버 광고는요?\" 요즘 원장님들이 자주 묻는 질문입니다. 의료광고 사전심의는 광고를 내보내기 전에 의사협회 같은 심의기구에 시안을 먼저 보여주고 승인을 받는 제도입니다. 이 글은 의료법 57조와 보건복지부 해석을 바탕으로, 어떤 매체와 어떤 글이 심의 대상인지 쉬운 말로 정리했습니다. 한국에서 진료하는 병원 기준이며, 법률 자문은 아닙니다."
+        },
+        {
+          "type": "h2",
+          "content": "누가 심의하나요"
+        },
+        {
+          "type": "p",
+          "content": "심의는 각 협회에 있는 자율심의기구가 맡습니다. 의원과 병원은 대한의사협회 의료광고심의위원회, 치과는 대한치과의사협회 치과의료광고심의위원회, 한의원은 대한한의사협회 한방의료광고심의위원회에 신청합니다. 승인을 받으면 심의필 번호가 나옵니다. 이 번호를 광고에 함께 표시합니다."
+        },
+        {
+          "type": "h2",
+          "content": "법에 적힌 심의 대상 매체"
+        },
+        {
+          "type": "p",
+          "content": "의료법 57조 1항은 아래 매체에 의료광고를 하려면 미리 심의를 받으라고 정합니다."
+        },
+        {
+          "type": "ul",
+          "content": "",
+          "items": [
+            "신문, 인터넷신문, 정기간행물",
+            "옥외광고물 중 현수막, 벽보, 전단, 그리고 버스 · 지하철 같은 교통시설과 교통수단에 붙이는 광고",
+            "전광판",
+            "대통령령으로 정하는 인터넷 매체. 휴대폰 앱도 포함됩니다.",
+            "그 밖에 매체의 성질과 영향력을 고려해 대통령령으로 정하는 광고매체"
+          ]
+        },
+        {
+          "type": "p",
+          "content": "여기서 '인터넷 매체'의 기준이 중요합니다. 전년도 말 기준 직전 3개월 동안 하루 평균 이용자가 10만 명 이상인 매체가 대상입니다. 네이버, 인스타그램, 유튜브처럼 큰 플랫폼은 이 기준을 넘습니다."
+        },
+        {
+          "type": "h2",
+          "content": "블로그 · 인스타 · 유튜브: 계정이 작아도 대상입니다"
+        },
+        {
+          "type": "p",
+          "content": "예전에는 \"우리 블로그는 방문자가 적으니 괜찮다\"는 말이 많았습니다. 보건복지부는 2024년 12월 30일 의료광고 가이드라인을 개정했고, 법률 자료들은 이를 이렇게 설명합니다. 10만 명 기준은 플랫폼 전체의 이용자 수로 보고, 개별 계정의 방문자 수는 따지지 않습니다. 그래서 병원 블로그, 인스타그램, 유튜브는 계정 크기와 관계없이 원칙적으로 사전심의 대상입니다. 2025년 1월 8일에는 대한의사협회 심의위원회가 네이버 블로그 게시물을 처음으로 심의했습니다."
+        },
+        {
+          "type": "p",
+          "content": "블로그를 홈페이지처럼 쓰고 있어도 마찬가지입니다. 보건복지부는 그 매체의 하루 평균 이용자 수로 판단하며, 홈페이지로 쓰는지는 기준이 아니라고 답했습니다. 2025년 4월 보도에 따르면 병원이 운영하는 SNS와 뉴스레터도 심의 범위로 다뤄지고 있습니다."
+        },
+        {
+          "type": "h2",
+          "content": "글 하나하나로 판단합니다"
+        },
+        {
+          "type": "p",
+          "content": "블로그 전체를 한 번에 심의받는 것은 아닙니다. 법률 자료가 전한 2025년 1월 16일 보건복지부 회신의 요지는 다음과 같습니다."
+        },
+        {
+          "type": "ul",
+          "content": "",
+          "items": [
+            "심의 대상은 블로그 전체가 아니라 게시물 하나하나로 판단합니다.",
+            "의학 정보만 담은 글, 진료와 관계없는 글은 심의 대상이 아닙니다.",
+            "우리 병원이나 의료인의 진료를 권하는 표현이 있으면 광고로 볼 수 있습니다. 글의 목적, 내용, 올린 형태, 다른 글과의 연결을 함께 봅니다.",
+            "심의 대상이 아닌 글이라도 의료광고에 해당하면 의료법의 금지 규정은 그대로 지켜야 합니다."
+          ]
+        },
+        {
+          "type": "p",
+          "content": "주의할 점은 '정보성 글'이라고 다 안전하지는 않다는 것입니다. 건강 정보를 쓰다가 마지막에 \"빨리 검사를 받아보세요\"나 \"우리 병원만의 노하우\" 같은 말을 넣으면 홍보로 볼 수 있습니다. 비급여 진료비와 금액, 치료 전후 사진, 환자 후기가 들어간 글은 심의를 받아야 한다고 안내한 보건소도 있습니다. 치료 전후 사진과 환자 후기는 그 자체로 의료법 56조가 금지하는 내용이기도 합니다."
+        },
+        {
+          "type": "tip",
+          "content": "가장 쉬운 방법은 정보 글과 홍보 글을 나누는 것입니다. 질환 설명 글에는 병원을 권하는 말을 넣지 않고, 진료 안내나 이벤트처럼 병원을 알리는 글은 심의를 받은 뒤 올립니다."
+        },
+        {
+          "type": "h2",
+          "content": "심의를 받지 않아도 되는 내용"
+        },
+        {
+          "type": "p",
+          "content": "의료법 57조 3항은 아래 내용만으로 이루어진 광고는 심의를 받지 않아도 된다고 정합니다. 2025년 보건복지부 회신은 개별 게시물에 들어간 아래 정보도 심의 대상이 아니라고 보았습니다."
+        },
+        {
+          "type": "ul",
+          "content": "",
+          "items": [
+            "병원 이름, 주소, 전화번호, 홈페이지 주소",
+            "병원이 운영하는 진료과목",
+            "소속 의료인의 이름, 성별, 면허 종류",
+            "개설 연도, 진료일과 진료 시간"
+          ]
+        },
+        {
+          "type": "h2",
+          "content": "네이버 광고는 심의필 번호가 있어야 합니다"
+        },
+        {
+          "type": "p",
+          "content": "네이버는 하루 이용자가 10만 명이 넘는 매체라서 파워링크(네이버 검색 결과 위에 나오는 문구 광고), 파워콘텐츠, 브랜드검색, 플레이스 광고 모두 심의 대상입니다. 광고 문구는 심의를 통과한 시안과 같아야 하고, 심의필 번호를 넣어야 합니다. 병원 이름 · 주소 · 전화 · 진료과목만 있는 광고는 면제됩니다. 이미지 · 가격 · 플레이스정보 같은 확장소재는 제한되고, 브랜드검색의 브랜드추천형 템플릿은 2026년 3월 19일부터 병 · 의원이 쓸 수 없습니다."
+        },
+        {
+          "type": "h2",
+          "content": "병원 홈페이지는 어떻게 되나요"
+        },
+        {
+          "type": "p",
+          "content": "법률 자료에 따르면 병원이 직접 운영하는 홈페이지는 의료법상 필수 사전심의 매체에서 빠져 있습니다. 다만 두 가지는 기억해 두세요. 첫째, 광고 배너를 누르면 따로 만든 홍보 페이지(랜딩페이지)로 이어지는 경우, 배너와 그 페이지를 하나의 광고로 봅니다. 랜딩페이지에 환자를 끄는 내용이 있으면 함께 심의를 받아야 합니다. 둘째, 심의를 받지 않는 홈페이지라도 56조의 금지 규정은 똑같이 적용됩니다. 환자 후기, 치료 전후 사진, 환자를 끄는 가격 표시, '최고' 같은 표현은 쓰지 않고, '전문'은 해당 과목 전문의만 씁니다."
+        },
+        {
+          "type": "h2",
+          "content": "승인은 3년간 유효합니다"
+        },
+        {
+          "type": "p",
+          "content": "의료법 57조 8항에 따라 심의 승인은 승인받은 날부터 3년간 유효합니다. 같은 광고를 계속 쓰려면 유효기간이 끝나기 6개월 전에 다시 신청해야 합니다. 승인 날짜와 심의필 번호를 표 하나에 모아 두면 만료를 놓치지 않습니다."
+        },
+        {
+          "type": "h2",
+          "content": "올리기 전 점검 순서"
+        },
+        {
+          "type": "ul",
+          "content": "",
+          "items": [
+            "1. 어디에 올리나요? 신문, 현수막, 전단, 교통 광고, 전광판, 네이버 · 인스타 · 유튜브 같은 큰 플랫폼이면 심의 대상 매체입니다.",
+            "2. 병원 이름, 주소, 전화, 진료과목, 진료시간만 있나요? 그렇다면 면제입니다.",
+            "3. 의학 정보만 있나요, 아니면 우리 병원 진료를 권하나요? 권하는 말이 한 줄이라도 있으면 심의를 받습니다.",
+            "4. 56조 금지 내용(환자 후기, 전후 사진, 가격 미끼, 최고 · 1등, 전문의가 아닌데 '전문')이 없는지 확인합니다.",
+            "5. 승인받은 시안과 실제 게시물이 같은지, 심의필 번호가 들어갔는지 확인합니다."
+          ]
+        },
+        {
+          "type": "tip",
+          "content": "애매하면 올리기 전에 해당 협회 심의위원회에 문의하세요. 보건복지부 해석도 해마다 조금씩 바뀌어 왔기 때문에, 대행사의 \"이건 괜찮아요\"보다 심의기구의 답이 확실합니다."
+        },
+        {
+          "type": "p",
+          "content": "조이루모스는 뉴저지 포트리의 웹 · 검색 스튜디오로, 2026년 11월 서울초이스치과의원의 한국어 · 영어 · 일본어 · 중국어 132페이지 홈페이지를 리뉴얼하면서 문구를 의료법 기준으로 작성했습니다."
+        },
+        {
+          "type": "cta",
+          "content": "올리려는 블로그 글이나 광고 문구가 심의 대상인지 헷갈리시면 보내 주세요. 의료법 56조 금지 표현과 심의가 필요한 부분을 표시해 한국어 또는 영어로 돌려 드립니다."
+        }
+      ],
+      "en": [
+        {
+          "type": "intro",
+          "content": "\"I heard blog posts need review now. What about Instagram? Naver ads?\" Clinic owners in Korea ask us this often. Medical ad pre-review means showing an ad draft to a review body, such as the medical association's committee, and getting approval before it runs. This post uses Article 57 of Korea's Medical Service Act and the Ministry of Health and Welfare's interpretations to explain which media and which posts need review. It applies to clinics practicing in Korea and is not legal advice."
+        },
+        {
+          "type": "h2",
+          "content": "Who does the review"
+        },
+        {
+          "type": "p",
+          "content": "Review is handled by self-regulatory bodies inside each professional association. Medical clinics and hospitals apply to the Korean Medical Association's committee, dental clinics to the Korean Dental Association's committee, and Korean-medicine clinics to the Association of Korean Medicine's committee. An approved ad gets an approval number, which is shown with the ad."
+        },
+        {
+          "type": "h2",
+          "content": "Media listed in the law"
+        },
+        {
+          "type": "p",
+          "content": "Article 57(1) requires prior review for medical ads in these media:"
+        },
+        {
+          "type": "ul",
+          "content": "",
+          "items": [
+            "Newspapers, internet newspapers and periodicals",
+            "Outdoor ads limited to banners, posters, flyers, and ads on transit facilities and vehicles such as buses and subways",
+            "Electronic billboards",
+            "Internet media set by presidential decree, including mobile apps",
+            "Other ad media set by presidential decree based on their nature and influence"
+          ]
+        },
+        {
+          "type": "p",
+          "content": "The internet test is what matters most. A medium is covered if it averaged 100,000 or more daily users over the last three months of the previous year. Large platforms such as Naver, Instagram and YouTube clear that bar."
+        },
+        {
+          "type": "h2",
+          "content": "Blogs, Instagram and YouTube: small accounts are covered too"
+        },
+        {
+          "type": "p",
+          "content": "Clinics used to say, \"Our blog has few visitors, so we're fine.\" The Ministry revised its medical advertising guideline on December 30, 2024, and Korean legal commentary describes it this way: the 100,000-user test counts users of the whole platform, and an individual account's traffic does not matter. Clinic blogs, Instagram and YouTube are therefore in principle subject to pre-review regardless of account size. On January 8, 2025, the Korean Medical Association's committee reviewed a Naver blog post for the first time."
+        },
+        {
+          "type": "p",
+          "content": "Using a blog as your homepage does not change this. The Ministry said the deciding factor is the medium's daily user count, and whether it serves as a homepage is irrelevant. An April 2025 news report said clinic-run social accounts and newsletters are also being treated as within scope."
+        },
+        {
+          "type": "h2",
+          "content": "Each post is judged on its own"
+        },
+        {
+          "type": "p",
+          "content": "You do not submit a whole blog at once. Law firms summarized a January 16, 2025 Ministry reply as follows:"
+        },
+        {
+          "type": "ul",
+          "content": "",
+          "items": [
+            "Review is decided post by post, not for the blog as a whole.",
+            "Posts made only of medical information, or unrelated to treatment, are not subject to review.",
+            "Wording that urges people toward your clinic or doctors can make a post an ad. Its purpose, content, format and links to other posts are weighed together.",
+            "Even a post that needs no review must follow the Act's advertising bans if it counts as a medical ad."
+          ]
+        },
+        {
+          "type": "p",
+          "content": "A post labeled informational is not automatically safe. A health article that ends with \"Get checked soon\" or \"our clinic's own know-how\" can read as promotion. At least one district health office has said posts with non-covered fees and prices, before-and-after photos or patient reviews need review. Before-and-after photos and patient testimonials are also banned outright under Article 56."
+        },
+        {
+          "type": "tip",
+          "content": "The simplest habit is to keep information and promotion apart. Condition explainers carry no wording that recommends your clinic, and posts that promote your services or events go out only after approval."
+        },
+        {
+          "type": "h2",
+          "content": "What is exempt"
+        },
+        {
+          "type": "p",
+          "content": "Article 57(3) exempts ads made up only of the items below, and the 2025 Ministry reply said the same items inside an individual post are not subject to review:"
+        },
+        {
+          "type": "ul",
+          "content": "",
+          "items": [
+            "Clinic name, address, phone number and website address",
+            "Specialties the clinic offers",
+            "Names, gender and license type of its practitioners",
+            "Year opened, clinic days and hours"
+          ]
+        },
+        {
+          "type": "h2",
+          "content": "Naver ads need an approval number"
+        },
+        {
+          "type": "p",
+          "content": "Naver has more than 100,000 daily users, so Powerlink (text ads above Naver search results), Power Content, Brand Search and Place ads all need review. The ad copy must match the approved draft and carry its approval number. Ads with only the name, address, phone and specialties are exempt. Image, price and Place-info extensions are restricted, and the brand-recommendation Brand Search template has been closed to clinics since March 19, 2026."
+        },
+        {
+          "type": "h2",
+          "content": "What about the clinic website?"
+        },
+        {
+          "type": "p",
+          "content": "According to legal commentary, a clinic's own website is not among the media that require pre-review. Two points still apply. First, when an ad banner links to a separate promotional landing page, the banner and that page are treated as one ad, and the landing page needs review if it draws patients in. Second, the Article 56 bans apply to the website even without review: no patient reviews, no before-and-after photos, no prices used as bait, no \"best,\" and \"specialist\" only for board-certified specialists in that field."
+        },
+        {
+          "type": "h2",
+          "content": "Approvals last three years"
+        },
+        {
+          "type": "p",
+          "content": "Under Article 57(8), an approval is valid for three years from the approval date. To keep running the same ad, apply again six months before it expires. A single sheet listing each approval date and number keeps renewals from slipping."
+        },
+        {
+          "type": "h2",
+          "content": "A check before you post"
+        },
+        {
+          "type": "ul",
+          "content": "",
+          "items": [
+            "1. Where is it going? Newspapers, banners, flyers, transit ads, billboards and large platforms such as Naver, Instagram and YouTube are covered media.",
+            "2. Does it contain only name, address, phone, specialties and hours? Then it is exempt.",
+            "3. Is it only medical information, or does it recommend your clinic? Even one line of recommendation means review.",
+            "4. Check for Article 56 bans: patient reviews, before-and-after photos, price bait, \"best\" or \"No. 1,\" and \"specialist\" without the license.",
+            "5. Confirm the live post matches the approved draft and shows the approval number."
+          ]
+        },
+        {
+          "type": "tip",
+          "content": "When in doubt, ask the association's review committee before posting. Ministry interpretations have shifted over the years, and the review body's answer is more reliable than an agency saying \"this one is fine.\""
+        },
+        {
+          "type": "p",
+          "content": "Zoe Lumos is a web and search studio in Fort Lee, New Jersey. In November 2026 we rebuilt Seoul Choice Dental's website in Korean, English, Japanese and Chinese, 132 pages, with copy written to the Medical Service Act."
+        },
+        {
+          "type": "cta",
+          "content": "Not sure whether a blog post or ad you plan to publish needs review? Send it to us. We will mark Article 56 problems and the parts that need pre-review, and send it back in Korean or English."
+        }
+      ]
+    }
+  },
   // 2026-11-29 — How Naver Place ranks clinics, and what a clinic may and may not do under the Medical Service Act.
   {
     slug: "naver-place-ranking-clinic-medical-law-2026",
