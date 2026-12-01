@@ -140,6 +140,7 @@ export const PILLARS = {
       'korean-business-social-media-marketing-nj-2026',
       'google-business-profile-korean-business-optimization',
       'google-business-profile-multi-location-korean-franchise-2026',
+      'google-business-profile-korean-american-dental-checklist-2026',
       'google-ads-korean-business',
       'google-ads-vs-meta-ads-korean-business-2026',
     ],
@@ -250,6 +251,7 @@ export const POST_TO_PILLAR: Record<string, PillarKey> = {
   'instagram-vs-website-korean-business': 'kakaotalk-marketing',
   'korean-business-social-media-marketing-nj-2026': 'kakaotalk-marketing',
   'google-business-profile-korean-business-optimization': 'kakaotalk-marketing',
+  'google-business-profile-korean-american-dental-checklist-2026': 'kakaotalk-marketing',
   'google-ads-korean-business': 'kakaotalk-marketing',
   'google-ads-vs-meta-ads-korean-business-2026': 'kakaotalk-marketing',
 

@@ -43,6 +43,353 @@ export interface BlogPost {
 }
 
 const allBlogPosts: BlogPost[] = [
+  // 2026-12-01 — Google Business Profile checklist for Korean-American dental practices (Google guidelines, FTC review rule, HIPAA review replies).
+  {
+    slug: "google-business-profile-korean-american-dental-checklist-2026",
+    date: "2026-12-01",
+    updatedDate: "2026-12-01",
+    readTime: 7,
+    category: {
+      "en": "Industry Guide",
+      "ko": "업종별 가이드"
+    },
+    title: {
+      "en": "Google Business Profile Checklist for Korean-American Dental Practices (2026)",
+      "ko": "미국 한인 치과 구글 비즈니스 프로필 최적화 체크리스트 (2026)"
+    },
+    metaDescription: {
+      "en": "A GBP checklist for Korean-American dentists: name and practitioner rules, categories, the 750-character description, and review rules under Google, FTC and HIPAA.",
+      "ko": "미국 한인 치과가 구글 비즈니스 프로필에서 점검할 9가지. 상호명, 원장님 프로필, 카테고리, 750자 설명, 리뷰 요청과 답글까지 구글 · FTC · HIPAA 기준으로 정리했습니다."
+    },
+    author: "Steve Song",
+    image: "/blog/google-business-profile-korean-american-dental-checklist-2026.png",
+    faq: [
+      {
+        "q": {
+          "en": "Can I add \"Korean Dentist\" to our Google Business Profile name?",
+          "ko": "구글 비즈니스 프로필 상호명에 \"Korean Dentist\"를 붙여도 되나요?"
+        },
+        "a": {
+          "en": "Only if it is part of the real name on your sign. Google's guidelines do not allow service or location keywords in the business name, and the profile can be suspended. Mention Korean-language care in the description instead.",
+          "ko": "간판에 실제로 그 이름을 쓰는 경우가 아니라면 안 됩니다. 구글 가이드라인은 상호명에 서비스나 지역 검색어를 넣지 못하게 하고, 어기면 프로필이 정지될 수 있습니다. 한국어 진료 가능 여부는 설명란에 적으세요."
+        }
+      },
+      {
+        "q": {
+          "en": "Can we offer a discount to patients who leave a Google review?",
+          "ko": "구글 리뷰를 남긴 환자에게 할인을 줘도 되나요?"
+        },
+        "a": {
+          "en": "No. Google's policy prohibits discounts, free services or other incentives for reviews, and the FTC rule on fake reviews, in effect since October 21, 2024, also targets buying reviews.",
+          "ko": "안 됩니다. 구글 정책은 할인, 무료 서비스 등 대가를 주고 리뷰를 받는 것을 금지합니다. 2024년 10월 21일부터 시행 중인 FTC 가짜 리뷰 규칙도 리뷰 구매를 금지 대상으로 봅니다."
+        }
+      },
+      {
+        "q": {
+          "en": "How should we reply to a negative review about treatment?",
+          "ko": "치료에 대한 부정적인 리뷰에는 어떻게 답해야 하나요?"
+        },
+        "a": {
+          "en": "Thank the reviewer, say you can't discuss care publicly, and invite them to call the office. Do not mention their name, visit, treatment or insurance. HHS has penalized dental practices, including a $10,000 settlement in 2019, for disclosing patient information in review replies.",
+          "ko": "의견에 감사하다고 하고, 공개된 곳에서는 진료 내용을 말할 수 없으니 사무실로 연락해 달라고 쓰세요. 이름, 방문, 치료, 보험 이야기는 쓰지 않습니다. 미국 보건복지부는 리뷰 답글에 환자 정보를 쓴 치과를 제재했고, 2019년에는 1만 달러 합의 사례가 있었습니다."
+        }
+      }
+    ],
+    sections: {
+      "ko": [
+        {
+          "type": "intro",
+          "content": "환자가 \"fort lee dentist\"나 \"한인 치과\"를 검색하면 구글 지도에 치과 몇 곳이 먼저 뜹니다. 이 목록에 나오는 정보가 구글 비즈니스 프로필(Google Business Profile, 줄여서 GBP)입니다. 네이버 플레이스의 구글 버전이라고 생각하시면 됩니다. 이 글은 미국에서 진료하는 한인 치과가 GBP를 점검할 때 볼 항목을 구글 공식 가이드라인과 미국 법 기준으로 정리했습니다. 법률 자문은 아니며, 세부 내용은 담당 변호사와 확인하시기 바랍니다."
+        },
+        {
+          "type": "h2",
+          "content": "1. 상호명: 간판에 적힌 이름 그대로"
+        },
+        {
+          "type": "p",
+          "content": "가장 흔한 실수는 상호명에 검색어를 붙이는 것입니다. 예를 들어 \"OO Dental | Korean Dentist Fort Lee Implant\"처럼 쓰는 경우입니다. 구글 가이드라인은 상호명에 마케팅 문구, 서비스 정보, 지역 정보, 전화번호, 웹사이트 주소를 넣지 못하게 합니다. 이를 어기면 프로필이 정지될 수 있다고 적혀 있습니다. 간판, 명함, 홈페이지에 쓰는 실제 이름을 그대로 쓰세요. LLC나 PC 같은 법인 표기도 실제로 늘 그렇게 쓴다는 증거가 있을 때만 넣을 수 있습니다."
+        },
+        {
+          "type": "h2",
+          "content": "2. 원장님 개인 프로필: 병원 구조에 맞게"
+        },
+        {
+          "type": "p",
+          "content": "구글은 의사와 치과의사를 '개인 개업자(individual practitioner)'로 봅니다. 그래서 병원 프로필과 별도로 원장님 개인 프로필을 만들 수 있습니다. 다만 규칙이 병원 구조에 따라 다릅니다."
+        },
+        {
+          "type": "ul",
+          "content": "",
+          "items": [
+            "원장님이 한 분인 치과: 프로필 하나만 만들고 \"병원 이름: 원장님 이름\" 형식으로 씁니다. 구글이 직접 제시한 형식입니다.",
+            "원장님이 여러 분인 치과: 병원 위치 프로필을 하나 만들고, 각 원장님 프로필에는 원장님 이름만 씁니다. 병원 이름은 넣지 않습니다.",
+            "진료 분야마다 프로필을 따로 만들면 안 됩니다. 임플란트용, 교정용 프로필을 나누는 것은 가이드라인 위반입니다."
+          ]
+        },
+        {
+          "type": "h2",
+          "content": "3. 주소와 진료 시간"
+        },
+        {
+          "type": "p",
+          "content": "실제로 진료하는 주소만 등록할 수 있습니다. 우편물만 받는 가상 사무실(virtual office) 주소는 프로필 대상이 아닙니다. 주소 칸에 검색어를 넣어서도 안 됩니다. 진료 시간은 환자가 실제로 올 수 있는 시간으로 적습니다. 구글은 예약제로만 운영하는 곳은 진료 시간을 표시하지 말라고 안내합니다. 공휴일 휴진처럼 바뀌는 시간은 미리 '특별 영업시간'으로 넣어 두면, 헛걸음한 환자가 불만을 남기는 일을 줄일 수 있습니다."
+        },
+        {
+          "type": "h2",
+          "content": "4. 카테고리: 적을수록 정확합니다"
+        },
+        {
+          "type": "p",
+          "content": "첫 번째로 고른 카테고리가 기본 카테고리(primary category)입니다. 일반 진료를 하는 곳이라면 보통 Dentist가 기본입니다. 구글은 핵심 업무를 설명하는 데 필요한 만큼만, 가능한 적게 고르라고 합니다. 추가 카테고리는 최대 9개까지 넣을 수 있지만, 검색어를 늘리려고 실제로 하지 않는 진료 분야를 고르면 안 됩니다. 소아치과(Pediatric dentist)나 교정과(Orthodontist)처럼 전문의 자격과 연결되는 카테고리는 해당 자격이 있을 때만 쓰는 것이 안전합니다."
+        },
+        {
+          "type": "h2",
+          "content": "5. 비즈니스 설명: 750자, 링크와 가격 없이"
+        },
+        {
+          "type": "p",
+          "content": "설명란은 750자까지 쓸 수 있고 URL이나 HTML 코드는 넣을 수 없습니다. 구글은 할인, 가격, 행사보다 병원 자체에 대한 정보에 집중하라고 안내합니다. 아래 내용을 사실 그대로 적으면 충분합니다."
+        },
+        {
+          "type": "ul",
+          "content": "",
+          "items": [
+            "실제로 하는 진료 항목 (일반 진료, 크라운, 임플란트 등)",
+            "한국어로 상담할 수 있는지, 어떤 요일에 가능한지",
+            "받는 보험 종류와 주차 · 대중교통 정보",
+            "\"최고\", \"최초\", \"No.1\" 같은 표현이나 확인할 수 없는 수치는 넣지 않습니다"
+          ]
+        },
+        {
+          "type": "h2",
+          "content": "6. 사진: 병원 공간과 사람 중심으로"
+        },
+        {
+          "type": "p",
+          "content": "외관, 입구, 대기실, 진료실, 장비, 직원 사진을 올리세요. 직원 사진은 본인 동의를 받은 것만 씁니다. 치료 전후 사진이나 환자가 알아볼 수 있는 사진은 올리지 않는 것이 좋습니다. 미국에서는 환자 사진도 HIPAA(미국 환자 개인정보 보호법)가 보호하는 정보가 될 수 있어서, 서면 동의 없이 쓰면 문제가 됩니다. 처음 오는 환자가 입구를 쉽게 찾도록 건물 외관과 주차장 사진은 꼭 넣으세요."
+        },
+        {
+          "type": "h2",
+          "content": "7. 리뷰 요청: 구글과 FTC 규칙"
+        },
+        {
+          "type": "p",
+          "content": "리뷰를 부탁하는 것 자체는 괜찮습니다. 구글 정책은 실제 경험을 남겨 달라고 요청하는 것을 허용합니다. 하지만 아래는 금지입니다."
+        },
+        {
+          "type": "ul",
+          "content": "",
+          "items": [
+            "할인, 무료 서비스, 선물을 주고 리뷰를 받는 것",
+            "만족한 환자에게만 골라서 리뷰를 부탁하는 것 (흔히 '리뷰 게이팅'이라고 부릅니다)",
+            "리뷰에 특정 내용을 써 달라고 요청하는 것",
+            "직원에게 리뷰 몇 개를 받아 오라고 할당하는 것"
+          ]
+        },
+        {
+          "type": "p",
+          "content": "미국 연방거래위원회(FTC)도 가짜 리뷰를 금지하는 규칙을 2024년 10월 21일부터 시행하고 있습니다. 가짜 리뷰, 리뷰 구매, 직원이나 가족이 쓴 리뷰를 밝히지 않는 것, 부정적인 리뷰를 숨기는 행위가 대상입니다. 위반하면 건별로 민사 벌금이 나올 수 있습니다. 가장 안전한 방법은 진료가 끝난 모든 환자에게 같은 문구로 리뷰 링크를 보내는 것입니다."
+        },
+        {
+          "type": "p",
+          "content": "방법은 간단합니다. GBP 관리 화면에서 리뷰 요청 링크를 복사해 진료 후 보내는 문자나 이메일에 넣습니다. 접수 데스크에 같은 링크로 만든 QR 코드를 두어도 됩니다. 한인 환자가 많다면 문구를 한국어와 영어 두 가지로 준비하세요. 부모님은 한국어로, 자녀는 영어로 리뷰를 남기는 경우가 흔합니다. 어느 쪽이든 \"좋은 리뷰 부탁드립니다\"처럼 평점을 유도하는 말은 빼고 \"방문 경험을 남겨 주세요\" 정도로 씁니다."
+        },
+        {
+          "type": "h2",
+          "content": "8. 리뷰 답글: 환자 정보는 한 줄도 쓰지 않기"
+        },
+        {
+          "type": "p",
+          "content": "치과가 가장 조심해야 할 부분입니다. 미국 보건복지부(HHS) 민권국은 리뷰 답글에 환자 정보를 쓴 치과들을 여러 번 제재했습니다. 2019년 텍사스 댈러스의 Elite Dental Associates는 리뷰 답글에서 환자 정보를 공개해 1만 달러를 내고 합의했습니다. 2022년에도 캘리포니아와 노스캐롤라이나의 치과가 비슷한 이유로 제재를 받았습니다. 환자가 먼저 자기 치료 이야기를 리뷰에 썼더라도, 병원이 답글에서 그 내용을 다시 언급하면 HIPAA 위반이 될 수 있습니다."
+        },
+        {
+          "type": "tip",
+          "content": "안전한 답글 예시: \"소중한 의견 감사합니다. 개인정보 보호를 위해 이곳에서는 진료 내용을 말씀드릴 수 없습니다. 사무실로 연락 주시면 직접 이야기 나누겠습니다.\" 환자 이름, 방문 날짜, 치료 내용, 보험 정보는 쓰지 않습니다. 이 문구를 한국어와 영어로 미리 만들어 두면 직원 누구나 같은 기준으로 답할 수 있습니다."
+        },
+        {
+          "type": "h2",
+          "content": "9. 홈페이지와 정보 맞추기"
+        },
+        {
+          "type": "p",
+          "content": "GBP에 적은 상호명, 주소, 전화번호가 홈페이지와 한 글자까지 같아야 합니다. 이 세 가지를 영어로 NAP(Name, Address, Phone)라고 부릅니다. 홈페이지에 구조화 데이터(검색엔진이 병원 정보를 정확히 읽도록 돕는 코드)를 넣을 때도 같은 정보를 씁니다. 한국어 페이지와 영어 페이지를 따로 운영한다면 hreflang(언어별 페이지를 구글에 알려주는 표시)으로 연결해 두세요. 그러면 프로필에서 홈페이지로 들어온 환자가 맞는 언어 페이지를 보게 됩니다."
+        },
+        {
+          "type": "p",
+          "content": "전화번호를 바꾸거나 이전했을 때가 특히 위험합니다. 홈페이지만 고치고 GBP를 그대로 두면, 환자는 지도에서 옛 번호로 전화를 겁니다. 정보를 바꾸는 날 GBP, 홈페이지, 보험사 디렉터리, Yelp 같은 다른 목록까지 한 번에 고치는 순서를 정해 두세요. 한 달에 한 번 원장님 휴대폰으로 병원 이름을 검색해 보는 것만으로도 오래된 정보를 일찍 찾을 수 있습니다."
+        },
+        {
+          "type": "h2",
+          "content": "한 번에 점검하는 체크리스트"
+        },
+        {
+          "type": "ul",
+          "content": "",
+          "items": [
+            "상호명이 간판과 같고 검색어가 붙어 있지 않다",
+            "원장님 프로필이 병원 구조에 맞는 형식이다",
+            "실제 진료 주소이고, 진료 시간과 휴진일이 최신이다",
+            "기본 카테고리가 맞고, 하지 않는 진료 카테고리가 없다",
+            "설명이 750자 안이고 링크 · 가격 · 과장 표현이 없다",
+            "사진에 치료 전후나 환자 얼굴이 없다",
+            "리뷰 요청을 모든 환자에게 같은 방식으로 한다",
+            "리뷰 답글에 환자 정보가 없다",
+            "홈페이지와 상호명 · 주소 · 전화번호가 같다"
+          ]
+        },
+        {
+          "type": "cta",
+          "content": "Zoe Lumos는 뉴저지 포트리에서 한국어와 영어로 병원 홈페이지와 구글 비즈니스 프로필을 점검합니다. 위 체크리스트 중 확인이 어려운 항목이 있으면 문의 주세요."
+        }
+      ],
+      "en": [
+        {
+          "type": "intro",
+          "content": "When a patient searches \"fort lee dentist\" or \"Korean dentist\", Google Maps shows a few practices first. That listing is your Google Business Profile (GBP). This post walks Korean-American dental practices in the US through what to check on their GBP, based on Google's official guidelines and US federal rules. It is not legal advice; confirm details with your own counsel."
+        },
+        {
+          "type": "h2",
+          "content": "1. Business name: exactly what is on your sign"
+        },
+        {
+          "type": "p",
+          "content": "The most common mistake is adding keywords to the name, such as \"OO Dental | Korean Dentist Fort Lee Implant\". Google's guidelines do not allow marketing taglines, service information, location information, phone numbers or URLs in the business name, and say this can lead to suspension. Use the real name on your sign, business cards and website. Legal terms like LLC or PC can be included only with real-world proof that you consistently use them."
+        },
+        {
+          "type": "h2",
+          "content": "2. Dentist profiles: match your practice structure"
+        },
+        {
+          "type": "p",
+          "content": "Google treats doctors and dentists as individual practitioners, so a dentist can have a profile separate from the practice. The rules depend on how your office is set up."
+        },
+        {
+          "type": "ul",
+          "content": "",
+          "items": [
+            "Solo dentist: create one profile named \"[practice name]: [dentist name]\". This format comes from Google.",
+            "Several dentists at one location: create one profile for the location, and give each dentist's profile only the dentist's name, without the practice name.",
+            "Do not create separate profiles per specialty, such as one for implants and one for orthodontics. That breaks the guidelines."
+          ]
+        },
+        {
+          "type": "h2",
+          "content": "3. Address and hours"
+        },
+        {
+          "type": "p",
+          "content": "Only an address where you actually see patients qualifies. A virtual office that only receives mail is not eligible, and the address line must not contain keywords. List the hours patients can actually come in. Google says businesses that operate only by appointment should not list hours. Add holiday closures in advance as special hours so patients are not turned away at the door."
+        },
+        {
+          "type": "h2",
+          "content": "4. Categories: fewer is more accurate"
+        },
+        {
+          "type": "p",
+          "content": "The first category you pick is your primary category; for a general practice that is usually Dentist. Google asks you to use as few categories as possible to describe your core business. You can add up to 9 more, but do not pick categories for treatments you don't offer just to cover more search terms. Specialty categories such as Pediatric dentist or Orthodontist are safest when the matching specialty credential is in place."
+        },
+        {
+          "type": "h2",
+          "content": "5. Business description: 750 characters, no links or prices"
+        },
+        {
+          "type": "p",
+          "content": "The description can be up to 750 characters and cannot include URLs or HTML. Google asks you to focus on the business itself rather than promotions, prices or sales. Stating these facts plainly is enough:"
+        },
+        {
+          "type": "ul",
+          "content": "",
+          "items": [
+            "The treatments you actually provide (general dentistry, crowns, implants and so on)",
+            "Whether consultations are available in Korean, and on which days",
+            "Insurance you accept, plus parking and transit information",
+            "No \"best\", \"first\" or \"No. 1\" claims, and no numbers you cannot verify"
+          ]
+        },
+        {
+          "type": "h2",
+          "content": "6. Photos: your space and your team"
+        },
+        {
+          "type": "p",
+          "content": "Post the exterior, entrance, waiting room, operatories, equipment and staff, using staff photos only with their consent. Avoid before-and-after photos and any image in which a patient can be identified. In the US a patient's photo can be protected health information under HIPAA, so using it without written authorization is a problem. Include the building exterior and parking so first-time patients can find you."
+        },
+        {
+          "type": "h2",
+          "content": "7. Asking for reviews: Google and FTC rules"
+        },
+        {
+          "type": "p",
+          "content": "Asking for reviews is fine. Google's policy allows you to encourage reviews of genuine experiences. These are not allowed:"
+        },
+        {
+          "type": "ul",
+          "content": "",
+          "items": [
+            "Offering discounts, free services or gifts in exchange for a review",
+            "Asking only satisfied patients for reviews (often called review gating)",
+            "Asking patients to include specific content",
+            "Giving staff a quota of reviews to collect"
+          ]
+        },
+        {
+          "type": "p",
+          "content": "The Federal Trade Commission's rule on fake reviews has been in effect since October 21, 2024. It covers fake reviews, buying reviews, undisclosed reviews by staff or relatives, and suppressing negative reviews, and violations can bring civil penalties per violation. The safest habit is to send every patient the same review link with the same message after the visit."
+        },
+        {
+          "type": "p",
+          "content": "In practice, copy the review request link from your GBP dashboard and add it to the text or email patients get after a visit. A QR code with the same link at the front desk works too. If many of your patients are Korean, prepare the message in Korean and English; it is common for parents to write in Korean and their children in English. Either way, avoid wording that steers the rating, such as \"please leave us a good review\", and simply ask patients to share their visit."
+        },
+        {
+          "type": "h2",
+          "content": "8. Replying to reviews: no patient information, ever"
+        },
+        {
+          "type": "p",
+          "content": "This is where dental practices most often get into trouble. The HHS Office for Civil Rights has acted against several dental practices over review replies. In 2019 Elite Dental Associates in Dallas paid $10,000 to settle after disclosing patient information while responding to reviews, and in 2022 practices in California and North Carolina faced action for similar reasons. Even if a patient describes their own treatment in a review, repeating it in your reply can violate HIPAA."
+        },
+        {
+          "type": "tip",
+          "content": "A safe reply: \"Thank you for your feedback. To protect patient privacy we can't discuss care here. Please call our office so we can talk with you directly.\" Leave out names, visit dates, treatment and insurance details. Keep this wording ready in both Korean and English so every staff member replies the same way."
+        },
+        {
+          "type": "h2",
+          "content": "9. Keep your website consistent"
+        },
+        {
+          "type": "p",
+          "content": "The name, address and phone number on your GBP (often called NAP) should match your website character for character. Use the same details in your website's structured data, the code that helps search engines read your practice information correctly. If you run separate Korean and English pages, link them with hreflang, the tag that tells Google which page is in which language, so patients arriving from your profile land on the right one."
+        },
+        {
+          "type": "p",
+          "content": "Changing your phone number or moving is the riskiest moment. If you update the website but not the GBP, patients keep calling the old number from Maps. Decide in advance the order in which you update the GBP, website, insurance directories and other listings such as Yelp, and do them on the same day. Searching your practice name on your own phone once a month is often enough to catch stale information early."
+        },
+        {
+          "type": "h2",
+          "content": "The checklist in one place"
+        },
+        {
+          "type": "ul",
+          "content": "",
+          "items": [
+            "The name matches your sign and has no added keywords",
+            "Dentist profiles follow the format for your practice structure",
+            "The address is where you see patients, and hours and closures are current",
+            "The primary category is right, with no categories for treatments you don't offer",
+            "The description is under 750 characters with no links, prices or superlatives",
+            "No before-and-after photos or identifiable patients",
+            "Every patient is asked for a review the same way",
+            "Review replies contain no patient information",
+            "Name, address and phone match your website"
+          ]
+        },
+        {
+          "type": "cta",
+          "content": "Zoe Lumos, based in Fort Lee, New Jersey, reviews clinic websites and Google Business Profiles in Korean and English. If any item above is hard to check, get in touch."
+        }
+      ]
+    }
+  },
   // 2026-11-30 — Korean medical-ad pre-review (의료법 57조): which blog, Instagram and Naver ad posts need it.
   {
     slug: "medical-ad-pre-review-blog-instagram-naver-ads-2026",
