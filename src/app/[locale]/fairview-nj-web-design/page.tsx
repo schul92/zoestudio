@@ -1,3 +1,4 @@
+import { ogImage } from '@/lib/og'
 import { Metadata } from 'next'
 import SchemaFaq from '@/components/SchemaFaq'
 import HeaderWrapper from '@/components/layout/HeaderWrapper'
@@ -21,6 +22,7 @@ export async function generateMetadata({ params }: { params: { locale: string } 
       description: '페어뷰(Fairview) NJ 웹사이트 제작 전문. 페어뷰 한인 비즈니스 웹디자인, 홈페이지 제작, 구글 SEO, 로컬 마케팅. 버겐카운티 현지 에이전시. 100% 한국어 상담.',
       keywords: '페어뷰 웹사이트, Fairview NJ 웹디자인, 페어뷰 홈페이지 제작, 페어뷰 한인 비즈니스, 한인 마케팅, 페어뷰 SEO, 버겐카운티 웹사이트, 페어뷰 구글 광고',
       openGraph: {
+      images: [ogImage('페어뷰 NJ 웹사이트 제작 전문 - ZOE LUMOS')],
         title: '페어뷰 NJ 웹사이트 제작 전문 - ZOE LUMOS',
         description: '페어뷰(Fairview) 한인 비즈니스를 위한 웹사이트 제작. 버겐카운티 현지 에이전시.',
         url: `${baseUrl}/ko/fairview-nj-web-design`,
@@ -39,6 +41,7 @@ export async function generateMetadata({ params }: { params: { locale: string } 
     description: 'Fairview, NJ web design agency specializing in Korean-American businesses. Local SEO, bilingual websites, Google Ads. Serving Fairview, Cliffside Park & Bergen County. Free consultation.',
     keywords: 'Fairview NJ web design, Fairview web developer, Fairview NJ website, Korean business Fairview, Fairview SEO, Bergen County web design, Korean American web design NJ, Fairview digital marketing',
     openGraph: {
+      images: [ogImage('Fairview NJ Web Design - ZOE LUMOS')],
       title: 'Fairview NJ Web Design - ZOE LUMOS',
       description: 'Web design agency serving Korean-American businesses in Fairview, NJ.',
       url: `${baseUrl}/fairview-nj-web-design`,

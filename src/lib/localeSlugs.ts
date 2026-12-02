@@ -7,6 +7,8 @@ export const industrySlugs: [string, string][] = [
   ['korean-church', '한인-교회-홈페이지'],
   ['korean-academy', '한인-학원-웹사이트'],
   ['clinic-websites', '병원-홈페이지-제작'],
+  ['dental-website-design', '치과-홈페이지-제작'],
+  ['dermatology-med-spa-website-design', '피부과-홈페이지-제작'],
   ['korean-medical-dental', '한인-병원-웹사이트'],
   ['korean-ecommerce', '한인-쇼핑몰-제작'],
 ]

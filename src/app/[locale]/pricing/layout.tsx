@@ -1,3 +1,4 @@
+import { ogImage } from '@/lib/og'
 import { Metadata } from 'next'
 import { SITE_URL } from '@/lib/siteUrl'
 
@@ -19,12 +20,12 @@ export async function generateMetadata({
     en: {
       title: 'Pricing — Transparent Website & Care Plans | Zoe Lumos',
       description:
-        'Transparent pricing for Korean-American businesses: monthly care plans from $49/mo (Basic $49 · Care $129 · Grow $199 · Scale $499) and one-time builds $500–$2,400. 12-month commitment waives the setup fee.',
+        'Website pricing in plain numbers: monthly care plans from $49 (Basic, Care $129, Grow $199, Scale $499) and one-time builds from $500 to $2,400.',
     },
     ko: {
       title: '가격 — 투명한 웹사이트 제작·관리 비용 | ZOE LUMOS',
       description:
-        '한인 비즈니스를 위한 투명한 가격표. 월 관리 플랜 $49부터 (Basic $49 · Care $129 · Grow $199 · Scale $499), 일회성 제작 $500–$2,400. 12개월 약정 시 셋업비 면제.',
+        '홈페이지 제작 · 관리 가격표. 월 관리 플랜 $49부터 (Care $129 · Grow $199 · Scale $499), 일회성 제작 $500–$2,400. 12개월 약정 시 셋업비 면제.',
     },
   }[locale]
 
@@ -36,6 +37,7 @@ export async function generateMetadata({
       languages: { 'x-default': enUrl, en: enUrl, ko: koUrl },
     },
     openGraph: {
+      images: [ogImage(meta.title)],
       title: meta.title,
       description: meta.description,
       url,

@@ -1,3 +1,4 @@
+import { ogImage } from '@/lib/og'
 import type { Metadata } from 'next'
 import HeaderWrapper from '@/components/layout/HeaderWrapper'
 import Footer from '@/components/layout/Footer'
@@ -35,6 +36,7 @@ export async function generateMetadata({
       },
     },
     openGraph: {
+      images: [ogImage(isKo ? '무료 웹사이트 감사' : 'Free Website Audit')],
       title: isKo ? '무료 웹사이트 감사' : 'Free Website Audit',
       description: isKo
         ? '내 사이트의 Google Lighthouse 점수를 무료로 확인하세요.'

@@ -1,3 +1,4 @@
+import { ogImage } from '@/lib/og'
 import { Metadata } from 'next'
 import HeaderWrapper from '@/components/layout/HeaderWrapper'
 import Footer from '@/components/layout/Footer'
@@ -35,6 +36,7 @@ export async function generateMetadata({
         },
       },
       openGraph: {
+      images: [ogImage('잉글우드 NJ SEO 전문 - ZOE LUMOS')],
         title: '잉글우드 NJ SEO 전문 - ZOE LUMOS',
         description: '잉글우드, 버겐카운티 한인 비즈니스 SEO & 디지털 마케팅 전문.',
         url: `${baseUrl}/ko/englewood-nj-seo`,
@@ -58,6 +60,7 @@ export async function generateMetadata({
       },
     },
     openGraph: {
+      images: [ogImage('Englewood NJ SEO Agency - ZOE LUMOS')],
       title: 'Englewood NJ SEO Agency - ZOE LUMOS',
       description: 'Expert SEO services for small businesses in Englewood, NJ and Bergen County.',
       url: `${baseUrl}/englewood-nj-seo`,

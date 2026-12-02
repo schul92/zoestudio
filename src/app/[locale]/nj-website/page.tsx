@@ -1,3 +1,4 @@
+import { ogImage } from '@/lib/og'
 import { Metadata } from 'next'
 import SchemaFaq from '@/components/SchemaFaq'
 import HeaderWrapper from '@/components/layout/HeaderWrapper'
@@ -28,6 +29,7 @@ export async function generateMetadata({
       description: '뉴저지 한인 비즈니스 웹사이트 제작. 포트리, 팰팍, 리지필드, 에디슨 한인 비즈니스를 위한 전문 웹사이트 개발. 뉴저지 로컬 SEO, 구글 최적화, 쇼피파이 이커머스 전문.',
       keywords: '뉴저지 웹사이트, 뉴저지 웹사이트 제작, NJ 웹개발, 뉴저지 한인 웹사이트, 포트리 웹사이트, 팰팍 웹사이트, 리지필드 웹사이트, 에디슨 웹사이트, 체리힐 웹사이트, 뉴저지 쇼피파이, 뉴저지 이커머스, 뉴저지 SEO, 뉴저지 구글 광고',
       openGraph: {
+      images: [ogImage('뉴저지 웹사이트 제작 전문 - ZOE LUMOS')],
         title: '뉴저지 웹사이트 제작 전문 - ZOE LUMOS',
         description: '뉴저지 한인 웹사이트 제작 전문 업체. 포트리부터 에디슨까지, NJ 전 지역 한인 비즈니스를 위한 맞춤 웹사이트 개발.',
         url: `${baseUrl}/ko/뉴저지-웹사이트`,
@@ -63,6 +65,7 @@ export async function generateMetadata({
     description: 'Website development in New Jersey. Professional web design for Fort Lee, Palisades Park, Edison businesses. Local NJ SEO, Google optimization, Shopify e-commerce experts.',
     keywords: 'New Jersey website, NJ web design, Fort Lee website, Palisades Park website, Edison website, Ridgefield website, Cherry Hill website, New Jersey Shopify, NJ e-commerce, New Jersey SEO, NJ Google Ads',
     openGraph: {
+      images: [ogImage('New Jersey Website Design & Development - ZOE LUMOS')],
       title: 'New Jersey Website Design & Development - ZOE LUMOS',
       description: 'Leading web development agency in New Jersey. Custom websites for NJ businesses from Fort Lee to Edison.',
       url: `${baseUrl}/nj-website`,

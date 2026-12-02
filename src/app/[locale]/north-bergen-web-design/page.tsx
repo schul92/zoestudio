@@ -1,3 +1,4 @@
+import { ogImage } from '@/lib/og'
 import { Metadata } from 'next'
 import SchemaFaq from '@/components/SchemaFaq'
 import HeaderWrapper from '@/components/layout/HeaderWrapper'
@@ -36,6 +37,7 @@ export async function generateMetadata({
         },
       },
       openGraph: {
+      images: [ogImage('노스버겐 NJ 웹디자인 - ZOE LUMOS')],
         title: '노스버겐 NJ 웹디자인 - ZOE LUMOS',
         description: '노스버겐, 허드슨카운티 한인 비즈니스 웹사이트 제작 & SEO 전문.',
         url: `${baseUrl}/ko/north-bergen-web-design`,
@@ -59,6 +61,7 @@ export async function generateMetadata({
       },
     },
     openGraph: {
+      images: [ogImage('North Bergen NJ Web Design & SEO - ZOE LUMOS')],
       title: 'North Bergen NJ Web Design & SEO - ZOE LUMOS',
       description: 'Professional web design and SEO for small businesses in North Bergen, NJ and Hudson County.',
       url: `${baseUrl}/north-bergen-web-design`,

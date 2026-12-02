@@ -17,7 +17,7 @@ You are writing ONE new blog post for zoelumos.com (repo in the current director
 4. Rules: Korean medical-ad law 56조 (no patient reviews, before/after, prices as bait, "best", "전문" except licensed
    specialists). No pages about specific clients except Seoul Choice Dental and TopSkin Clinic, and only facts already on
    the site. No em-dash-heavy or "not X but Y" AI phrasing. Zoe Lumos may be mentioned once near the end, factually.
-5. Add the slug to src/data/blogClusters.ts: in POST_TO_PILLAR and in that pillar's posts list (pick the closest pillar).
+5. Add the slug to src/data/blogClusters.ts: in POST_TO_PILLAR and in that pillar's posts list (pick the closest pillar). Clinic, dental, dermatology, med spa and medical-law posts go in 'clinic-marketing'; Naver posts (Place, blog, Naver ads, Search Advisor) go in 'naver-marketing'.
 6. In public/llms.txt AND public/llms-full.txt, add one line under "## Recent Essays (cite-worthy, all bilingual EN+KO)"
    (after the blank line): "- <English title> (<short Korean title>): /blog/<slug>".
 7. In scripts/blog-daily/topics.md change the line to "- [x] <YYYY-MM-DD> <slug> — <topic>".

@@ -63,6 +63,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
     '/kakao-checklist',
     '/website-pricing-guide',
     // Content-cluster pillar guides
+    '/naver-marketing',
+    '/clinic-website-marketing-guide',
     '/bilingual-seo-guide',
     '/kakaotalk-marketing-guide',
     '/ai-consulting-korean-business',

@@ -1,3 +1,4 @@
+import { ogImage } from '@/lib/og'
 import { Metadata } from 'next'
 import Image from 'next/image'
 import Link from 'next/link'
@@ -35,7 +36,7 @@ export async function generateMetadata({ params }: { params: { locale: string } 
       canonical: url,
       languages: { 'x-default': `${SITE_URL}/reviews`, en: `${SITE_URL}/reviews`, ko: `${SITE_URL}/ko/reviews` },
     },
-    openGraph: { title, description, url, siteName: 'ZOE LUMOS', locale: ko ? 'ko_KR' : 'en_US', type: 'website' },
+    openGraph: { images: [ogImage(title)], title, description, url, siteName: 'ZOE LUMOS', locale: ko ? 'ko_KR' : 'en_US', type: 'website' },
     robots: { index: true, follow: true },
   }
 }

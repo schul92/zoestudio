@@ -1,3 +1,4 @@
+import { ogImage } from '@/lib/og'
 import type { Metadata } from 'next'
 import Link from 'next/link'
 import Image from 'next/image'
@@ -30,6 +31,7 @@ export async function generateMetadata({
       languages: { 'x-default': `${SITE_URL}/states`, en: `${SITE_URL}/states`, ko: `${SITE_URL}/ko/states` },
     },
     openGraph: {
+      images: [ogImage(ko ? '미국 50개 주 한인 웹사이트 제작' : 'Korean Web Design in All 50 US States')],
       title: ko ? '미국 50개 주 한인 웹사이트 제작' : 'Korean Web Design in All 50 US States',
       description: ko ? '50개 주 전역 한인 비즈니스 웹사이트·SEO·GEO.' : 'Bilingual websites, SEO & GEO across all 50 states.',
       url,

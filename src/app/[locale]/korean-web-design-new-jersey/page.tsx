@@ -1,3 +1,4 @@
+import { ogImage } from '@/lib/og'
 import { Metadata } from 'next'
 import HeaderWrapper from '@/components/layout/HeaderWrapper'
 import Footer from '@/components/layout/Footer'
@@ -24,6 +25,7 @@ export async function generateMetadata({
       description: '뉴저지 포트리의 한인 웹디자인 에이전시. 한국어-영어 이중언어 웹사이트, 구글 SEO, 카카오톡 연동. 포트리, 팰팍, 잉글우드, 버겐카운티 전역 서비스. 100% 한국어 상담. 무료 견적.',
       keywords: '뉴저지 한인 웹디자인, 한인 웹사이트 제작 NJ, 한국계 미국인 웹디자인, korean web design new jersey, 뉴저지 웹사이트 제작, 한인 마케팅 에이전시 뉴저지, 이중언어 웹사이트, 포트리 한인 웹디자인, 팰팍 웹사이트, 버겐카운티 한인 웹사이트',
       openGraph: {
+      images: [ogImage('뉴저지 한인 웹디자인 전문 - ZOE LUMOS')],
         title: '뉴저지 한인 웹디자인 전문 - ZOE LUMOS',
         description: '뉴저지 포트리의 한인 웹디자인 에이전시. 이중언어, 구글 SEO, 카카오톡 연동.',
         url: `${baseUrl}/ko/korean-web-design-new-jersey`,
@@ -49,6 +51,7 @@ export async function generateMetadata({
     description: 'Korean web design agency in Fort Lee, New Jersey. Bilingual Korean-English websites, local SEO, KakaoTalk integration. Serving Fort Lee, Palisades Park, Englewood & all of Bergen County. Free consultation.',
     keywords: 'korean web design new jersey, korean american web design nj, korean website design nj, bilingual web design new jersey, korean web developer nj, korean marketing agency new jersey, korean business website nj, korean seo new jersey, web design fort lee korean, korean web design bergen county',
     openGraph: {
+      images: [ogImage('Korean Web Design New Jersey - ZOE LUMOS')],
       title: 'Korean Web Design New Jersey - ZOE LUMOS',
       description: 'Korean web design agency in Fort Lee, NJ. Bilingual, Fort Lee based, Bergen County wide.',
       url: `${baseUrl}/korean-web-design-new-jersey`,

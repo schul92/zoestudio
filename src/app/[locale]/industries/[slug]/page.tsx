@@ -102,9 +102,9 @@ export default function IndustrySlugPage({
     name: industry.seo.title[locale],
     description: industry.seo.description[locale],
     provider: { '@id': `${BASE}/#organization` },
-    areaServed: { '@type': 'Country', name: 'United States' },
+    areaServed: (industry.schema?.areaServed || ['United States']).map((name) => ({ '@type': 'Country', name })),
     serviceType: industry.name[locale],
-    audience: { '@type': 'Audience', audienceType: locale === 'ko' ? '한인 소상공인' : 'Korean-American small business owners' },
+    audience: { '@type': 'Audience', audienceType: industry.schema?.audience[locale] || (locale === 'ko' ? '한인 소상공인' : 'Korean-American small business owners') },
     url,
     inLanguage: locale === 'ko' ? 'ko-KR' : 'en-US',
     hasOfferCatalog: {

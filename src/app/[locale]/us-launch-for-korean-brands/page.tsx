@@ -1,3 +1,4 @@
+import { ogImage } from '@/lib/og'
 import type { Metadata } from 'next'
 import { permanentRedirect } from 'next/navigation'
 import UsLaunchPage, { US_LAUNCH_META, US_LAUNCH_PATHS } from '@/components/UsLaunchPage'
@@ -17,6 +18,7 @@ export async function generateMetadata(): Promise<Metadata> {
     description: US_LAUNCH_META.description.en,
     alternates: { canonical: enUrl, languages: { 'x-default': enUrl, en: enUrl, ko: koUrl } },
     openGraph: {
+      images: [ogImage(US_LAUNCH_META.title.en)],
       title: US_LAUNCH_META.title.en,
       description: US_LAUNCH_META.description.en,
       url: enUrl,

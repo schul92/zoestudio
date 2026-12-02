@@ -16,9 +16,14 @@ export type IndustryGallery = {
   body: L
   /** Looping, muted clips recorded from real concept drafts. */
   videos: { mp4: string; webm: string; poster: string; caption: L }[]
+  /** Image grid columns on desktop (default 3). */
+  cols?: 2
   images: { src: string; width: number; height: number; alt: L; caption: L }[]
 }
-export type IndustrySpecialties = { eyebrow: L; title: L2; body: L; items: L[] }
+/** A chip links to its own page when `href` is set (locale-prefixed at render). */
+export type IndustrySpecialty = L & { href?: L }
+export type IndustrySpecialties = { eyebrow: L; title: L2; body: L; items: IndustrySpecialty[] }
+export type IndustryRelated = { label: L; href: L }
 export type IndustryProcess = { eyebrow: L; title: L2; steps: { title: L; body: L }[] }
 
 export type IconId =
@@ -65,6 +70,12 @@ export type Industry = {
   specialties?: IndustrySpecialties
   // Optional — how an engagement runs, step by step.
   process?: IndustryProcess
+  // Optional — internal links to sibling pages, guides and case studies (paths without locale prefix).
+  related?: IndustryRelated[]
+  // Optional — who the Service schema is for. Defaults to Korean-American small businesses in the US.
+  schema?: { audience: L; areaServed: string[] }
+  // Optional — false keeps this industry out of the industry × city pages (specialty pages are not local pages).
+  cityPages?: false
   faqs: IndustryFAQ[]
   cta: { en: string; ko: string }
   seo: {
@@ -426,7 +437,7 @@ export const industries: Industry[] = [
       title: { en: ['Whatever you treat,', 'we can draw it.'], ko: ['어떤 진료든,', '그림과 화면으로.'] },
       body: { en: 'Clinics in Korea get Naver, KakaoTalk and Korean medical-ad rules; practices in the US get Google, HIPAA-ready forms and bilingual pages.', ko: '한국 병원은 네이버 · 카카오톡 · 의료법 기준으로, 미국 병원은 구글 · HIPAA 양식 · 한영 페이지로 만듭니다.' },
       items: [
-        { en: 'Dentistry', ko: '치과' }, { en: 'Dermatology', ko: '피부과' }, { en: 'Plastic surgery', ko: '성형외과' },
+        { en: 'Dentistry', ko: '치과', href: { en: '/industries/dental-website-design', ko: '/industries/치과-홈페이지-제작' } }, { en: 'Dermatology', ko: '피부과', href: { en: '/industries/dermatology-med-spa-website-design', ko: '/industries/피부과-홈페이지-제작' } }, { en: 'Plastic surgery', ko: '성형외과' },
         { en: 'Ophthalmology', ko: '안과' }, { en: 'Orthopedics', ko: '정형외과' }, { en: 'Rehabilitation', ko: '재활의학과' },
         { en: 'Neurosurgery', ko: '신경외과' }, { en: 'Pain medicine', ko: '마취통증의학과' }, { en: 'Internal medicine', ko: '내과' },
         { en: 'Family medicine', ko: '가정의학과' }, { en: 'Pediatrics', ko: '소아청소년과' }, { en: 'OB/GYN', ko: '산부인과' },
@@ -452,6 +463,18 @@ export const industries: Industry[] = [
       { q: { en: 'What about Korean medical-ad law?', ko: '의료법 위반이 걱정됩니다.' }, a: { en: 'We write and review copy against Medical Service Act Art. 56. Final approval stays with the clinic, and our review is not legal advice.', ko: '문구를 의료법 56조 기준으로 쓰고 검토합니다. 최종 승인은 병원에서 하시며, 저희 검토는 법률 자문이 아닙니다.' } },
       { q: { en: 'How much does it cost?', ko: '비용은 얼마인가요?' }, a: { en: 'It depends on the number of pages and languages. You get a fixed quote after seeing the draft.', ko: '페이지 수와 언어에 따라 달라집니다. 시안 초안을 보신 뒤 확정 견적을 드립니다.' } },
     ],
+    schema: {
+      audience: { en: 'Doctors and clinic owners in Korea and the United States', ko: '한국 · 미국의 병원 · 치과 원장' },
+      areaServed: ['South Korea', 'United States'],
+    },
+    related: [
+      { label: { en: 'Dental website design', ko: '치과 홈페이지 제작' }, href: { en: '/industries/dental-website-design', ko: '/industries/치과-홈페이지-제작' } },
+      { label: { en: 'Dermatology and med spa website design', ko: '피부과 · 메디스파 홈페이지 제작' }, href: { en: '/industries/dermatology-med-spa-website-design', ko: '/industries/피부과-홈페이지-제작' } },
+      { label: { en: 'Naver marketing for clinics', ko: '병원 네이버 마케팅' }, href: { en: '/naver-marketing', ko: '/naver-marketing' } },
+      { label: { en: 'Clinic website and marketing guide', ko: '병원 홈페이지 · 마케팅 가이드' }, href: { en: '/clinic-website-marketing-guide', ko: '/clinic-website-marketing-guide' } },
+      { label: { en: 'Case study: Seoul Choice Dental', ko: '사례: 서울초이스치과의원 리뉴얼' }, href: { en: '/blog/seoul-dental-clinic-website-case-study', ko: '/blog/seoul-dental-clinic-website-case-study' } },
+      { label: { en: 'Case study: TopSkin Clinic Med Spa', ko: '사례: TopSkin Clinic Med Spa' }, href: { en: '/blog/med-spa-website-case-study-duluth-ga', ko: '/blog/med-spa-website-case-study-duluth-ga' } },
+    ],
     cta: { en: 'Want to see a draft first?', ko: '시안 초안부터 받아보시겠어요?' },
     seo: {
       title: {
@@ -460,7 +483,189 @@ export const industries: Industry[] = [
       },
       description: {
         en: 'Clinic and dental websites for doctors in Korea and the US, with Naver and Google marketing. See a working draft before you sign. Recent: Seoul Choice Dental, 132 pages.',
-        ko: '치과 · 피부과 · 정형외과 · 한의원 등 모든 진료과 병원 홈페이지 제작·리뉴얼. 2026년 11월 오픈한 서울초이스치과의원(4개 국어 132페이지) 사례. 진료 일러스트와 움직이는 첫 화면, 의료법 기준 문구, 네이버 · 구글 검색 등록, 네이버 마케팅(플레이스 · 블로그 · 검색광고). 계약 전 시안 초안을 먼저 보여드립니다.',
+        ko: '치과 · 피부과 · 정형외과 · 한의원 등 모든 진료과 병원 홈페이지 제작 · 리뉴얼. 의료법 기준 문구, 네이버 · 구글 등록, 네이버 마케팅까지. 서울초이스치과의원(4개 국어 132페이지) 사례. 계약 전 시안 먼저.',
+      },
+    },
+  },
+
+  /* ─── Dental websites (specialty page under the clinic hub) ───── */
+  {
+    slug: { en: "dental-website-design", ko: "치과-홈페이지-제작" },
+    name: { en: "Dental Website Design", ko: "치과 홈페이지 제작" },
+    eyebrow: { en: "For dentists · Korea and the US", ko: "치과 원장님을 위한 · 한국 · 미국" },
+    headline: {
+      en: ["Dental websites,", "one page per treatment."],
+      ko: ["치과 홈페이지,", "진료마다 한 페이지씩."],
+    },
+    intro: {
+      en: "Implants, orthodontics, wisdom teeth, gum care, veneers: every treatment gets its own page, drawn as an illustration, written within medical-ad rules and registered on Naver and Google. Our latest, Seoul Choice Dental in Seoul, opened in November 2026 with 132 pages in four languages. You see a working draft before you sign.",
+      ko: "임플란트, 교정, 사랑니, 잇몸 치료, 라미네이트까지 진료마다 한 페이지씩 만듭니다. 진료는 일러스트로 그리고, 문구는 의료법 기준으로 쓰고, 네이버와 구글에 등록합니다. 2026년 11월 오픈한 서울초이스치과의원은 4개 국어 132페이지입니다. 계약 전에 움직이는 시안 초안을 먼저 보여드립니다.",
+    },
+    image: "/medical/implant-cbct.jpg",
+    accent: "#DCE5E1",
+    newLaunch: true,
+    cityPages: false,
+    schema: {
+      audience: { en: "Dentists and dental clinic owners in Korea and the United States", ko: "한국 · 미국의 치과 원장" },
+      areaServed: ["South Korea", "United States"],
+    },
+    stats: [
+      { num: "19", suf: "", label: { en: "treatment pages per language in the Seoul Choice Dental rebuild", ko: "서울초이스치과의원 리뉴얼의 언어별 진료 페이지 수" } },
+      { num: "4", suf: "", label: { en: "languages on one site: Korean, English, Japanese, Chinese", ko: "한 사이트에 담은 언어: 한국어 · 영어 · 일본어 · 중국어" } },
+      { num: "882", suf: "", label: { en: "Korean dental websites we checked in November 2026", ko: "2026년 11월에 직접 점검한 전국 치과 홈페이지 수" } },
+    ],
+    problems: [
+      { icon: "search", title: { en: "Every treatment on one page", ko: "모든 진료가 한 페이지에" }, body: { en: "One \"treatments\" page cannot answer a search for implants, braces and wisdom teeth at the same time. Patients look up one treatment and one neighbourhood at a time.", ko: "\"진료 안내\" 한 페이지로는 임플란트, 교정, 사랑니 검색에 동시에 답할 수 없습니다. 환자는 진료 하나와 동네 하나를 묶어 검색합니다." } },
+      { icon: "mobile", title: { en: "Broken on phones, no https", ko: "휴대폰에서 깨지고, https가 없고" }, body: { en: "Of the 882 dental sites we checked, 37% had no mobile viewport and 61% opened without a secure connection.", ko: "점검한 치과 홈페이지 882곳 중 37%는 휴대폰 화면 설정이 없었고, 61%는 보안 연결(https) 없이 열렸습니다." } },
+      { icon: "shield", title: { en: "Words a review would flag", ko: "심의에 걸릴 수 있는 단어" }, body: { en: "55% showed words a Korean medical-ad review would flag: reviews, \"free\", discounts, \"best\".", ko: "55%에서 의료광고 심의에 걸릴 수 있는 단어가 보였습니다. 후기, 무료, 할인, 최고 같은 표현입니다." } },
+      { icon: "calendar", title: { en: "Hours shown as a picture", ko: "그림 한 장으로 올린 진료시간" }, body: { en: "Evening and Saturday hours often decide the choice. A timetable saved as an image goes stale the first time the schedule changes, and search engines cannot read it.", ko: "야간 · 토요 진료는 병원을 고르는 큰 이유입니다. 이미지로 올린 진료시간표는 일정이 바뀌는 순간 틀린 정보가 되고, 검색엔진도 읽지 못합니다." } },
+    ],
+    features: [
+      { title: { en: "A page for each treatment", ko: "진료별 페이지" }, body: { en: "Implants, orthodontics, wisdom teeth, gum care, crowns, veneers, children's dentistry. Each page covers what it is, who it suits, how the visit goes and what to watch for afterwards.", ko: "임플란트, 교정, 사랑니, 잇몸 치료, 보철, 라미네이트, 소아치과. 페이지마다 어떤 진료인지, 누구에게 맞는지, 내원 순서와 주의사항을 담습니다." } },
+      { title: { en: "Treatment illustrations", ko: "진료 일러스트" }, body: { en: "Tooth charts, crown sections, shade guides and CT planning, drawn precisely so patients can see what the words mean.", ko: "치아 배열도, 크라운 단면, 셰이드 가이드, CT 계획을 정확한 그림으로 그려 환자가 설명을 눈으로 이해하게 합니다." } },
+      { title: { en: "Medical-ad compliant copy", ko: "의료법 기준 문구" }, body: { en: "No patient reviews, before/after photos, discounts or superlatives; specialist titles exactly as licensed. Our review is not legal advice, and final approval stays with the clinic.", ko: "후기, 전후 사진, 가격 할인, 과장 표현 없이 씁니다. \"전문\" 표기는 실제 전문의 자격대로만 합니다. 저희 검토는 법률 자문이 아니며 최종 승인은 병원에서 하십니다." } },
+      { title: { en: "Open-now status and booking", ko: "지금 진료 중 표시 · 예약 연결" }, body: { en: "The site reads your timetable and shows whether you are open right now, with Naver booking, KakaoTalk and the phone one tap away.", ko: "진료시간표를 읽어 지금 진료 중인지 자동으로 표시하고, 네이버 예약 · 카카오톡 · 전화를 한 번에 연결합니다." } },
+      { title: { en: "Naver, Google and AI search", ko: "네이버 · 구글 · AI 검색" }, body: { en: "Registered with Naver Search Advisor and Google Search Console, with Dentist structured data so AI answers can read your hours, address and treatments.", ko: "네이버 서치어드바이저와 구글 서치 콘솔에 등록하고, AI 검색이 진료시간 · 주소 · 진료 과목을 읽도록 치과 구조화 데이터를 넣습니다." } },
+      { title: { en: "Real pages in each language", ko: "언어마다 실제 페이지" }, body: { en: "Korean, English, Japanese and Chinese for clinics in Seoul; English and Korean for Korean-American practices in the US. Real pages, not a translate button.", ko: "서울의 치과는 한국어 · 영어 · 일본어 · 중국어, 미국 한인 치과는 영어 · 한국어. 번역 버튼이 아니라 언어마다 실제 페이지를 만듭니다." } },
+    ],
+    gallery: {
+      eyebrow: { en: "Recent work", ko: "최근 작업" },
+      title: { en: ["Seoul Choice Dental,", "rebuilt in four languages."], ko: ["서울초이스치과의원,", "4개 국어로 다시 만들었습니다."] },
+      body: { en: "Screens from the live site, opened in November 2026. The old site was on Wix.", ko: "2026년 11월 오픈한 실제 사이트 화면입니다. 이전 사이트는 Wix였습니다." },
+      cols: 2,
+      videos: [],
+      images: [
+        { src: "/blog/seoul-choice-dental/home.jpg", width: 1600, height: 1000, alt: { en: "Seoul Choice Dental home page with an illustrated tooth chart", ko: "치아 배열도 일러스트가 있는 서울초이스치과의원 첫 화면" }, caption: { en: "Home: a tooth chart that points to each treatment", ko: "첫 화면 · 진료 자리를 짚어 주는 치아 배열도" } },
+        { src: "/blog/seoul-choice-dental/implant.jpg", width: 1600, height: 1000, alt: { en: "Implant treatment page with a step-by-step illustration", ko: "단계별 일러스트가 있는 임플란트 진료 페이지" }, caption: { en: "Implants: one page, explained step by step", ko: "임플란트 · 한 페이지에서 단계별로 설명" } },
+        { src: "/blog/seoul-choice-dental/japanese.jpg", width: 1600, height: 1000, alt: { en: "Japanese version of the Seoul Choice Dental site", ko: "서울초이스치과의원 일본어 페이지" }, caption: { en: "Japanese: a real page, not machine translation", ko: "일본어 · 번역 버튼이 아닌 실제 페이지" } },
+        { src: "/blog/seoul-choice-dental/mobile.jpg", width: 1600, height: 1000, alt: { en: "Seoul Choice Dental on a phone with call and Naver booking buttons", ko: "전화 · 네이버 예약 버튼이 있는 휴대폰 화면" }, caption: { en: "Phone: call and Naver booking always in reach", ko: "휴대폰 · 전화와 네이버 예약이 항상 아래에" } },
+      ],
+    },
+    process: {
+      eyebrow: { en: "How it works", ko: "진행 순서" },
+      title: { en: ["Draft first,", "contract second."], ko: ["시안 먼저,", "계약은 그다음."] },
+      steps: [
+        { title: { en: "Consult", ko: "상담" }, body: { en: "The treatments to feature, your hours, and the searches patients use near you.", ko: "강조할 진료, 진료시간, 우리 동네 환자들의 검색어를 확인합니다." } },
+        { title: { en: "Draft shared", ko: "시안 초안 공유" }, body: { en: "One or two key screens as a moving link, usually within a week. No contract yet.", ko: "대표 화면 1–2개를 움직이는 링크로 보통 1주 안에 보내드립니다. 아직 계약 전입니다." } },
+        { title: { en: "Build", ko: "계약 · 제작" }, body: { en: "About 5–7 weeks once materials arrive, paid in stages.", ko: "자료를 받은 날부터 약 5–7주, 단계별로 결제합니다." } },
+        { title: { en: "Launch and care", ko: "오픈 · 관리" }, body: { en: "Naver and Google registration at launch; monthly care and Naver marketing if you want them.", ko: "오픈과 함께 네이버 · 구글에 등록하고, 원하시면 월 관리와 네이버 마케팅으로 이어갑니다." } },
+      ],
+    },
+    related: [
+      { label: { en: "Clinic and hospital websites, every specialty", ko: "병원 홈페이지 제작 (모든 진료과)" }, href: { en: "/industries/clinic-websites", ko: "/industries/병원-홈페이지-제작" } },
+      { label: { en: "Naver marketing for clinics", ko: "병원 네이버 마케팅" }, href: { en: "/naver-marketing", ko: "/naver-marketing" } },
+      { label: { en: "Case study: Seoul Choice Dental", ko: "사례: 서울초이스치과의원 리뉴얼" }, href: { en: "/blog/seoul-dental-clinic-website-case-study", ko: "/blog/seoul-dental-clinic-website-case-study" } },
+      { label: { en: "Dental redesign: cost, timeline and 7 quote checks", ko: "치과 홈페이지 리뉴얼 비용 · 기간 · 견적서 체크 7가지" }, href: { en: "/blog/dental-website-redesign-cost-timeline-quote-checklist-2026", ko: "/blog/dental-website-redesign-cost-timeline-quote-checklist-2026" } },
+      { label: { en: "Website checklist for Korean-American dental practices", ko: "미국 한인 치과 홈페이지 체크리스트" }, href: { en: "/blog/korean-american-dental-clinic-website-checklist-2026", ko: "/blog/korean-american-dental-clinic-website-checklist-2026" } },
+      { label: { en: "Clinic website and marketing guide", ko: "병원 홈페이지 · 마케팅 가이드" }, href: { en: "/clinic-website-marketing-guide", ko: "/clinic-website-marketing-guide" } },
+    ],
+    faqs: [
+      { q: { en: "How much does a dental website cost?", ko: "치과 홈페이지 제작 비용은 얼마인가요?" }, a: { en: "It depends on how many treatment pages and languages you need. We share a draft first, then give a fixed quote, so the number does not move during the build.", ko: "진료 페이지 수와 언어 수에 따라 달라집니다. 시안 초안을 먼저 보여드린 뒤 확정 견적을 드리기 때문에 제작 중에 금액이 바뀌지 않습니다." } },
+      { q: { en: "How long does it take?", ko: "기간은 얼마나 걸리나요?" }, a: { en: "The first draft usually arrives within a week of the consult. The full build takes about 5 to 7 weeks from the day we receive your materials.", ko: "상담 후 시안 초안은 보통 1주 안에 드립니다. 전체 제작은 자료를 받은 날부터 약 5–7주입니다." } },
+      { q: { en: "Can you move us off Wix, imweb or an old agency site?", ko: "Wix · 아임웹이나 기존 업체 사이트에서 옮길 수 있나요?" }, a: { en: "Yes. Seoul Choice Dental moved from Wix. We carry the content over, keep the domain in the clinic's name, and register the new site with Naver Search Advisor and Google Search Console.", ko: "네. 서울초이스치과의원도 Wix에서 옮겼습니다. 내용을 그대로 옮기고, 도메인은 병원 명의로 유지하며, 새 사이트를 네이버 서치어드바이저와 구글 서치 콘솔에 등록합니다." } },
+      { q: { en: "Can we show patient reviews or before/after photos?", ko: "환자 후기나 전후 사진을 올려도 되나요?" }, a: { en: "For clinics in Korea we leave them out, along with discounts and superlatives, because Medical Service Act Art. 56 restricts them. For practices in the US we follow US rules and patient consent. Our review is not legal advice.", ko: "한국 병원은 의료법 56조가 제한하는 내용이라 후기 · 전후 사진 · 할인 · 과장 표현을 넣지 않습니다. 미국 병원은 미국 규정과 환자 동의 기준으로 진행합니다. 저희 검토는 법률 자문이 아닙니다." } },
+      { q: { en: "Do you build for dental practices in the US?", ko: "미국 치과도 제작하나요?" }, a: { en: "Yes. Korean-American practices get English and Korean pages, a Google Business Profile that matches the site, and HIPAA-ready forms.", ko: "네. 미국 한인 치과는 영어 · 한국어 페이지, 사이트와 일치하는 구글 비즈니스 프로필, HIPAA 기준 양식으로 만듭니다." } },
+      { q: { en: "Do you also handle Naver marketing?", ko: "네이버 마케팅도 같이 하나요?" }, a: { en: "Yes, for clinics in Korea: Naver Place, a brand blog on the clinic's own Naver account, and Powerlink and Place ads inside the clinic's own ad account. We do not rent blogs, buy reviews or promise rankings.", ko: "네. 한국 병원은 네이버 플레이스 관리, 병원 명의 네이버 브랜드 블로그, 병원 광고 계정 안에서 운영하는 파워링크 · 플레이스 광고까지 맡습니다. 블로그 임대, 리뷰 구매, 순위 보장은 하지 않습니다." } },
+    ],
+    cta: { en: "Want to see a draft for your dental clinic?", ko: "우리 치과 시안 초안부터 받아보시겠어요?" },
+    seo: {
+      title: {
+        en: "Dental Website Design for Dentists in Korea & the US | Zoe Lumos",
+        ko: "치과 홈페이지 제작 · 리뉴얼 — 진료별 페이지, 의료법 문구, 네이버 등록 | 조이루모스",
+      },
+      description: {
+        en: "Dental websites with a page per treatment, medical-ad compliant copy, and Naver and Google registration. Recent: Seoul Choice Dental, 132 pages in 4 languages.",
+        ko: "치과 홈페이지 제작 · 리뉴얼. 진료별 페이지, 의료법 기준 문구, 네이버 · 구글 등록, 다국어 지원. 서울초이스치과의원(4개 국어 132페이지) 사례. 계약 전 시안 초안을 먼저 보여드립니다.",
+      },
+    },
+  },
+
+  /* ─── Dermatology & med spa websites (specialty page) ─────────── */
+  {
+    slug: { en: "dermatology-med-spa-website-design", ko: "피부과-홈페이지-제작" },
+    name: { en: "Dermatology & Med Spa Website Design", ko: "피부과 · 메디스파 홈페이지 제작" },
+    eyebrow: { en: "For dermatology and aesthetic clinics · Korea and the US", ko: "피부과 · 에스테틱 클리닉을 위한 · 한국 · 미국" },
+    headline: {
+      en: ["Skin clinic websites,", "organised by concern."],
+      ko: ["피부과 홈페이지,", "고민별로 정리합니다."],
+    },
+    intro: {
+      en: "Most patients start from a concern, not a device name: acne scars, pigmentation, pores, lifting. We organise a skin clinic site by concern, explain each treatment in plain words, and keep the copy within the rules of the country you practise in. Our latest, TopSkin Clinic Med Spa in Duluth, Georgia, opened in November 2026 in English, Korean and Vietnamese.",
+      ko: "환자는 장비 이름보다 고민으로 검색합니다. 여드름 흉터, 기미, 모공, 리프팅. 피부과 홈페이지를 고민별로 정리하고, 시술을 쉬운 말로 설명하고, 진료하시는 나라의 광고 규정에 맞춰 씁니다. 2026년 11월 오픈한 미국 조지아 둘루스의 TopSkin Clinic Med Spa는 영어 · 한국어 · 베트남어로 만들었습니다.",
+    },
+    image: "/blog/topskin-clinic/og.jpg",
+    accent: "#E9DDD0",
+    cityPages: false,
+    schema: {
+      audience: { en: "Dermatologists and med spa owners in Korea and the United States", ko: "한국 · 미국의 피부과 · 메디스파 원장" },
+      areaServed: ["South Korea", "United States"],
+    },
+    stats: [
+      { num: "36", suf: "", label: { en: "pages in the TopSkin Clinic Med Spa rebuild (Nov 2026)", ko: "TopSkin Clinic Med Spa 리뉴얼 페이지 수 (2026.11 오픈)" } },
+      { num: "3", suf: "", label: { en: "languages on one site: English, Korean, Vietnamese", ko: "한 사이트에 담은 언어: 영어 · 한국어 · 베트남어" } },
+      { num: "6", suf: "", label: { en: "treatment pages, each organised around a skin concern", ko: "피부 고민별로 나눈 시술 페이지 수" } },
+    ],
+    problems: [
+      { icon: "search", title: { en: "Menus built on device names", ko: "장비 이름으로 짠 메뉴" }, body: { en: "A list of laser names means little to a first-time patient. Pages built around a concern match the words people type into search.", ko: "레이저 이름만 나열한 메뉴는 처음 오는 환자에게 의미가 없습니다. 고민별 페이지가 환자가 실제로 입력하는 검색어와 맞습니다." } },
+      { icon: "shield", title: { en: "Rules differ by country", ko: "나라마다 다른 광고 규정" }, body: { en: "In Korea, patient reviews, misleading before/after photos and discount offers can breach the Medical Service Act. In the US, results photos need consent and claims must be accurate. One template cannot serve both.", ko: "한국에서는 후기, 오해를 부르는 전후 사진, 할인 문구가 의료법 위반이 될 수 있습니다. 미국에서는 결과 사진에 환자 동의가 필요하고 표현이 정확해야 합니다. 템플릿 하나로 두 나라를 맞출 수 없습니다." } },
+      { icon: "translate", title: { en: "One language for a mixed patient base", ko: "환자는 여러 언어, 사이트는 한 언어" }, body: { en: "TopSkin sees English, Korean and Vietnamese speakers. A translate button does not get a page found in any of those languages.", ko: "TopSkin에는 영어 · 한국어 · 베트남어 환자가 옵니다. 번역 버튼으로는 어느 언어의 검색에도 페이지가 잡히지 않습니다." } },
+      { icon: "mobile", title: { en: "Heavy pages on phones", ko: "휴대폰에서 무거운 페이지" }, body: { en: "Photo sliders and autoplay video slow a skin clinic site down exactly where most visits happen: on a phone.", ko: "사진 슬라이더와 자동 재생 영상은 방문이 가장 많은 휴대폰에서 사이트를 느리게 만듭니다." } },
+    ],
+    features: [
+      { title: { en: "Pages by skin concern", ko: "고민별 페이지" }, body: { en: "Pigmentation, pores and acne scars, lifting, and so on. Each page names the concern first, then the treatments that address it.", ko: "색소, 모공 · 여드름 흉터, 리프팅 등. 페이지마다 고민을 먼저 말하고, 그 고민에 쓰는 시술을 이어서 설명합니다." } },
+      { title: { en: "Plain-language treatment pages", ko: "쉬운 말로 쓴 시술 설명" }, body: { en: "Where the concern shows, which devices the clinic uses for it, how a series of sessions goes and the questions people ask at a consultation.", ko: "고민이 어디에 나타나는지, 병원이 어떤 장비를 쓰는지, 여러 회 시술이 어떻게 진행되는지, 상담 때 자주 묻는 질문까지 정리합니다." } },
+      { title: { en: "Results shown honestly", ko: "결과는 있는 그대로" }, body: { en: "For US clinics we show real cases from the clinic's own records and label model photography as such. For clinics in Korea we leave results photos and reviews out.", ko: "미국 병원은 병원이 보유한 실제 사례만 싣고, 모델 사진은 모델 사진이라고 표시합니다. 한국 병원은 결과 사진과 후기를 넣지 않습니다." } },
+      { title: { en: "Real pages in each language", ko: "언어마다 실제 페이지" }, body: { en: "English, Korean, Vietnamese, Japanese or Chinese, each with its own URL and search registration.", ko: "영어, 한국어, 베트남어, 일본어, 중국어. 언어마다 주소가 따로 있고 검색에도 따로 등록합니다." } },
+      { title: { en: "Naver, Google and AI search", ko: "네이버 · 구글 · AI 검색" }, body: { en: "Naver Place and Search Advisor in Korea, Google Business Profile in the US, and structured clinic data that AI answers can read.", ko: "한국은 네이버 플레이스와 서치어드바이저, 미국은 구글 비즈니스 프로필. AI 검색이 읽는 병원 구조화 데이터까지 넣습니다." } },
+      { title: { en: "Hours, map and booking", ko: "진료시간 · 지도 · 예약" }, body: { en: "A visit page with today's hours, a map, and call and booking buttons that stay in reach on a phone.", ko: "오늘 진료시간, 지도, 그리고 휴대폰에서 항상 손이 닿는 전화 · 예약 버튼이 있는 방문 안내 페이지." } },
+    ],
+    gallery: {
+      eyebrow: { en: "Recent work", ko: "최근 작업" },
+      title: { en: ["TopSkin Clinic Med Spa,", "in three languages."], ko: ["TopSkin Clinic Med Spa,", "3개 국어로 만들었습니다."] },
+      body: { en: "Screens from the live site in Duluth, Georgia. Every line of content came from the clinic's previous site.", ko: "미국 조지아 둘루스의 실제 사이트 화면입니다. 내용은 모두 병원의 이전 사이트에 있던 그대로입니다." },
+      cols: 2,
+      videos: [],
+      images: [
+        { src: "/blog/topskin-clinic/home.jpg", width: 1600, height: 1000, alt: { en: "TopSkin Clinic Med Spa home page in English", ko: "TopSkin Clinic Med Spa 영어 첫 화면" }, caption: { en: "Home: the concern the clinic is known for, first", ko: "첫 화면 · 병원이 잘하는 고민을 가장 먼저" } },
+        { src: "/blog/topskin-clinic/treatment.jpg", width: 1600, height: 1000, alt: { en: "Pores and acne scars treatment page", ko: "모공 · 여드름 흉터 시술 페이지" }, caption: { en: "Treatment page: pores and acne scars", ko: "시술 페이지 · 모공과 여드름 흉터" } },
+        { src: "/blog/topskin-clinic/vietnamese.jpg", width: 1600, height: 1000, alt: { en: "Vietnamese version of the TopSkin site", ko: "TopSkin 베트남어 페이지" }, caption: { en: "Vietnamese: a real page with its own URL", ko: "베트남어 · 주소가 따로 있는 실제 페이지" } },
+        { src: "/blog/topskin-clinic/visit.jpg", width: 1600, height: 1000, alt: { en: "Visit page with hours and a map", ko: "진료시간과 지도가 있는 방문 안내 페이지" }, caption: { en: "Visit: today's hours, map, call and booking", ko: "방문 안내 · 오늘 진료시간, 지도, 전화 · 예약" } },
+      ],
+    },
+    process: {
+      eyebrow: { en: "How it works", ko: "진행 순서" },
+      title: { en: ["Draft first,", "contract second."], ko: ["시안 먼저,", "계약은 그다음."] },
+      steps: [
+        { title: { en: "Consult", ko: "상담" }, body: { en: "The concerns you treat most, the languages your patients speak, and the rules that apply where you practise.", ko: "가장 많이 보시는 고민, 환자들이 쓰는 언어, 진료하시는 나라의 광고 규정을 확인합니다." } },
+        { title: { en: "Draft shared", ko: "시안 초안 공유" }, body: { en: "One or two key screens as a moving link, usually within a week. No contract yet.", ko: "대표 화면 1–2개를 움직이는 링크로 보통 1주 안에 보내드립니다. 아직 계약 전입니다." } },
+        { title: { en: "Build", ko: "계약 · 제작" }, body: { en: "About 5–7 weeks once materials arrive, paid in stages.", ko: "자료를 받은 날부터 약 5–7주, 단계별로 결제합니다." } },
+        { title: { en: "Launch and care", ko: "오픈 · 관리" }, body: { en: "Domain move, search registration and speed checks at launch; monthly care if you want it.", ko: "오픈 때 도메인 이전, 검색 등록, 속도 점검까지 하고, 원하시면 월 관리로 이어갑니다." } },
+      ],
+    },
+    related: [
+      { label: { en: "Clinic and hospital websites, every specialty", ko: "병원 홈페이지 제작 (모든 진료과)" }, href: { en: "/industries/clinic-websites", ko: "/industries/병원-홈페이지-제작" } },
+      { label: { en: "Naver marketing for clinics", ko: "병원 네이버 마케팅" }, href: { en: "/naver-marketing", ko: "/naver-marketing" } },
+      { label: { en: "Case study: TopSkin Clinic Med Spa, Duluth GA", ko: "사례: TopSkin Clinic Med Spa (조지아 둘루스)" }, href: { en: "/blog/med-spa-website-case-study-duluth-ga", ko: "/blog/med-spa-website-case-study-duluth-ga" } },
+      { label: { en: "Med spa and aesthetic clinic website guide", ko: "메디스파 · 에스테틱 클리닉 홈페이지 가이드" }, href: { en: "/blog/korean-medspa-aesthetic-clinic-website", ko: "/blog/korean-medspa-aesthetic-clinic-website" } },
+      { label: { en: "Medical ad pre-review: blog, Instagram and Naver ads", ko: "의료광고 사전심의: 블로그 · 인스타 · 네이버 광고" }, href: { en: "/blog/medical-ad-pre-review-blog-instagram-naver-ads-2026", ko: "/blog/medical-ad-pre-review-blog-instagram-naver-ads-2026" } },
+      { label: { en: "Clinic website and marketing guide", ko: "병원 홈페이지 · 마케팅 가이드" }, href: { en: "/clinic-website-marketing-guide", ko: "/clinic-website-marketing-guide" } },
+    ],
+    faqs: [
+      { q: { en: "How much does a dermatology or med spa website cost?", ko: "피부과 홈페이지 제작 비용은 얼마인가요?" }, a: { en: "It depends on the number of treatment pages and languages. We share a draft first and then give a fixed quote.", ko: "시술 페이지 수와 언어 수에 따라 달라집니다. 시안 초안을 먼저 보여드린 뒤 확정 견적을 드립니다." } },
+      { q: { en: "Can we show before/after photos?", ko: "전후 사진을 올릴 수 있나요?" }, a: { en: "In the US, yes, with patient consent. TopSkin shows nine real cases from its own records; both photos of a pair get the same adjustment and nothing is AI-generated or altered. For clinics in Korea we leave before/after photos and reviews out because the Medical Service Act restricts them. Our review is not legal advice.", ko: "미국은 환자 동의를 받으면 가능합니다. TopSkin은 병원이 보유한 실제 사례 9건을 실었고, 전후 한 쌍에는 똑같은 보정만 적용하며 AI로 만들거나 고친 사진은 쓰지 않습니다. 한국 병원은 의료법이 제한하는 내용이라 전후 사진과 후기를 넣지 않습니다. 저희 검토는 법률 자문이 아닙니다." } },
+      { q: { en: "Will we lose our Google ranking if we rebuild?", ko: "리뉴얼하면 기존 검색 순위가 떨어지지 않나요?" }, a: { en: "We keep the domain, carry the existing content over, redirect old addresses to their new pages and resubmit the sitemap at launch, which is what protects the pages that already rank.", ko: "도메인을 그대로 두고, 기존 내용을 옮기고, 옛 주소를 새 페이지로 연결(리디렉션)한 뒤 오픈 때 사이트맵을 다시 제출합니다. 이미 검색되던 페이지를 지키는 방법입니다." } },
+      { q: { en: "Which languages can you build in?", ko: "어떤 언어로 만들 수 있나요?" }, a: { en: "English and Korean in-house, plus Vietnamese, Japanese and Chinese as we did for TopSkin and Seoul Choice Dental. Each language gets its own pages and URLs.", ko: "영어와 한국어는 직접 쓰고, TopSkin과 서울초이스치과의원에서 한 것처럼 베트남어 · 일본어 · 중국어도 만듭니다. 언어마다 페이지와 주소가 따로 있습니다." } },
+      { q: { en: "Do you work with skin clinics in Korea?", ko: "한국 피부과도 가능한가요?" }, a: { en: "Yes. Consults and builds run in Korean, copy follows Medical Service Act Art. 56, and we can manage Naver Place, your brand blog and Naver search ads after launch.", ko: "네. 상담과 제작은 한국어로 하고, 문구는 의료법 56조 기준으로 쓰며, 오픈 뒤에는 네이버 플레이스 · 브랜드 블로그 · 네이버 검색광고까지 맡을 수 있습니다." } },
+    ],
+    cta: { en: "Want to see a draft for your skin clinic?", ko: "우리 피부과 시안 초안부터 받아보시겠어요?" },
+    seo: {
+      title: {
+        en: "Dermatology & Med Spa Website Design, Korea and US | Zoe Lumos",
+        ko: "피부과 · 메디스파 홈페이지 제작 — 고민별 페이지, 다국어, 의료법 문구 | 조이루모스",
+      },
+      description: {
+        en: "Skin clinic and med spa websites organised by concern, in several languages, with copy that fits local ad rules. Recent: TopSkin Clinic Med Spa, Duluth GA.",
+        ko: "피부과 · 메디스파 홈페이지 제작 · 리뉴얼. 고민별 시술 페이지, 다국어, 의료법 기준 문구, 네이버 · 구글 등록. 미국 조지아 TopSkin Clinic Med Spa(3개 국어 36페이지) 사례.",
       },
     },
   },

@@ -1,3 +1,4 @@
+import { ogImage } from '@/lib/og'
 import { Metadata } from 'next'
 import Link from 'next/link'
 import HeaderWrapper from '@/components/layout/HeaderWrapper'
@@ -30,6 +31,7 @@ export async function generateMetadata({
         languages: { 'x-default': enUrl, en: enUrl, ko: koUrl },
       },
       openGraph: {
+      images: [ogImage('뉴욕 한영 이중언어 SEO 에이전시 - ZOE LUMOS')],
         title: '뉴욕 한영 이중언어 SEO 에이전시 - ZOE LUMOS',
         description: '뉴욕 한인 비즈니스 한국어·영어 이중언어 SEO. 구글 검색 상위 노출을 목표로 합니다.',
         url: koUrl,
@@ -61,6 +63,7 @@ export async function generateMetadata({
       languages: { 'x-default': enUrl, en: enUrl, ko: koUrl },
     },
     openGraph: {
+      images: [ogImage('Bilingual SEO New York — Korean–English Agency | ZOE LUMOS')],
       title: 'Bilingual SEO New York — Korean–English Agency | ZOE LUMOS',
       description:
         'Rank in both English and Korean search across the NY metro. Hreflang, schema, KakaoTalk, Naver — built for Korean-American businesses.',

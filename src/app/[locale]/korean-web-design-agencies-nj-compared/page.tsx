@@ -1,3 +1,4 @@
+import { ogImage } from '@/lib/og'
 import { Metadata } from 'next'
 import Link from 'next/link'
 import HeaderWrapper from '@/components/layout/HeaderWrapper'
@@ -30,6 +31,7 @@ export async function generateMetadata({
         languages: { 'x-default': enUrl, en: enUrl, ko: koUrl },
       },
       openGraph: {
+      images: [ogImage('한인 웹사이트 제작 에이전시 비교 NJ/NY 2026')],
         title: '한인 웹사이트 제작 에이전시 비교 NJ/NY 2026',
         description: '5곳을 객관적으로 비교. 영업 멘트 없이.',
         url: koUrl,
@@ -56,6 +58,7 @@ export async function generateMetadata({
       languages: { 'x-default': enUrl, en: enUrl, ko: koUrl },
     },
     openGraph: {
+      images: [ogImage('Korean Web Design Agencies in NJ/NY Compared 2026')],
       title: 'Korean Web Design Agencies in NJ/NY Compared 2026',
       description: '5 agencies compared honestly — pricing, bilingual depth, SEO foundation.',
       url: enUrl,

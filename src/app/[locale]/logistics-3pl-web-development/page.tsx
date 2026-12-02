@@ -1,3 +1,4 @@
+import { ogImage } from '@/lib/og'
 import type { Metadata } from 'next'
 import { permanentRedirect } from 'next/navigation'
 import LogisticsPage, { LOGISTICS_META, LOGISTICS_PATHS } from '@/components/LogisticsPage'
@@ -17,6 +18,7 @@ export async function generateMetadata(): Promise<Metadata> {
     description: LOGISTICS_META.description.en,
     alternates: { canonical: enUrl, languages: { 'x-default': enUrl, en: enUrl, ko: koUrl } },
     openGraph: {
+      images: [ogImage(LOGISTICS_META.title.en)],
       title: LOGISTICS_META.title.en,
       description: LOGISTICS_META.description.en,
       url: enUrl,

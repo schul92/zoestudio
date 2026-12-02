@@ -1,3 +1,4 @@
+import { ogImage } from '@/lib/og'
 import { Metadata } from 'next'
 import Link from 'next/link'
 import HeaderWrapper from '@/components/layout/HeaderWrapper'
@@ -48,6 +49,7 @@ export async function generateMetadata({ params }: { params: { locale: string } 
       },
     },
     openGraph: {
+      images: [ogImage(meta.title)],
       title: meta.title,
       description: meta.description,
       url,

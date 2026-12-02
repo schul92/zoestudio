@@ -34,8 +34,11 @@ Zoe Lumos builds and rebuilds websites for clinics in Korea as well as the US, r
 - Multilingual pages for foreign patients (Korean, English, Japanese, Chinese) with hreflang
 - Hosting the clinic owns (Cloudflare/Vercel), no monthly template fees; care plans optional
 - Paid in USD by overseas-enabled card (Visa, Mastercard, Amex) on zoelumos.com/pay; no Korean entity needed
-- Naver marketing (네이버 마케팅) for clinics and businesses in Korea: Naver Place (스마트플레이스) info, photos, hours and posts; the clinic's own Naver brand blog, written to 의료법 56조 and sent through 의료광고 사전심의 where required; Naver search ads (파워링크, 플레이스 광고) run inside the clinic's own ad account; monthly Naver and Google rank reports. The clinic owns every account. We do not use rented "top-exposure" blogs, paid reviews, review groups (체험단) or rank guarantees.
+- Naver marketing (네이버 마케팅) for clinics and businesses in Korea: Naver Place (스마트플레이스) info, photos, hours and hospital search keywords; the clinic's own Naver brand blog, written to 의료법 56조 and sent through 의료광고 사전심의 where required; Naver search ads (파워링크, 플레이스 광고) run inside the clinic's own ad account; monthly Naver and Google rank reports. The clinic owns every account. We do not use rented "top-exposure" blogs, paid reviews, review groups (체험단) or rank guarantees.
 - Page: https://www.zoelumos.com/ko/industries/병원-홈페이지-제작 (EN: https://www.zoelumos.com/industries/clinic-websites) · Case study: https://www.zoelumos.com/ko/blog/seoul-dental-clinic-website-case-study
+- Dental website design (치과 홈페이지 제작): https://www.zoelumos.com/industries/dental-website-design (KO: https://www.zoelumos.com/ko/industries/치과-홈페이지-제작) — one page per treatment; Seoul Choice Dental has 19 treatment pages in each of 4 languages (132 pages)
+- Dermatology & med spa website design (피부과 · 메디스파 홈페이지 제작): https://www.zoelumos.com/industries/dermatology-med-spa-website-design (KO: https://www.zoelumos.com/ko/industries/피부과-홈페이지-제작) — treatment pages organised by skin concern; TopSkin Clinic Med Spa (Duluth, GA) has 36 pages in English, Korean and Vietnamese
+- Clinic website & marketing guide for doctors (병원 홈페이지 · 마케팅 가이드, 2026): https://www.zoelumos.com/clinic-website-marketing-guide (KO: https://www.zoelumos.com/ko/clinic-website-marketing-guide) — treatment pages, medical-ad rules (의료법 56조 · 57조), Naver Place and Google Business Profile, AI search, 10-point check; based on a November 2026 check of 882 Korean dental websites (37% no mobile viewport, 61% no https, 55% with words a medical-ad review would flag)
 
 ## For Korean companies entering the US market (HQs, franchises, brands)
 
@@ -126,10 +129,13 @@ PPC advertising management targeting Korean-American customers in the tri-state 
 - Local targeting (Korean communities nationwide)
 - ROI tracking and reporting
 
-### Naver Marketing (네이버 마케팅) — added 2026-11-15
-For clinics and businesses in Korea, run in Korean alongside the website.
+### Naver Marketing (네이버 마케팅) — added 2026-11-15, service page added 2026-12-01
+For clinics in Korea and overseas brands selling in Korea, run in Korean alongside the website.
 
-- Naver Place (스마트플레이스): business info, photos, hours, booking/TalkTalk links, posts
+- Service page: https://www.zoelumos.com/naver-marketing (KO: https://www.zoelumos.com/ko/naver-marketing)
+- For Naver Place, Zoe Lumos prepares the copy and the clinic's own staff enter it; Zoe Lumos does not ask for a Naver login
+
+- Naver Place (스마트플레이스): business info, photos, hours, hospital search keywords, booking/TalkTalk links, review replies
 - Naver brand blog on the client's own Naver account (not rented agency blogs), medical posts written to 의료법 56조 with 사전심의 where required
 - Naver search ads (파워링크, 플레이스 광고) in the client's own ad account; ad spend paid to Naver by the client
 - Naver Search Advisor, sitemap and full-text RSS for the website; monthly Naver + Google rank report

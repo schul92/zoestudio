@@ -11,6 +11,36 @@
  */
 
 export const PILLARS = {
+  'clinic-marketing': {
+    label: { en: 'Clinic & Dental Websites and Marketing', ko: '병원 · 치과 홈페이지와 마케팅' },
+    pillarUrl: '/clinic-website-marketing-guide',
+    pillarSlug: 'seoul-dental-clinic-website-case-study', // doctors-first cluster (Korea + US), added 2026-12-01
+    posts: [
+      'seoul-dental-clinic-website-case-study',
+      'med-spa-website-case-study-duluth-ga',
+      'korean-american-dental-clinic-website-checklist-2026',
+      'dental-website-redesign-cost-timeline-quote-checklist-2026',
+      'medical-ad-pre-review-blog-instagram-naver-ads-2026',
+      'google-business-profile-korean-american-dental-checklist-2026',
+      'korean-dental-practice-website-guide',
+      'korean-medical-clinic-online-booking-system-guide',
+      'korean-medspa-aesthetic-clinic-website',
+      'aws-hipaa-cloud-korean-medical-dental-atlanta-2026',
+    ],
+  },
+  'naver-marketing': {
+    label: { en: 'Naver Marketing', ko: '네이버 마케팅' },
+    pillarUrl: '/naver-marketing',
+    pillarSlug: 'naver-marketing-glossary-2026', // Naver cluster, hub doubles as the service page
+    posts: [
+      'naver-marketing-glossary-2026',
+      'naver-place-ranking-clinic-medical-law-2026',
+      'naver-ads-conversion-tracking-naver-analytics-2026',
+      'korea-us-two-markets-naver-google-2026',
+      'naver-seo-from-usa-korean-business',
+      'naver-vs-google-korean-business-usa',
+    ],
+  },
   'bilingual-seo': {
     label: { en: 'Bilingual SEO for Korean-American Businesses', ko: '한인 비즈니스 이중언어 SEO' },
     pillarUrl: '/bilingual-seo-guide',
@@ -18,14 +48,6 @@ export const PILLARS = {
     posts: [
       'bilingual-seo-technical-guide-hreflang',
       'bilingual-seo-new-york-korean-business',
-      'naver-vs-google-korean-business-usa',
-      'naver-seo-from-usa-korean-business',
-      'naver-marketing-glossary-2026',
-      'naver-place-ranking-clinic-medical-law-2026',
-      'medical-ad-pre-review-blog-instagram-naver-ads-2026',
-      'korean-american-dental-clinic-website-checklist-2026',
-      'naver-ads-conversion-tracking-naver-analytics-2026',
-      'korea-us-two-markets-naver-google-2026',
       'website-translation-vs-localization-korean-business',
       'local-seo-korean-business-2026',
       'local-seo-guide-korean-business-2026',
@@ -65,7 +87,6 @@ export const PILLARS = {
     pillarUrl: '/korean-beauty-wellness-website-guide',
     pillarSlug: 'korean-medspa-aesthetic-clinic-website',
     posts: [
-      'korean-medspa-aesthetic-clinic-website',
       'korean-nail-salon-website-guide',
       'korean-hair-salon-website-guide',
       'korean-salon-spa-local-seo-new-jersey-2026',
@@ -104,7 +125,6 @@ export const PILLARS = {
       'korea-sourcing-us-ecommerce-customs-tax-fulfillment-2026',
       'aws-cmmc-security-korean-government-contractor-virginia-2026',
       'korean-beauty-fitness-membership-app-charlotte-2026',
-      'aws-hipaa-cloud-korean-medical-dental-atlanta-2026',
       'korean-grocery-market-ios-app-loyalty-ordering-san-diego-2026',
       'b2b-trading-export-website-rfq-leads-miami-korean-2026',
       'korean-dry-cleaning-laundry-ios-app-multi-location-dallas-2026',
@@ -140,7 +160,6 @@ export const PILLARS = {
       'korean-business-social-media-marketing-nj-2026',
       'google-business-profile-korean-business-optimization',
       'google-business-profile-multi-location-korean-franchise-2026',
-      'google-business-profile-korean-american-dental-checklist-2026',
       'google-ads-korean-business',
       'google-ads-vs-meta-ads-korean-business-2026',
     ],
@@ -150,11 +169,6 @@ export const PILLARS = {
     pillarUrl: '/korean-professional-services-website-guide',
     pillarSlug: 'korean-dental-practice-website-guide',
     posts: [
-      'korean-dental-practice-website-guide',
-      'seoul-dental-clinic-website-case-study',
-      'dental-website-redesign-cost-timeline-quote-checklist-2026',
-      'med-spa-website-case-study-duluth-ga',
-      'korean-medical-clinic-online-booking-system-guide',
       'korean-law-firm-website-guide',
       'korean-real-estate-agent-website',
       'korean-insurance-financial-services-website',
@@ -205,14 +219,14 @@ export const POST_TO_PILLAR: Record<string, PillarKey> = {
   // bilingual-seo
   'bilingual-seo-technical-guide-hreflang': 'bilingual-seo',
   'bilingual-seo-new-york-korean-business': 'bilingual-seo',
-  'naver-vs-google-korean-business-usa': 'bilingual-seo',
-  'naver-seo-from-usa-korean-business': 'bilingual-seo',
-  'naver-marketing-glossary-2026': 'bilingual-seo',
-  'naver-place-ranking-clinic-medical-law-2026': 'bilingual-seo',
-  'medical-ad-pre-review-blog-instagram-naver-ads-2026': 'bilingual-seo',
-  'korean-american-dental-clinic-website-checklist-2026': 'bilingual-seo',
-  'naver-ads-conversion-tracking-naver-analytics-2026': 'bilingual-seo',
-  'korea-us-two-markets-naver-google-2026': 'bilingual-seo',
+  'naver-vs-google-korean-business-usa': 'naver-marketing',
+  'naver-seo-from-usa-korean-business': 'naver-marketing',
+  'naver-marketing-glossary-2026': 'naver-marketing',
+  'naver-place-ranking-clinic-medical-law-2026': 'naver-marketing',
+  'medical-ad-pre-review-blog-instagram-naver-ads-2026': 'clinic-marketing',
+  'korean-american-dental-clinic-website-checklist-2026': 'clinic-marketing',
+  'naver-ads-conversion-tracking-naver-analytics-2026': 'naver-marketing',
+  'korea-us-two-markets-naver-google-2026': 'naver-marketing',
   'website-translation-vs-localization-korean-business': 'bilingual-seo',
   'local-seo-korean-business-2026': 'bilingual-seo',
   'local-seo-guide-korean-business-2026': 'bilingual-seo',
@@ -228,7 +242,7 @@ export const POST_TO_PILLAR: Record<string, PillarKey> = {
   'korean-grocery-mart-online-presence-guide': 'restaurant-marketing',
 
   // beauty-wellness
-  'korean-medspa-aesthetic-clinic-website': 'beauty-wellness',
+  'korean-medspa-aesthetic-clinic-website': 'clinic-marketing',
   'korean-nail-salon-website-guide': 'beauty-wellness',
   'korean-hair-salon-website-guide': 'beauty-wellness',
 
@@ -251,18 +265,18 @@ export const POST_TO_PILLAR: Record<string, PillarKey> = {
   'instagram-vs-website-korean-business': 'kakaotalk-marketing',
   'korean-business-social-media-marketing-nj-2026': 'kakaotalk-marketing',
   'google-business-profile-korean-business-optimization': 'kakaotalk-marketing',
-  'google-business-profile-korean-american-dental-checklist-2026': 'kakaotalk-marketing',
+  'google-business-profile-korean-american-dental-checklist-2026': 'clinic-marketing',
   'google-ads-korean-business': 'kakaotalk-marketing',
   'google-ads-vs-meta-ads-korean-business-2026': 'kakaotalk-marketing',
 
   // professional-services
-  'korean-dental-practice-website-guide': 'professional-services',
-  'korean-medical-clinic-online-booking-system-guide': 'professional-services',
+  'korean-dental-practice-website-guide': 'clinic-marketing',
+  'korean-medical-clinic-online-booking-system-guide': 'clinic-marketing',
   // 2026-11-06 — Seoul Choice Dental launch case study (clinic in Seoul, Korea)
-  'seoul-dental-clinic-website-case-study': 'professional-services',
-  'dental-website-redesign-cost-timeline-quote-checklist-2026': 'professional-services',
+  'seoul-dental-clinic-website-case-study': 'clinic-marketing',
+  'dental-website-redesign-cost-timeline-quote-checklist-2026': 'clinic-marketing',
   // 2026-11-13 — TopSkin Clinic Med Spa launch case study (Duluth, Georgia)
-  'med-spa-website-case-study-duluth-ga': 'professional-services',
+  'med-spa-website-case-study-duluth-ga': 'clinic-marketing',
   'korean-law-firm-website-guide': 'professional-services',
   'korean-real-estate-agent-website': 'professional-services',
   'korean-insurance-financial-services-website': 'professional-services',
@@ -390,7 +404,7 @@ export const POST_TO_PILLAR: Record<string, PillarKey> = {
   'korean-beauty-fitness-membership-app-charlotte-2026': 'website-cost',
 
   // 2026-08-16 — HIPAA-compliant AWS infrastructure for Korean medical/dental practices (Atlanta-Duluth)
-  'aws-hipaa-cloud-korean-medical-dental-atlanta-2026': 'website-cost',
+  'aws-hipaa-cloud-korean-medical-dental-atlanta-2026': 'clinic-marketing',
 
   // 2026-08-17 — Houston F&B: online ordering, POS (Square/Toast/Clover), catering, reviews
   'korean-restaurant-houston-pos-catering-reviews-2026': 'restaurant-marketing',

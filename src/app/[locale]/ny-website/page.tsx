@@ -1,3 +1,4 @@
+import { ogImage } from '@/lib/og'
 import { Metadata } from 'next'
 import SchemaFaq from '@/components/SchemaFaq'
 import HeaderWrapper from '@/components/layout/HeaderWrapper'
@@ -28,6 +29,7 @@ export async function generateMetadata({
       description: '뉴욕 한인 비즈니스 웹사이트 제작. 맨하탄, 브루클린, 퀸즈 한인 비즈니스를 위한 전문 웹사이트 개발. 뉴욕 로컬 SEO, 구글 최적화, 쇼피파이 이커머스 전문.',
       keywords: '뉴욕 웹사이트, 뉴욕 웹사이트 제작, NYC 웹개발, 뉴욕 한인 웹사이트, 맨하탄 웹사이트, 브루클린 웹사이트, 퀸즈 웹사이트, 플러싱 웹사이트, 뉴욕 쇼피파이, 뉴욕 이커머스, 뉴욕 SEO, 뉴욕 구글 광고',
       openGraph: {
+      images: [ogImage('뉴욕 웹사이트 제작 전문 - ZOE LUMOS')],
         title: '뉴욕 웹사이트 제작 전문 - ZOE LUMOS',
         description: '뉴욕 한인 웹사이트 제작 전문 업체. 맨하탄부터 플러싱까지, NYC 전 지역 한인 비즈니스를 위한 맞춤 웹사이트 개발.',
         url: `${baseUrl}/ko/뉴욕-웹사이트`,
@@ -63,6 +65,7 @@ export async function generateMetadata({
     description: 'Website development in New York. Professional web design for Manhattan, Brooklyn, Queens businesses. Local NYC SEO, Google optimization, Shopify e-commerce experts.',
     keywords: 'New York website, NYC web design, Manhattan website, Brooklyn website, Queens website, Flushing website, New York Shopify, NYC e-commerce, New York SEO, NYC Google Ads',
     openGraph: {
+      images: [ogImage('New York Website Design & Development - ZOE LUMOS')],
       title: 'New York Website Design & Development - ZOE LUMOS',
       description: 'Leading web development agency in New York. Custom websites for NYC businesses from Manhattan to Flushing.',
       url: `${baseUrl}/ny-website`,

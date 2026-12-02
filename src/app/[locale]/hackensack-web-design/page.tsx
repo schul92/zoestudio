@@ -1,3 +1,4 @@
+import { ogImage } from '@/lib/og'
 import { Metadata } from 'next'
 import SchemaFaq from '@/components/SchemaFaq'
 import HeaderWrapper from '@/components/layout/HeaderWrapper'
@@ -21,6 +22,7 @@ export async function generateMetadata({ params }: { params: { locale: string } 
       description: '해켄색(Hackensack) 웹사이트 제작 전문. 버겐카운티 한인 비즈니스 웹디자인, 홈페이지 제작, 구글 SEO, 한인 마케팅 에이전시. 100% 한국어 상담.',
       keywords: '해켄색 웹사이트, Hackensack 웹디자인, 해켄색 한인 비즈니스, 해켄색 SEO, 버겐카운티 웹사이트 제작, 한인 마케팅 에이전시, 뉴저지 웹사이트 제작, 해켄색 홈페이지 제작',
       openGraph: {
+      images: [ogImage('해켄색 웹사이트 제작 - ZOE LUMOS')],
         title: '해켄색 웹사이트 제작 - ZOE LUMOS',
         description: '해켄색 한인 비즈니스를 위한 웹사이트 제작 & 디지털 마케팅 서비스.',
         url: `${baseUrl}/ko/hackensack-web-design`,
@@ -39,6 +41,7 @@ export async function generateMetadata({ params }: { params: { locale: string } 
     description: 'Hackensack, NJ web design & SEO agency. Korean-American business website specialists in Bergen County. Local SEO, Google Ads, bilingual Korean-English websites. Free consultation.',
     keywords: 'Hackensack web design, Hackensack NJ website, Bergen County web design, Korean business Hackensack, Hackensack SEO, Hackensack digital marketing, Korean American web design NJ, small business website Hackensack, Bergen County SEO agency',
     openGraph: {
+      images: [ogImage('Hackensack Web Design & SEO - ZOE LUMOS')],
       title: 'Hackensack Web Design & SEO - ZOE LUMOS',
       description: 'Bergen County web design agency in Hackensack, NJ. Korean-American business website specialists.',
       url: `${baseUrl}/hackensack-web-design`,

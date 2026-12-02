@@ -1,3 +1,4 @@
+import { ogImage } from '@/lib/og'
 import { Metadata } from 'next'
 import Link from 'next/link'
 import HeaderWrapper from '@/components/layout/HeaderWrapper'
@@ -19,7 +20,7 @@ export async function generateMetadata({ params }: { params: { locale: string } 
       title: '구글 비즈니스 프로파일 최적화 (한인 비즈니스 전용) | ZOE LUMOS',
       description: '미주 한인 비즈니스를 위한 GBP 이중언어 최적화. 영어·한국어 설명, 일관된 NAP, 주간 게시, 리뷰 응답 — 로컬팩 1순위 진입.',
       alternates: { canonical: koUrl, languages: { 'x-default': enUrl, en: enUrl, ko: koUrl } },
-      openGraph: { title: '구글 비즈니스 프로파일 최적화 - ZOE LUMOS', description: '로컬팩 1순위 진입.', url: koUrl, siteName: 'ZOE LUMOS', locale: 'ko_KR', type: 'website' },
+      openGraph: { images: [ogImage('구글 비즈니스 프로파일 최적화 - ZOE LUMOS')], title: '구글 비즈니스 프로파일 최적화 - ZOE LUMOS', description: '로컬팩 1순위 진입.', url: koUrl, siteName: 'ZOE LUMOS', locale: 'ko_KR', type: 'website' },
       robots: { index: true, follow: true, googleBot: { index: true, follow: true, 'max-image-preview': 'large', 'max-snippet': -1 } },
     }
   }
@@ -28,7 +29,7 @@ export async function generateMetadata({ params }: { params: { locale: string } 
     title: 'Google Business Profile Optimization for Korean-American Businesses | ZOE LUMOS',
     description: 'Bilingual GBP optimization for US Korean businesses. EN+KO descriptions, NAP consistency, weekly posts, review response in both languages — local pack #1.',
     alternates: { canonical: enUrl, languages: { 'x-default': enUrl, en: enUrl, ko: koUrl } },
-    openGraph: { title: 'Google Business Profile · ZOE LUMOS', description: 'Bilingual GBP done right.', url: enUrl, siteName: 'ZOE LUMOS', locale: 'en_US', type: 'website' },
+    openGraph: { images: [ogImage('Google Business Profile · ZOE LUMOS')], title: 'Google Business Profile · ZOE LUMOS', description: 'Bilingual GBP done right.', url: enUrl, siteName: 'ZOE LUMOS', locale: 'en_US', type: 'website' },
     robots: { index: true, follow: true, googleBot: { index: true, follow: true, 'max-image-preview': 'large', 'max-snippet': -1 } },
   }
 }

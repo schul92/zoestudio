@@ -70,7 +70,26 @@ export default function PillarPage({
     publisher: { '@type': 'Organization', name: 'ZOE LUMOS', url: SITE_URL },
     mainEntityOfPage: pageUrl,
     url: pageUrl,
+    ...(data.ogImage ? { image: `${SITE_URL}${data.ogImage}` } : {}),
+    ...(data.datePublished ? { datePublished: data.datePublished } : {}),
+    ...(data.dateModified ? { dateModified: data.dateModified } : {}),
   }
+  const serviceSchema = data.service
+    ? {
+        '@context': 'https://schema.org',
+        '@type': 'Service',
+        name: data.service.name[locale],
+        serviceType: data.service.serviceType,
+        description: data.metaDescription[locale],
+        url: pageUrl,
+        inLanguage: isKo ? 'ko-KR' : 'en-US',
+        provider: { '@id': `${SITE_URL}/#organization` },
+        areaServed: data.service.areaServed.map((name) => ({ '@type': 'Country', name })),
+        audience: { '@type': 'Audience', audienceType: data.service.audience[locale] },
+      }
+    : null
+  const parentLabel = data.parent ? data.parent.label[locale] : isKo ? '가이드' : 'Guides'
+  const parentHref = `${prefix}${data.parent ? data.parent.href : '/blog'}`
   const faqSchema = {
     '@context': 'https://schema.org',
     '@type': 'FAQPage',
@@ -85,7 +104,7 @@ export default function PillarPage({
     '@type': 'BreadcrumbList',
     itemListElement: [
       { '@type': 'ListItem', position: 1, name: isKo ? '홈' : 'Home', item: isKo ? `${SITE_URL}/ko` : SITE_URL },
-      { '@type': 'ListItem', position: 2, name: isKo ? '가이드' : 'Guides', item: `${SITE_URL}${prefix}/blog` },
+      { '@type': 'ListItem', position: 2, name: parentLabel, item: `${SITE_URL}${parentHref}` },
       { '@type': 'ListItem', position: 3, name: data.heroH1[locale], item: pageUrl },
     ],
   }
@@ -95,6 +114,9 @@ export default function PillarPage({
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(articleSchema) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumb) }} />
+      {serviceSchema && (
+        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(serviceSchema) }} />
+      )}
       <HeaderWrapper locale={locale} />
       <main className="bg-ivory text-ink">
         {/* Hero */}
@@ -102,7 +124,7 @@ export default function PillarPage({
           <nav className="flex items-center gap-2 overline text-ash mb-8 flex-wrap">
             <Link href={prefix || '/'} className="hover:text-ink transition-colors">{isKo ? '홈' : 'Home'}</Link>
             <span className="opacity-50">/</span>
-            <Link href={`${prefix}/blog`} className="hover:text-ink transition-colors">{isKo ? '가이드' : 'Guides'}</Link>
+            <Link href={parentHref} className="hover:text-ink transition-colors">{parentLabel}</Link>
             <span className="opacity-50">/</span>
             <span className="text-ink">{data.heroEyebrow[locale]}</span>
           </nav>
@@ -116,7 +138,7 @@ export default function PillarPage({
         {/* What you'll learn — TOC */}
         {learn?.length > 0 && (
           <section className="container-edge py-10 md:py-12 border-t border-hairline">
-            <p className="overline text-ash mb-6">{isKo ? '이 가이드에서 배우는 것' : "What you'll learn"}</p>
+            <p className="overline text-ash mb-6">{data.learnLabel ? data.learnLabel[locale] : isKo ? '이 가이드에서 배우는 것' : "What you'll learn"}</p>
             <ul className="grid grid-cols-1 md:grid-cols-2 gap-x-10 gap-y-3 max-w-4xl">
               {learn.map((it, i) => (
                 <li key={i} className="flex items-start gap-3 text-graphite leading-[1.7]">
@@ -136,6 +158,28 @@ export default function PillarPage({
             ))}
           </div>
         </section>
+
+        {/* Service pages this guide leads to */}
+        {data.related && data.related.length > 0 && (
+          <section className="container-edge py-12 md:py-16 border-t border-hairline">
+            <h2 className="font-display text-display-sm tracking-luxury mb-8">
+              {isKo ? '함께 보면 좋은 페이지' : 'Related pages'}
+            </h2>
+            <ul className="grid grid-cols-1 md:grid-cols-2 gap-x-10 gap-y-4 max-w-4xl">
+              {data.related.map((r) => (
+                <li key={r.href.en}>
+                  <Link
+                    href={`${prefix}${r.href[locale]}`}
+                    className="group flex items-baseline gap-3 py-2 border-b border-hairline text-graphite hover:text-ink transition-colors"
+                  >
+                    <span className="overline text-gold">→</span>
+                    <span className="leading-[1.5]">{r.label[locale]}</span>
+                  </Link>
+                </li>
+              ))}
+            </ul>
+          </section>
+        )}
 
         {/* Cluster posts — internal-linking hub */}
         {clusterPosts.length > 0 && (
@@ -179,12 +223,14 @@ export default function PillarPage({
         {/* CTA */}
         <section className="container-edge py-20 md:py-28 border-t border-hairline">
           <p className="font-display italic font-light text-[clamp(1.35rem,2.5vw,2rem)] text-ink leading-[1.4] max-w-2xl mb-8">
-            {isKo
-              ? '한인 비즈니스를 위한 이중언어 웹사이트·SEO·GEO. 무료 30분 상담으로 시작하세요.'
-              : 'Bilingual websites, SEO, and GEO for Korean-American businesses. Start with a free 30-minute consultation.'}
+            {data.cta
+              ? data.cta.text[locale]
+              : isKo
+                ? '한인 비즈니스를 위한 이중언어 웹사이트·SEO·GEO. 무료 30분 상담으로 시작하세요.'
+                : 'Bilingual websites, SEO, and GEO for Korean-American businesses. Start with a free 30-minute consultation.'}
           </p>
           <Link href={`${prefix}/contact`} className="btn-ink">
-            {isKo ? '상담 시작하기' : 'Start a conversation'}
+            {data.cta ? data.cta.button[locale] : isKo ? '상담 시작하기' : 'Start a conversation'}
             <span className="arrow">→</span>
           </Link>
         </section>

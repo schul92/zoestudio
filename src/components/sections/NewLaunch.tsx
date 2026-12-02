@@ -75,7 +75,9 @@ const NEW_LAUNCHES: Launch[] = [
   },
 ]
 
-export default function NewLaunch({ locale = 'en' }: { locale?: string }) {
+// `clinic`: on the clinic industry pages show only the clinic launches, Seoul Choice first.
+export default function NewLaunch({ locale = 'en', clinic = false }: { locale?: string; clinic?: boolean }) {
+  const launches = clinic ? NEW_LAUNCHES.filter((l) => !l.b2b).reverse() : NEW_LAUNCHES
   const isKo = locale === 'ko'
   const l10n = isKo ? 'ko' : 'en'
   const prefix = isKo ? '/ko' : ''
@@ -92,7 +94,7 @@ export default function NewLaunch({ locale = 'en' }: { locale?: string }) {
         </div>
 
         <ul data-reveal-group className="mt-6 grid gap-5 md:gap-6">
-          {NEW_LAUNCHES.map((l) => (
+          {launches.map((l) => (
             <li key={l.url}>
               <article className="kn-card overflow-hidden grid grid-cols-1 lg:grid-cols-12">
                 <a

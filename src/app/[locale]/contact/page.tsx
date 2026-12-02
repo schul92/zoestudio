@@ -27,8 +27,8 @@ export async function generateMetadata({
       ? '문의 · 상담 — 웹사이트 제작 견적 문의 | ZOE LUMOS'
       : 'Contact — Free Website Consultation | Zoe Lumos',
     description: isKo
-      ? '웹사이트 제작 문의, 상담, 견적 — 모두 무료입니다. 이메일 또는 카카오톡으로 문의하시면 영업일 기준 24시간 내 한국어로 답변드립니다. 뉴저지 포트리 기반, 미국 전역 서비스.'
-      : 'Website inquiries, consultations, and quotes — all free. Email or KakaoTalk us and a real person replies within one business day, in English or Korean. Based in Fort Lee, NJ, serving the entire US.',
+      ? '홈페이지 제작 상담과 견적은 무료입니다. 이메일이나 카카오톡으로 문의하시면 영업일 기준 24시간 안에 한국어로 답해 드립니다. 미국 뉴저지 포트리, 한국 · 미국 원격 작업.'
+      : 'Website consultations and quotes are free. Email or KakaoTalk us and a person replies within one business day, in English or Korean. Fort Lee, NJ.',
     alternates: {
       canonical: url,
       languages: {

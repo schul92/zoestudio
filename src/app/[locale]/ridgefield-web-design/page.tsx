@@ -1,3 +1,4 @@
+import { ogImage } from '@/lib/og'
 import { Metadata } from 'next'
 import SchemaFaq from '@/components/SchemaFaq'
 import HeaderWrapper from '@/components/layout/HeaderWrapper'
@@ -21,6 +22,7 @@ export async function generateMetadata({ params }: { params: { locale: string } 
       description: '리지필드(Ridgefield) 웹사이트 제작 전문. 한인 비즈니스 웹디자인, 홈페이지 제작, 구글 SEO, 한인 마케팅. 버겐카운티 현지 에이전시. 100% 한국어 상담.',
       keywords: '리지필드 웹사이트, Ridgefield 웹디자인, 리지필드 한인 비즈니스, 리지필드 SEO, 버겐카운티 웹사이트, 한인 마케팅 에이전시, 뉴저지 웹사이트 제작',
       openGraph: {
+      images: [ogImage('리지필드 웹사이트 제작 - ZOE LUMOS')],
         title: '리지필드 웹사이트 제작 - ZOE LUMOS',
         description: '리지필드 한인 비즈니스를 위한 웹사이트 제작 서비스.',
         url: `${baseUrl}/ko/ridgefield-web-design`,
@@ -39,6 +41,7 @@ export async function generateMetadata({ params }: { params: { locale: string } 
     description: 'Ridgefield, NJ web design & digital marketing. Korean-American business website specialists in Bergen County. Local SEO, Google Ads, bilingual websites. Free consultation.',
     keywords: 'Ridgefield web design, Ridgefield NJ website, Korean business Ridgefield, Bergen County web design, small business SEO NJ, Ridgefield digital marketing',
     openGraph: {
+      images: [ogImage('Ridgefield Web Design - ZOE LUMOS')],
       title: 'Ridgefield Web Design - ZOE LUMOS',
       description: 'Web design agency in Ridgefield, NJ. Korean-American business specialists.',
       url: `${baseUrl}/ridgefield-web-design`,

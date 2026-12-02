@@ -1,3 +1,4 @@
+import { ogImage } from '@/lib/og'
 import { Metadata } from 'next'
 import { SITE_URL } from '@/lib/siteUrl'
 import SchemaFaq from '@/components/SchemaFaq'
@@ -21,6 +22,7 @@ export async function generateMetadata({ params }: { params: { locale: string } 
       description: '클리프사이드파크(Cliffside Park) 웹사이트 제작 전문. 한인 비즈니스 홈페이지 제작, 구글 SEO, 디지털 마케팅. 버겐카운티 현지 에이전시. 100% 한국어 상담.',
       keywords: '클리프사이드파크 웹사이트, Cliffside Park 웹디자인, 클리프사이드파크 한인 비즈니스, 클리프사이드파크 SEO, 버겐카운티 웹사이트, 한인 마케팅 에이전시, 뉴저지 웹사이트 제작, 포트리 웹사이트, 팰팍 웹사이트',
       openGraph: {
+      images: [ogImage('클리프사이드파크 웹사이트 제작 - ZOE LUMOS')],
         title: '클리프사이드파크 웹사이트 제작 - ZOE LUMOS',
         description: '클리프사이드파크 한인 비즈니스를 위한 전문 웹사이트 제작 & 디지털 마케팅.',
         url: `${baseUrl}/ko/cliffside-park-web-design`,
@@ -39,6 +41,7 @@ export async function generateMetadata({ params }: { params: { locale: string } 
     description: 'Cliffside Park, NJ web design & digital marketing. Korean-American business website specialists in Bergen County. Local SEO, Google Ads, bilingual Korean-English websites. Free consultation.',
     keywords: 'Cliffside Park web design, Cliffside Park NJ website, Korean business Cliffside Park, Bergen County web design, small business SEO NJ, Cliffside Park digital marketing, Korean American web design NJ, Fort Lee web design, Palisades Park web design',
     openGraph: {
+      images: [ogImage('Cliffside Park Web Design - ZOE LUMOS')],
       title: 'Cliffside Park Web Design - ZOE LUMOS',
       description: 'Web design & SEO agency in Cliffside Park, NJ. Korean-American business specialists.',
       url: `${baseUrl}/cliffside-park-web-design`,

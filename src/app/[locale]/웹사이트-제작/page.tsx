@@ -1,3 +1,4 @@
+import { ogImage } from '@/lib/og'
 import { Metadata } from 'next'
 import HeaderWrapper from '@/components/layout/HeaderWrapper'
 import Footer from '@/components/layout/Footer'
@@ -27,6 +28,7 @@ export async function generateMetadata({ params }: { params: { locale: string } 
       ? '미국 웹사이트 제작, 미국 홈페이지 제작, 미국 웹사이트 만들기, 한인 웹사이트 제작, 미국 웹디자인, 한인 홈페이지, 뉴욕 웹사이트 제작, 뉴저지 웹사이트 제작, 엘에이 웹사이트 제작, 미국 웹사이트 제작 비용, 미국 홈페이지 제작 비용, 이중언어 웹사이트'
       : 'US website design, Korean American web design, bilingual website, Korean web agency, NY web design, NJ web design, LA web design, Korean business website, SEO website',
     openGraph: {
+      images: [ogImage(locale === 'ko' ? '미국 웹사이트 제작 전문 - ZOE LUMOS' : 'US Website Design - ZOE LUMOS')],
       title: locale === 'ko' ? '미국 웹사이트 제작 전문 - ZOE LUMOS' : 'US Website Design - ZOE LUMOS',
       description: locale === 'ko'
         ? '미국 한인 비즈니스를 위한 이중언어 웹사이트 제작 전문 에이전시'

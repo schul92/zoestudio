@@ -1,3 +1,4 @@
+import { ogImage } from '@/lib/og'
 import type { Metadata } from 'next'
 import PillarPage from '@/components/PillarPage'
 import { pillarPages } from '@/data/pillarPages'
@@ -23,6 +24,7 @@ export async function generateMetadata({
     description: data.metaDescription[locale],
     alternates: { canonical: url, languages: { 'x-default': enUrl, en: enUrl, ko: koUrl } },
     openGraph: {
+      images: [ogImage(data.title[locale])],
       title: data.title[locale],
       description: data.metaDescription[locale],
       url,

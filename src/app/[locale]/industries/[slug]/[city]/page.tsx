@@ -1,3 +1,4 @@
+import { ogImage } from '@/lib/og'
 import type { Metadata } from 'next'
 import { notFound } from 'next/navigation'
 import Link from 'next/link'
@@ -17,6 +18,7 @@ const BASE = SITE_URL
 export function generateStaticParams() {
   const params: { locale: string; slug: string; city: string }[] = []
   for (const ind of industries) {
+    if (ind.cityPages === false) continue
     for (const city of cityMarkets) {
       params.push({ locale: 'en', slug: ind.slug.en, city: city.slug.en })
       params.push({ locale: 'ko', slug: ind.slug.ko, city: city.slug.ko })
@@ -63,6 +65,7 @@ export async function generateMetadata({
     // visitors and internal links, but out of the index so they can't read as doorway pages.
     robots: { index: false, follow: true },
     openGraph: {
+      images: [ogImage(title)],
       title,
       description,
       url,
@@ -521,7 +524,7 @@ export default function CrossoverPage({
                   {isKo ? `${city.name.ko}의 다른 업종` : `Other industries in ${city.name.en}`}
                 </p>
                 <ul className="space-y-3">
-                  {industries.filter((i) => i.slug.en !== industry.slug.en).slice(0, 4).map((ind) => (
+                  {industries.filter((i) => i.slug.en !== industry.slug.en && i.cityPages !== false).slice(0, 4).map((ind) => (
                     <li key={ind.slug.en}>
                       <Link
                         href={`${prefix}/industries/${ind.slug[locale]}/${city.slug[locale]}`}

@@ -109,9 +109,9 @@ export default function ServicesHub({ params }: { params: { locale: string } }) 
         : 'Ad management that does not burn budget. Conversion tracking, negative keywords, monthly ROI reports — and you own the ad account.',
     },
     {
-      href: isKo ? '/ko/industries/병원-홈페이지-제작' : '/industries/clinic-websites',
+      href: isKo ? '/ko/naver-marketing' : '/naver-marketing',
       kicker: isKo ? '네이버 플레이스 · 블로그 · 검색광고' : 'Naver Place, blog & search ads',
-      title: isKo ? '네이버 마케팅' : 'Naver marketing for clinics in Korea',
+      title: isKo ? '네이버 마케팅' : 'Naver marketing for clinics and brands selling in Korea',
       body: isKo
         ? '한국 병원·업체의 네이버 플레이스 관리, 본인 명의 네이버 블로그 운영, 파워링크·플레이스 광고 운영과 월간 순위 리포트. 의료법 기준으로 쓰고, 계정은 모두 고객 명의입니다.'
         : 'For clinics and businesses in Korea: Naver Place management, your own Naver brand blog, Powerlink and Place ads, and a monthly rank report. Written to Korean medical-ad rules; every account stays in your name.',

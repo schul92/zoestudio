@@ -1,3 +1,4 @@
+import { ogImage } from '@/lib/og'
 import { Metadata } from 'next'
 import SchemaFaq from '@/components/SchemaFaq'
 import HeaderWrapper from '@/components/layout/HeaderWrapper'
@@ -21,6 +22,7 @@ export async function generateMetadata({ params }: { params: { locale: string } 
       description: '에지워터(Edgewater) 웹사이트 제작 전문. 한인 비즈니스 웹디자인, 홈페이지 제작, 구글 SEO, 한인 마케팅. 미쓰비시 아울렛 근처. 100% 한국어 상담.',
       keywords: '에지워터 웹사이트, Edgewater 웹디자인, 에지워터 한인 비즈니스, 에지워터 SEO, 버겐카운티 웹사이트, 한인 마케팅 에이전시, 뉴저지 웹사이트 제작',
       openGraph: {
+      images: [ogImage('에지워터 웹사이트 제작 - ZOE LUMOS')],
         title: '에지워터 웹사이트 제작 - ZOE LUMOS',
         description: '에지워터 한인 비즈니스를 위한 웹사이트 제작 서비스.',
         url: `${baseUrl}/ko/edgewater-web-design`, siteName: 'ZOE LUMOS', locale: 'ko_KR', alternateLocale: 'en_US', type: 'website',
@@ -38,6 +40,7 @@ export async function generateMetadata({ params }: { params: { locale: string } 
     description: 'Edgewater, NJ web design & digital marketing. Korean-American business website specialists. Local SEO, Google Ads, bilingual websites. Near Mitsuwa Marketplace. Free consultation.',
     keywords: 'Edgewater web design, Edgewater NJ website, Korean business Edgewater, Bergen County web design, small business SEO NJ, Edgewater digital marketing, Mitsuwa marketplace',
     openGraph: {
+      images: [ogImage('Edgewater Web Design - ZOE LUMOS')],
       title: 'Edgewater Web Design - ZOE LUMOS',
       description: 'Web design agency in Edgewater, NJ. Korean-American business specialists.',
       url: `${baseUrl}/edgewater-web-design`, siteName: 'ZOE LUMOS', locale: 'en_US', alternateLocale: 'ko_KR', type: 'website',

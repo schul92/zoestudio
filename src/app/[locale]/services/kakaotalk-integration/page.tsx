@@ -1,3 +1,4 @@
+import { ogImage } from '@/lib/og'
 import { Metadata } from 'next'
 import Link from 'next/link'
 import HeaderWrapper from '@/components/layout/HeaderWrapper'
@@ -19,7 +20,7 @@ export async function generateMetadata({ params }: { params: { locale: string } 
       title: '카카오톡 채널 웹사이트 연동 서비스 | 한인 비즈니스 전용 | ZOE LUMOS',
       description: '미국 한인 비즈니스를 위한 카카오톡 채널 + 웹사이트 통합 서비스. 채널 설정, 플로팅 버튼, 자동 메시지, 광고 연동까지 — 20분 내 시작.',
       alternates: { canonical: koUrl, languages: { 'x-default': enUrl, en: enUrl, ko: koUrl } },
-      openGraph: { title: '카카오톡 채널 웹사이트 연동 - ZOE LUMOS', description: '20분 내 시작.', url: koUrl, siteName: 'ZOE LUMOS', locale: 'ko_KR', type: 'website' },
+      openGraph: { images: [ogImage('카카오톡 채널 웹사이트 연동 - ZOE LUMOS')], title: '카카오톡 채널 웹사이트 연동 - ZOE LUMOS', description: '20분 내 시작.', url: koUrl, siteName: 'ZOE LUMOS', locale: 'ko_KR', type: 'website' },
       robots: { index: true, follow: true, googleBot: { index: true, follow: true, 'max-image-preview': 'large', 'max-snippet': -1 } },
     }
   }
@@ -28,7 +29,7 @@ export async function generateMetadata({ params }: { params: { locale: string } 
     title: 'KakaoTalk Channel Website Integration for Korean-American Businesses | ZOE LUMOS',
     description: 'Done-for-you KakaoTalk Channel setup + website integration for US-based Korean businesses. Floating button, auto-replies, ad linking. 20-min start.',
     alternates: { canonical: enUrl, languages: { 'x-default': enUrl, en: enUrl, ko: koUrl } },
-    openGraph: { title: 'KakaoTalk Integration · ZOE LUMOS', description: 'Bring KakaoTalk into your customer flow.', url: enUrl, siteName: 'ZOE LUMOS', locale: 'en_US', type: 'website' },
+    openGraph: { images: [ogImage('KakaoTalk Integration · ZOE LUMOS')], title: 'KakaoTalk Integration · ZOE LUMOS', description: 'Bring KakaoTalk into your customer flow.', url: enUrl, siteName: 'ZOE LUMOS', locale: 'en_US', type: 'website' },
     robots: { index: true, follow: true, googleBot: { index: true, follow: true, 'max-image-preview': 'large', 'max-snippet': -1 } },
   }
 }

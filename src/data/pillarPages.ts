@@ -29,9 +29,930 @@ export interface PillarPageContent {
     ko: BlogSection[]
   }
   faq: BlogFAQ[]
+  /** Breadcrumb parent (default: Guides → /blog). href without locale prefix. */
+  parent?: { label: { en: string; ko: string }; href: string }
+  /** Label above the numbered list (default: "What you'll learn"). */
+  learnLabel?: { en: string; ko: string }
+  /** Social image path under /public (1200×630 preferred). */
+  ogImage?: string
+  datePublished?: string
+  dateModified?: string
+  /** Set when the page sells a service: adds Service JSON-LD. */
+  service?: { name: { en: string; ko: string }; serviceType: string; areaServed: string[]; audience: { en: string; ko: string } }
+  /** Closing call to action (default: generic consultation line). */
+  cta?: { text: { en: string; ko: string }; button: { en: string; ko: string } }
+  /** Links to service pages; href without locale prefix. */
+  related?: { label: { en: string; ko: string }; href: { en: string; ko: string } }[]
 }
 
 export const pillarPages: PillarPageContent[] = [
+  // ── Clinic & Naver pillars (added 2026-12-01) ─────────────────
+  {
+    "pillarKey": "naver-marketing",
+    "url": "/naver-marketing",
+    "slug": "naver-marketing",
+    "title": {
+      "en": "Naver Marketing Agency for Clinics & US Brands | Zoe Lumos",
+      "ko": "네이버 마케팅 대행 — 병원 · 해외 브랜드, 계정은 고객 명의로 | 조이루모스"
+    },
+    "metaDescription": {
+      "en": "Naver Place, brand blog, search ads, conversion tracking and Search Advisor, run inside your own accounts by a bilingual US studio. No rank guarantees.",
+      "ko": "네이버 플레이스 · 브랜드 블로그 · 파워링크 · 플레이스 광고 · 전환추적 · 서치어드바이저까지. 병원과 해외 브랜드의 네이버 마케팅을 고객 명의 계정 안에서 운영합니다."
+    },
+    "heroEyebrow": {
+      "en": "Naver Marketing",
+      "ko": "네이버 마케팅"
+    },
+    "heroH1": {
+      "en": "Naver marketing, run in your own accounts.",
+      "ko": "네이버 마케팅, 계정은 처음부터 끝까지 고객 명의로."
+    },
+    "heroIntro": {
+      "en": "Naver is where people in Korea look for a clinic, a shop or a supplier. Zoe Lumos handles Naver Place, the brand blog, Naver search ads, conversion tracking and Search Advisor for clinics in Korea and for overseas brands selling there. Everything runs inside accounts you own, in Korean and English, with one monthly report.",
+      "ko": "한국에서는 병원도, 가게도, 거래처도 네이버에서 찾습니다. 조이루모스는 한국의 병원과 한국에 판매하는 해외 브랜드를 위해 네이버 플레이스, 브랜드 블로그, 네이버 검색광고, 전환추적, 서치어드바이저를 한 번에 맡습니다. 모든 작업은 고객 명의 계정 안에서 하고, 매달 보고서 한 장으로 정리해 드립니다."
+    },
+    "parent": {
+      "label": {
+        "en": "Services",
+        "ko": "서비스"
+      },
+      "href": "/services"
+    },
+    "learnLabel": {
+      "en": "On this page",
+      "ko": "이 페이지에서"
+    },
+    "ogImage": "/blog/naver-marketing-glossary-2026.png",
+    "datePublished": "2026-12-01",
+    "dateModified": "2026-12-01",
+    "service": {
+      "name": {
+        "en": "Naver marketing",
+        "ko": "네이버 마케팅 대행"
+      },
+      "serviceType": "Naver marketing",
+      "areaServed": [
+        "South Korea",
+        "United States"
+      ],
+      "audience": {
+        "en": "Clinics in Korea and overseas brands selling in Korea",
+        "ko": "한국의 병원 · 한국에 판매하는 해외 브랜드"
+      }
+    },
+    "cta": {
+      "text": {
+        "en": "Send us your Naver Place link or website address. We will show you where it stands, in numbers, for free.",
+        "ko": "네이버 플레이스 링크나 홈페이지 주소를 보내주세요. 지금 상태를 숫자로 정리해 무료로 보여드립니다."
+      },
+      "button": {
+        "en": "Ask for a free review",
+        "ko": "무료 점검 받기"
+      }
+    },
+    "related": [
+      {
+        "label": {
+          "en": "Clinic and hospital websites",
+          "ko": "병원 홈페이지 제작"
+        },
+        "href": {
+          "en": "/industries/clinic-websites",
+          "ko": "/industries/병원-홈페이지-제작"
+        }
+      },
+      {
+        "label": {
+          "en": "Dental website design",
+          "ko": "치과 홈페이지 제작"
+        },
+        "href": {
+          "en": "/industries/dental-website-design",
+          "ko": "/industries/치과-홈페이지-제작"
+        }
+      },
+      {
+        "label": {
+          "en": "Dermatology and med spa website design",
+          "ko": "피부과 · 메디스파 홈페이지 제작"
+        },
+        "href": {
+          "en": "/industries/dermatology-med-spa-website-design",
+          "ko": "/industries/피부과-홈페이지-제작"
+        }
+      },
+      {
+        "label": {
+          "en": "Clinic website and marketing guide",
+          "ko": "병원 홈페이지 · 마케팅 가이드"
+        },
+        "href": {
+          "en": "/clinic-website-marketing-guide",
+          "ko": "/clinic-website-marketing-guide"
+        }
+      }
+    ],
+    "whatYouWillLearn": {
+      "en": [
+        "What Naver marketing covers",
+        "Who we work with",
+        "What we do each month",
+        "Why accounts stay in your name",
+        "What changed on Naver in 2026",
+        "Rules for clinic ads",
+        "What we do not do",
+        "How to start"
+      ],
+      "ko": [
+        "네이버 마케팅에 들어가는 일",
+        "누구와 일하나",
+        "매달 하는 일",
+        "계정이 고객 명의여야 하는 이유",
+        "2026년에 네이버에서 바뀐 것",
+        "병원 광고 규정",
+        "하지 않는 일",
+        "시작하는 방법"
+      ]
+    },
+    "sections": {
+      "en": [
+        {
+          "type": "intro",
+          "content": "Naver marketing is the work of getting a business found on Naver, Korea's largest search portal: its Place listing on Naver Map, its blog, its search ads and its website in Naver's index. We handle these as one job, so the numbers in the report line up."
+        },
+        {
+          "type": "h2",
+          "content": "What Naver marketing covers"
+        },
+        {
+          "type": "ul",
+          "content": "",
+          "items": [
+            "Naver Place (Smart Place): the listing in Naver Map and local search. Hours, treatments or menu, photos, booking, TalkTalk chat and review replies. Naver says Place ranking weighs relevance, popularity, distance and completeness of information.",
+            "Brand blog: a Naver blog under your own business account, with posts written for what your customers search. Not a rented blog, and not posts on an agency's blog.",
+            "Search ads: Powerlink (text ads in search results), Place ads and, for shops, shopping search ads, managed in Naver Ads, the unified ad center.",
+            "Conversion tracking and Naver Analytics: scripts on your website that record bookings, inquiries and calls, so the ad report shows results and not only clicks.",
+            "Naver Search Advisor: site verification, sitemap and RSS, so your website's pages are collected and shown in Naver search.",
+            "AI Briefing: the AI summary at the top of Naver results is built from Place data and reviews, so the listing has to be accurate."
+          ]
+        },
+        {
+          "type": "h2",
+          "content": "Who we work with"
+        },
+        {
+          "type": "p",
+          "content": "Clinics and hospitals in Korea: dental, dermatology, orthopedics, Korean medicine and others. Clinic work follows the Medical Service Act. Copy is written to Article 56, and ads go through pre-review where Article 57 requires it."
+        },
+        {
+          "type": "p",
+          "content": "Overseas and US brands selling in Korea: B2B apparel and OEM makers, kids' clothing brands and other companies that need Korean buyers to find them. A typical setup is Smart Store with Naver shopping ads in Korea, and Shopify with Google in the US. Zoe Lumos (ZOE STUDIO LLC, New Jersey) holds a Naver overseas advertiser account, so a US company can work on Naver ads directly."
+        },
+        {
+          "type": "p",
+          "content": "One limit worth knowing: if your customers are in the US, Korean-Americans included, Google and Google Maps usually matter more than Naver. We will tell you when Naver is not worth your budget."
+        },
+        {
+          "type": "p",
+          "content": "Consulting only is also available: an account review, a tracking check, or a plan your own team runs."
+        },
+        {
+          "type": "h2",
+          "content": "What we do each month"
+        },
+        {
+          "type": "ul",
+          "content": "",
+          "items": [
+            "Place: we prepare the description, treatment or menu details, photos, keywords and review replies. Your own staff enter them, because Naver says operator access should stay with internal staff.",
+            "Blog: topics chosen from search data and drafts written in Korean, delivered ready to publish on your own account after you approve them.",
+            "Ads: keywords, bids, ad copy, negative keywords and budget pacing inside your ad account.",
+            "Tracking: conversion scripts checked after every site change.",
+            "Report: one monthly report with Naver and Google rank, ad spend, clicks, bookings and inquiries, in Korean or English."
+          ]
+        },
+        {
+          "type": "h2",
+          "content": "Why accounts stay in your name"
+        },
+        {
+          "type": "p",
+          "content": "Your Smart Place listing, blog, ad account and Naver Analytics belong to your business. For ads, you invite us as a member of your own ad account, and you can remove that access at any time. Ad spend is paid by you to Naver directly. If we stop working together, every post, review, keyword history and report stays with you."
+        },
+        {
+          "type": "h2",
+          "content": "What changed on Naver in 2026"
+        },
+        {
+          "type": "ul",
+          "content": "Naver changed a lot in 2026. If a report still uses the old names, it is worth a check.",
+          "items": [
+            "March 30, 2026: the separate ad dashboards merged into one platform, Naver Ads. Premium Log Analysis was renamed Conversion tracking, and ad accounts no longer link to Naver Analytics automatically.",
+            "April 30, 2026: related searches ended.",
+            "July 29, 2026: the Quality Index stopped showing, replaced by ad relevance and expected-click scores from 1 to 10.",
+            "September 30, 2026: Naver TV closed and moved into Clip.",
+            "November 12, 2026: Naver began showing relevant clinics for symptom, disease, procedure and checkup searches. In Smart Place a clinic can register up to 30 hospital search keywords."
+          ]
+        },
+        {
+          "type": "h2",
+          "content": "Rules for clinic ads"
+        },
+        {
+          "type": "p",
+          "content": "Naver has more than 100,000 daily users, so under Article 57 of Korea's Medical Service Act clinic ads need pre-review by the medical, dental or Korean-medicine association before they run. An approval is valid for three years. Article 56 bans patient treatment stories, before-and-after comparisons that can mislead, and words like \"best\"."
+        },
+        {
+          "type": "ul",
+          "content": "Naver adds its own limits for clinics:",
+          "items": [
+            "Place ad creatives must carry the medical-ad review approval number.",
+            "Extensions such as images, prices and Place info are restricted.",
+            "ADVoost Place is not open to clinics.",
+            "The brand-recommendation Brand Search template has been closed to clinics since March 19, 2026.",
+            "Hospitals cannot use Place's news posts."
+          ]
+        },
+        {
+          "type": "p",
+          "content": "We check copy against these rules before it goes out. Our review is not legal advice. The association's review and the clinic's final approval decide."
+        },
+        {
+          "type": "h2",
+          "content": "What we do not do"
+        },
+        {
+          "type": "ul",
+          "content": "",
+          "items": [
+            "Rented blogs, and posts on an agency's own blog that the clinic does not keep.",
+            "Paid reviews, review events and sponsored visit posts for clinics.",
+            "Traffic programs, fake bookings and fake reviews.",
+            "Rank guarantees. Naver decides the order and says it can change at any time.",
+            "Asking for your Naver login."
+          ]
+        },
+        {
+          "type": "h2",
+          "content": "How to start"
+        },
+        {
+          "type": "ul",
+          "content": "",
+          "items": [
+            "1. Send us your Naver Place link or website address. We reply in Korean or English.",
+            "2. We review your listing, tracking and ad account for free and show the gaps in numbers.",
+            "3. You get a fixed monthly quote. Ad spend is separate and goes to Naver.",
+            "4. You invite us to your accounts. Work starts with tracking, so the first report has real numbers."
+          ]
+        }
+      ],
+      "ko": [
+        {
+          "type": "intro",
+          "content": "네이버 마케팅은 네이버에서 우리 병원이나 회사가 제대로 찾아지게 만드는 일입니다. 네이버 지도의 플레이스, 블로그, 검색광고, 그리고 네이버 검색에 잡히는 홈페이지까지. 조이루모스는 이 일을 따로따로가 아니라 하나로 맡아서, 보고서의 숫자가 서로 맞게 합니다."
+        },
+        {
+          "type": "h2",
+          "content": "네이버 마케팅에 들어가는 일"
+        },
+        {
+          "type": "ul",
+          "content": "",
+          "items": [
+            "네이버 플레이스(스마트플레이스): 네이버 지도와 지역 검색에 나오는 업체 정보입니다. 진료시간, 진료 · 메뉴 안내, 사진, 예약, 톡톡, 리뷰 답글을 관리합니다. 네이버는 플레이스 순위를 유사도, 인기도, 거리, 정보의 충실성으로 함께 본다고 안내합니다.",
+            "브랜드 블로그: 고객 명의 네이버 계정으로 운영하는 블로그입니다. 고객이 실제로 검색하는 주제로 씁니다. 임대 블로그도, 대행사 블로그에 올리는 글도 아닙니다.",
+            "검색광고: 파워링크(검색 결과의 글자 광고), 플레이스 광고, 쇼핑몰이라면 쇼핑검색광고까지 '네이버 광고' 한 곳에서 운영합니다.",
+            "전환추적 · 네이버 애널리틱스: 홈페이지에 넣는 추적 장치입니다. 예약 · 문의 · 전화를 기록해서 광고 보고서에 클릭이 아니라 결과가 보이게 합니다.",
+            "네이버 서치어드바이저: 사이트 소유 확인, 사이트맵, RSS를 등록해 홈페이지의 각 페이지가 네이버 검색에 수집 · 노출되게 합니다.",
+            "AI 브리핑: 검색 결과 맨 위의 AI 요약은 플레이스 정보와 리뷰로 만들어집니다. 그래서 플레이스 정보가 정확해야 합니다."
+          ]
+        },
+        {
+          "type": "h2",
+          "content": "누구와 일하나"
+        },
+        {
+          "type": "p",
+          "content": "한국의 병 · 의원. 치과, 피부과, 정형외과, 한의원 등 진료과를 가리지 않습니다. 병원 작업은 의료법을 따릅니다. 문구는 의료법 56조 기준으로 쓰고, 57조가 요구하는 광고는 사전심의를 거칩니다."
+        },
+        {
+          "type": "p",
+          "content": "한국에 판매하는 해외 · 미국 브랜드. B2B 의류 · OEM 제조사, 유아동복 브랜드처럼 한국 바이어와 소비자에게 찾아져야 하는 회사입니다. 보통 한국은 스마트스토어와 네이버 쇼핑검색광고, 미국은 Shopify와 구글로 나눠 운영합니다. 조이루모스(ZOE STUDIO LLC, 미국 뉴저지)는 네이버 광고 해외 광고주 계정을 갖고 있어 미국 회사도 네이버 광고를 직접 다룰 수 있습니다."
+        },
+        {
+          "type": "p",
+          "content": "미리 말씀드릴 한계도 있습니다. 고객이 미국에 있다면, 한인 고객이라도 네이버보다 구글과 구글 지도가 더 중요한 경우가 많습니다. 네이버에 예산을 쓸 필요가 없으면 그렇다고 말씀드립니다."
+        },
+        {
+          "type": "p",
+          "content": "컨설팅만도 가능합니다. 계정 점검, 추적 설치 확인, 내부 직원이 직접 운영할 수 있는 계획서까지."
+        },
+        {
+          "type": "h2",
+          "content": "매달 하는 일"
+        },
+        {
+          "type": "ul",
+          "content": "",
+          "items": [
+            "플레이스: 소개글, 진료 · 메뉴 정보, 사진, 키워드, 리뷰 답글을 저희가 준비하고 입력은 병원 직원이 합니다. 네이버가 운영자 권한은 내부 직원에게만 주도록 안내하기 때문입니다.",
+            "블로그: 검색 데이터로 주제를 정하고 원고를 씁니다. 확인을 받은 뒤 고객 계정에 바로 올릴 수 있는 형태로 드립니다.",
+            "광고: 키워드, 입찰가, 문구, 제외 키워드, 예산 속도를 고객 광고 계정 안에서 관리합니다.",
+            "추적: 홈페이지가 바뀔 때마다 전환 스크립트가 제대로 작동하는지 확인합니다.",
+            "보고서: 네이버 · 구글 순위, 광고비, 클릭, 예약 · 문의를 한 장에 정리해 매달 드립니다."
+          ]
+        },
+        {
+          "type": "h2",
+          "content": "계정이 고객 명의여야 하는 이유"
+        },
+        {
+          "type": "p",
+          "content": "스마트플레이스, 블로그, 광고 계정, 네이버 애널리틱스는 모두 고객의 자산입니다. 광고는 고객 광고 계정에 저희를 구성원으로 초대해서 권한만 주시면 되고, 그 권한은 언제든 해제하실 수 있습니다. 광고비는 고객이 네이버에 직접 결제합니다. 계약이 끝나도 글, 리뷰, 키워드 이력, 보고서는 모두 고객에게 남습니다."
+        },
+        {
+          "type": "h2",
+          "content": "2026년에 네이버에서 바뀐 것"
+        },
+        {
+          "type": "ul",
+          "content": "2026년에 네이버는 많이 바뀌었습니다. 받고 계신 보고서가 아직 옛 이름을 쓰고 있다면 한번 점검해 볼 만합니다.",
+          "items": [
+            "2026년 3월 30일: 광고 관리 화면이 '네이버 광고' 한 곳으로 합쳐졌습니다. '프리미엄 로그분석'은 '전환추적'으로 이름이 바뀌었고, 광고 계정과 네이버 애널리틱스가 더 이상 자동으로 연결되지 않습니다.",
+            "2026년 4월 30일: 연관검색어 종료.",
+            "2026년 7월 29일: 품질지수 표시가 끝나고 광고연관지수 · 클릭기대지수(1–10점)로 대체.",
+            "2026년 9월 30일: 네이버TV 종료, 클립으로 이동.",
+            "2026년 11월 12일: 증상 · 질환 · 시술 · 검진 검색에 관련 병원을 보여주는 결과가 시작됐습니다. 스마트플레이스에서 병원 검색 키워드를 30개까지 등록할 수 있습니다."
+          ]
+        },
+        {
+          "type": "h2",
+          "content": "병원 광고 규정"
+        },
+        {
+          "type": "p",
+          "content": "네이버는 하루 이용자가 10만 명이 넘는 매체라서, 병원 광고는 의료법 57조에 따라 의사협회 · 치과의사협회 · 한의사협회 심의위원회의 사전심의를 먼저 받아야 합니다. 심의 승인은 3년간 유효합니다. 의료법 56조는 환자 치료 경험담, 오해를 부를 수 있는 전후 비교, '최고' 같은 표현을 금지합니다."
+        },
+        {
+          "type": "ul",
+          "content": "네이버가 병 · 의원에 따로 두는 제한도 있습니다.",
+          "items": [
+            "플레이스 광고 소재에는 의료광고 심의필 번호가 들어가야 합니다.",
+            "이미지 · 가격 · 플레이스정보 같은 확장소재는 제한됩니다.",
+            "ADVoost 플레이스는 병 · 의원이 쓸 수 없습니다.",
+            "브랜드검색의 브랜드추천형 템플릿은 2026년 3월 19일부터 병 · 의원에 막혔습니다.",
+            "병원은 플레이스 '소식'을 쓸 수 없습니다."
+          ]
+        },
+        {
+          "type": "p",
+          "content": "문구는 내보내기 전에 이 기준으로 먼저 확인합니다. 저희 검토는 법률 자문이 아닙니다. 광고는 심의위원회의 심의가, 그 밖의 내용은 병원의 최종 승인이 기준입니다."
+        },
+        {
+          "type": "h2",
+          "content": "하지 않는 일"
+        },
+        {
+          "type": "ul",
+          "content": "",
+          "items": [
+            "임대 블로그, 그리고 병원에 남지 않는 대행사 블로그 글.",
+            "병원 대상 리뷰 구매, 리뷰 이벤트, 체험단.",
+            "트래픽 프로그램, 가짜 예약, 가짜 리뷰.",
+            "순위 보장. 순위는 네이버가 정하고, 언제든 바뀔 수 있다고 네이버가 밝히고 있습니다.",
+            "네이버 아이디 · 비밀번호 요청."
+          ]
+        },
+        {
+          "type": "h2",
+          "content": "시작하는 방법"
+        },
+        {
+          "type": "ul",
+          "content": "",
+          "items": [
+            "1. 네이버 플레이스 링크나 홈페이지 주소를 보내주세요. 한국어로 답해 드립니다.",
+            "2. 플레이스, 추적 설치, 광고 계정 상태를 무료로 점검하고 부족한 부분을 숫자로 보여드립니다.",
+            "3. 월 고정 견적을 드립니다. 광고비는 별도이고 네이버에 직접 결제하십니다.",
+            "4. 계정에 초대해 주시면 추적 설치부터 시작합니다. 첫 보고서부터 실제 숫자가 나오게 하기 위해서입니다."
+          ]
+        }
+      ]
+    },
+    "faq": [
+      {
+        "q": {
+          "en": "Can a US company run Naver ads?",
+          "ko": "미국 회사도 네이버 광고를 운영할 수 있나요?"
+        },
+        "a": {
+          "en": "Yes. Since September 2025 overseas advertisers open accounts in Naver's unified ad center the same way Korean ones do. Zoe Lumos holds a Naver overseas advertiser account as ZOE STUDIO LLC. Client ads run inside the client's own account through a member invite.",
+          "ko": "네. 2025년 9월부터 해외 광고주도 통합 광고주센터에서 국내 광고주와 같은 방식으로 계정을 만듭니다. 조이루모스는 ZOE STUDIO LLC 명의의 네이버 해외 광고주 계정을 갖고 있습니다. 고객 광고는 고객 계정에 구성원으로 초대받아 그 안에서 운영합니다."
+        }
+      },
+      {
+        "q": {
+          "en": "How much does Naver marketing cost?",
+          "ko": "네이버 마케팅 비용은 얼마인가요?"
+        },
+        "a": {
+          "en": "The fee is a fixed monthly amount, quoted after a free review of your listing and accounts. It depends on which parts you need: Place, blog, ads or all three. Ad spend is separate and paid by you to Naver.",
+          "ko": "월 고정 금액이고, 플레이스와 계정을 무료로 점검한 뒤 견적을 드립니다. 플레이스, 블로그, 광고 중 어디까지 맡기시는지에 따라 달라집니다. 광고비는 별도이며 네이버에 직접 결제하십니다."
+        }
+      },
+      {
+        "q": {
+          "en": "Do you guarantee a top rank on Naver Place?",
+          "ko": "네이버 플레이스 상위 노출을 보장하나요?"
+        },
+        "a": {
+          "en": "No. Naver sets the order from relevance, popularity, distance and completeness of information, and says it can change at any time. We work on the three factors a business can change and report rank each month under the same conditions.",
+          "ko": "아니요. 순위는 네이버가 유사도, 인기도, 거리, 정보의 충실성으로 정하고 언제든 바뀔 수 있다고 안내합니다. 저희는 그중 업체가 바꿀 수 있는 세 가지를 개선하고, 매달 같은 조건으로 순위를 기록해 보고합니다."
+        }
+      },
+      {
+        "q": {
+          "en": "Do clinic ads on Naver need pre-review?",
+          "ko": "병원의 네이버 광고는 사전심의를 받아야 하나요?"
+        },
+        "a": {
+          "en": "Yes. Naver has more than 100,000 daily users, so clinic ads placed there need pre-review under Article 57 of the Medical Service Act before they run. Whether a blog post counts as an ad is judged post by post. Our review is not legal advice.",
+          "ko": "네. 네이버는 하루 이용자가 10만 명이 넘는 매체라서 병원 광고는 의료법 57조에 따라 게재 전에 사전심의를 받아야 합니다. 블로그 글이 광고에 해당하는지는 글마다 따로 판단합니다. 저희 검토는 법률 자문이 아닙니다."
+        }
+      },
+      {
+        "q": {
+          "en": "Is Naver worth it for a business in the US?",
+          "ko": "미국에 있는 사업체도 네이버를 해야 하나요?"
+        },
+        "a": {
+          "en": "Usually not, if your customers are in the US. Google and Google Maps matter more there. Naver matters when you sell to people in Korea: Korean patients, Korean buyers and Korean consumers.",
+          "ko": "고객이 미국에 있다면 대부분 아닙니다. 미국에서는 구글과 구글 지도가 더 중요합니다. 네이버는 한국에 있는 환자, 바이어, 소비자에게 판매할 때 필요합니다."
+        }
+      },
+      {
+        "q": {
+          "en": "Do you need our Naver password?",
+          "ko": "네이버 아이디와 비밀번호를 알려드려야 하나요?"
+        },
+        "a": {
+          "en": "No. For ads you invite us as a member of your ad account. For Place we prepare the content and your staff enter it. Blog posts are delivered ready to publish on your own account.",
+          "ko": "아니요. 광고는 광고 계정에 구성원으로 초대해 주시면 됩니다. 플레이스는 저희가 내용을 준비하고 병원 직원이 입력합니다. 블로그 글은 고객 계정에 바로 올릴 수 있는 형태로 드립니다."
+        }
+      }
+    ]
+  },
+  {
+    "pillarKey": "clinic-marketing",
+    "url": "/clinic-website-marketing-guide",
+    "slug": "clinic-website-marketing-guide",
+    "title": {
+      "en": "Clinic Website & Marketing Guide for Doctors (2026) | Zoe Lumos",
+      "ko": "병원 홈페이지 · 마케팅 가이드 (2026) — 의료법 · 네이버 · 구글 · AI 검색 | 조이루모스"
+    },
+    "metaDescription": {
+      "en": "What a clinic or dental website needs in 2026: a page per treatment, medical-ad compliant copy, Naver Place and Google listings, and AI search. With a 10-point check.",
+      "ko": "2026년 병원 · 치과 홈페이지에 필요한 것: 진료별 페이지, 의료법 기준 문구, 네이버 플레이스 · 구글 등록, AI 검색 대응. 치과 882곳 점검 결과와 10가지 체크리스트."
+    },
+    "heroEyebrow": {
+      "en": "Clinic & Dental Guide",
+      "ko": "병원 · 치과 가이드"
+    },
+    "heroH1": {
+      "en": "Clinic websites and marketing, explained for doctors.",
+      "ko": "원장님을 위한 병원 홈페이지 · 마케팅 가이드."
+    },
+    "heroIntro": {
+      "en": "What a clinic website needs in 2026, in Korea and in the US: pages patients can find, copy that fits medical-ad rules, and listings on Naver and Google that agree with the site. Written from two clinic sites we opened in November 2026 and a check of 882 dental websites.",
+      "ko": "2026년 병원 홈페이지에 필요한 것을 한국과 미국 기준으로 정리했습니다. 환자가 찾을 수 있는 페이지, 의료법에 맞는 문구, 홈페이지와 내용이 일치하는 네이버 · 구글 등록 정보. 2026년 11월에 오픈한 병원 사이트 두 곳과 치과 홈페이지 882곳을 점검한 결과를 바탕으로 썼습니다."
+    },
+    "ogImage": "/blog/seoul-choice-dental/og.jpg",
+    "datePublished": "2026-12-01",
+    "dateModified": "2026-12-01",
+    "cta": {
+      "text": {
+        "en": "Want to see a draft of your clinic site before you decide? We share one or two key screens first, then quote.",
+        "ko": "결정하시기 전에 우리 병원 시안 초안부터 받아보시겠어요? 대표 화면 1–2개를 먼저 보여드리고 견적을 드립니다."
+      },
+      "button": {
+        "en": "Request a draft",
+        "ko": "시안 초안 요청하기"
+      }
+    },
+    "related": [
+      {
+        "label": {
+          "en": "Clinic and hospital websites",
+          "ko": "병원 홈페이지 제작"
+        },
+        "href": {
+          "en": "/industries/clinic-websites",
+          "ko": "/industries/병원-홈페이지-제작"
+        }
+      },
+      {
+        "label": {
+          "en": "Dental website design",
+          "ko": "치과 홈페이지 제작"
+        },
+        "href": {
+          "en": "/industries/dental-website-design",
+          "ko": "/industries/치과-홈페이지-제작"
+        }
+      },
+      {
+        "label": {
+          "en": "Dermatology and med spa website design",
+          "ko": "피부과 · 메디스파 홈페이지 제작"
+        },
+        "href": {
+          "en": "/industries/dermatology-med-spa-website-design",
+          "ko": "/industries/피부과-홈페이지-제작"
+        }
+      },
+      {
+        "label": {
+          "en": "Naver marketing",
+          "ko": "네이버 마케팅"
+        },
+        "href": {
+          "en": "/naver-marketing",
+          "ko": "/naver-marketing"
+        }
+      }
+    ],
+    "whatYouWillLearn": {
+      "en": [
+        "What most clinic sites still get wrong",
+        "Why each treatment needs its own page",
+        "Medical-ad rules for website copy",
+        "Naver Place and Google Business Profile",
+        "Search registration and structured data",
+        "Getting cited by AI search",
+        "Languages",
+        "Cost, timeline and a 10-point check"
+      ],
+      "ko": [
+        "병원 홈페이지가 가장 많이 놓치는 것",
+        "진료마다 페이지가 따로 필요한 이유",
+        "홈페이지 문구와 의료법",
+        "네이버 플레이스와 구글 비즈니스 프로필",
+        "검색 등록과 구조화 데이터",
+        "AI 검색에 인용되려면",
+        "다국어",
+        "비용 · 기간과 10가지 체크리스트"
+      ]
+    },
+    "sections": {
+      "en": [
+        {
+          "type": "intro",
+          "content": "A clinic website has three jobs: be found for the treatments you offer, tell a new patient what will happen, and make booking easy. Most of what follows is plain housekeeping, and many clinic sites have not done it."
+        },
+        {
+          "type": "h2",
+          "content": "What most clinic sites still get wrong"
+        },
+        {
+          "type": "p",
+          "content": "In November 2026 we checked 882 dental clinic websites in Korea. 37% had no mobile viewport setting, so on a phone they shrink to a tiny desktop page. 61% opened without https. 55% showed words a medical-ad review would flag, such as reviews, \"free\", discounts or \"best\"."
+        },
+        {
+          "type": "p",
+          "content": "None of this needs a large budget to fix. It does mean that a site that works on a phone, loads securely and reads cleanly already stands apart."
+        },
+        {
+          "type": "h2",
+          "content": "Why each treatment needs its own page"
+        },
+        {
+          "type": "p",
+          "content": "Patients search one treatment and one place at a time. A single \"treatments\" page cannot match a search for implants, a search for braces and a search for wisdom teeth. One page per treatment can."
+        },
+        {
+          "type": "ul",
+          "content": "A treatment page that works answers:",
+          "items": [
+            "What the treatment is and who it suits.",
+            "How a visit goes, step by step.",
+            "How long it takes and how many visits.",
+            "What to watch for afterwards.",
+            "The questions patients ask at a consultation."
+          ]
+        },
+        {
+          "type": "p",
+          "content": "Seoul Choice Dental in Seoul has 19 treatment pages in each of four languages, 132 pages in total. TopSkin Clinic Med Spa in Duluth, Georgia organises its six treatment pages by skin concern, not by device name, within 36 pages in three languages."
+        },
+        {
+          "type": "h2",
+          "content": "Medical-ad rules for website copy"
+        },
+        {
+          "type": "p",
+          "content": "In Korea, Article 56 of the Medical Service Act bans advertising that can mislead patients about results: patient treatment stories, before-and-after comparisons that can mislead, discount offers that can mislead, and superlatives such as \"best\". \"Specialist\" may be used only for a licensed specialist in that field. Article 57 requires pre-review for ads on large platforms such as Naver, and an approval is valid for three years."
+        },
+        {
+          "type": "p",
+          "content": "In the US the rules are different. Results photos need the patient's consent, claims must be accurate, and forms should not send health details through ordinary email. A template made for one country can break the rules of the other."
+        },
+        {
+          "type": "p",
+          "content": "Our review of copy is not legal advice. The clinic gives final approval, and for ads the association's review decides."
+        },
+        {
+          "type": "h2",
+          "content": "Naver Place and Google Business Profile"
+        },
+        {
+          "type": "p",
+          "content": "In Korea the listing that matters most is Naver Place. In the US it is Google Business Profile. Both reward complete, accurate information that matches the website: clinic name, address, phone, hours and treatments should read the same in all three places."
+        },
+        {
+          "type": "p",
+          "content": "Naver says Place ranking weighs relevance, popularity, distance and completeness of information. Distance is fixed; a clinic can work on the other three. Since November 12, 2026 a clinic can also register up to 30 hospital search keywords in Smart Place for symptom and procedure searches."
+        },
+        {
+          "type": "p",
+          "content": "In Korea, avoid copying patients' Place reviews onto the clinic website, blog or Instagram. Health-ministry inspections have treated treatment stories that anyone can read without logging in as a violation."
+        },
+        {
+          "type": "h2",
+          "content": "Search registration and structured data"
+        },
+        {
+          "type": "ul",
+          "content": "At launch, a clinic site should have:",
+          "items": [
+            "Naver Search Advisor and Google Search Console verified, with a sitemap submitted.",
+            "A unique title and description on every page, naming the treatment and the neighbourhood in plain words.",
+            "Dentist or MedicalClinic structured data with name, address, hours and phone.",
+            "FAQ structured data on treatment pages.",
+            "After a rebuild, every old address redirected to its new page."
+          ]
+        },
+        {
+          "type": "h2",
+          "content": "Getting cited by AI search"
+        },
+        {
+          "type": "p",
+          "content": "ChatGPT, Perplexity, Google AI Overviews and Naver's AI Briefing answer questions by reading pages and listings. They tend to quote pages that state facts plainly: who the clinic is, where it is, when it is open and what a treatment involves."
+        },
+        {
+          "type": "ul",
+          "content": "What helps:",
+          "items": [
+            "Short, direct answers under question headings.",
+            "Hours, address and treatments in text, never only inside an image.",
+            "Structured data that matches what is visible on the page.",
+            "The same facts on the website, Naver Place and Google Business Profile."
+          ]
+        },
+        {
+          "type": "h2",
+          "content": "Languages"
+        },
+        {
+          "type": "p",
+          "content": "A translate button does not create pages a search engine can index. If you see patients in more than one language, each language needs real pages with their own addresses. Seoul Choice Dental runs in Korean, English, Japanese and Chinese. TopSkin runs in English, Korean and Vietnamese."
+        },
+        {
+          "type": "h2",
+          "content": "Cost and timeline"
+        },
+        {
+          "type": "p",
+          "content": "A clinic site with treatment pages usually takes 5 to 7 weeks from the day materials arrive. We share a draft of one or two key screens first, usually within a week, and give a fixed quote after you have seen it. Cost depends mainly on the number of treatment pages and languages."
+        },
+        {
+          "type": "h2",
+          "content": "A 10-point check for your current site"
+        },
+        {
+          "type": "ul",
+          "content": "",
+          "items": [
+            "1. It opens with https.",
+            "2. It reads properly on a phone without zooming.",
+            "3. Each main treatment has its own page.",
+            "4. Hours are written as text, and today's hours are easy to find.",
+            "5. Phone, booking and map are one tap away on a phone.",
+            "6. In Korea: no reviews, discounts or superlatives that a review would flag.",
+            "7. It is verified in Naver Search Advisor and Google Search Console.",
+            "8. Name, address, phone and hours match Naver Place or Google Business Profile.",
+            "9. Clinic structured data is in place.",
+            "10. Each language you serve has real pages."
+          ]
+        }
+      ],
+      "ko": [
+        {
+          "type": "intro",
+          "content": "병원 홈페이지가 할 일은 세 가지입니다. 진료 과목으로 검색했을 때 찾아질 것, 처음 오는 환자에게 무엇을 하게 되는지 알려줄 것, 예약을 쉽게 할 것. 아래 내용은 대부분 기본 정리인데, 그 기본이 안 된 병원 홈페이지가 많습니다."
+        },
+        {
+          "type": "h2",
+          "content": "병원 홈페이지가 가장 많이 놓치는 것"
+        },
+        {
+          "type": "p",
+          "content": "2026년 11월에 전국 치과 홈페이지 882곳을 직접 점검했습니다. 37%는 휴대폰 화면 설정(viewport)이 없어서 휴대폰에서 PC 화면이 그대로 작게 보였습니다. 61%는 보안 연결(https) 없이 열렸습니다. 55%에서는 후기, 무료, 할인, 최고처럼 의료광고 심의에 걸릴 수 있는 단어가 보였습니다."
+        },
+        {
+          "type": "p",
+          "content": "큰 예산이 있어야 고칠 수 있는 문제는 아닙니다. 다만 휴대폰에서 제대로 보이고, 보안 연결로 열리고, 문구가 깔끔한 홈페이지만으로도 이미 차이가 난다는 뜻입니다."
+        },
+        {
+          "type": "h2",
+          "content": "진료마다 페이지가 따로 필요한 이유"
+        },
+        {
+          "type": "p",
+          "content": "환자는 진료 하나와 지역 하나를 묶어서 검색합니다. '진료 안내' 한 페이지로는 임플란트 검색, 교정 검색, 사랑니 검색에 모두 맞출 수 없습니다. 진료마다 페이지를 따로 만들면 맞출 수 있습니다."
+        },
+        {
+          "type": "ul",
+          "content": "제 역할을 하는 진료 페이지에는 이런 내용이 있습니다.",
+          "items": [
+            "어떤 진료이고 누구에게 맞는지.",
+            "내원하면 어떤 순서로 진행되는지.",
+            "시간은 얼마나 걸리고 몇 번 와야 하는지.",
+            "진료 뒤에 주의할 점.",
+            "상담 때 환자들이 자주 묻는 질문."
+          ]
+        },
+        {
+          "type": "p",
+          "content": "서울초이스치과의원은 4개 국어 각각에 진료 페이지 19개, 모두 132페이지입니다. 미국 조지아 둘루스의 TopSkin Clinic Med Spa는 시술 페이지 6개를 장비 이름이 아니라 피부 고민별로 나눴고, 3개 국어 36페이지입니다."
+        },
+        {
+          "type": "h2",
+          "content": "홈페이지 문구와 의료법"
+        },
+        {
+          "type": "p",
+          "content": "한국에서는 의료법 56조가 치료 효과를 오인하게 할 수 있는 광고를 금지합니다. 환자 치료 경험담, 오해를 부를 수 있는 전후 비교와 할인 문구, '최고' 같은 과장 표현입니다. '전문'은 해당 과목 전문의 자격이 있을 때만 쓸 수 있습니다. 57조는 네이버 같은 대형 매체 광고에 사전심의를 요구하고, 심의 승인은 3년간 유효합니다."
+        },
+        {
+          "type": "p",
+          "content": "미국은 기준이 다릅니다. 결과 사진에는 환자 동의가 필요하고, 표현은 정확해야 하며, 문의 양식이 건강 정보를 일반 이메일로 보내지 않아야 합니다. 한 나라 기준으로 만든 템플릿은 다른 나라 규정에 어긋날 수 있습니다."
+        },
+        {
+          "type": "p",
+          "content": "저희의 문구 검토는 법률 자문이 아닙니다. 최종 승인은 병원에서 하시고, 광고는 심의위원회의 심의가 기준입니다."
+        },
+        {
+          "type": "h2",
+          "content": "네이버 플레이스와 구글 비즈니스 프로필"
+        },
+        {
+          "type": "p",
+          "content": "한국에서 가장 중요한 등록 정보는 네이버 플레이스이고, 미국에서는 구글 비즈니스 프로필입니다. 둘 다 홈페이지와 일치하는 정확하고 빠짐없는 정보를 높게 봅니다. 병원 이름, 주소, 전화번호, 진료시간, 진료 과목이 세 곳에서 똑같이 읽혀야 합니다."
+        },
+        {
+          "type": "p",
+          "content": "네이버는 플레이스 순위를 유사도, 인기도, 거리, 정보의 충실성으로 함께 본다고 안내합니다. 거리는 바꿀 수 없지만 나머지 셋은 병원이 계속 개선할 수 있습니다. 2026년 11월 12일부터는 스마트플레이스에서 증상 · 시술 검색용 병원 검색 키워드를 30개까지 등록할 수 있습니다."
+        },
+        {
+          "type": "p",
+          "content": "한국에서는 환자가 쓴 플레이스 리뷰를 병원 홈페이지, 블로그, 인스타그램에 옮겨 싣지 않는 것이 안전합니다. 보건복지부 점검에서 로그인 없이 누구나 볼 수 있는 치료 경험담 게시는 위반으로 판단된 바 있습니다."
+        },
+        {
+          "type": "h2",
+          "content": "검색 등록과 구조화 데이터"
+        },
+        {
+          "type": "ul",
+          "content": "오픈할 때 병원 홈페이지에 갖춰져 있어야 하는 것:",
+          "items": [
+            "네이버 서치어드바이저와 구글 서치 콘솔 소유 확인, 사이트맵 제출.",
+            "페이지마다 다른 제목과 설명. 진료명과 지역을 자연스러운 말로 넣습니다.",
+            "병원 이름, 주소, 진료시간, 전화번호를 담은 치과 · 의원 구조화 데이터.",
+            "진료 페이지의 자주 묻는 질문(FAQ) 구조화 데이터.",
+            "리뉴얼했다면 옛 주소를 모두 새 페이지로 연결(리디렉션)."
+          ]
+        },
+        {
+          "type": "h2",
+          "content": "AI 검색에 인용되려면"
+        },
+        {
+          "type": "p",
+          "content": "ChatGPT, Perplexity, 구글 AI 개요, 네이버 AI 브리핑은 페이지와 등록 정보를 읽고 답을 만듭니다. 어떤 병원인지, 어디에 있는지, 언제 진료하는지, 진료가 어떻게 진행되는지를 분명하게 적은 페이지가 인용되기 쉽습니다."
+        },
+        {
+          "type": "ul",
+          "content": "도움이 되는 것:",
+          "items": [
+            "질문형 제목 아래에 짧고 분명한 답.",
+            "진료시간, 주소, 진료 과목은 이미지가 아니라 글자로.",
+            "화면에 보이는 내용과 일치하는 구조화 데이터.",
+            "홈페이지, 네이버 플레이스, 구글 비즈니스 프로필에 같은 정보."
+          ]
+        },
+        {
+          "type": "h2",
+          "content": "다국어"
+        },
+        {
+          "type": "p",
+          "content": "번역 버튼으로는 검색엔진이 수집할 페이지가 생기지 않습니다. 여러 언어의 환자를 보신다면 언어마다 주소가 따로 있는 실제 페이지가 필요합니다. 서울초이스치과의원은 한국어 · 영어 · 일본어 · 중국어, TopSkin은 영어 · 한국어 · 베트남어로 운영합니다."
+        },
+        {
+          "type": "h2",
+          "content": "비용과 기간"
+        },
+        {
+          "type": "p",
+          "content": "진료 페이지가 있는 병원 홈페이지는 자료를 받은 날부터 보통 5–7주가 걸립니다. 대표 화면 1–2개의 시안 초안을 보통 1주 안에 먼저 보여드리고, 보신 뒤에 확정 견적을 드립니다. 비용은 주로 진료 페이지 수와 언어 수에 따라 달라집니다."
+        },
+        {
+          "type": "h2",
+          "content": "지금 홈페이지를 점검하는 10가지"
+        },
+        {
+          "type": "ul",
+          "content": "",
+          "items": [
+            "1. https로 열린다.",
+            "2. 휴대폰에서 확대하지 않아도 제대로 읽힌다.",
+            "3. 주요 진료마다 페이지가 따로 있다.",
+            "4. 진료시간이 글자로 적혀 있고, 오늘 진료시간을 바로 찾을 수 있다.",
+            "5. 휴대폰에서 전화 · 예약 · 지도가 한 번에 연결된다.",
+            "6. 후기, 할인, 과장 표현처럼 심의에 걸릴 수 있는 문구가 없다.",
+            "7. 네이버 서치어드바이저와 구글 서치 콘솔에 등록돼 있다.",
+            "8. 이름 · 주소 · 전화 · 진료시간이 네이버 플레이스(또는 구글 비즈니스 프로필)와 일치한다.",
+            "9. 병원 구조화 데이터가 들어 있다.",
+            "10. 진료하는 언어마다 실제 페이지가 있다."
+          ]
+        }
+      ]
+    },
+    "faq": [
+      {
+        "q": {
+          "en": "How much does a clinic website cost?",
+          "ko": "병원 홈페이지 제작 비용은 얼마인가요?"
+        },
+        "a": {
+          "en": "It depends mainly on the number of treatment pages and languages. We share a draft first and give a fixed quote after you have seen it, so the amount does not change during the build.",
+          "ko": "주로 진료 페이지 수와 언어 수에 따라 달라집니다. 시안 초안을 먼저 보여드린 뒤 확정 견적을 드리기 때문에 제작 중에 금액이 바뀌지 않습니다."
+        }
+      },
+      {
+        "q": {
+          "en": "How long does a clinic website take to build?",
+          "ko": "병원 홈페이지 제작 기간은 얼마나 걸리나요?"
+        },
+        "a": {
+          "en": "About 5 to 7 weeks from the day we receive your materials. The first draft of one or two key screens usually arrives within a week of the consult.",
+          "ko": "자료를 받은 날부터 약 5–7주입니다. 대표 화면 1–2개의 시안 초안은 상담 후 보통 1주 안에 드립니다."
+        }
+      },
+      {
+        "q": {
+          "en": "Can a clinic website in Korea show patient reviews?",
+          "ko": "한국 병원 홈페이지에 환자 후기를 올려도 되나요?"
+        },
+        "a": {
+          "en": "We leave them out. Article 56 of the Medical Service Act bans advertising with patient treatment stories that can mislead people about results, and health-ministry inspections have treated openly readable treatment stories as a violation. Our review is not legal advice.",
+          "ko": "넣지 않습니다. 의료법 56조는 치료 효과를 오인하게 할 수 있는 환자 치료 경험담 광고를 금지하고, 보건복지부 점검에서도 누구나 볼 수 있는 치료 경험담 게시는 위반으로 판단된 바 있습니다. 저희 검토는 법률 자문이 아닙니다."
+        }
+      },
+      {
+        "q": {
+          "en": "Does a clinic need both Naver and Google?",
+          "ko": "병원은 네이버와 구글을 둘 다 해야 하나요?"
+        },
+        "a": {
+          "en": "In Korea, Naver Place and Naver search come first, and Google matters for foreign patients and for AI search. In the US, Google Business Profile comes first. In both cases the website should be registered with the search engines your patients use.",
+          "ko": "한국에서는 네이버 플레이스와 네이버 검색이 먼저이고, 구글은 외국인 환자와 AI 검색 때문에 필요합니다. 미국에서는 구글 비즈니스 프로필이 먼저입니다. 어느 쪽이든 홈페이지는 환자가 쓰는 검색엔진에 등록돼 있어야 합니다."
+        }
+      },
+      {
+        "q": {
+          "en": "What is GEO for a clinic?",
+          "ko": "병원에게 GEO는 무엇인가요?"
+        },
+        "a": {
+          "en": "GEO, generative engine optimization, means making a website easy for AI search such as ChatGPT, Perplexity, Google AI Overviews and Naver AI Briefing to read and cite. For a clinic that means facts in plain text, question-and-answer sections, structured data and listings that match the site.",
+          "ko": "GEO(생성형 엔진 최적화)는 ChatGPT, Perplexity, 구글 AI 개요, 네이버 AI 브리핑 같은 AI 검색이 홈페이지를 쉽게 읽고 인용하도록 만드는 일입니다. 병원이라면 글자로 적은 정확한 정보, 질문과 답 형식, 구조화 데이터, 홈페이지와 일치하는 등록 정보가 핵심입니다."
+        }
+      },
+      {
+        "q": {
+          "en": "Where is Zoe Lumos, and which clinics do you work with?",
+          "ko": "조이루모스는 어디에 있고 어떤 병원과 일하나요?"
+        },
+        "a": {
+          "en": "Zoe Lumos is a web and marketing studio in Fort Lee, New Jersey. We build websites for clinics in Korea and in the US and work remotely in Korean and English. Recent clinic launches are Seoul Choice Dental in Seoul and TopSkin Clinic Med Spa in Duluth, Georgia.",
+          "ko": "조이루모스는 미국 뉴저지 포트리에 있는 웹 · 마케팅 스튜디오입니다. 한국과 미국의 병원 홈페이지를 만들고, 한국어와 영어로 원격으로 일합니다. 최근 오픈한 병원은 서울의 서울초이스치과의원과 미국 조지아 둘루스의 TopSkin Clinic Med Spa입니다."
+        }
+      }
+    ]
+  },
   // ─────────────────────────────────────────────────────────────────
   // 1. BILINGUAL SEO PILLAR
   // ─────────────────────────────────────────────────────────────────

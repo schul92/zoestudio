@@ -1,3 +1,4 @@
+import { ogImage } from '@/lib/og'
 import type { Metadata } from 'next'
 import { permanentRedirect } from 'next/navigation'
 import AwsIntegrationPage, { AWS_META, AWS_PATHS } from '@/components/AwsIntegrationPage'
@@ -17,6 +18,7 @@ export async function generateMetadata(): Promise<Metadata> {
     description: AWS_META.description.en,
     alternates: { canonical: enUrl, languages: { 'x-default': enUrl, en: enUrl, ko: koUrl } },
     openGraph: {
+      images: [ogImage(AWS_META.title.en)],
       title: AWS_META.title.en,
       description: AWS_META.description.en,
       url: enUrl,

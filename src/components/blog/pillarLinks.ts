@@ -17,6 +17,8 @@ import { PILLARS, PillarKey } from '@/data/blogClusters'
  */
 
 export const MONEY_PAGES: Record<PillarKey, string> = {
+  'clinic-marketing': '/industries/clinic-websites',
+  'naver-marketing': '/naver-marketing',
   'bilingual-seo': '/englewood-nj-seo',
   'restaurant-marketing': '/services',
   'beauty-wellness': '/services',
@@ -27,7 +29,20 @@ export const MONEY_PAGES: Record<PillarKey, string> = {
   'switching-vendor': '/services',
 }
 
+/** Money pages whose Korean URL uses a different (hangul) slug. */
+export const MONEY_PAGES_KO: Partial<Record<PillarKey, string>> = {
+  'clinic-marketing': '/industries/병원-홈페이지-제작',
+}
+
 export const DEFAULT_MONEY_PAGE = '/services'
+
+/** Locale-prefixed money-page href for a cluster. */
+export function moneyPageHref(key: PillarKey | undefined, locale: 'en' | 'ko'): string {
+  const prefix = locale === 'ko' ? '/ko' : ''
+  if (!key) return `${prefix}${DEFAULT_MONEY_PAGE}`
+  const path = (locale === 'ko' && MONEY_PAGES_KO[key]) || MONEY_PAGES[key]
+  return `${prefix}${path}`
+}
 
 const HUB_EXISTS: Record<string, boolean> = (() => {
   const result: Record<string, boolean> = {}

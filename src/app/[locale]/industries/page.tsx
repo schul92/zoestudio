@@ -24,11 +24,11 @@ export async function generateMetadata({
 
   return {
     title: isKo
-      ? '업종별 웹사이트 제작 — 한식당 · 뷰티샵 · 교회 · 학원 · 병원 · 쇼핑몰 | ZOE LUMOS'
-      : 'Industries We Build For — Korean Restaurants, Salons, Churches, Academies, Medical, E-commerce | Zoe Lumos',
+      ? '업종별 홈페이지 제작 — 병원 · 치과 · 피부과 · 식당 · 쇼핑몰 | 조이루모스'
+      : 'Websites by Industry: Clinics, Dental, Restaurants | Zoe Lumos',
     description: isKo
-      ? '한식당 · 한인 뷰티샵 · 교회 · 학원 · 의료 · 쇼핑몰 — 업종별 맞춤 웹사이트 제작. 각 업종의 고유한 과제를 이해합니다.'
-      : 'Industry-specific websites for Korean restaurants, beauty salons, churches, academies, medical/dental practices, and e-commerce brands. Each built around the real challenges of your vertical.',
+      ? '병원 · 치과 · 피부과 · 한식당 · 뷰티샵 · 교회 · 학원 · 쇼핑몰까지, 업종별 홈페이지 제작. 업종마다 필요한 페이지와 기능을 사례와 함께 보여드립니다.'
+      : 'Websites built for one industry at a time: clinics, dental, dermatology, restaurants, salons, churches, academies and online shops. See the work for each.',
     alternates: {
       canonical: url,
       languages: {

@@ -1,3 +1,4 @@
+import { ogImage } from '@/lib/og'
 import type { Metadata } from 'next'
 import HeaderWrapper from '@/components/layout/HeaderWrapper'
 import Footer from '@/components/layout/Footer'
@@ -35,6 +36,7 @@ export async function generateMetadata({
       },
     },
     openGraph: {
+      images: [ogImage(isKo ? '웹사이트 제작 비용 계산기' : 'Website Cost Estimator')],
       title: isKo ? '웹사이트 제작 비용 계산기' : 'Website Cost Estimator',
       description: isKo
         ? '한인 비즈니스 웹사이트 비용을 몇 초 만에 — 가격을 숨기지 않습니다.'

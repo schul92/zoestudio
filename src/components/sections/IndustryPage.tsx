@@ -224,7 +224,7 @@ export default function IndustryPage({
       {/* ─── JUST LAUNCHED (optional) ─────────────────────── */}
       {industry.newLaunch && (
         <div className="pt-16 md:pt-24 hair-bottom">
-          <NewLaunch locale={locale} />
+          <NewLaunch locale={locale} clinic />
         </div>
       )}
 
@@ -256,6 +256,7 @@ export default function IndustryPage({
             </div>
 
             {/* Motion first: muted loops from real drafts. Reduced motion gets the still poster instead. */}
+            {industry.gallery.videos.length > 0 && (
             <div className="grid grid-cols-1 md:grid-cols-2 gap-6 md:gap-8 mb-6 md:mb-8">
               {industry.gallery.videos.map((v, i) => (
                 <InView as="figure" key={v.mp4} className="reveal" delay={i * 100}>
@@ -290,8 +291,9 @@ export default function IndustryPage({
                 </InView>
               ))}
             </div>
+            )}
 
-            <ul className="grid grid-cols-2 lg:grid-cols-3 gap-4 md:gap-6">
+            <ul className={`grid grid-cols-1 sm:grid-cols-2 ${industry.gallery.cols === 2 ? '' : 'lg:grid-cols-3'} gap-4 md:gap-6`}>
               {industry.gallery.images.map((img, i) => (
                 <InView as="li" key={img.src} className="reveal" delay={(i % 3) * 80}>
                   <figure>
@@ -339,11 +341,19 @@ export default function IndustryPage({
             </div>
             <InView as="ul" className="reveal md:col-span-7 flex flex-wrap content-start gap-2.5 md:gap-3">
               {industry.specialties.items.map((s) => (
-                <li
-                  key={s.en}
-                  className="rounded-full border border-hairline bg-ivory px-4 py-2 text-[14px] text-ink"
-                >
-                  {s[locale]}
+                <li key={s.en}>
+                  {s.href ? (
+                    <Link
+                      href={`${prefix}${s.href[locale]}`}
+                      className="block rounded-full border border-ink/40 bg-ivory px-4 py-2 text-[14px] text-ink transition-colors duration-300 hover:border-gold hover:text-gold"
+                    >
+                      {s[locale]} <span aria-hidden>→</span>
+                    </Link>
+                  ) : (
+                    <span className="block rounded-full border border-hairline bg-ivory px-4 py-2 text-[14px] text-ink">
+                      {s[locale]}
+                    </span>
+                  )}
                 </li>
               ))}
             </InView>
@@ -493,6 +503,28 @@ export default function IndustryPage({
           </div>
         </div>
       </section>
+
+      {/* ─── RELATED PAGES ───────────────────────────────── */}
+      {industry.related && industry.related.length > 0 && (
+        <section className="hair-bottom py-14 md:py-20">
+          <div className="container-edge">
+            <p className="overline text-ash mb-6">{isKo ? '함께 보면 좋은 페이지' : 'Related pages'}</p>
+            <ul className="grid grid-cols-1 md:grid-cols-2 gap-x-12 max-w-5xl">
+              {industry.related.map((r) => (
+                <li key={r.href.en}>
+                  <Link
+                    href={`${prefix}${r.href[locale]}`}
+                    className="group flex items-baseline justify-between gap-4 py-4 border-b border-hairline text-graphite hover:text-ink transition-colors duration-300"
+                  >
+                    <span className="leading-[1.5]">{r.label[locale]}</span>
+                    <span aria-hidden className="text-gold">→</span>
+                  </Link>
+                </li>
+              ))}
+            </ul>
+          </div>
+        </section>
+      )}
 
       {/* ─── FINAL CTA ───────────────────────────────────── */}
       <section className="section-pad">

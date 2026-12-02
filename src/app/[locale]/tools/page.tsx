@@ -1,3 +1,4 @@
+import { ogImage } from '@/lib/og'
 import type { Metadata } from 'next'
 import Link from 'next/link'
 import HeaderWrapper from '@/components/layout/HeaderWrapper'
@@ -36,6 +37,7 @@ export async function generateMetadata({
       },
     },
     openGraph: {
+      images: [ogImage(isKo ? '무료 도구' : 'Free Tools')],
       title: isKo ? '무료 도구' : 'Free Tools',
       description: isKo
         ? '실시간 웹사이트 감사와 제작 비용 계산기 — 한인 비즈니스를 위한 무료 도구.'

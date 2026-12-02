@@ -9,7 +9,7 @@ import ReadingProgress from '@/components/blog/ReadingProgress'
 import KakaoChecklistMagnet from '@/components/blog/KakaoChecklistMagnet'
 import { blogContent, BlogSection } from '@/data/blogContent'
 import { PILLARS, POST_TO_PILLAR } from '@/data/blogClusters'
-import { MONEY_PAGES, DEFAULT_MONEY_PAGE, pillarHubExists, pillarHubHref } from '@/components/blog/pillarLinks'
+import { MONEY_PAGES, DEFAULT_MONEY_PAGE, moneyPageHref, pillarHubExists, pillarHubHref } from '@/components/blog/pillarLinks'
 import { SITE_URL } from '@/lib/siteUrl'
 
 // ─── Static params: every slug × every locale ────────────────────────────────
@@ -576,7 +576,7 @@ export default function BlogPostPage({
   const hubExists = pillarKey ? pillarHubExists(pillarKey) : false
   // Money page this cluster funnels to (locale-prefixed at usage sites).
   const moneyPage = pillarKey ? MONEY_PAGES[pillarKey] : DEFAULT_MONEY_PAGE
-  const moneyHref = `${prefix}${moneyPage}`
+  const moneyHref = moneyPageHref(pillarKey, locale)
   // Hub link with route-existence guard (falls back to pillar blog post).
   // Suppressed when the fallback would point at the current post itself.
   const rawPillarNavHref = pillarKey ? pillarHubHref(pillarKey, prefix) : null
@@ -603,6 +603,14 @@ export default function BlogPostPage({
 
   // Bottom-CTA headline keyed to the pillar's money page.
   const CTA_HEADLINES: Record<string, { en: string; ko: string }> = {
+    '/industries/clinic-websites': {
+      en: 'Want to see a draft of your clinic site first?',
+      ko: '병원 홈페이지, 시안 초안부터 받아보시겠어요?',
+    },
+    '/naver-marketing': {
+      en: 'Need Naver handled properly, in your own accounts?',
+      ko: '네이버 마케팅, 병원 · 회사 명의 계정 그대로 맡겨보시겠어요?',
+    },
     '/englewood-nj-seo': {
       en: 'Ready to rank in both languages?',
       ko: '영어와 한국어, 두 언어로 상위 노출될 준비 되셨나요?',
@@ -632,8 +640,8 @@ export default function BlogPostPage({
     ctaTitle: ctaHeadline[locale],
     ctaDesc:
       locale === 'ko'
-        ? 'ZOE LUMOS는 포트리 NJ 소재 한인 디지털 마케팅 에이전시입니다. 웹사이트 제작, 로컬 SEO, 구글 광고를 전문으로 합니다.'
-        : 'ZOE LUMOS is a Korean-American digital marketing agency in Fort Lee, NJ, specializing in bilingual websites, local SEO, and Google Ads.',
+        ? 'ZOE LUMOS는 미국 뉴저지의 웹 · 마케팅 스튜디오입니다. 한국과 미국의 병원 · 치과 홈페이지, 한미 양쪽에서 파는 브랜드의 사이트, 네이버 · 구글 · AI 검색 노출을 한 팀이 맡습니다.'
+        : 'ZOE LUMOS is a web and marketing studio in New Jersey. We build clinic and dental websites in Korea and the US, sites for brands selling in both markets, and the Naver, Google and AI-search work that gets them found.',
     ctaButton:
       locale === 'ko' ? '무료 상담 받기 →' : 'Get a Free Consultation →',
     ctaMoney:

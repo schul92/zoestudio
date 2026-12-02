@@ -1,3 +1,4 @@
+import { ogImage } from '@/lib/og'
 import type { Metadata } from 'next'
 import Link from 'next/link'
 import HeaderWrapper from '@/components/layout/HeaderWrapper'
@@ -33,6 +34,9 @@ export async function generateMetadata({
       languages: { 'x-default': enUrl, en: enUrl, ko: koUrl },
     },
     openGraph: {
+      images: [ogImage(locale === 'ko'
+          ? '카카오톡 마케팅·광고 대행 (미국 한인 비즈니스)'
+          : 'KakaoTalk Marketing & Advertising for US Korean Businesses')],
       title:
         locale === 'ko'
           ? '카카오톡 마케팅·광고 대행 (미국 한인 비즈니스)'

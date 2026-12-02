@@ -1,3 +1,4 @@
+import { ogImage } from '@/lib/og'
 import { Metadata } from 'next'
 import HeaderWrapper from '@/components/layout/HeaderWrapper'
 import Footer from '@/components/layout/Footer'
@@ -25,6 +26,7 @@ export async function generateMetadata({ params }: { params: { locale: string } 
       ? '쇼핑몰 제작, 이커머스 웹사이트, Shopify 쇼핑몰, 온라인 스토어, 한인 쇼핑몰, 뉴욕 쇼핑몰 제작, 뉴저지 쇼핑몰 제작, WooCommerce, 온라인 판매'
       : 'e-commerce website, Shopify store, online store, Korean shopping mall, NY e-commerce, NJ e-commerce, WooCommerce, online sales',
     openGraph: {
+      images: [ogImage(locale === 'ko' ? '쇼핑몰 제작 전문 - 조이루모스' : 'E-commerce Website Design - ZOE LUMOS')],
       title: locale === 'ko' ? '쇼핑몰 제작 전문 - 조이루모스' : 'E-commerce Website Design - ZOE LUMOS',
       url: locale === 'ko' ? `${baseUrl}/ko/쇼핑몰-제작` : `${baseUrl}/쇼핑몰-제작`,
       siteName: 'ZOE LUMOS',

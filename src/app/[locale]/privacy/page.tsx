@@ -1,3 +1,4 @@
+import { ogImage } from '@/lib/og'
 import { Metadata } from 'next'
 import HeaderWrapper from '@/components/layout/HeaderWrapper'
 import Footer from '@/components/layout/Footer'
@@ -42,6 +43,7 @@ export async function generateMetadata({
       },
     },
     openGraph: {
+      images: [ogImage(metadata[locale].title)],
       title: metadata[locale].title,
       description: metadata[locale].description,
       url: locale === 'en' ? `${baseUrl}/privacy` : `${baseUrl}/ko/privacy`,
