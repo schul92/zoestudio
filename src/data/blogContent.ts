@@ -43,6 +43,329 @@ export interface BlogPost {
 }
 
 const allBlogPosts: BlogPost[] = [
+  // 2026-12-02 — Multilingual clinic website for foreign patients (EN/JA/ZH): Google hreflang rules, MOHW 2025 foreign-patient figures, medical-ad law on foreign-language pages.
+  {
+    slug: "multilingual-clinic-website-foreign-patients-2026",
+    date: "2026-12-02",
+    updatedDate: "2026-12-02",
+    readTime: 8,
+    category: {
+      "en": "Industry Guide",
+      "ko": "업종별 가이드"
+    },
+    title: {
+      "en": "Multilingual Clinic Websites for Foreign Patients: How to Build English, Japanese and Chinese Pages (2026)",
+      "ko": "외국인 환자를 위한 병원 다국어 홈페이지: 영어 · 일본어 · 중국어 페이지 만드는 법 (2026)"
+    },
+    metaDescription: {
+      "en": "How a clinic in Korea should build English, Japanese and Chinese pages: URL structure, hreflang, simplified vs traditional Chinese, and medical-ad rules.",
+      "ko": "외국인 환자 201만 명 시대, 병원 홈페이지에 영어 · 일본어 · 중국어 페이지를 만드는 법. 언어별 주소, hreflang, 간체 · 번체, 의료광고 기준까지 정리했습니다."
+    },
+    author: "Steve Song",
+    image: "/blog/multilingual-clinic-website-foreign-patients-2026.png",
+    faq: [
+      {
+        "q": {
+          "en": "Is a translation plugin or Google Translate button enough for foreign patients?",
+          "ko": "번역 플러그인이나 구글 번역 버튼만 달아도 되나요?"
+        },
+        "a": {
+          "en": "It helps visitors who are already on the site, but it rarely helps you get found. Google recommends a separate URL for each language version, and it reads the visible text on the page to decide its language. Pages that only change language through a cookie or a script give search engines nothing to index in Japanese or Chinese.",
+          "ko": "이미 홈페이지에 들어온 환자에게는 도움이 되지만, 검색으로 찾아오게 만들지는 못합니다. 구글은 언어마다 주소(URL)를 따로 두라고 권하고, 페이지에 보이는 글자로 언어를 판단합니다. 쿠키나 스크립트로 화면 글자만 바꾸는 방식은 검색엔진이 일본어 · 중국어 페이지로 수집할 내용이 없습니다."
+        }
+      },
+      {
+        "q": {
+          "en": "Should Chinese pages use simplified or traditional characters?",
+          "ko": "중국어 페이지는 간체와 번체 중 무엇으로 만들어야 하나요?"
+        },
+        "a": {
+          "en": "Look at who your patients are. Mainland Chinese patients read simplified Chinese (zh-Hans) and Taiwanese patients read traditional Chinese (zh-Hant). In 2025, 30.8% of foreign patients in Korea were Chinese and 9.2% Taiwanese, according to the Ministry of Health and Welfare. If both groups visit, build both versions and connect them with hreflang.",
+          "ko": "환자 국적을 먼저 보세요. 중국 본토 환자는 간체(zh-Hans), 대만 환자는 번체(zh-Hant)를 읽습니다. 보건복지부 발표에 따르면 2025년 외국인 환자 중 중국이 30.8%, 대만이 9.2%였습니다. 두 나라 환자가 모두 온다면 두 버전을 만들고 hreflang으로 연결합니다."
+        }
+      },
+      {
+        "q": {
+          "en": "Do Korea's medical advertising rules apply to English, Japanese and Chinese pages?",
+          "ko": "영어 · 일본어 · 중국어 페이지에도 의료광고 규정이 적용되나요?"
+        },
+        "a": {
+          "en": "Yes. The foreign-patient law applies the Medical Service Act unless it says otherwise, and lawyers note that foreign-language sites with publicly visible patient reviews or phrases like \"foreign patients welcome\" have drawn sanctions. Write the same factual copy you would in Korean and check with a lawyer before launch.",
+          "ko": "적용됩니다. 의료해외진출법은 따로 정한 것이 아니면 의료법을 따르도록 하고 있고, 변호사들은 누구나 볼 수 있는 외국어 치료 후기나 \"외국인 환자 환영\" 같은 문구가 제재 대상이 될 수 있다고 설명합니다. 한국어 페이지와 같은 기준으로 사실만 쓰고, 오픈 전에 변호사와 확인하세요."
+        }
+      }
+    ],
+    sections: {
+      "ko": [
+        {
+          "type": "intro",
+          "content": "보건복지부가 2026년 4월에 발표한 자료를 보면 2025년 한국을 찾은 외국인 환자는 201만 1,822명이었습니다. 처음으로 200만 명을 넘었습니다. 국적은 중국 30.8%, 일본 29.8%, 대만 9.2%, 미국 8.6% 순이었습니다. 이 환자들은 한국에 오기 전에 자기 나라 말로 병원을 검색합니다. 이 글은 병원 홈페이지에 영어 · 일본어 · 중국어 페이지를 만들 때 순서대로 확인할 것을 정리했습니다. 검색 기준은 구글 공식 문서를, 법 기준은 의료법과 의료해외진출법(의료 해외진출 및 외국인환자 유치 지원에 관한 법률)을 따랐습니다."
+        },
+        {
+          "type": "h2",
+          "content": "1. 어떤 언어부터 만들까: 환자 국적부터 보기"
+        },
+        {
+          "type": "p",
+          "content": "언어를 한꺼번에 늘리면 번역비와 검수 시간이 같이 늘어납니다. 먼저 지금 오는 외국인 환자, 전화나 메시지로 문의하는 사람이 어느 나라 사람인지 적어 보세요. 전국 통계로는 중국과 일본 환자가 합쳐서 60%가 넘습니다. 영어 페이지는 미국 환자뿐 아니라 동남아, 중동 등 다른 나라 환자도 읽기 때문에 보통 첫 번째로 만듭니다."
+        },
+        {
+          "type": "p",
+          "content": "중국어는 한 가지가 아닙니다. 중국 본토는 간체자, 대만과 홍콩은 번체자를 씁니다. 대만 환자가 9.2%라는 점을 보면, 대만 환자가 많은 병원은 번체 페이지도 따로 고민할 만합니다. 간체 페이지만 있으면 대만 환자에게는 낯선 글자로 보입니다."
+        },
+        {
+          "type": "h2",
+          "content": "2. 언어마다 주소를 따로 두기"
+        },
+        {
+          "type": "p",
+          "content": "구글은 언어별 페이지에 각각 다른 주소(URL)를 쓰라고 권합니다. 쿠키나 브라우저 설정으로 같은 주소에서 글자만 바꾸는 방식은 권하지 않습니다. 보통은 아래처럼 폴더로 나눕니다."
+        },
+        {
+          "type": "ul",
+          "content": "",
+          "items": [
+            "한국어: 병원주소.com/",
+            "영어: 병원주소.com/en/",
+            "일본어: 병원주소.com/ja/",
+            "중국어 간체: 병원주소.com/zh-hans/ · 번체: 병원주소.com/zh-hant/"
+          ]
+        },
+        {
+          "type": "p",
+          "content": "사이트 위쪽에는 언어 선택 메뉴를 두고, 어느 페이지에서 눌러도 같은 내용의 다른 언어 페이지로 가게 만드세요. 구글은 환자의 언어나 위치를 짐작해서 자동으로 다른 언어 페이지로 넘기는 방식을 권하지 않습니다. 사람과 검색엔진 모두 다른 언어 페이지를 보지 못하게 될 수 있기 때문입니다. 구글 검색 로봇은 대부분 미국에서 접속한다는 점도 기억해 두세요."
+        },
+        {
+          "type": "h2",
+          "content": "3. hreflang으로 언어별 페이지 연결하기"
+        },
+        {
+          "type": "p",
+          "content": "hreflang은 \"이 페이지의 일본어판은 여기, 영어판은 여기\"라고 구글에 알려 주는 짧은 코드입니다. 환자 눈에는 보이지 않습니다. 제대로 넣으면 일본에서 검색한 사람에게는 일본어 페이지가, 미국에서 검색한 사람에게는 영어 페이지가 나올 가능성이 높아집니다. 구글 문서에 적힌 규칙은 다음과 같습니다."
+        },
+        {
+          "type": "ul",
+          "content": "",
+          "items": [
+            "언어 페이지마다 자기 자신과 다른 모든 언어 페이지를 함께 적습니다.",
+            "서로 가리켜야 합니다. 한국어 페이지가 일본어 페이지를 가리키는데 일본어 페이지가 한국어 페이지를 가리키지 않으면 구글은 그 표시를 무시합니다.",
+            "언어 코드는 ko, en, ja처럼 씁니다. 중국어는 간체 zh-Hans, 번체 zh-Hant로 구분할 수 있습니다.",
+            "x-default는 환자의 언어에 맞는 페이지가 없을 때 보여 줄 기본 페이지입니다. 보통 영어 페이지나 언어 선택 페이지를 지정합니다.",
+            "페이지 코드에 넣는 방법, 서버 응답에 넣는 방법, 사이트맵에 넣는 방법이 있고 구글은 셋을 같은 것으로 봅니다. 하나만 정확하게 하면 됩니다."
+          ]
+        },
+        {
+          "type": "tip",
+          "content": "구글은 hreflang이나 페이지의 언어 표시만 보고 언어를 판단하지 않습니다. 페이지에 실제로 보이는 글자로 판단합니다. 메뉴만 일본어로 바꾸고 본문은 한국어로 두면 일본어 페이지로 인정받기 어렵습니다."
+        },
+        {
+          "type": "h2",
+          "content": "4. 번역은 본문까지, 같은 구조로"
+        },
+        {
+          "type": "p",
+          "content": "구글 문서에 따르면 언어별 페이지는 본문이 번역되어 있으면 중복 페이지로 보지 않습니다. 반대로 메뉴와 버튼만 번역하고 진료 설명은 한국어로 두면 중복으로 보일 수 있고, 환자도 읽을 수 없습니다. 진료 안내, 의료진 소개, 진료시간, 오시는 길, 상담 방법, 비급여 진료비 안내까지 본문을 모두 옮기세요."
+        },
+        {
+          "type": "p",
+          "content": "자동 번역을 쓰더라도 그 나라 말을 쓰는 사람이 한 번은 읽어야 합니다. 진료 이름은 나라마다 부르는 말이 다르고, 환자는 자기 나라에서 쓰는 말로 검색합니다. 일본어 페이지라면 일본 환자가 실제로 검색할 진료 이름을 확인하고 쓰는 것이 좋습니다. 페이지마다 검색 결과에 나오는 제목과 설명문(메타 설명)도 그 언어로 따로 써야 합니다."
+        },
+        {
+          "type": "h2",
+          "content": "5. 외국어 페이지에도 의료광고 기준은 같습니다"
+        },
+        {
+          "type": "p",
+          "content": "의료해외진출법은 그 법에 따로 정한 것이 아니면 의료법을 따르게 되어 있습니다. 그래서 외국어 페이지도 한국어 페이지와 같은 기준으로 써야 합니다. 의료법 56조가 금지하는 치료 경험담, 치료 전후 사진, \"최고\", \"유일\" 같은 표현, 다른 병원과의 비교, 미끼가 되는 할인 가격은 외국어로 써도 문제가 됩니다. \"전문\"이라는 말도 해당 과목 전문의 자격이 있을 때만 씁니다."
+        },
+        {
+          "type": "p",
+          "content": "외국인 환자를 데려오기 위한 광고는 더 조심해야 합니다. 의료법은 외국인 환자 유치를 위한 국내 광고를 막고 있고, 의료해외진출법은 등록한 외국인환자 유치의료기관이 공항 등 정해진 장소에서 보건복지부 사전심의를 받아 외국어 광고를 할 수 있게 한 정도입니다. 메디칼타임즈에 실린 변호사 칼럼(2025년 6월)은 \"외국인 환자 환영\" 같은 문구가 있는 외국어 홈페이지도 제재 대상이 되곤 한다고 썼습니다. 외국어 사이트에 누구나 볼 수 있게 올린 치료 후기도 국내와 같은 기준으로 단속될 가능성이 높다고 합니다."
+        },
+        {
+          "type": "ul",
+          "content": "",
+          "items": [
+            "외국어 페이지에는 진료 내용, 장비, 진료시간, 오시는 길, 상담 방법을 사실대로 적습니다.",
+            "외국어 치료 후기, 전후 사진, 할인 이벤트는 올리지 않습니다.",
+            "외국인 환자를 본격적으로 받으려면 외국인환자 유치의료기관 등록 여부부터 확인합니다.",
+            "오픈 전에 의료광고에 밝은 변호사에게 문구를 확인받습니다. 이 글은 법률 자문이 아닙니다."
+          ]
+        },
+        {
+          "type": "h2",
+          "content": "6. 검색 등록과 외국인 환자가 쓰는 연락 방법"
+        },
+        {
+          "type": "p",
+          "content": "외국어 페이지를 다 만들었으면 구글 서치 콘솔(구글에 사이트를 등록하고 검색 상태를 보는 무료 도구)에 사이트맵을 제출하세요. 사이트맵에는 모든 언어 페이지 주소가 들어가야 합니다. 한국어 페이지는 네이버 서치어드바이저에도 등록합니다. 병원 주소, 전화번호, 진료시간을 검색엔진이 읽는 구조화 데이터(병원 정보를 정리해 검색엔진에 알려 주는 코드)로 넣어 두면 언어가 달라도 같은 병원으로 읽힙니다."
+        },
+        {
+          "type": "p",
+          "content": "외국인 환자는 한국 전화번호로 전화하기 어렵습니다. 언어별 페이지에 이메일이나 상담 신청 양식처럼 해외에서도 쓸 수 있는 연락 방법을 두고, 어떤 언어로 답할 수 있는지 사실대로 적어 주세요. 답할 수 없는 언어로 문의를 받으면 오히려 불만이 생깁니다."
+        },
+        {
+          "type": "h2",
+          "content": "실제 사례: 4개 국어 132페이지"
+        },
+        {
+          "type": "p",
+          "content": "조이루모스가 2026년 11월에 리뉴얼한 서울 영등포구 서울초이스치과의원 홈페이지는 한국어 페이지 33개를 영어, 일본어, 중국어로 모두 옮겨 총 132페이지로 만들었습니다. 진료 안내, 장비, 오시는 길, 상담 예약까지 네 언어가 같은 구조라서 외국인 환자도 한국어 환자와 같은 정보를 같은 순서로 봅니다. 언어는 화면 오른쪽 위에서 바꾸고, 네이버 서치어드바이저와 구글 서치 콘솔에 132개 주소가 담긴 사이트맵을 함께 등록했습니다."
+        },
+        {
+          "type": "ul",
+          "content": "오픈 전 체크리스트",
+          "items": [
+            "환자 국적에 맞춰 언어를 골랐는가 (중국어는 간체 · 번체 확인)",
+            "언어마다 주소가 따로 있는가",
+            "모든 언어 페이지가 hreflang으로 서로를 가리키는가",
+            "메뉴뿐 아니라 본문까지 번역했는가",
+            "페이지마다 그 언어로 쓴 제목과 설명문이 있는가",
+            "외국어 문구도 의료법 기준을 지키는가",
+            "구글 서치 콘솔에 모든 언어 주소가 담긴 사이트맵을 냈는가"
+          ]
+        },
+        {
+          "type": "cta",
+          "content": "우리 병원 외국어 페이지가 검색에 제대로 잡히는지 궁금하시면 현재 홈페이지 무료 진단부터 받아 보세요. 카카오톡과 이메일로 한국어로 진행합니다."
+        }
+      ],
+      "en": [
+        {
+          "type": "intro",
+          "content": "According to figures the Ministry of Health and Welfare released in April 2026, 2,011,822 foreign patients came to Korea for care in 2025, the first year above two million. By nationality, 30.8% were Chinese, 29.8% Japanese, 9.2% Taiwanese and 8.6% American. These patients search for clinics in their own language before they travel. This guide walks through what to check, in order, when a clinic adds English, Japanese and Chinese pages to its website. Search guidance follows Google's official documentation, and the legal points follow Korea's Medical Service Act and the Act on Support for Overseas Expansion of Medical System and Attraction of Foreign Patients."
+        },
+        {
+          "type": "h2",
+          "content": "1. Which language first: start from your patients' nationalities"
+        },
+        {
+          "type": "p",
+          "content": "Every added language adds translation cost and review time. Start by listing where your current foreign patients and inquiries come from. Nationally, Chinese and Japanese patients together make up more than 60%. English usually comes first anyway, because patients from Southeast Asia, the Middle East and elsewhere read it too, not just Americans."
+        },
+        {
+          "type": "p",
+          "content": "Chinese is two writing systems. Mainland China uses simplified characters, while Taiwan and Hong Kong use traditional characters. With Taiwanese patients at 9.2%, a clinic that sees many of them should consider a separate traditional Chinese version. A simplified-only page looks unfamiliar to a reader from Taipei."
+        },
+        {
+          "type": "h2",
+          "content": "2. Give each language its own URL"
+        },
+        {
+          "type": "p",
+          "content": "Google recommends a different URL for each language version of a page, rather than cookies or browser settings that swap the text on one URL. Most clinics use folders like these:"
+        },
+        {
+          "type": "ul",
+          "content": "",
+          "items": [
+            "Korean: yourclinic.com/",
+            "English: yourclinic.com/en/",
+            "Japanese: yourclinic.com/ja/",
+            "Simplified Chinese: yourclinic.com/zh-hans/ · Traditional: yourclinic.com/zh-hant/"
+          ]
+        },
+        {
+          "type": "p",
+          "content": "Put a language switcher at the top that takes visitors to the same page in the other language. Google advises against automatically redirecting people based on a guess about their language or location, because users and search engines may never reach the other versions. Keep in mind that Googlebot mostly crawls from the US."
+        },
+        {
+          "type": "h2",
+          "content": "3. Connect the versions with hreflang"
+        },
+        {
+          "type": "p",
+          "content": "hreflang is a short piece of code that tells Google \"the Japanese version of this page is here, the English one is there.\" Patients never see it. Done right, it makes it more likely that someone searching in Japan sees the Japanese page and someone in the US sees the English one. Google's documentation sets these rules:"
+        },
+        {
+          "type": "ul",
+          "content": "",
+          "items": [
+            "Each language version lists itself and every other version.",
+            "The links must go both ways. If the Korean page points to the Japanese page but the Japanese page doesn't point back, Google ignores the tags.",
+            "Use language codes such as ko, en and ja. Chinese can be split into zh-Hans (simplified) and zh-Hant (traditional).",
+            "x-default names the fallback page for visitors whose language you don't cover, usually the English page or a language selector.",
+            "You can add hreflang in the page code, in HTTP headers or in the sitemap. Google treats the three as equivalent, so pick one and do it correctly."
+          ]
+        },
+        {
+          "type": "tip",
+          "content": "Google doesn't use hreflang or the page's lang attribute to decide what language a page is in. It reads the visible text. A page with a Japanese menu and Korean body text is unlikely to be treated as a Japanese page."
+        },
+        {
+          "type": "h2",
+          "content": "4. Translate the main content, keep the same structure"
+        },
+        {
+          "type": "p",
+          "content": "Google says localized pages are only considered duplicates if the main content stays untranslated. Translating the menu and buttons while leaving treatment descriptions in Korean can look like duplication, and patients can't read it. Carry over everything: treatment pages, doctor profile, hours, directions, how to book and the non-covered fee page."
+        },
+        {
+          "type": "p",
+          "content": "Even if you start from machine translation, have a native speaker read every page. Treatments go by different names in different countries, and patients search using the words they know at home. For Japanese pages, check the treatment names Japanese patients actually search for. Each page also needs its own search title and meta description written in that language."
+        },
+        {
+          "type": "h2",
+          "content": "5. Medical advertising rules apply in every language"
+        },
+        {
+          "type": "p",
+          "content": "The foreign-patient law applies the Medical Service Act to anything it doesn't cover itself, so foreign-language pages follow the same rules as Korean ones. What Article 56 prohibits stays prohibited in English, Japanese or Chinese: patient testimonials, before-and-after photos, superlatives like \"best\" or \"only,\" comparisons with other clinics and discount prices used as bait. Use \"specialist\" only for doctors licensed in that specialty."
+        },
+        {
+          "type": "p",
+          "content": "Advertising aimed at bringing in foreign patients needs extra care. The Medical Service Act restricts domestic advertising for attracting foreign patients, and the foreign-patient law only lets registered foreign-patient clinics run foreign-language ads in designated places such as airports, after prior review by the Ministry of Health and Welfare. A lawyer's column in Medical Times (June 2025) noted that foreign-language websites with phrases like \"foreign patients welcome\" have drawn sanctions, and that patient reviews posted publicly on foreign-language sites are likely to be policed under the same standards as domestic ones."
+        },
+        {
+          "type": "ul",
+          "content": "",
+          "items": [
+            "On foreign-language pages, state facts: treatments, equipment, hours, directions and how to get in touch.",
+            "Don't post foreign-language testimonials, before-and-after photos or discount events.",
+            "If you plan to take foreign patients seriously, check whether your clinic needs to register as a foreign-patient clinic.",
+            "Have a lawyer who knows medical advertising review the copy before launch. This article is not legal advice."
+          ]
+        },
+        {
+          "type": "h2",
+          "content": "6. Search registration and contact options foreign patients can use"
+        },
+        {
+          "type": "p",
+          "content": "Once the pages are live, submit a sitemap containing every language URL in Google Search Console, Google's free tool for registering a site and monitoring its search status. Register the Korean pages in Naver Search Advisor as well. Add the clinic's address, phone and hours as structured data, the code that tells search engines who you are, so every language version reads as the same clinic."
+        },
+        {
+          "type": "p",
+          "content": "Calling a Korean number from abroad is hard. Give each language page a contact option that works from overseas, such as email or an inquiry form, and say honestly which languages your staff can answer in. Inquiries in a language nobody can answer tend to end in frustration."
+        },
+        {
+          "type": "h2",
+          "content": "A real example: four languages, 132 pages"
+        },
+        {
+          "type": "p",
+          "content": "When Zoe Lumos rebuilt the website of Seoul Choice Dental in Yeongdeungpo, Seoul, in November 2026, all 33 Korean pages were carried over into English, Japanese and Chinese, for 132 pages in total. Treatments, equipment, directions and booking keep the same structure in all four languages, so foreign patients see the same information in the same order as Korean patients. The language switcher sits in the top right, and a sitemap with all 132 URLs was registered in both Naver Search Advisor and Google Search Console."
+        },
+        {
+          "type": "ul",
+          "content": "Pre-launch checklist",
+          "items": [
+            "Languages chosen from your patients' nationalities (simplified vs traditional Chinese checked)",
+            "A separate URL for each language",
+            "Every language version linked to every other with hreflang",
+            "Main content translated, not just the menu",
+            "A search title and description in each language",
+            "Foreign-language copy that follows the Medical Service Act",
+            "A sitemap with every language URL submitted to Google Search Console"
+          ]
+        },
+        {
+          "type": "cta",
+          "content": "Want to know whether your clinic's foreign-language pages are being picked up by search? Start with a free review of your current website, in Korean or English, over KakaoTalk or email."
+        }
+      ]
+    }
+  },
   // 2026-12-01 — Google Business Profile checklist for Korean-American dental practices (Google guidelines, FTC review rule, HIPAA review replies).
   {
     slug: "google-business-profile-korean-american-dental-checklist-2026",
