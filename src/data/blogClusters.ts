@@ -23,6 +23,7 @@ export const PILLARS = {
       'medical-ad-pre-review-blog-instagram-naver-ads-2026',
       'google-business-profile-korean-american-dental-checklist-2026',
       'multilingual-clinic-website-foreign-patients-2026',
+      'clinic-geo-chatgpt-google-ai-overviews-2026',
       'korean-dental-practice-website-guide',
       'korean-medical-clinic-online-booking-system-guide',
       'korean-medspa-aesthetic-clinic-website',
@@ -268,6 +269,7 @@ export const POST_TO_PILLAR: Record<string, PillarKey> = {
   'google-business-profile-korean-business-optimization': 'kakaotalk-marketing',
   'google-business-profile-korean-american-dental-checklist-2026': 'clinic-marketing',
   'multilingual-clinic-website-foreign-patients-2026': 'clinic-marketing',
+  'clinic-geo-chatgpt-google-ai-overviews-2026': 'clinic-marketing',
   'google-ads-korean-business': 'kakaotalk-marketing',
   'google-ads-vs-meta-ads-korean-business-2026': 'kakaotalk-marketing',
 

@@ -43,6 +43,335 @@ export interface BlogPost {
 }
 
 const allBlogPosts: BlogPost[] = [
+  // 2026-12-03 — Clinic GEO guide: Google AI features doc (no special files/schema; indexed + snippet-eligible), OpenAI OAI-SearchBot vs GPTBot, LocalBusiness structured data, medical-ad law Art. 56.
+  {
+    slug: "clinic-geo-chatgpt-google-ai-overviews-2026",
+    date: "2026-12-03",
+    updatedDate: "2026-12-03",
+    readTime: 8,
+    category: {
+      "en": "Industry Guide",
+      "ko": "업종별 가이드"
+    },
+    title: {
+      "en": "How to Get Your Clinic into ChatGPT and Google AI Overviews: A GEO Guide for Clinics (2026)",
+      "ko": "ChatGPT · 구글 AI 개요에 우리 병원이 나오려면: 병원용 GEO(AI 검색 최적화) 가이드 (2026)"
+    },
+    metaDescription: {
+      "en": "What a clinic needs to appear in Google AI Overviews and ChatGPT search: indexing, OAI-SearchBot, quotable pages and Korean medical-ad rules, step by step.",
+      "ko": "ChatGPT와 구글 AI 개요에 우리 병원이 출처로 나오려면 무엇을 해야 할까요? 구글 · OpenAI 공식 문서 기준 설정과 의료법상 주의할 점을 쉽게 정리했습니다."
+    },
+    author: "Steve Song",
+    image: "/blog/clinic-geo-chatgpt-google-ai-overviews-2026.png",
+    faq: [
+      {
+        "q": {
+          "en": "Do I need an llms.txt file or special AI code to appear in Google AI Overviews?",
+          "ko": "구글 AI 개요에 나오려면 AI 전용 파일이나 특별한 코드가 필요한가요?"
+        },
+        "a": {
+          "en": "No. Google's documentation says you don't need new machine-readable files, AI text files or special schema.org markup to appear in its generative AI features. The page must be indexed and eligible to show with a snippet in regular Google Search.",
+          "ko": "필요하지 않습니다. 구글 공식 문서는 AI 기능에 나오기 위해 AI용 텍스트 파일이나 특별한 구조화 데이터를 따로 만들 필요가 없다고 설명합니다. 일반 구글 검색에 색인되고 설명 글(스니펫)과 함께 보일 수 있는 페이지면 됩니다."
+        }
+      },
+      {
+        "q": {
+          "en": "If I block GPTBot, will my clinic disappear from ChatGPT search?",
+          "ko": "GPTBot을 막으면 ChatGPT 검색에서 우리 병원이 사라지나요?"
+        },
+        "a": {
+          "en": "Not according to OpenAI. GPTBot is the training crawler, and OAI-SearchBot controls inclusion in ChatGPT search answers. OpenAI says each setting is independent, so you can block GPTBot and still allow OAI-SearchBot.",
+          "ko": "OpenAI 문서 기준으로는 그렇지 않습니다. GPTBot은 AI 학습용 로봇이고, ChatGPT 검색 답변에 나오는지는 OAI-SearchBot 설정이 정합니다. 두 설정은 서로 따로 움직이므로 GPTBot만 막고 OAI-SearchBot은 열어 둘 수 있습니다."
+        }
+      },
+      {
+        "q": {
+          "en": "Can I add patient reviews to my FAQ so AI picks up my clinic?",
+          "ko": "AI에 잘 나오도록 FAQ에 환자 후기를 넣어도 되나요?"
+        },
+        "a": {
+          "en": "No. For clinics in Korea, Article 56 of the Medical Service Act applies to all website content, including FAQs written for AI search. Patient testimonials, before-and-after photos, bait pricing and words like \"best\" are not allowed.",
+          "ko": "안 됩니다. 한국 병원 홈페이지의 모든 글은 AI용 FAQ를 포함해 의료법 제56조 의료광고 기준을 따라야 합니다. 환자 후기, 치료 전후 사진, 미끼 가격, \"최고\" 같은 표현은 쓸 수 없습니다."
+        }
+      }
+    ],
+    sections: {
+      "ko": [
+        {
+          "type": "intro",
+          "content": "환자들이 병원을 찾는 방법이 조금씩 바뀌고 있습니다. 네이버나 구글에 검색어를 넣는 대신 ChatGPT에 \"강남역 근처에 토요일 오후에 진료하는 치과 알려줘\"처럼 문장으로 묻거나, 구글 검색 결과 맨 위에 뜨는 AI 개요(AI Overviews) 요약을 먼저 읽습니다. 이런 AI 답변에 우리 병원 홈페이지가 출처로 나오게 하는 작업을 GEO(Generative Engine Optimization, AI 검색 최적화)라고 부릅니다. 이 글은 구글 검색 센터와 OpenAI가 공개한 공식 문서를 기준으로, 병원이 실제로 할 수 있는 일과 의료법상 조심할 점을 정리했습니다."
+        },
+        {
+          "type": "h2",
+          "content": "1. GEO는 새로운 기술이 아닙니다"
+        },
+        {
+          "type": "p",
+          "content": "AI 검색이 나오면서 \"AI 전용 파일을 만들어야 한다\", \"특별한 코드를 넣어야 한다\"는 말이 많이 돌고 있습니다. 구글의 공식 안내는 다릅니다. 구글은 AI 기능에 관한 문서에서 기존 SEO(검색엔진 최적화) 원칙이 그대로 통한다고 설명합니다. 구글 검색에 나오기 위해 AI용 텍스트 파일이나 마크다운, 새로운 기계용 파일을 따로 만들 필요가 없고, AI 검색을 위해 꼭 넣어야 하는 특별한 구조화 데이터도 없다고 적어 두었습니다."
+        },
+        {
+          "type": "p",
+          "content": "그래서 병원 원장님이 먼저 할 일은 단순합니다. 홈페이지가 검색엔진에 제대로 수집되고, 환자가 궁금해하는 내용이 글로 분명하게 적혀 있는지 확인하는 것입니다. AI는 결국 웹에 이미 있는 글을 읽고 요약합니다. 우리 병원 홈페이지에 적혀 있지 않은 내용은 AI도 우리 병원에 대해 말해 줄 수 없습니다."
+        },
+        {
+          "type": "p",
+          "content": "다른 점이 하나 있다면 질문의 모양입니다. 검색창에는 \"강남 치과\"처럼 짧게 적지만, AI에게는 \"아이가 치과를 무서워하는데 진정 치료가 되는 곳이 있을까?\"처럼 사정을 길게 설명합니다. 이런 긴 질문에 답이 되는 내용이 홈페이지에 있어야 AI가 우리 병원을 찾아 줄 수 있습니다."
+        },
+        {
+          "type": "h2",
+          "content": "2. 구글 AI 개요에 나오기 위한 기본 조건"
+        },
+        {
+          "type": "p",
+          "content": "구글 문서에 따르면 AI 개요와 AI 모드에 출처 링크로 나오려면 두 가지 조건을 갖춰야 합니다. 첫째, 페이지가 구글에 색인(검색엔진이 페이지를 저장해 두는 것)되어 있어야 합니다. 둘째, 일반 검색 결과에서 스니펫(제목 아래 보이는 짧은 설명 글)과 함께 보일 수 있어야 합니다. 쉽게 말해 일반 구글 검색에 정상적으로 나오는 페이지여야 AI 답변에도 나올 수 있습니다."
+        },
+        {
+          "type": "ul",
+          "content": "",
+          "items": [
+            "구글 서치 콘솔(Search Console, 구글이 무료로 제공하는 검색 관리 도구)에 홈페이지를 등록하고, 진료 과목 페이지가 색인되었는지 'URL 검사'로 확인합니다.",
+            "페이지 코드에 noindex(검색에 넣지 말라는 표시)나 nosnippet(설명 글을 보여 주지 말라는 표시)이 잘못 들어가 있지 않은지 제작사에 확인합니다.",
+            "진료 안내를 이미지 한 장으로만 올리지 말고 글자로도 적습니다. 검색엔진과 AI는 글을 읽는 데 익숙합니다."
+          ]
+        },
+        {
+          "type": "h2",
+          "content": "3. ChatGPT 검색에 나오기 위한 설정"
+        },
+        {
+          "type": "p",
+          "content": "ChatGPT의 검색 기능은 OpenAI의 검색 로봇인 OAI-SearchBot을 씁니다. OpenAI 공식 문서에는 OAI-SearchBot을 막은 사이트는 ChatGPT 검색 답변에 나오지 않는다고 적혀 있습니다. 확인할 곳은 홈페이지의 robots.txt 파일입니다. robots.txt는 검색 로봇에게 \"여기는 들어와도 되고, 여기는 안 된다\"고 알려 주는 작은 파일입니다."
+        },
+        {
+          "type": "p",
+          "content": "헷갈리기 쉬운 이름이 하나 더 있습니다. GPTBot은 AI 모델 학습용 로봇입니다. OpenAI는 각 로봇 설정이 서로 따로 움직인다고 설명합니다. 그래서 병원 글이 AI 학습에 쓰이는 것을 원하지 않으면 GPTBot만 막고 OAI-SearchBot은 열어 둘 수 있습니다. robots.txt를 고친 뒤 ChatGPT 검색에 반영되기까지 약 24시간이 걸릴 수 있다고 안내되어 있습니다."
+        },
+        {
+          "type": "tip",
+          "content": "보안 프로그램이나 호스팅 업체의 봇 차단 기능이 AI 검색 로봇까지 막는 경우가 있습니다. 제작사에 \"OAI-SearchBot이 막혀 있지 않은지\" 한 번만 물어보세요."
+        },
+        {
+          "type": "h2",
+          "content": "4. AI가 인용하기 쉬운 병원 페이지"
+        },
+        {
+          "type": "p",
+          "content": "AI는 질문에 바로 답할 수 있는 문장을 찾습니다. \"임플란트 수술 후 언제부터 식사할 수 있나요?\" 같은 질문에 한두 문장으로 답이 적혀 있는 페이지가 출처로 뽑히기 쉽습니다. 홍보 문구만 길게 늘어놓은 페이지에는 가져다 쓸 문장이 없습니다."
+        },
+        {
+          "type": "ul",
+          "content": "",
+          "items": [
+            "진료 과목마다 페이지를 따로 만들고, 진료 과정과 걸리는 시간, 주의할 점을 차례대로 적습니다.",
+            "환자가 실제로 전화로 묻는 질문을 모아 자주 묻는 질문(FAQ)으로 정리합니다.",
+            "진료 시간, 휴진일, 주소, 주차, 가까운 지하철역, 전화번호를 모든 페이지 아래쪽에 같은 내용으로 적습니다.",
+            "의료진 소개에는 면허, 학력, 전문의 자격처럼 확인할 수 있는 사실만 적습니다.",
+            "외국인 환자를 받는다면 영어 등 다른 언어 페이지에도 같은 정보를 적습니다."
+          ]
+        },
+        {
+          "type": "p",
+          "content": "구조화 데이터(검색엔진이 읽기 쉽게 정리한 코드)도 도움이 됩니다. AI 검색에 필수는 아니지만, 병원 이름과 주소, 전화번호, 진료 시간을 구글이 정확히 이해하도록 돕습니다. 구글의 지역 업체(LocalBusiness) 구조화 데이터 문서는 이름(name)과 주소(address)를 필수 항목으로 정하고, 전화번호에는 국가번호와 지역번호를 함께 넣으라고 권합니다. 업종은 가능한 한 구체적인 유형을 고르라고 안내합니다."
+        },
+        {
+          "type": "h2",
+          "content": "5. AI용 글이라도 의료법은 똑같이 적용됩니다"
+        },
+        {
+          "type": "p",
+          "content": "AI가 우리 병원 홈페이지 문장을 그대로 가져다 보여 줄 수 있다는 점을 기억해야 합니다. 한국 병원 홈페이지의 글은 의료법 제56조의 의료광고 기준을 지켜야 하고, AI에 잘 나오게 하려고 쓴 FAQ도 예외가 아닙니다."
+        },
+        {
+          "type": "ul",
+          "content": "",
+          "items": [
+            "환자 후기나 치료 경험담을 올리지 않습니다.",
+            "치료 전후 사진으로 효과를 보여 주지 않습니다.",
+            "할인 가격이나 이벤트 가격을 미끼로 내세우지 않습니다.",
+            "\"최고\", \"1위\", \"가장 잘하는\" 같은 표현을 쓰지 않습니다.",
+            "전문의 자격이 없는 진료 분야에 \"전문\"이라는 말을 붙이지 않습니다."
+          ]
+        },
+        {
+          "type": "p",
+          "content": "\"AI가 추천하는 병원\" 같은 문구를 홈페이지에 직접 쓰는 것도 피하는 편이 안전합니다. 확인되지 않은 비교 표현으로 보일 수 있습니다. 사실을 담담하게 적은 글이 법적으로도 안전하고, AI가 인용하기에도 좋습니다."
+        },
+        {
+          "type": "h2",
+          "content": "6. 효과는 이렇게 확인합니다"
+        },
+        {
+          "type": "p",
+          "content": "구글은 서치 콘솔에서 AI 개요와 AI 모드를 통해 사람들이 콘텐츠를 어떻게 찾는지 볼 수 있다고 안내합니다. 한 달에 한 번 서치 콘솔 성과 보고서를 열어 어떤 검색어로 노출되는지 살펴보세요. GA4(구글 애널리틱스 4, 방문자 분석 도구)에서는 유입 경로에 chatgpt.com처럼 AI 서비스에서 넘어온 방문이 보이는 경우가 있습니다."
+        },
+        {
+          "type": "p",
+          "content": "가장 쉬운 방법은 직접 물어보는 것입니다. ChatGPT와 구글에 환자가 할 법한 질문을 넣어 보고, 우리 병원이 나오는지, 나온다면 진료 시간과 주소가 맞게 적혀 있는지 확인합니다. 틀린 정보가 보이면 홈페이지와 구글 비즈니스 프로필, 네이버 플레이스(네이버 지도와 검색에 나오는 업체 정보)의 내용부터 서로 똑같이 맞춰 둡니다. 여러 곳의 정보가 서로 다르면 AI도 어느 쪽이 맞는지 헷갈릴 수 있습니다."
+        },
+        {
+          "type": "h2",
+          "content": "7. 이번 달에 할 일 체크리스트"
+        },
+        {
+          "type": "ul",
+          "content": "",
+          "items": [
+            "구글 서치 콘솔에 등록하고 주요 페이지 색인 상태 확인하기",
+            "robots.txt에서 OAI-SearchBot이 막혀 있지 않은지 확인하기",
+            "진료 과목별 페이지에 환자 질문과 짧은 답변 넣기",
+            "진료 시간 · 주소 · 전화번호를 홈페이지, 구글, 네이버에서 똑같이 맞추기",
+            "병원 정보 구조화 데이터 넣기",
+            "모든 글을 의료법 제56조 기준으로 다시 읽어 보기"
+          ]
+        },
+        {
+          "type": "p",
+          "content": "Zoe Lumos는 한국과 미국의 병원 · 치과 홈페이지를 만들고 검색 설정을 관리하는 웹 에이전시입니다. 위 항목을 함께 점검해 보고 싶다면 문의해 주세요."
+        },
+        {
+          "type": "cta",
+          "content": "우리 병원 홈페이지가 구글 AI 개요와 ChatGPT 검색에 나올 준비가 되어 있는지 점검받아 보세요."
+        }
+      ],
+      "en": [
+        {
+          "type": "intro",
+          "content": "Patients are changing how they look for a clinic. Instead of typing keywords into Naver or Google, some ask ChatGPT a full question like \"Which dental clinic near Gangnam Station is open on Saturday afternoon?\" Others read the AI Overview summary at the top of Google results first. Getting your clinic's website cited as a source in these AI answers is called GEO (Generative Engine Optimization). This guide follows the official documentation from Google Search Central and OpenAI, and covers what a clinic can actually do and where Korean medical-ad law draws the line."
+        },
+        {
+          "type": "h2",
+          "content": "1. GEO is not a new technology"
+        },
+        {
+          "type": "p",
+          "content": "Since AI search arrived, you will hear claims that you need special AI files or new code. Google's own guidance is different. Its documentation on AI features says the usual SEO best practices still apply. You don't need new machine-readable files, AI text files, markup or Markdown to appear in Google Search, and there is no special schema.org markup required for generative AI search."
+        },
+        {
+          "type": "p",
+          "content": "So the first job for a clinic owner is simple. Make sure search engines can crawl and index the site, and that the things patients want to know are written clearly on the page. AI tools read and summarize text that already exists on the web. If something isn't written on your website, AI can't tell patients about it."
+        },
+        {
+          "type": "p",
+          "content": "What does change is the shape of the question. In a search box people type something short like \"Gangnam dentist.\" With AI they explain their situation: \"My child is scared of the dentist. Is there a clinic that offers sedation?\" Your website needs content that answers longer questions like that."
+        },
+        {
+          "type": "h2",
+          "content": "2. The basic requirements for Google AI Overviews"
+        },
+        {
+          "type": "p",
+          "content": "According to Google, a page must meet two conditions to be shown as a supporting link in AI Overviews and AI Mode. It must be indexed, which means Google has stored it. It must also be eligible to appear in regular results with a snippet, the short description under the title. Put simply, a page that shows up normally in Google Search can show up in AI answers too."
+        },
+        {
+          "type": "ul",
+          "content": "",
+          "items": [
+            "Register the site in Google Search Console, Google's free search management tool, and use URL Inspection to check that each treatment page is indexed.",
+            "Ask your web developer to confirm there is no stray noindex or nosnippet tag in the page code.",
+            "Don't publish clinic information only as a single image. Write it out as text, which search engines and AI read easily."
+          ]
+        },
+        {
+          "type": "h2",
+          "content": "3. Settings for ChatGPT search"
+        },
+        {
+          "type": "p",
+          "content": "ChatGPT's search features use OpenAI's search crawler, OAI-SearchBot. OpenAI's documentation states that sites which opt out of OAI-SearchBot will not be shown in ChatGPT search answers. The place to check is your robots.txt file, a small file that tells crawlers which parts of the site they may visit."
+        },
+        {
+          "type": "p",
+          "content": "There is a second name that is easy to confuse. GPTBot is the crawler used for training AI models. OpenAI says each setting works independently. If you don't want your clinic's content used for training, you can block GPTBot and still allow OAI-SearchBot. OpenAI notes that changes to robots.txt can take about 24 hours to be reflected in ChatGPT search."
+        },
+        {
+          "type": "tip",
+          "content": "Security plugins and hosting bot filters sometimes block AI search crawlers too. Ask your developer once: \"Is OAI-SearchBot blocked anywhere?\""
+        },
+        {
+          "type": "h2",
+          "content": "4. Clinic pages that AI can quote"
+        },
+        {
+          "type": "p",
+          "content": "AI looks for sentences that answer a question directly. A page that answers \"When can I eat after implant surgery?\" in one or two sentences is more likely to be picked as a source. A page made only of promotional slogans gives AI nothing to quote."
+        },
+        {
+          "type": "ul",
+          "content": "",
+          "items": [
+            "Give each treatment its own page and describe the process, time required and precautions in order.",
+            "Collect the questions patients actually ask on the phone and answer them in an FAQ.",
+            "Keep hours, closed days, address, parking, nearest subway station and phone number identical in the footer of every page.",
+            "In doctor bios, list only verifiable facts such as license, education and specialist certification.",
+            "If you see international patients, put the same information on your English and other language pages."
+          ]
+        },
+        {
+          "type": "p",
+          "content": "Structured data, code that organizes information for search engines, also helps. It is not required for AI search, but it helps Google read your clinic's name, address, phone number and hours correctly. Google's LocalBusiness structured data documentation lists name and address as required properties, recommends including the country code and area code in the phone number, and asks you to use the most specific business type available."
+        },
+        {
+          "type": "h2",
+          "content": "5. Medical-ad law applies to AI-focused content too"
+        },
+        {
+          "type": "p",
+          "content": "Remember that AI may show sentences from your website word for word. Website text for clinics in Korea must follow the advertising rules in Article 56 of the Medical Service Act, and an FAQ written to appear in AI answers is no exception."
+        },
+        {
+          "type": "ul",
+          "content": "",
+          "items": [
+            "No patient reviews or treatment testimonials.",
+            "No before-and-after photos used to show results.",
+            "No discount or event prices used as bait.",
+            "No words like \"best\", \"No. 1\" or \"top\".",
+            "No \"specialist\" (전문) wording for fields where the doctor holds no specialist license."
+          ]
+        },
+        {
+          "type": "p",
+          "content": "It is also safer not to write phrases like \"the clinic AI recommends\" on your own site. They can read as an unverified comparison claim. Plain, factual writing is the safer choice under the law, and it is also easier for AI to quote."
+        },
+        {
+          "type": "h2",
+          "content": "6. How to measure results"
+        },
+        {
+          "type": "p",
+          "content": "Google says Search Console lets you see how people find your content through AI experiences such as AI Overviews and AI Mode. Open the performance report once a month and look at which queries bring impressions. In GA4 (Google Analytics 4, a visitor analytics tool), traffic sources sometimes show visits from AI services such as chatgpt.com."
+        },
+        {
+          "type": "p",
+          "content": "The easiest check is to ask yourself. Type the questions a patient would ask into ChatGPT and Google, see whether your clinic appears, and if it does, whether the hours and address are correct. If something is wrong, start by making the details on your website, your Google Business Profile and your Naver Place listing (the business profile shown in Naver Map and search) match exactly. When sources disagree, AI may not know which one is right."
+        },
+        {
+          "type": "h2",
+          "content": "7. Checklist for this month"
+        },
+        {
+          "type": "ul",
+          "content": "",
+          "items": [
+            "Register in Google Search Console and check the index status of key pages",
+            "Confirm OAI-SearchBot is not blocked in robots.txt",
+            "Add patient questions with short answers to each treatment page",
+            "Make hours, address and phone number identical on your website, Google and Naver",
+            "Add clinic structured data",
+            "Reread every page against Article 56 of the Medical Service Act"
+          ]
+        },
+        {
+          "type": "p",
+          "content": "Zoe Lumos is a web agency that builds clinic and dental websites in Korea and the US and manages their search setup. Get in touch if you would like these items checked together."
+        },
+        {
+          "type": "cta",
+          "content": "Find out whether your clinic's website is ready for Google AI Overviews and ChatGPT search."
+        }
+      ]
+    }
+  },
   // 2026-12-02 — Multilingual clinic website for foreign patients (EN/JA/ZH): Google hreflang rules, MOHW 2025 foreign-patient figures, medical-ad law on foreign-language pages.
   {
     slug: "multilingual-clinic-website-foreign-patients-2026",

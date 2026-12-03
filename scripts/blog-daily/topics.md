@@ -7,7 +7,7 @@ Audience: doctors and clinics in Korea and the US, Korean B2B / apparel brands s
 - [x] 2026-11-30 medical-ad-pre-review-blog-instagram-naver-ads-2026 — 의료광고 사전심의: 블로그 · 인스타 · 네이버 광고 중 무엇이 심의 대상인가 (2026)
 - [x] 2026-12-01 google-business-profile-korean-american-dental-checklist-2026 — 미국 한인 치과 구글 비즈니스 프로필 최적화 체크리스트
 - [x] 2026-12-02 multilingual-clinic-website-foreign-patients-2026 — 외국인 환자를 위한 병원 다국어 홈페이지: 영어 · 일본어 · 중국어 페이지 만드는 법
-- [ ] ChatGPT · 구글 AI 개요에 우리 병원이 나오려면: 병원용 GEO(AI 검색 최적화) 가이드
+- [x] 2026-12-03 clinic-geo-chatgpt-google-ai-overviews-2026 — ChatGPT · 구글 AI 개요에 우리 병원이 나오려면: 병원용 GEO(AI 검색 최적화) 가이드
 - [ ] 미국 진출 한국 B2B 기업의 영문 홈페이지: 바이어가 보는 RFQ · MOQ · 인증 페이지
 - [ ] 한국 의류 · 유아복 브랜드 미국 진출: Shopify vs 아마존 vs 도매 사이트
 - [ ] 미국에서 어린이 제품 팔기: CPSIA · CPC 인증을 홈페이지에 표시하는 법
