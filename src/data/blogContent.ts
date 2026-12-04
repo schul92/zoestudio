@@ -43,6 +43,307 @@ export interface BlogPost {
 }
 
 const allBlogPosts: BlogPost[] = [
+  // 2026-12-04 — Korea-based B2B exporters: English site pages US buyers check (RFQ, MOQ, certifications). Sources: 21 CFR 807.39 / 1.242 / 710.8 (FDA registration ≠ approval), ISO help center + IAF CertSearch, OSHA NRTL program (29 CFR 1910.7), FCC equipment authorization (47 CFR Part 2), ICC Incoterms 2020.
+  {
+    slug: "korean-b2b-english-website-rfq-moq-certification-2026",
+    date: "2026-12-04",
+    updatedDate: "2026-12-04",
+    readTime: 9,
+    category: {
+      "en": "B2B & Wholesale",
+      "ko": "B2B & 도매"
+    },
+    title: {
+      "en": "English Website for Korean B2B Companies Entering the US: The RFQ, MOQ and Certification Pages Buyers Check (2026)",
+      "ko": "미국 진출 한국 B2B 기업의 영문 홈페이지: 바이어가 보는 RFQ · MOQ · 인증 페이지 (2026)"
+    },
+    metaDescription: {
+      "en": "What US buyers look for on a Korean supplier's English site: an RFQ form, clear MOQ and lead times, Incoterms, and certification claims (FDA, ISO, UL, FCC) worded correctly.",
+      "ko": "미국 바이어는 한국 공급사의 영문 홈페이지에서 무엇을 확인할까요? 견적 요청(RFQ) 폼, 최소 주문 수량(MOQ), 인코텀즈, FDA · ISO · UL · FCC 인증을 바르게 적는 법을 정리했습니다."
+    },
+    author: "Steve Song",
+    image: "/blog/korean-b2b-english-website-rfq-moq-certification-2026.png",
+    faq: [
+      {
+        "q": {
+          "en": "Can we write \"FDA approved\" on our English website because our facility is registered with the FDA?",
+          "ko": "FDA에 시설 등록을 했는데, 홈페이지에 \"FDA approved\"라고 써도 되나요?"
+        },
+        "a": {
+          "en": "No. FDA regulations say registration does not denote FDA approval of the establishment or its products, and presenting it as approval is treated as misleading. Write \"FDA-registered facility\" and add the registration details instead.",
+          "ko": "안 됩니다. FDA 규정은 시설 등록이 시설이나 제품에 대한 FDA 승인을 뜻하지 않는다고 적고 있고, 승인처럼 보이게 쓰면 오해를 부르는 표시로 봅니다. \"FDA-registered facility\"처럼 등록 사실만 적는 것이 맞습니다."
+        }
+      },
+      {
+        "q": {
+          "en": "Should we publish our MOQ and prices on the website?",
+          "ko": "최소 주문 수량(MOQ)과 가격을 홈페이지에 공개해야 하나요?"
+        },
+        "a": {
+          "en": "Publish the MOQ, or at least a range per product line, along with typical lead times. Prices can stay in the quote. Buyers use the MOQ to decide whether to send an RFQ at all, so hiding it mostly brings inquiries that go nowhere.",
+          "ko": "MOQ는 제품군별로 숫자나 범위를 적어 두는 것이 좋습니다. 가격은 견적서에서 알려 드려도 됩니다. 바이어는 MOQ를 보고 견적을 요청할지 말지 정하기 때문에, 숨기면 맞지 않는 문의만 늘어납니다."
+        }
+      },
+      {
+        "q": {
+          "en": "Is it enough to write \"ISO certified\" on the certification page?",
+          "ko": "인증 페이지에 \"ISO certified\"라고만 적으면 되나요?"
+        },
+        "a": {
+          "en": "Be more specific. ISO itself does not issue certificates; independent certification bodies do. Name the exact standard (for example ISO 9001:2015), the certification body, the scope and the expiry date, so a buyer can check it in the IAF CertSearch database.",
+          "ko": "더 구체적으로 적어야 합니다. ISO는 직접 인증서를 발급하지 않고, 독립된 인증기관이 발급합니다. ISO 9001:2015처럼 정확한 규격, 인증기관 이름, 인증 범위, 유효기간을 적어 두면 바이어가 IAF CertSearch에서 직접 확인할 수 있습니다."
+        }
+      }
+    ],
+    sections: {
+      "ko": [
+        {
+          "type": "intro",
+          "content": "미국 바이어는 처음 보는 한국 회사의 이메일을 받으면 먼저 회사 이름을 검색합니다. 그리고 영문 홈페이지를 열어 세 가지를 찾습니다. 우리 물량을 받아 줄 수 있는 회사인지, 미국에 팔아도 문제없는 제품인지, 견적은 어디로 요청하는지입니다. 한국어 홈페이지를 번역만 해 둔 영문 페이지에는 이 답이 없는 경우가 많습니다. 이 글은 미국 시장에 진출하려는 한국 제조사 · 무역회사 · 의류 OEM 회사가 영문 홈페이지에 꼭 넣어야 할 페이지를 정리했습니다. 인증 관련 내용은 FDA, ISO, OSHA, FCC가 공개한 공식 자료를 기준으로 했습니다."
+        },
+        {
+          "type": "h2",
+          "content": "1. 바이어가 영문 홈페이지에서 확인하는 것"
+        },
+        {
+          "type": "p",
+          "content": "미국 구매 담당자는 바쁩니다. 공급사 후보를 여러 곳 놓고 비교하기 때문에, 홈페이지에서 필요한 정보를 바로 찾지 못하면 다음 회사로 넘어갑니다. 회사 연혁이나 대표 인사말보다 먼저 보는 것은 거래 조건입니다."
+        },
+        {
+          "type": "ul",
+          "content": "",
+          "items": [
+            "무엇을 만들 수 있는가: 제품군, 소재, 가공 방식, OEM · ODM 가능 여부",
+            "얼마나, 얼마 만에: 최소 주문 수량(MOQ), 생산 기간(리드타임), 월 생산 능력",
+            "미국에 팔아도 되는가: 제품에 맞는 인증과 등록 정보",
+            "어떻게 연락하는가: 견적 요청(RFQ) 폼, 영어로 답하는 담당자 이메일"
+          ]
+        },
+        {
+          "type": "h2",
+          "content": "2. RFQ 페이지: 문의하기 폼과 견적 요청 폼은 다릅니다"
+        },
+        {
+          "type": "p",
+          "content": "RFQ는 Request for Quotation, 즉 견적 요청입니다. 많은 한국 회사 홈페이지에는 이름, 이메일, 내용만 적는 문의하기 폼이 있습니다. 이런 폼으로 들어온 문의는 다시 이메일을 몇 번 주고받아야 견적을 낼 수 있고, 그 사이에 바이어는 다른 공급사와 이야기를 시작합니다."
+        },
+        {
+          "type": "p",
+          "content": "견적 요청 폼에는 견적을 내는 데 필요한 항목을 처음부터 받으세요. 항목이 많아 보여도 바이어 입장에서는 한 번에 끝나는 편이 낫습니다."
+        },
+        {
+          "type": "ul",
+          "content": "",
+          "items": [
+            "회사명, 담당자, 회사 이메일, 국가와 주(州)",
+            "관심 제품 또는 제품군, 예상 수량, 희망 납기",
+            "희망 인도 조건(FOB, DDP 등)과 도착지",
+            "도면 · 사양서 · 참고 사진 파일 첨부",
+            "필요한 인증이나 시험 성적서가 있는지"
+          ]
+        },
+        {
+          "type": "tip",
+          "content": "견적 요청 폼 제출을 GA4(구글 애널리틱스 4, 구글의 무료 방문 분석 도구)에서 '전환'으로 잡아 두세요. 어떤 검색어와 어떤 나라에서 견적 요청이 들어오는지 숫자로 볼 수 있습니다."
+        },
+        {
+          "type": "h2",
+          "content": "3. MOQ · 리드타임 · 인코텀즈는 숨기지 말고 적습니다"
+        },
+        {
+          "type": "p",
+          "content": "MOQ(Minimum Order Quantity)는 한 번에 주문해야 하는 최소 수량입니다. 바이어는 MOQ를 보고 견적을 요청할지 말지 정합니다. 숫자를 숨기면 \"우리 회사와 맞지 않는 문의\"만 늘고, 맞는 바이어는 확인할 방법이 없어 떠납니다. 제품군별로 숫자나 범위를 적고, 샘플 주문이 가능한지, 샘플 기간은 얼마인지도 함께 적어 두세요. 가격은 견적서에서 알려 드려도 괜찮습니다."
+        },
+        {
+          "type": "p",
+          "content": "인도 조건도 미리 정리해 두면 좋습니다. 국제상업회의소(ICC)가 정한 인코텀즈 2020(Incoterms 2020)에는 모두 11가지 규칙이 있습니다. 많이 쓰는 것은 세 가지입니다. EXW는 공장이나 창고에서 물건을 넘기는 조건이고, FOB는 수출항에서 배에 실을 때 위험이 바이어에게 넘어가는 조건이며 바닷길 운송에만 씁니다. DDP는 판매자가 미국 수입 통관까지 마치고 바이어가 정한 장소까지 보내는 조건입니다. 인코텀즈는 대금 지급 방법은 정하지 않으니, 결제 조건은 따로 적어야 합니다."
+        },
+        {
+          "type": "h2",
+          "content": "4. 인증 페이지: 정확하게 적어야 신뢰가 생깁니다"
+        },
+        {
+          "type": "p",
+          "content": "인증 페이지는 바이어의 구매팀이나 품질팀이 꼼꼼히 봅니다. 과장된 표현은 오히려 신뢰를 잃게 만듭니다. 자주 틀리는 네 가지를 정리했습니다."
+        },
+        {
+          "type": "ul",
+          "content": "",
+          "items": [
+            "FDA: 식품 · 화장품 · 의료기기 시설을 FDA에 등록했다고 해서 FDA가 그 시설이나 제품을 승인한 것은 아닙니다. FDA 규정에 이 내용이 분명히 적혀 있고, 승인처럼 보이게 쓰면 오해를 부르는 표시로 봅니다. \"FDA approved\" 대신 \"FDA-registered facility\"로 적으세요. FDA는 의료기기 시설에 등록증을 발급하지 않는다고 안내하고 있으니, 대행사가 만든 '등록증' 이미지를 인증서처럼 올리는 것도 피하세요.",
+            "ISO: ISO는 규격을 만드는 기관이고 직접 인증하지 않습니다. 인증서는 독립된 인증기관이 발급합니다. \"ISO certified\" 대신 \"ISO 9001:2015 certified\"처럼 규격 번호와 연도를 적고, 인증기관 이름, 인증 범위, 유효기간을 함께 적으세요. 바이어는 IAF CertSearch라는 데이터베이스에서 직접 확인할 수 있습니다.",
+            "UL 등 안전 인증: 미국 직업안전보건청(OSHA)은 직접 제품을 시험하지 않고, 기준을 통과한 민간 시험기관을 NRTL(국가 인정 시험기관)로 인정합니다. NRTL은 인정받은 시험 규격 범위 안에서만 인증할 수 있습니다. 어느 기관에서 어떤 규격으로 인증받았는지, 어떤 모델이 해당되는지 적으세요.",
+            "FCC: 전파를 내는 전자제품은 미국에서 판매하거나 수입하기 전에 FCC 규정(47 CFR Part 2)에 따른 승인을 받아야 합니다. FCC ID가 있는 제품은 모델명과 FCC ID를 함께 적어 두면 바이어가 FCC 데이터베이스에서 바로 찾아볼 수 있습니다. 일부 제품은 FCC ID 없이 공급자 적합성 선언(SDoC) 방식으로 승인되니, 해당 방식도 그대로 적으세요."
+          ]
+        },
+        {
+          "type": "tip",
+          "content": "인증서 PDF를 올릴 때는 유효기간이 지난 파일이 없는지 1년에 한 번 확인하세요. 만료된 인증서가 걸려 있으면 바이어는 관리가 안 되는 회사로 봅니다."
+        },
+        {
+          "type": "h2",
+          "content": "5. 번역보다 중요한 것: 미국 바이어가 쓰는 단어"
+        },
+        {
+          "type": "p",
+          "content": "미국 바이어는 구글에서 영어로 공급사를 찾습니다. 한국어 제품명을 그대로 옮기면 바이어가 검색하는 단어와 달라 검색에 잡히지 않습니다. 예를 들어 의류라면 \"private label\", \"cut and sew manufacturer\" 같은 업계 표현을 씁니다. 제품 페이지 제목과 설명에 이런 영어 표현을 넣고, 제품 한 종류마다 페이지를 하나씩 만드는 편이 검색에 유리합니다."
+        },
+        {
+          "type": "p",
+          "content": "한국어 페이지와 영문 페이지를 함께 운영한다면 hreflang 태그를 넣으세요. hreflang은 검색엔진에 \"이 페이지의 한국어판과 영어판은 여기\"라고 알려 주는 표시입니다. 이 태그가 있으면 미국 바이어에게는 영문 페이지가, 한국 거래처에게는 한국어 페이지가 검색 결과에 나오기 쉬워집니다. 그리고 구글 서치 콘솔(구글이 무료로 제공하는 검색 관리 도구)에 영문 사이트를 등록해 페이지가 구글에 제대로 수집되는지 확인하세요."
+        },
+        {
+          "type": "h2",
+          "content": "6. 작은 신뢰 장치들"
+        },
+        {
+          "type": "ul",
+          "content": "",
+          "items": [
+            "회사 도메인 이메일(@회사명.com): 무료 메일 주소로 보낸 견적은 신뢰가 떨어지고 스팸함으로 가기 쉽습니다.",
+            "미국 연락처: 미국 지사, 창고, 영업 대리인이 있다면 주소와 전화번호를 적습니다. 없다면 미국 업무 시간에 답할 수 있는 시간을 적어 두세요.",
+            "공장 사진과 설비 목록: 실제 생산 라인 사진은 큰 설명 없이도 생산 능력을 보여 줍니다.",
+            "회신 기준: \"견적 요청은 영업일 기준 며칠 안에 답합니다\"처럼 약속한 만큼만 적고 지킵니다."
+          ]
+        },
+        {
+          "type": "h2",
+          "content": "정리: 먼저 손볼 순서"
+        },
+        {
+          "type": "p",
+          "content": "처음부터 사이트 전체를 새로 만들 필요는 없습니다. 견적 요청 폼, 제품군별 MOQ와 리드타임, 정확한 인증 페이지 세 가지부터 갖추고, 그다음 제품 페이지의 영어 표현과 hreflang을 정리하세요. Zoe Lumos는 미국에서 한영 홈페이지를 만들고 운영하는 회사로, 미국 진출을 준비하는 한국 B2B 기업의 영문 홈페이지도 함께 만들고 있습니다."
+        },
+        {
+          "type": "cta",
+          "content": "지금 영문 홈페이지에 RFQ · MOQ · 인증 정보가 제대로 들어가 있는지 무료로 봐 드립니다. 상담은 한국어로 합니다."
+        }
+      ],
+      "en": [
+        {
+          "type": "intro",
+          "content": "When a US buyer gets an email from a Korean company they have never heard of, the first thing they do is search the company name. Then they open the English website and look for three answers: can this supplier handle our volume, is the product cleared to sell in the US, and where do we request a quote. English pages that were simply translated from a Korean site rarely answer those questions. This guide covers the pages a Korean manufacturer, trading company or apparel OEM needs on its English website before entering the US market. Certification points are based on official material from the FDA, ISO, OSHA and the FCC."
+        },
+        {
+          "type": "h2",
+          "content": "1. What buyers check on your English site"
+        },
+        {
+          "type": "p",
+          "content": "Purchasing managers compare several suppliers at once. If they can't find what they need quickly, they move on. Trading terms come before company history or a message from the CEO."
+        },
+        {
+          "type": "ul",
+          "content": "",
+          "items": [
+            "What you make: product lines, materials, processes, OEM and ODM capability",
+            "How much and how fast: minimum order quantity (MOQ), lead time, monthly capacity",
+            "Whether it can be sold in the US: the registrations and certifications that apply",
+            "How to reach you: a request for quotation (RFQ) form and an English-speaking contact"
+          ]
+        },
+        {
+          "type": "h2",
+          "content": "2. The RFQ page: contact forms and quote forms are different"
+        },
+        {
+          "type": "p",
+          "content": "Many Korean company sites only have a contact form with name, email and message. Every inquiry from that form needs several rounds of email before you can quote, and in the meantime the buyer starts talking to another supplier."
+        },
+        {
+          "type": "p",
+          "content": "Ask for everything you need to quote up front. It looks like more fields, but buyers prefer to send one complete request."
+        },
+        {
+          "type": "ul",
+          "content": "",
+          "items": [
+            "Company, contact name, company email, country and state",
+            "Product or product line, estimated quantity, target delivery date",
+            "Preferred Incoterms (FOB, DDP and so on) and destination",
+            "Drawings, spec sheets or reference photos as attachments",
+            "Any certifications or test reports the buyer requires"
+          ]
+        },
+        {
+          "type": "tip",
+          "content": "Track RFQ form submissions as a conversion in GA4 (Google Analytics 4, Google's free analytics tool). You'll see which searches and countries actually produce quote requests."
+        },
+        {
+          "type": "h2",
+          "content": "3. Publish MOQ, lead times and Incoterms"
+        },
+        {
+          "type": "p",
+          "content": "Buyers use your MOQ to decide whether to send an RFQ at all. Hide it and you get more inquiries that don't fit, while the right buyers leave because they can't check. List an MOQ or range per product line, whether sample orders are possible and how long samples take. Prices can stay in the quote."
+        },
+        {
+          "type": "p",
+          "content": "State your delivery terms too. Incoterms 2020, published by the International Chamber of Commerce (ICC), has 11 rules. Three come up most. EXW means the buyer collects at your factory or warehouse. FOB means risk passes to the buyer once the goods are on board the vessel at the export port, and it is used for sea and inland waterway transport only. DDP means you deliver to the buyer's named place with US import clearance done. Incoterms don't cover payment, so list payment terms separately."
+        },
+        {
+          "type": "h2",
+          "content": "4. The certification page: precise wording builds trust"
+        },
+        {
+          "type": "p",
+          "content": "Purchasing and quality teams read this page closely, and overstated claims cost you credibility. Here are four common mistakes."
+        },
+        {
+          "type": "ul",
+          "content": "",
+          "items": [
+            "FDA: Registering a food, cosmetics or medical device facility with the FDA does not mean the FDA approved the facility or its products. FDA regulations say so directly and treat claims that imply approval as misleading. Write \"FDA-registered facility\" instead of \"FDA approved\". The FDA also says it does not issue registration certificates to device facilities, so don't post a consultant's \"certificate\" as if it were one.",
+            "ISO: ISO writes standards but does not certify companies; independent certification bodies do. Instead of \"ISO certified\", write the exact standard and year (for example \"ISO 9001:2015 certified\"), plus the certification body, scope and expiry date. Buyers can verify it in the IAF CertSearch database.",
+            "UL and other safety marks: OSHA does not test products itself. It recognizes private labs as Nationally Recognized Testing Laboratories (NRTLs), and each NRTL can only certify to the test standards in its scope of recognition. Say which lab certified which models to which standard.",
+            "FCC: Devices that emit radio frequency energy must be authorized under 47 CFR Part 2 before they are marketed or imported into the US. If a product has an FCC ID, list it next to the model name so buyers can look it up in the FCC database. Some products are authorized through a Supplier's Declaration of Conformity without an FCC ID; say so when that applies."
+          ]
+        },
+        {
+          "type": "tip",
+          "content": "Check once a year that no certificate PDF on the site has expired. An expired certificate tells buyers nobody is maintaining the page."
+        },
+        {
+          "type": "h2",
+          "content": "5. Use the words US buyers search"
+        },
+        {
+          "type": "p",
+          "content": "US buyers search Google in English. A direct translation of your Korean product names often doesn't match what they type. Apparel buyers, for example, search terms like \"private label\" and \"cut and sew manufacturer\". Put that language in page titles and descriptions, and give each product line its own page."
+        },
+        {
+          "type": "p",
+          "content": "If you run Korean and English versions, add hreflang tags. Hreflang tells search engines which page is the Korean version and which is the English one, so US buyers are more likely to see the English page and Korean partners the Korean page. Register the English site in Google Search Console (Google's free search management tool) and confirm the pages are indexed."
+        },
+        {
+          "type": "h2",
+          "content": "6. Small trust signals"
+        },
+        {
+          "type": "ul",
+          "content": "",
+          "items": [
+            "A company domain email (@yourcompany.com). Quotes from free email addresses look less credible and land in spam more often.",
+            "A US contact point. If you have a US office, warehouse or sales rep, list the address and phone. If not, state the hours you can respond during the US business day.",
+            "Factory photos and an equipment list. Real production-line photos show capacity without much explanation.",
+            "A response standard, such as replying to RFQs within a set number of business days. Promise only what you can keep."
+          ]
+        },
+        {
+          "type": "h2",
+          "content": "Where to start"
+        },
+        {
+          "type": "p",
+          "content": "You don't need to rebuild the whole site. Start with an RFQ form, MOQ and lead times per product line, and an accurate certification page. Then fix the English wording on product pages and add hreflang. Zoe Lumos is a US-based studio that builds and runs bilingual Korean-English websites, including English sites for Korean B2B companies preparing to enter the US."
+        },
+        {
+          "type": "cta",
+          "content": "We'll check for free whether your English website covers RFQ, MOQ and certification information properly, in Korean or English."
+        }
+      ]
+    }
+  },
   // 2026-12-03 — Clinic GEO guide: Google AI features doc (no special files/schema; indexed + snippet-eligible), OpenAI OAI-SearchBot vs GPTBot, LocalBusiness structured data, medical-ad law Art. 56.
   {
     slug: "clinic-geo-chatgpt-google-ai-overviews-2026",

@@ -146,6 +146,7 @@ export const PILLARS = {
       'korean-wholesale-distributor-credit-application-reorder-portal-memphis-2026',
       'b2b-wholesale-sales-rep-order-app-phoenix-2026',
       'b2b-email-deliverability-domain-trust-korean-wholesale-chicago-2026',
+      'korean-b2b-english-website-rfq-moq-certification-2026',
     ],
   },
   'kakaotalk-marketing': {
@@ -460,4 +461,6 @@ export const POST_TO_PILLAR: Record<string, PillarKey> = {
   // 2026-10-16 — B2B email deliverability / domain trust (SPF, DKIM, DMARC) for Korean-American
   // wholesale, import, and trading companies (Chicago — Albany Park / Lincolnwood / Niles)
   'b2b-email-deliverability-domain-trust-korean-wholesale-chicago-2026': 'website-cost',
+  // 2026-12-04 — Korea-based B2B exporters: English site RFQ / MOQ / certification pages
+  'korean-b2b-english-website-rfq-moq-certification-2026': 'website-cost',
 }
