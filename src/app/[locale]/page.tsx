@@ -2,7 +2,7 @@ import { Metadata } from 'next'
 import dynamic from 'next/dynamic'
 import HeaderWrapper from '@/components/layout/HeaderWrapper'
 import Footer from '@/components/layout/Footer'
-import HeroNew from '@/components/HeroNew'
+import PaperHero from '@/components/paper/PaperHero'
 import HomeContactStrip from '@/components/sections/HomeContactStrip'
 import TrustRibbon from '@/components/sections/TrustRibbon'
 import NewLaunch from '@/components/sections/NewLaunch'
@@ -283,7 +283,7 @@ export default function Home({ params }: { params: { locale: string } }) {
       ))}
       <HeaderWrapper locale={locale} />
       <main className="min-h-screen relative overflow-x-clip">
-        <HeroNew locale={locale} />
+        <PaperHero locale={locale} />
         <HomeContactStrip locale={locale} />
         <TrustRibbon locale={locale} />
         <NewLaunch locale={locale} />

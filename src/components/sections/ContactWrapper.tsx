@@ -220,8 +220,8 @@ export default function ContactWrapper({
         className="pointer-events-none absolute inset-0"
         style={{
           background: `
-            radial-gradient(40% 35% at 88% 12%, rgba(0,113,227, 0.22) 0%, rgba(0,113,227, 0) 60%),
-            radial-gradient(35% 30% at 8% 92%, rgba(0,113,227, 0.10) 0%, rgba(0,113,227, 0) 65%)
+            radial-gradient(40% 35% at 88% 12%, rgba(179,49,30, 0.06) 0%, rgba(179,49,30, 0) 60%),
+            radial-gradient(35% 30% at 8% 92%, rgba(179,49,30, 0.03) 0%, rgba(179,49,30, 0) 65%)
           `,
         }}
       />
@@ -230,7 +230,7 @@ export default function ContactWrapper({
         {/* Header — centered, single statement */}
         <div className="max-w-3xl mx-auto text-center mb-12 md:mb-16">
           <InView className="inline-flex items-center gap-3 overline text-ash mb-6">
-            <span className="inline-block w-1.5 h-1.5 rounded-full" style={{ background: '#0071E3' }} />
+            <span className="inline-block w-1.5 h-1.5 rounded-full" style={{ background: '#B3311E' }} />
             <span className="section-num not-italic text-ink font-normal">§ {sectionNumber}</span>
             <span className="h-px w-8 bg-hairline" />
             <span>{t.eyebrow}</span>
@@ -351,7 +351,7 @@ export default function ContactWrapper({
               <p className="text-[12px] leading-relaxed" style={{ color: 'var(--ash)' }}>
                 <span
                   className="inline-block w-1 h-1 rounded-full mr-2 align-middle"
-                  style={{ background: '#0071E3' }}
+                  style={{ background: '#B3311E' }}
                 />
                 {t.privacy}
               </p>
@@ -360,13 +360,13 @@ export default function ContactWrapper({
                   type="submit"
                   data-cursor={isKo ? '보내기' : 'Send'}
                   disabled={status === 'loading'}
-                  className="inline-flex items-center gap-3 px-8 py-[18px] rounded-full text-[15px] font-medium transition duration-300 hover:scale-[1.02] hover:shadow-[0_24px_50px_-16px_rgba(0,113,227,0.55)] active:scale-[.97] active:duration-100 disabled:opacity-60 disabled:cursor-not-allowed disabled:hover:scale-100"
+                  className="inline-flex items-center gap-3 px-8 py-[18px] rounded-full text-[15px] font-medium transition duration-300 hover:scale-[1.02] hover:shadow-[0_24px_50px_-16px_rgba(179,49,30,0.55)] active:scale-[.97] active:duration-100 disabled:opacity-60 disabled:cursor-not-allowed disabled:hover:scale-100"
                   // Always the primary colour: a grey "not yet valid" button read as disabled. Missing fields are
                   // explained under the field on submit instead.
                   style={{
                     background: 'var(--ink)',
                     color: 'var(--ivory)',
-                    boxShadow: '0 18px 40px -14px rgba(0,113,227,0.55), inset 0 0 0 1px rgba(255,255,255,0.08)',
+                    boxShadow: '0 18px 40px -14px rgba(179,49,30,0.55), inset 0 0 0 1px rgba(255,255,255,0.08)',
                   }}
                 >
                   {status === 'loading' ? (
@@ -449,7 +449,7 @@ export default function ContactWrapper({
                   <span
                     className="inline-flex items-center justify-center w-7 h-7 rounded-full text-[11px] font-medium"
                     style={{
-                      background: 'rgba(0,113,227, 0.12)',
+                      background: 'rgba(179,49,30, 0.12)',
                       color: 'var(--link)',
                     }}
                   >

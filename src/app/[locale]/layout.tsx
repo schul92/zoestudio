@@ -2,7 +2,12 @@ import type { Metadata, Viewport } from 'next'
 import { notFound } from 'next/navigation'
 import dynamic from 'next/dynamic'
 import { GeistSans } from 'geist/font/sans'
+import { Instrument_Serif, Noto_Serif_KR, IBM_Plex_Mono } from 'next/font/google'
 import '../globals.css'
+
+const ppSerif = Instrument_Serif({ weight: ['400'], style: ['normal', 'italic'], subsets: ['latin'], variable: '--font-pp-serif', display: 'swap' })
+const ppSerifKo = Noto_Serif_KR({ weight: ['400', '500', '600'], subsets: ['latin'], variable: '--font-pp-serif-ko', display: 'swap', preload: false })
+const ppMono = IBM_Plex_Mono({ weight: ['400', '500'], subsets: ['latin'], variable: '--font-pp-mono', display: 'swap' })
 import { seoConfig, structuredData } from '@/config/seo'
 import { ServiceProvider } from '@/context/ServiceContext'
 import GoogleAnalytics from '@/components/GoogleAnalytics'
@@ -143,9 +148,9 @@ export default function RootLayout({
   const locale = params.locale as 'en' | 'ko'
 
   return (
-    <html lang={locale} className="space">
+    <html lang={locale} className="paper">
       <head>
-        <meta name="theme-color" content="#000000" />
+        <meta name="theme-color" content="#F3EEE4" />
         {/* Scroll-reveal flag, set before first paint so off-screen reveals start paused instead of half-playing.
             Released after 2.5s if the scanner at the end of <body> never ran, so nothing can stay hidden. */}
         <script dangerouslySetInnerHTML={{ __html: REVEAL_FLAG }} />
@@ -213,9 +218,8 @@ export default function RootLayout({
         />
         {/* FAQPage schema moved to homepage only — Google requires FAQ content to be visible on the page */}
       </head>
-      <body className={`kn ${GeistSans.variable} font-sans text-ink antialiased`} style={{ position: 'relative' }}>
-        <div className="zl-stars" aria-hidden="true"><i /></div>
-        <AfterInteraction>
+      <body className={`kn ${GeistSans.variable} ${ppSerif.variable} ${ppSerifKo.variable} ${ppMono.variable} font-sans text-ink antialiased`} style={{ position: 'relative' }}>
+                <AfterInteraction>
           {process.env.NEXT_PUBLIC_GA_MEASUREMENT_ID && (
             <GoogleAnalytics GA_MEASUREMENT_ID={process.env.NEXT_PUBLIC_GA_MEASUREMENT_ID} />
           )}

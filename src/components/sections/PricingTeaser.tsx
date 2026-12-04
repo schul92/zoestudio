@@ -357,13 +357,13 @@ export default function PricingTeaser({ locale = 'en' }: { locale?: string }) {
               <div
                 className={`relative rounded-2xl p-7 md:p-8 h-full border transition-colors duration-300 ${
                   t.popular
-                    ? 'border-[#0071E3] bg-bone shadow-[0_24px_60px_-30px_rgba(0,113,227,0.45)]'
+                    ? 'border-[#B3311E] bg-bone shadow-[0_24px_60px_-30px_rgba(179,49,30,0.45)]'
                     : 'border-ink/10 bg-bone hover:border-ink/25'
                 }`}
               >
                 {t.popular && (
                   <span
-                    className="absolute -top-3 left-7 px-3 py-1 rounded-full bg-[#0071E3] text-white text-[11px] font-semibold uppercase"
+                    className="absolute -top-3 left-7 px-3 py-1 rounded-full bg-[#B3311E] text-white text-[11px] font-semibold uppercase"
                     style={{ letterSpacing: 'var(--ovl-track)' }}
                   >
                     {isKo ? '가장 인기' : 'Most popular'}
