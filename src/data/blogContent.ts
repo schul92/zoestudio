@@ -43,6 +43,289 @@ export interface BlogPost {
 }
 
 const allBlogPosts: BlogPost[] = [
+  // 2026-12-05 — Korean apparel / kidswear brands entering the US: Shopify vs Amazon vs wholesale (Faire). Sources: shopify.com/pricing, sell.amazon.com/pricing, Amazon Brand Registry eligibility, Faire brand help center + pricing update, CBP Federal Register 2025-16802 (de minimis suspension), FTC Textile Act labeling guide + rn.ftc.gov, CPSC CPC + tracking label FAQs.
+  {
+    slug: "korean-apparel-kids-brand-us-shopify-amazon-wholesale-2026",
+    date: "2026-12-05",
+    updatedDate: "2026-12-05",
+    readTime: 9,
+    category: {
+      "en": "E-commerce",
+      "ko": "이커머스"
+    },
+    title: {
+      "en": "Korean Apparel and Kidswear Brands Entering the US: Shopify vs Amazon vs Wholesale (2026)",
+      "ko": "한국 의류 · 유아복 브랜드 미국 진출: Shopify vs 아마존 vs 도매 사이트 (2026)"
+    },
+    metaDescription: {
+      "en": "Shopify, Amazon or wholesale marketplaces like Faire: fees, brand control, labeling and kids' product rules a Korean apparel brand should compare before entering the US.",
+      "ko": "한국 의류 · 유아복 브랜드가 미국에 진출할 때 Shopify, 아마존, Faire 같은 도매 사이트를 수수료, 브랜드 관리, 라벨 · 어린이 제품 규정 기준으로 비교했습니다."
+    },
+    author: "Steve Song",
+    image: "/blog/korean-apparel-kids-brand-us-shopify-amazon-wholesale-2026.png",
+    faq: [
+      {
+        "q": {
+          "en": "Should a Korean apparel brand start with Shopify or Amazon in the US?",
+          "ko": "한국 의류 브랜드는 미국에서 Shopify와 아마존 중 어디부터 시작해야 하나요?"
+        },
+        "a": {
+          "en": "It depends on where your customers come from. If you already have followers on Instagram or among Korean-American shoppers, start with your own Shopify store so you keep the customer data and brand. If nobody knows the brand yet and the product is easy to search for, Amazon brings traffic in exchange for higher fees. Many brands end up using both, with Shopify as the home base.",
+          "ko": "손님이 어디서 오는지에 따라 다릅니다. 인스타그램 팔로워나 미국 한인 고객이 이미 있다면 고객 정보와 브랜드를 지킬 수 있는 자체 Shopify 몰부터 여는 편이 낫습니다. 아직 브랜드를 아는 사람이 없고 검색으로 찾기 쉬운 제품이라면 아마존이 수수료를 받는 대신 방문자를 데려다줍니다. 결국 Shopify를 본진으로 두고 둘 다 쓰는 브랜드가 많습니다."
+        }
+      },
+      {
+        "q": {
+          "en": "Can we ship each US order directly from Korea without paying duties?",
+          "ko": "한국에서 미국 고객에게 하나씩 직접 보내면 관세가 없나요?"
+        },
+        "a": {
+          "en": "No longer. Under a CBP notice, the duty-free de minimis treatment for shipments of $800 or less was suspended for goods from every country starting August 29, 2025. Small parcels from Korea now face applicable duties, taxes and fees, so factor them into your price or ship in bulk to a US warehouse.",
+          "ko": "이제는 아닙니다. 미국 세관(CBP) 고시에 따라 2025년 8월 29일부터 모든 나라에서 들어오는 $800 이하 소액 화물의 면세 혜택이 중단되었습니다. 한국에서 보내는 작은 소포에도 관세와 수수료가 붙으므로, 가격에 반영하거나 미국 창고로 한꺼번에 보내는 방법을 함께 검토하세요."
+        }
+      },
+      {
+        "q": {
+          "en": "What extra rules apply to baby and kids' clothing in the US?",
+          "ko": "유아복 · 아동복은 미국에서 따로 지켜야 할 규정이 있나요?"
+        },
+        "a": {
+          "en": "Yes. The CPSC treats products designed primarily for children 12 or younger as children's products. They need testing at a CPSC-accepted third-party lab, a Children's Product Certificate (CPC), and permanent tracking labels on the product and its packaging. This applies on Shopify, Amazon and wholesale alike.",
+          "ko": "있습니다. 미국 소비자제품안전위원회(CPSC)는 주로 만 12세 이하 어린이를 위해 만든 제품을 어린이 제품으로 봅니다. CPSC가 인정한 외부 시험기관의 시험, 어린이 제품 인증서(CPC), 제품과 포장에 붙는 영구 추적 라벨이 필요합니다. Shopify, 아마존, 도매 어디서 팔든 똑같이 적용됩니다."
+        }
+      }
+    ],
+    sections: {
+      "ko": [
+        {
+          "type": "intro",
+          "content": "한국 의류 브랜드나 유아복 브랜드가 미국 진출을 준비할 때 가장 먼저 받는 질문이 있습니다. \"어디서 팔아야 하나요?\" 보통 세 가지 길이 있습니다. 자체 온라인몰을 여는 Shopify, 이미 손님이 모여 있는 아마존, 그리고 미국 편집숍과 소매점에 물건을 넘기는 Faire 같은 도매 사이트입니다. 셋은 수수료 구조도, 고객과의 관계도, 준비할 서류도 다릅니다. 이 글은 각 채널의 공식 요금 안내와 미국 정부 기관 자료를 바탕으로, 처음 미국에 나가는 브랜드가 무엇을 비교해야 하는지 정리했습니다."
+        },
+        {
+          "type": "h2",
+          "content": "1. 세 채널을 한눈에 보면"
+        },
+        {
+          "type": "ul",
+          "content": "",
+          "items": [
+            "Shopify: 우리 브랜드 이름으로 된 온라인몰입니다. 디자인, 가격, 고객 정보를 모두 우리가 가집니다. 대신 손님은 우리가 직접 데려와야 합니다.",
+            "아마존: 미국 사람들이 물건을 검색하는 곳입니다. 방문자는 많지만 수수료가 높고, 같은 화면에서 다른 브랜드와 가격으로 비교당합니다. 고객 연락처는 우리에게 오지 않습니다.",
+            "도매 사이트(Faire 등): 미국 편집숍, 부티크, 선물 가게 주인들이 새 브랜드를 찾는 곳입니다. 한 번에 여러 장씩 주문이 들어오고, 매장에 진열되면서 브랜드가 알려집니다. 대신 소매 가격보다 낮은 도매 가격으로 팔아야 합니다."
+          ]
+        },
+        {
+          "type": "h2",
+          "content": "2. Shopify: 브랜드의 집"
+        },
+        {
+          "type": "p",
+          "content": "Shopify 공식 요금표에 따르면 가장 기본인 Basic 요금제는 1년 단위로 결제하면 월 $29입니다. 미국에서 온라인 카드 결제 수수료는 Basic 기준 2.9% + 30센트입니다. 아마존처럼 판매 금액의 일정 비율을 떼어 가는 구조가 아니라서, 매출이 커질수록 남는 몫이 큽니다."
+        },
+        {
+          "type": "p",
+          "content": "Shopify의 가장 큰 장점은 고객 정보입니다. 누가 샀는지, 이메일과 주소가 우리에게 남습니다. 신상품이 나오면 다시 연락할 수 있고, 재구매가 쌓입니다. 의류는 사이즈가 맞으면 같은 브랜드를 또 사는 경우가 많아서 이 점이 특히 중요합니다."
+        },
+        {
+          "type": "p",
+          "content": "약점은 방문자입니다. 몰을 열어도 아무도 모르면 아무도 오지 않습니다. 인스타그램, 구글 검색, 광고로 손님을 직접 데려와야 합니다. 그래서 이미 인스타그램 팔로워가 있거나, 한국에서 알려진 브랜드라 미국 한인 고객이 이름으로 검색하는 경우에 Shopify부터 시작하는 것이 잘 맞습니다."
+        },
+        {
+          "type": "tip",
+          "content": "Shopify 몰을 열면 GA4(구글 애널리틱스 4, 구글의 무료 방문 분석 도구)를 연결해 두세요. 어느 나라, 어느 채널에서 온 손님이 실제로 구매하는지 숫자로 볼 수 있습니다."
+        },
+        {
+          "type": "h2",
+          "content": "3. 아마존: 방문자는 많고, 비용과 규칙도 많습니다"
+        },
+        {
+          "type": "p",
+          "content": "아마존 공식 요금 안내에 따르면 프로페셔널 판매자 요금제는 월 $39.99이고, 여기에 판매할 때마다 판매 수수료(referral fee)가 붙습니다. 의류 카테고리는 가격대별로 수수료율이 다릅니다. 판매가 $15 이하는 5%, $15 초과 $20 이하는 10%이고, $20를 넘는 제품은 더 높은 비율이 적용됩니다. 아마존 창고에서 배송까지 맡기는 FBA를 쓰면 보관료와 배송 대행료가 따로 듭니다. 수수료율은 바뀔 수 있으니 시작 전에 아마존 공식 수수료표를 꼭 확인하세요."
+        },
+        {
+          "type": "p",
+          "content": "브랜드를 지키려면 아마존 브랜드 레지스트리(Brand Registry)에 등록하는 것이 좋습니다. 등록하면 상품 페이지를 우리 브랜드가 관리하기 쉬워지고, 다른 판매자가 우리 브랜드 이름을 함부로 쓰는 것을 신고하기도 쉬워집니다. 등록하려면 판매할 나라에서 등록된 상표가 있거나, 아마존이 인정하는 방식으로 출원 중인 상표가 있어야 합니다. 미국 진출을 마음먹었다면 미국 특허상표청(USPTO) 상표 출원을 일찍 챙기세요."
+        },
+        {
+          "type": "p",
+          "content": "아마존은 검색으로 찾기 쉬운 제품에 유리합니다. 기본 티셔츠, 레깅스, 아기 내의처럼 사람들이 품목 이름으로 검색하는 옷입니다. 반대로 디자인과 브랜드 이야기가 중요한 옷은 검색 결과 화면에서 가격으로만 비교되기 쉽습니다."
+        },
+        {
+          "type": "h2",
+          "content": "4. 도매 사이트: 미국 매장에 들어가는 길"
+        },
+        {
+          "type": "p",
+          "content": "Faire는 미국과 여러 나라의 소매점 주인들이 브랜드 제품을 도매로 주문하는 사이트입니다. Faire 공식 도움말에 따르면 북미 밖에 있는 브랜드는 주문 금액의 15%를 기본 수수료로 내고, 새로운 소매점의 첫 주문에는 10%의 추천 수수료가 더해집니다. 그 소매점의 재주문부터는 다시 15%입니다. 브랜드가 직접 보낸 Faire Direct 링크로 가입한 소매점의 주문에는 수수료가 붙지 않습니다."
+        },
+        {
+          "type": "p",
+          "content": "도매의 장점은 한 번에 여러 장이 나가고, 실제 매장에 진열되면서 브랜드가 알려진다는 점입니다. 유아복은 선물용으로 편집숍에서 많이 팔리기 때문에 도매와 잘 맞는 편입니다. 다만 도매 가격으로 팔아도 남는 원가 구조여야 하고, 소매점이 재주문하려면 재고가 꾸준히 있어야 합니다."
+        },
+        {
+          "type": "h2",
+          "content": "5. 어느 채널이든 똑같이 필요한 것"
+        },
+        {
+          "type": "p",
+          "content": "채널을 고르기 전에 확인할 것이 세 가지 있습니다. 이 세 가지는 Shopify, 아마존, 도매 어디서 팔든 똑같이 적용됩니다."
+        },
+        {
+          "type": "ul",
+          "content": "",
+          "items": [
+            "의류 라벨: 미국 연방거래위원회(FTC) 규정에 따라 대부분의 의류에는 섬유 혼용률, 원산지, 제조사나 판매 책임 회사의 이름이 라벨에 있어야 합니다. 회사 이름 대신 FTC에서 발급하는 RN 번호를 쓸 수 있고, rn.ftc.gov에서 신청합니다. 세탁 방법을 적는 케어 라벨은 별도의 FTC 규정입니다.",
+            "유아복 · 아동복: 미국 소비자제품안전위원회(CPSC)는 주로 만 12세 이하 어린이를 위한 제품을 어린이 제품으로 봅니다. CPSC가 인정한 외부 시험기관에서 시험을 받고, 그 결과로 어린이 제품 인증서(CPC)를 발행해야 합니다. 제품과 포장에는 생산 정보를 담은 영구 추적 라벨도 필요합니다.",
+            "관세와 배송: 미국 세관(CBP) 고시에 따라 2025년 8월 29일부터 모든 나라에서 들어오는 $800 이하 소액 화물의 면세 혜택이 중단되었습니다. 한국에서 고객에게 한 벌씩 직접 보내는 방식은 이전보다 비용이 늘었으니, 가격에 반영하거나 미국 창고에 물량을 한꺼번에 보내는 방법을 함께 계산해 보세요."
+          ]
+        },
+        {
+          "type": "h2",
+          "content": "6. 우리 브랜드에 맞는 순서 고르기"
+        },
+        {
+          "type": "ul",
+          "content": "",
+          "items": [
+            "팔로워나 한인 고객층이 이미 있다: Shopify 몰을 본진으로 열고, 인스타그램과 구글 검색으로 손님을 데려옵니다.",
+            "아무도 모르지만 검색되는 기본 품목이 있다: 상표 출원을 먼저 하고, 아마존에서 몇 가지 품목으로 반응을 봅니다.",
+            "디자인이 뚜렷하고 선물용으로 좋다: 도매 사이트에 올려 미국 편집숍에 먼저 들어갑니다.",
+            "어느 경우든: 영문 Shopify 몰은 결국 필요합니다. 아마존 손님도, 도매 바이어도 브랜드 이름을 구글에 검색해 보기 때문입니다."
+          ]
+        },
+        {
+          "type": "tip",
+          "content": "자체 몰에는 상품마다 섬유 혼용률, 원산지, 사이즈표(인치 · 미국 사이즈)를 적어 두세요. 아마존이나 도매 페이지에서 넘어온 사람이 브랜드를 확인하는 곳이 결국 자체 몰입니다. 상품 정보를 구조화 데이터(검색엔진이 가격과 재고를 읽을 수 있게 정리한 코드)로 넣어 두면 구글 검색 결과에도 더 잘 표시됩니다."
+        },
+        {
+          "type": "h2",
+          "content": "정리"
+        },
+        {
+          "type": "p",
+          "content": "처음부터 세 채널을 모두 할 필요는 없습니다. 우리 손님이 어디서 오는지 먼저 정하고, 한 채널에서 시작하세요. 그 전에 라벨, 어린이 제품 인증, 관세 비용 세 가지는 어느 채널이든 먼저 정리해야 합니다. Zoe Lumos는 미국에서 한영 홈페이지와 Shopify 몰을 만들고 운영하는 회사로, 미국에 진출하는 한국 브랜드의 영문 몰도 함께 만들고 있습니다."
+        },
+        {
+          "type": "cta",
+          "content": "우리 브랜드에 맞는 미국 판매 채널과 Shopify 몰 구성을 무료로 상담해 드립니다. 상담은 한국어로 합니다."
+        }
+      ],
+      "en": [
+        {
+          "type": "intro",
+          "content": "When a Korean apparel or kidswear brand starts planning a US launch, the first question is usually \"where do we sell?\" There are three common routes: your own online store on Shopify, Amazon where shoppers already are, and wholesale marketplaces like Faire that sell to US boutiques and gift shops. Each one has a different fee structure, a different relationship with the customer and different paperwork. This guide compares them using each platform's official pricing pages and US government sources, for brands selling in the US for the first time."
+        },
+        {
+          "type": "h2",
+          "content": "1. The three channels at a glance"
+        },
+        {
+          "type": "ul",
+          "content": "",
+          "items": [
+            "Shopify: an online store under your own brand. You control design, pricing and customer data. You also have to bring every visitor yourself.",
+            "Amazon: where Americans search for products. Lots of traffic, higher fees, and your listing sits next to competitors compared on price. Customer contact details stay with Amazon.",
+            "Wholesale marketplaces (Faire and others): where US boutique, gift shop and concept store owners look for new brands. Orders come in multiples and your product gets seen on real shelves, but you sell at wholesale prices."
+          ]
+        },
+        {
+          "type": "h2",
+          "content": "2. Shopify: your brand's home"
+        },
+        {
+          "type": "p",
+          "content": "Shopify's pricing page lists the Basic plan at $29 a month when billed yearly, with a US online card rate of 2.9% + 30¢ on Basic. There is no percentage cut of each sale like a marketplace takes, so you keep more as revenue grows."
+        },
+        {
+          "type": "p",
+          "content": "The biggest advantage is customer data. You know who bought, and you have their email and address. You can tell them about new arrivals and build repeat sales. That matters a lot in apparel, where people who find a size that fits tend to buy the same brand again."
+        },
+        {
+          "type": "p",
+          "content": "The weakness is traffic. A new store with an unknown name gets no visitors until you bring them through Instagram, Google search or ads. Shopify-first works best when you already have followers or a brand that Korean-American shoppers search by name."
+        },
+        {
+          "type": "tip",
+          "content": "Connect GA4 (Google Analytics 4, Google's free analytics tool) when the store goes live, so you can see which countries and channels actually produce purchases."
+        },
+        {
+          "type": "h2",
+          "content": "3. Amazon: plenty of traffic, plenty of costs and rules"
+        },
+        {
+          "type": "p",
+          "content": "Amazon's pricing page lists the Professional selling plan at $39.99 a month plus a referral fee on every sale. Clothing uses tiered rates: 5% for items priced at $15 or less, 10% for items over $15 up to $20, and a higher rate above $20. Fulfillment by Amazon (FBA) adds storage and fulfillment fees on top. Fees change, so check Amazon's current fee schedule before you price anything."
+        },
+        {
+          "type": "p",
+          "content": "To protect the brand, enroll in Amazon Brand Registry. It gives you more control over your product pages and makes it easier to report sellers misusing your brand name. Eligibility requires a registered trademark in the country where you sell, or a pending application that Amazon accepts. If the US is in your plans, start the USPTO trademark filing early."
+        },
+        {
+          "type": "p",
+          "content": "Amazon suits items people search for by category name, like basic tees, leggings or baby bodysuits. Clothing that sells on design and brand story tends to get reduced to a price comparison on the search results page."
+        },
+        {
+          "type": "h2",
+          "content": "4. Wholesale marketplaces: getting into US stores"
+        },
+        {
+          "type": "p",
+          "content": "Faire connects brands with independent retailers who order wholesale. According to Faire's help center, brands based outside North America pay a 15% commission, plus a 10% referral fee on the first order from a new retailer. Reorders from that retailer go back to 15%. Orders from retailers who sign up through the brand's own Faire Direct link carry no commission."
+        },
+        {
+          "type": "p",
+          "content": "Wholesale moves several units per order and puts your product on real shelves where people discover it. Baby clothing sells well as a gift in boutiques, which makes it a natural fit. Your costs have to work at wholesale prices, though, and retailers will only reorder if you keep stock available."
+        },
+        {
+          "type": "h2",
+          "content": "5. What every channel requires"
+        },
+        {
+          "type": "p",
+          "content": "Three things apply whether you sell on Shopify, Amazon or wholesale. Sort them out before choosing a channel."
+        },
+        {
+          "type": "ul",
+          "content": "",
+          "items": [
+            "Garment labels: under FTC rules, most textile products need labels showing fiber content, country of origin and the identity of the manufacturer or business responsible. You can use an FTC-issued RN number instead of your company name; apply at rn.ftc.gov. Care labels are covered by a separate FTC rule.",
+            "Baby and kids' clothing: the CPSC treats products designed primarily for children 12 or younger as children's products. They need testing at a CPSC-accepted third-party lab, a Children's Product Certificate (CPC) based on those results, and permanent tracking labels on the product and its packaging.",
+            "Duties and shipping: under a CBP notice, duty-free de minimis treatment for shipments of $800 or less was suspended for goods from every country starting August 29, 2025. Shipping single orders from Korea now costs more, so build duties into your price or compare sending bulk inventory to a US warehouse."
+          ]
+        },
+        {
+          "type": "h2",
+          "content": "6. Picking the right order for your brand"
+        },
+        {
+          "type": "ul",
+          "content": "",
+          "items": [
+            "You already have followers or a Korean-American customer base: open a Shopify store as your home base and drive traffic from Instagram and Google.",
+            "Nobody knows the brand, but you have searchable basics: file the trademark first, then test a few items on Amazon.",
+            "Distinctive designs that work as gifts: list on a wholesale marketplace and get into US boutiques first.",
+            "In every case: you will need an English Shopify store eventually, because Amazon shoppers and wholesale buyers both search your brand name on Google."
+          ]
+        },
+        {
+          "type": "tip",
+          "content": "On your own store, list fiber content, country of origin and a size chart in inches and US sizes for every product. Add structured data (code that lets search engines read price and stock) so products show up better in Google results."
+        },
+        {
+          "type": "h2",
+          "content": "Summary"
+        },
+        {
+          "type": "p",
+          "content": "You don't need all three channels on day one. Decide where your customers come from and start with one. Before any of that, get labels, children's product certification and duty costs in order, because they apply everywhere. Zoe Lumos builds and runs bilingual Korean-English websites and Shopify stores in the US, including English stores for Korean brands entering the US market."
+        },
+        {
+          "type": "cta",
+          "content": "Get a free consultation on the right US sales channel and Shopify setup for your brand. We consult in Korean and English."
+        }
+      ]
+    }
+  },
   // 2026-12-04 — Korea-based B2B exporters: English site pages US buyers check (RFQ, MOQ, certifications). Sources: 21 CFR 807.39 / 1.242 / 710.8 (FDA registration ≠ approval), ISO help center + IAF CertSearch, OSHA NRTL program (29 CFR 1910.7), FCC equipment authorization (47 CFR Part 2), ICC Incoterms 2020.
   {
     slug: "korean-b2b-english-website-rfq-moq-certification-2026",

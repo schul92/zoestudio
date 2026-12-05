@@ -147,6 +147,7 @@ export const PILLARS = {
       'b2b-wholesale-sales-rep-order-app-phoenix-2026',
       'b2b-email-deliverability-domain-trust-korean-wholesale-chicago-2026',
       'korean-b2b-english-website-rfq-moq-certification-2026',
+      'korean-apparel-kids-brand-us-shopify-amazon-wholesale-2026',
     ],
   },
   'kakaotalk-marketing': {
@@ -463,4 +464,6 @@ export const POST_TO_PILLAR: Record<string, PillarKey> = {
   'b2b-email-deliverability-domain-trust-korean-wholesale-chicago-2026': 'website-cost',
   // 2026-12-04 — Korea-based B2B exporters: English site RFQ / MOQ / certification pages
   'korean-b2b-english-website-rfq-moq-certification-2026': 'website-cost',
+  // 2026-12-05 — Korean apparel / kidswear brands: Shopify vs Amazon vs wholesale (Faire)
+  'korean-apparel-kids-brand-us-shopify-amazon-wholesale-2026': 'website-cost',
 }
