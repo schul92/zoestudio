@@ -11,18 +11,18 @@ export default function CaseScroll({ locale = 'en' }: { locale?: string }) {
   const steps: Step[] = [
     {
       n: '01',
-      title: isKo ? '문제 — 아름답지만 아무도 찾지 못하는 사이트' : 'The problem — beautiful, and invisible.',
-      sub: isKo ? '느린 페이지, 검색 노출 없음, 주문은 전화로만.' : 'Slow pages, no search visibility, orders only by phone.',
+      title: isKo ? '전: 검색에 안 잡히던 사이트' : 'Before: a site Google could not find',
+      sub: isKo ? '페이지가 느렸고, 주문은 전화로만 받았습니다.' : 'Pages were slow and orders came in by phone only.',
     },
     {
       n: '02',
-      title: isKo ? '재구축 — 이중언어 + Shopify' : 'The rebuild — bilingual + Shopify.',
-      sub: isKo ? '6주. 모바일 우선, 구조화 데이터, 로컬 SEO까지.' : 'Six weeks. Mobile-first, structured data, local SEO.',
+      title: isKo ? 'Shopify로 다시 만듦 (한 · 영)' : 'Rebuilt on Shopify, English and Korean',
+      sub: isKo ? '6주 걸렸습니다. 휴대폰 화면부터 만들고 로컬 SEO를 넣었습니다.' : 'It took six weeks. Phone layout first, then local SEO.',
     },
     {
       n: '03',
-      title: isKo ? '결과 — 3개월 안에 $10,000+ 매출' : 'The result — $10,000+ within three months.',
-      sub: isKo ? '검색 노출 5배. 이제 주문이 알아서 들어옵니다.' : 'Five times the search visibility. Orders arrive on their own.',
+      title: isKo ? '후: 3개월 안에 매출 $10,000+' : 'After: $10,000+ in sales within three months',
+      sub: isKo ? '검색 노출은 6주 만에 5배가 됐습니다.' : 'Search visibility went up 5× in six weeks.',
     },
   ]
 

@@ -13,39 +13,39 @@ type Step = {
 const steps: Step[] = [
   {
     no: '01',
-    title: { en: 'Discover', ko: '발견' },
+    title: { en: 'Talk', ko: '상담' },
     weeks: { en: 'Week 1', ko: '1주차' },
     body: {
-      en: 'A kickoff conversation — we listen to your business, customers, and goals. In Korean or English.',
-      ko: '사업, 고객, 목표를 경청합니다. 한국어 · 영어 모두 가능.',
+      en: 'We ask who your customers are and what you want the site to do. In English or Korean.',
+      ko: '어떤 손님이 오는지, 사이트로 무엇을 하고 싶은지 듣습니다. 한국어 · 영어 모두 됩니다.',
     },
     bullets: {
-      en: ['Brand discovery', 'Audience mapping', 'Goals + KPIs'],
-      ko: ['브랜드 발견', '타겟 분석', '목표 · KPI'],
+      en: ['Your customers', 'Pages you need', 'What counts as a result'],
+      ko: ['손님 파악', '필요한 페이지', '목표 정하기'],
     },
     Illo: IlloDiscover,
   },
   {
     no: '02',
-    title: { en: 'Design', ko: '설계' },
+    title: { en: 'Draft', ko: '시안' },
     weeks: { en: 'Weeks 2 — 3', ko: '2 — 3주차' },
     body: {
-      en: 'Editorial direction, bilingual copy, wireframes and high-fidelity screens. Reviewed together, twice.',
-      ko: '에디토리얼 디렉션, 이중언어 카피, 와이어프레임, 시안. 함께 두 번 리뷰.',
+      en: 'Page layout, English and Korean copy, then the actual screens. We review them with you twice.',
+      ko: '화면 구성과 한 · 영 문구를 잡고 실제 화면 시안을 만듭니다. 같이 두 번 고칩니다.',
     },
     bullets: {
-      en: ['Art direction', 'Wireframes', 'UI + Type system'],
-      ko: ['아트 디렉션', '와이어프레임', 'UI · 타입 시스템'],
+      en: ['Layout', 'Copy', 'Screens'],
+      ko: ['화면 구성', '문구', '시안'],
     },
     Illo: IlloDesign,
   },
   {
     no: '03',
-    title: { en: 'Build', ko: '개발' },
+    title: { en: 'Build', ko: '제작' },
     weeks: { en: 'Weeks 4 — 5', ko: '4 — 5주차' },
     body: {
-      en: 'Next.js or Shopify, SEO + GEO on day one, structured data, hreflang. Built to be fast and found.',
-      ko: 'Next.js · Shopify. 첫날부터 SEO · GEO, 구조화 데이터, hreflang. 빠르고, 검색되게.',
+      en: 'Built in Next.js or Shopify, then registered with Google and Naver on launch day.',
+      ko: 'Next.js나 Shopify로 만들고, 오픈 날 구글 · 네이버에 등록합니다.',
     },
     bullets: {
       en: ['Next.js / Shopify', 'SEO + GEO', 'CMS training'],
@@ -55,11 +55,11 @@ const steps: Step[] = [
   },
   {
     no: '04',
-    title: { en: 'Grow', ko: '성장' },
+    title: { en: 'Care', ko: '관리' },
     weeks: { en: 'Week 6 →', ko: '6주차 →' },
     body: {
-      en: 'Launch, monitor, iterate. Monthly reports, ads, and content support that compounds.',
-      ko: '런칭 · 모니터링 · 개선. 월간 리포트, 광고, 콘텐츠 지원으로 복리 성장.',
+      en: 'After launch we watch rankings and inquiries and send a one-page report each month.',
+      ko: '오픈 후 순위와 문의를 보고 매달 한 장짜리 리포트를 드립니다.',
     },
     bullets: {
       en: ['Launch', 'Ads + content', 'Monthly reports'],
@@ -91,11 +91,11 @@ export default function Process({
             </InView>
             <h2 className="font-display text-display-lg text-ink tracking-luxury">
               <InView as="span" className="mask-row">
-                <span className="mask-rise block">{isKo ? '6주,' : 'Six weeks,'}</span>
+                <span className="mask-rise block">{isKo ? '상담부터 오픈까지' : 'First call to launch:'}</span>
               </InView>
               <InView as="span" className="mask-row" delay={150}>
                 <span className="mask-rise block italic font-light text-gold fraunces-soft">
-                  {isKo ? '네 개의 장면.' : 'four movements.'}
+                  {isKo ? '보통 6주.' : 'about six weeks.'}
                 </span>
               </InView>
             </h2>
@@ -104,7 +104,7 @@ export default function Process({
             <InView as="p" className="reveal text-body-lg text-graphite leading-[1.7] max-w-xl">
               <span>
                 {isKo
-                  ? '모든 프로젝트는 대화에서 시작해 런칭 후 성장까지. 복잡한 과정을 단순하게, 투명하게 진행합니다.'
+                  ? '시안은 계약 전에 먼저 보여드리고, 단계마다 두 번 고칠 수 있습니다. 오픈 뒤에는 원하시면 월 관리로 이어집니다.'
                   : 'Every engagement begins with a conversation and ends with something that keeps compounding. Simple phases, transparent handoffs.'}
               </span>
             </InView>

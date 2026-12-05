@@ -170,12 +170,12 @@ export default function SelectedWork({
             <p className="text-[15px] font-semibold text-gold">
               {isKo ? '작업' : 'Selected Work'}
               <span className="ml-2 text-ash font-normal tabular-nums">
-                · {isKo ? `${projects.length}개 도판` : `${String(projects.length).padStart(2, '0')} plates`}
+                · {isKo ? `${projects.length}곳` : `${projects.length} sites`}
               </span>
             </p>
             <h2 id="work-title" className="mt-3 font-display text-display-lg text-ink text-balance">
-              {isKo ? '한 줄로 읽는 ' : 'An index '}
-              <em>{isKo ? '작업의 색인.' : 'of the work.'}</em>
+              {isKo ? '지금까지 만든 ' : 'Sites we built: '}
+              <em>{isKo ? `사이트 ${projects.length}곳.` : `${projects.length} of them.`}</em>
             </h2>
           </div>
           <Link href={`${prefix}/portfolio`} className="btn-ghost self-start md:self-auto">
@@ -266,7 +266,7 @@ export default function SelectedWork({
 
         <div className="mt-16 md:mt-20 flex flex-col md:flex-row md:items-center justify-between gap-6">
           <p className="text-[22px] md:text-[28px] font-semibold tracking-[-0.035em] text-ink max-w-xl">
-            {isKo ? '150개 이상의 프로젝트. 다음은 당신의 차례입니다.' : 'A hundred and fifty projects in. Your move.'}
+            {isKo ? '비슷한 업종 사례가 궁금하면 업종만 알려주세요.' : 'Want an example from your field? Tell us what you do.'}
           </p>
           <Link href={`${prefix}/#contact`} className="btn-ink">
             {isKo ? '프로젝트 시작' : 'Start yours'}

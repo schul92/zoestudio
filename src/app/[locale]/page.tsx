@@ -6,7 +6,6 @@ import HeroNew from '@/components/HeroNew'
 import HomeContactStrip from '@/components/sections/HomeContactStrip'
 import TrustRibbon from '@/components/sections/TrustRibbon'
 import NewLaunch from '@/components/sections/NewLaunch'
-import FloatingDevices from '@/components/sections/FloatingDevices'
 import CaseScroll from '@/components/sections/CaseScroll'
 import AtAGlance, { atAGlanceFaqSchema } from '@/components/sections/AtAGlance'
 import { seoConfig, structuredData } from '@/config/seo'
@@ -287,7 +286,6 @@ export default function Home({ params }: { params: { locale: string } }) {
         <HomeContactStrip locale={locale} />
         <TrustRibbon locale={locale} />
         <NewLaunch locale={locale} />
-        <FloatingDevices locale={locale as 'en' | 'ko'} />
         <Services locale={locale} />
         <SelectedWork locale={locale} sectionNumber="02" />
         <AtAGlance locale={locale} />

@@ -103,8 +103,8 @@ export default function Services({ locale = 'en' }: { locale?: string }) {
         <div data-reveal className="text-center max-w-3xl mx-auto">
           <p className="text-[15px] font-semibold text-gold">{isKo ? '서비스' : 'Disciplines'}</p>
           <h2 id="services-title" className="mt-3 font-display text-display-lg text-ink text-balance">
-            {isKo ? '조용하게, ' : 'Quiet craft, '}
-            <em>{isKo ? '그러나 단단하게.' : 'loud results.'}</em>
+            {isKo ? '주로 만드는 건 ' : 'Mostly we build '}
+            <em>{isKo ? '병원과 B2B 홈페이지.' : 'clinic and B2B websites.'}</em>
           </h2>
           <p className="mt-5 text-body-lg text-graphite">{t.services.subtitle}</p>
         </div>
@@ -154,10 +154,10 @@ export default function Services({ locale = 'en' }: { locale?: string }) {
 
         <div className="mt-16 md:mt-20 flex flex-col md:flex-row items-start md:items-center justify-between gap-6">
           <p className="text-[22px] md:text-[28px] font-semibold tracking-[-0.035em] text-ink max-w-xl">
-            {isKo ? '필요한 건 딱 하나면 충분합니다.' : 'Start with one. Grow into the rest.'}
+            {isKo ? '어떤 게 맞는지 모르겠으면 지금 사이트 주소만 보내주세요.' : 'Not sure which fits? Send us your current site address.'}
           </p>
           <Link href={`${prefix}/#contact`} className="btn-ink">
-            {isKo ? '상담 요청' : 'Begin a conversation'}
+            {isKo ? '상담 요청' : 'Ask us'}
           </Link>
         </div>
       </div>

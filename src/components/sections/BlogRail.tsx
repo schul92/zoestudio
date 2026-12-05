@@ -154,20 +154,20 @@ export default function BlogRail({
           <h2 className="md:col-span-8 font-display text-[clamp(2rem,5vw,4rem)] leading-[1.05] tracking-luxury text-ink m-0">
             {isKo ? (
               <>
-                실전 사례와{' '}
-                <span className="italic font-light text-gold">정직한 숫자.</span>
+                최근{' '}
+                <span className="italic font-light text-gold">블로그 글.</span>
               </>
             ) : (
               <>
-                Real cases,{' '}
-                <span className="italic font-light text-gold">honest numbers.</span>
+                From the{' '}
+                <span className="italic font-light text-gold">blog.</span>
               </>
             )}
           </h2>
           <p className="md:col-span-4 text-graphite leading-[1.6]">
             {isKo
-              ? '실제 클라이언트 데이터, 앱 개발 비용 가이드, 한인 비즈니스를 위한 SEO 전략 — 모두 우리 작업장에서 직접 작성합니다.'
-              : 'Real client data, app development cost guides, and SEO strategy for Korean-American businesses — all written from our actual work.'}
+              ? '고객 사이트 데이터, 비용, 네이버 · 구글 검색 등록 방법을 정리해 둡니다.'
+              : 'Client data, costs, and how to get listed on Google and Naver.'}
           </p>
         </div>
 

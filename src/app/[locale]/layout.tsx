@@ -214,7 +214,6 @@ export default function RootLayout({
         {/* FAQPage schema moved to homepage only — Google requires FAQ content to be visible on the page */}
       </head>
       <body className={`kn ${GeistSans.variable} font-sans text-ink antialiased`} style={{ position: 'relative' }}>
-        <div className="zl-stars" aria-hidden="true"><i /></div>
         <AfterInteraction>
           {process.env.NEXT_PUBLIC_GA_MEASUREMENT_ID && (
             <GoogleAnalytics GA_MEASUREMENT_ID={process.env.NEXT_PUBLIC_GA_MEASUREMENT_ID} />

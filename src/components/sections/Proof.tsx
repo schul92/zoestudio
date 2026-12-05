@@ -5,24 +5,24 @@ import ScrubText from '@/components/ui/motion/ScrubText'
 
 const metrics = [
   {
-    label: { en: 'Average organic traffic lift', ko: '평균 유기 트래픽 증가' },
-    value: '312',
-    suffix: '%',
-    sub: { en: 'within 90 days', ko: '90일 이내' },
+    label: { en: 'TJ Flowers revenue after the rebuild', ko: 'TJ Flowers 리빌드 후 매출' },
+    value: '$10,000',
+    suffix: '+',
+    sub: { en: 'within 3 months', ko: '3개월 안에' },
     chart: [8, 12, 14, 20, 28, 42, 60, 78, 100] as number[],
   },
   {
-    label: { en: 'Page speed (Lighthouse)', ko: '페이지 속도 (Lighthouse)' },
-    value: '98',
-    suffix: '/100',
-    sub: { en: 'median across launches', ko: '런칭 기준 중앙값' },
+    label: { en: 'Share of TJ Flowers sales from Google search', ko: 'TJ Flowers 매출 중 구글 검색 비중' },
+    value: '68',
+    suffix: '%',
+    sub: { en: 'Shopify data, bots excluded', ko: 'Shopify 데이터, 봇 제외' },
     chart: [92, 95, 94, 96, 97, 97, 98, 98, 98] as number[],
   },
   {
-    label: { en: 'Conversion uplift', ko: '전환율 상승' },
-    value: '2.4',
+    label: { en: 'Search visibility', ko: '검색 노출' },
+    value: '5',
     suffix: '×',
-    sub: { en: 'vs. prior site', ko: '이전 사이트 대비' },
+    sub: { en: 'in 6 weeks', ko: '6주 만에' },
     chart: [10, 12, 18, 22, 28, 36, 48, 58, 72] as number[],
   },
 ]
@@ -45,15 +45,15 @@ export default function Proof({
             <InView className="flex items-center gap-3 overline text-ash mb-6 hair-draw pb-4">
               <span className="section-num not-italic text-ink font-normal">§ {sectionNumber}</span>
               <span className="h-px w-10 bg-hairline" />
-              <span>{isKo ? '실제 결과' : 'In the numbers'}</span>
+              <span>{isKo ? '실제 숫자' : 'Real numbers'}</span>
             </InView>
             <h2 className="font-display text-display-lg text-ink tracking-luxury">
               <InView as="span" className="mask-row">
-                <span className="mask-rise block">{isKo ? '디자인은 기본,' : 'Craft is table stakes.'}</span>
+                <span className="mask-rise block">{isKo ? '맨해튼 꽃집 한 곳의' : 'One Manhattan florist,'}</span>
               </InView>
               <InView as="span" className="mask-row" delay={150}>
                 <span className="mask-rise block italic font-light text-gold fraunces-soft">
-                  {isKo ? '결과가 증거입니다.' : 'Results prove the work.'}
+                  {isKo ? '3개월.' : 'three months.'}
                 </span>
               </InView>
             </h2>
@@ -62,8 +62,8 @@ export default function Proof({
             {/* Scroll-scrubbed statement: words light up as the reader arrives. */}
             <ScrubText className="text-body-lg text-graphite leading-[1.7] max-w-xl">
               {isKo
-                ? '아름다운 디자인은 시작일 뿐. 우리의 작업은 검색에서 발견되고, 방문자를 고객으로 전환하는 사이트를 만들어냅니다.'
-                : 'Beautiful design is a beginning. Our engagements deliver sites that get found in search and turn visitors into customers.'}
+                ? 'TJ Flowers의 Shopify 데이터입니다. 리빌드 후 매출의 68%가 구글 검색에서 왔고, ChatGPT를 거쳐 들어온 주문도 있었습니다.'
+                : 'These are TJ Flowers’ Shopify numbers. After the rebuild, 68% of sales came from Google search, and some orders came in through ChatGPT.'}
             </ScrubText>
           </div>
         </div>

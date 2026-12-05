@@ -1162,3 +1162,11 @@ html[data-rv] [data-reveal]:not([data-in]) .ent-pkt { animation-play-state: paus
    near-normal value. Used by labels that set letter-spacing: var(--ovl-track). */
 :root { --ovl-track: .18em; }
 html:lang(ko) { --ovl-track: .04em; }
+
+/* Unslop (2026-12): no starfield, no planet glow, no gradient-filled headline text. */
+.zl-stars { display: none !important; }
+.zl-foot::before, .zl-foot::after { display: none; }
+.zl-foot { border-top: 1px solid rgba(255,255,255,.12); }
+.zl-wordmark { background: none; color: #F5F5F7; -webkit-text-fill-color: #F5F5F7; opacity: .9; }
+.lh-accent, .shimmer-gold { background: none !important; -webkit-text-fill-color: currentColor !important; color: inherit !important; animation: none !important; }
+.aurora-blob, .hero-glow, .cta-halo, .btn-sheen { display: none !important; }

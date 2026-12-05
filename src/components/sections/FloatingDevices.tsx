@@ -21,15 +21,15 @@ export default function FloatingDevices({ locale = 'en' }: { locale?: 'en' | 'ko
     <section className="bg-bone section-pad" aria-labelledby="work-in-motion">
       <div className="container-edge">
         <div data-reveal className="text-center max-w-3xl mx-auto">
-          <p className="text-[15px] font-semibold text-gold">{isKo ? '움직이는 작업' : 'Work in motion'}</p>
+          <p className="text-[15px] font-semibold text-gold">{isKo ? '최근 오픈' : 'Recent launches'}</p>
           <h2 id="work-in-motion" className="mt-3 font-display text-display-lg text-ink text-balance">
-            {isKo ? '화면 위에서 ' : 'Live on the '}
-            <em>{isKo ? '살아있는 작업.' : 'open web.'}</em>
+            {isKo ? '2026년 11월에 ' : 'Opened in '}
+            <em>{isKo ? '문 연 세 곳.' : 'November 2026.'}</em>
           </h2>
           <p className="mt-5 text-body-lg text-graphite">
             {isKo
-              ? '최근 런칭된 사이트들 — 에디토리얼 디렉션, 이중언어 카피, 실제 비즈니스 결과.'
-              : 'Recent launches — editorial direction, bilingual copy, real business outcomes.'}
+              ? '서울 영등포 치과, 조지아 둘루스 메드스파, 뉴저지 새들브룩 네일살롱 가구 제조사.'
+              : 'A dental clinic in Seoul, a med spa in Duluth, Georgia, and a salon furniture maker in Saddle Brook, NJ.'}
           </p>
         </div>
 
@@ -61,8 +61,8 @@ export default function FloatingDevices({ locale = 'en' }: { locale?: 'en' | 'ko
         <div className="mt-14 md:mt-20 flex flex-col md:flex-row md:items-center md:justify-between gap-6">
           <p className="text-[20px] md:text-[24px] font-semibold tracking-[-0.03em] text-ink max-w-xl text-balance">
             {isKo
-              ? '사이트는 화면 안의 이미지가 아닙니다 — 매일 고객과 대화하는 존재입니다.'
-              : 'A website is not an image on a screen — it is a presence that talks to your customer every day.'}
+              ? '세 곳 모두 지금 운영 중인 사이트입니다. 직접 열어보셔도 됩니다.'
+              : 'All three are live. Open them and click around.'}
           </p>
           <Link href={`${prefix}/portfolio`} className="btn-ghost self-start md:self-auto">
             {isKo ? '전체 작업' : 'View all work'} <span aria-hidden>›</span>

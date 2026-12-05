@@ -1,16 +1,14 @@
-import LumosHero, { type LumosCopy } from '@/components/home/LumosHero'
-import LumosFirstFrame from '@/components/home/LumosFirstFrame'
-import { FRAMES_DESKTOP, FRAMES_MOBILE } from '@/components/home/lumosFrames'
-
-const SEQ_DESKTOP = { dir: FRAMES_DESKTOP.dir, count: FRAMES_DESKTOP.count, maxDpr: 2 }
-const SEQ_MOBILE = { dir: FRAMES_MOBILE.dir, count: FRAMES_MOBILE.count, maxDpr: 2 }
+import Image from 'next/image'
+import Link from 'next/link'
 
 const copy = {
   en: {
-    eyebrow: 'Bilingual EN/KR studio · US & Korea',
-    h1Lead: 'Websites for doctors',
-    h1Accent: '& B2B companies.',
-    sub: 'Practice websites that turn searches into booked patients. B2B sites, portals and system integrations that win and keep accounts. One bilingual team.',
+    eyebrow: 'Zoe Lumos · Fort Lee, NJ · English and Korean',
+    h1: 'We build websites for clinics and B2B companies.',
+    sub: 'Most recently a 132-page dental site in four languages for Seoul Choice Dental, a med spa in Georgia and a salon furniture maker in New Jersey. Every site is registered with Google and Naver on launch day.',
+    shotAlt: 'Seoul Choice Dental home page, built by Zoe Lumos',
+    shotName: 'Seoul Choice Dental ↗',
+    shotMeta: 'Seoul · opened Nov 2026 · 4 languages, 132 pages',
     cta1: 'Start your project',
     cta2: 'Medical & dental websites',
     cta2Href: '/industries/korean-medical-dental',
@@ -26,10 +24,12 @@ const copy = {
     ],
   },
   ko: {
-    eyebrow: '한·영 이중언어 웹 스튜디오 · 미국 · 한국',
-    h1Lead: '의사·병원·B2B',
-    h1Accent: '웹사이트 전문.',
-    sub: '검색이 진료 예약으로 이어지는 병원 홈페이지. 거래처를 얻고 지키는 B2B 사이트·포털·시스템 연동. 한·영 이중언어로 한 팀이 만듭니다.',
+    eyebrow: '조이루모스 · 뉴저지 포트리 · 한국어와 영어',
+    h1: '병원과 B2B 회사 홈페이지를 만듭니다.',
+    sub: '최근에는 서울초이스치과의원 4개 국어 132페이지, 조지아 메드스파, 뉴저지 네일살롱 가구 제조사 사이트를 오픈했습니다. 오픈 날 구글 · 네이버 검색 등록까지 합니다.',
+    shotAlt: '조이루모스가 만든 서울초이스치과의원 홈페이지 첫 화면',
+    shotName: '서울초이스치과의원 ↗',
+    shotMeta: '서울 영등포 · 2026년 11월 오픈 · 4개 국어 132페이지',
     cta1: '프로젝트 시작하기',
     cta2: '병원·치과 홈페이지 보기',
     cta2Href: '/ko/industries/병원-홈페이지-제작',
@@ -63,22 +63,45 @@ export default function HeroNew({ locale = 'en' }: { locale?: string }) {
   const ko = locale === 'ko'
   const t = ko ? copy.ko : copy.en
   const prefix = ko ? '/ko' : ''
-  const hero: LumosCopy = {
-    eyebrow: t.eyebrow,
-    h1Lead: t.h1Lead,
-    h1Accent: t.h1Accent,
-    sub: t.sub,
-    cta1: t.cta1,
-    cta2: t.cta2,
-    cta2Href: t.cta2Href,
-    scroll: t.scroll,
-    sceneLabel: t.sceneLabel,
-    captions: t.captions.map((c) => ({ ...c })),
-  }
 
   return (
     <>
-      <LumosHero t={hero} prefix={prefix} desktop={SEQ_DESKTOP} mobile={SEQ_MOBILE} firstFrame={<LumosFirstFrame />} />
+      <section className="pt-28 md:pt-36 pb-4" aria-labelledby="hero-title">
+        <div className="container-edge grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-14 items-center">
+          <div className="lg:col-span-5 min-w-0">
+            <p className="text-[13px] text-ash">{t.eyebrow}</p>
+            <h1 id="hero-title" className="mt-5 text-[clamp(2.4rem,5.6vw,4.6rem)] leading-[1.05] tracking-[-0.045em] font-semibold text-ink text-balance">
+              {t.h1}
+            </h1>
+            <p className="mt-6 text-[17px] md:text-[18px] leading-[1.65] text-graphite max-w-[34rem]">{t.sub}</p>
+            <div className="mt-9 flex flex-wrap items-center gap-x-6 gap-y-4">
+              <Link href={`${prefix}/#contact`} className="btn-ink">
+                {t.cta1} <span aria-hidden>→</span>
+              </Link>
+              <Link href={t.cta2Href} className="text-[15px] text-ink underline underline-offset-[6px] decoration-1 decoration-[color:var(--line)] hover:decoration-current">
+                {t.cta2}
+              </Link>
+            </div>
+          </div>
+          <figure className="lg:col-span-7 min-w-0 m-0">
+            <a href="https://www.seoulchoicedent.com/" target="_blank" rel="noopener noreferrer" className="block overflow-hidden rounded-[10px] border border-[color:var(--line)]">
+              <Image
+                src="/portfolio/seoul-choice-dental-live.jpg"
+                alt={t.shotAlt}
+                width={1600}
+                height={1000}
+                priority
+                sizes="(max-width: 1024px) 92vw, 760px"
+                className="w-full h-auto block"
+              />
+            </a>
+            <figcaption className="mt-3 flex flex-wrap justify-between gap-x-6 gap-y-1 text-[13px] text-ash">
+              <span className="text-ink">{t.shotName}</span>
+              <span>{t.shotMeta}</span>
+            </figcaption>
+          </figure>
+        </div>
+      </section>
       <section className="bg-ivory pt-14 md:pt-20" aria-label={t.logosLabel}>
         <div className="container-edge pb-6 border-b border-hairline">
           <p className="text-center text-[13px] text-ash">{t.logosLabel}</p>

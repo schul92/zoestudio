@@ -66,8 +66,8 @@ export default function AtAGlance({ locale = 'en' }: { locale?: string }) {
       <div className="container-edge">
         <p className="text-[15px] font-semibold text-gold">{isKo ? '한눈에 보기' : 'At a glance'}</p>
         <h2 id="glance-title" className="mt-3 font-display text-display-lg text-ink text-balance">
-          {isKo ? '자주 묻는 네 가지, ' : 'Four answers, '}
-          <em>{isKo ? '짧게.' : 'up front.'}</em>
+          {isKo ? '자주 받는 ' : 'Common '}
+          <em>{isKo ? '질문.' : 'questions.'}</em>
         </h2>
         <dl data-reveal-group className="mt-12 md:mt-14 grid grid-cols-1 md:grid-cols-2 gap-5 md:gap-6">
           {items.map((it) => (

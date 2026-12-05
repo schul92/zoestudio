@@ -17,9 +17,9 @@ type Status = 'idle' | 'loading' | 'success' | 'error'
 const copy = {
   en: {
     eyebrow: 'Inquiries',
-    headlineLead: 'Start',
-    headlineAccent: 'a conversation.',
-    sub: "We reply within one business day, in English or Korean. No templates — every project begins with a real reply, not an auto-responder.",
+    headlineLead: 'Tell us',
+    headlineAccent: 'about the project.',
+    sub: 'We reply within one business day, in English or Korean.',
     labels: {
       name: 'Your name',
       email: 'Email',
@@ -69,9 +69,9 @@ const copy = {
   },
   ko: {
     eyebrow: '상담 신청',
-    headlineLead: '대화로',
-    headlineAccent: '시작합니다.',
-    sub: '영업일 기준 1일 이내에 한국어 또는 영어로 회신드립니다. 템플릿 답장 X — 실 사람이 직접 읽고 답합니다.',
+    headlineLead: '프로젝트',
+    headlineAccent: '문의.',
+    sub: '영업일 기준 1일 안에 한국어나 영어로 답장드립니다.',
     labels: {
       name: '이름',
       email: '이메일',
@@ -114,7 +114,7 @@ const copy = {
     },
     nextLabel: '다음 단계',
     nextSteps: [
-      ['오늘', '실 사람이 메시지를 직접 읽고 영업일 1일 이내 답장.'],
+      ['오늘', '메시지를 읽고 영업일 1일 안에 답장드립니다.'],
       ['2-3일차', '비즈니스와 목표 이해를 위한 30분 통화.'],
       ['1주 차', '범위, 일정, 확정 견적 포함 서면 제안서.'],
     ] as [string, string][],
