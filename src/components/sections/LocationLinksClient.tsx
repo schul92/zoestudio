@@ -38,12 +38,12 @@ export default function LocationLinksClient({
             <h2 className="font-display text-display-lg text-ink tracking-luxury">
               <InView as="span" className="mask-row">
                 <span className="mask-rise block">
-                  {isKo ? '비즈니스가' : 'Wherever your'}
+                  {isKo ? '지역별' : 'Pages by'}
                 </span>
               </InView>
               <InView as="span" className="mask-row" delay={150}>
                 <span className="mask-rise block italic font-light text-gold fraunces-soft">
-                  {isKo ? '있는 곳이라면.' : 'business lives.'}
+                  {isKo ? '안내 페이지.' : 'state and city.'}
                 </span>
               </InView>
             </h2>

@@ -328,11 +328,11 @@ export default function PricingTeaser({ locale = 'en' }: { locale?: string }) {
             <h2 className="font-display text-[clamp(28px,3.6vw,48px)] leading-[1.05] tracking-[-0.02em] text-ink m-0">
               {isKo ? (
                 <>
-                  견적 없이도 <span className="italic font-light text-link">시작가가 보입니다.</span>
+                  제작은 <span className="italic font-light text-link">$500부터.</span>
                 </>
               ) : (
                 <>
-                  Transparent pricing, <span className="italic font-light text-link">no quote dance.</span>
+                  Builds start at <span className="italic font-light text-link">$500.</span>
                 </>
               )}
             </h2>

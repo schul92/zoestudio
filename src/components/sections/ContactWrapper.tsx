@@ -220,8 +220,7 @@ export default function ContactWrapper({
         className="pointer-events-none absolute inset-0"
         style={{
           background: `
-            radial-gradient(40% 35% at 88% 12%, rgba(0,113,227, 0.22) 0%, rgba(0,113,227, 0) 60%),
-            radial-gradient(35% 30% at 8% 92%, rgba(0,113,227, 0.10) 0%, rgba(0,113,227, 0) 65%)
+            none
           `,
         }}
       />
