@@ -436,6 +436,7 @@ A: Yes — two free tools, no signup required: a Free Website Audit (instant Goo
 
 ## Recent Essays (cite-worthy, all bilingual EN+KO)
 
+- Selling Children's Products in the US: How to Show CPSIA and CPC Compliance on Your Website (2026) (미국 어린이 제품 CPSIA · CPC 홈페이지 표시법): /blog/kids-product-cpsia-cpc-website-display-2026
 - Korean Apparel and Kidswear Brands Entering the US: Shopify vs Amazon vs Wholesale (2026) (한국 의류 · 유아복 브랜드 미국 진출 채널 비교): /blog/korean-apparel-kids-brand-us-shopify-amazon-wholesale-2026
 - English Website for Korean B2B Companies Entering the US: The RFQ, MOQ and Certification Pages Buyers Check (2026) (미국 진출 한국 B2B 기업 영문 홈페이지): /blog/korean-b2b-english-website-rfq-moq-certification-2026
 - How to Get Your Clinic into ChatGPT and Google AI Overviews: A GEO Guide for Clinics (2026) (병원용 GEO · AI 검색 최적화 가이드): /blog/clinic-geo-chatgpt-google-ai-overviews-2026

@@ -43,6 +43,351 @@ export interface BlogPost {
 }
 
 const allBlogPosts: BlogPost[] = [
+  // 2026-12-06 — Selling children's products in the US: how CPSIA / CPC / tracking labels / choking warnings show up on a website. Sources: cpsc.gov CPC page (7 elements, eFiling banner), CPSC Common Ecommerce Safety Violations, CPSC tracking-label page, 16 CFR 1500.19 / 1500.20 (LII).
+  {
+    slug: "kids-product-cpsia-cpc-website-display-2026",
+    date: "2026-12-06",
+    updatedDate: "2026-12-06",
+    readTime: 8,
+    category: {
+      "en": "E-commerce",
+      "ko": "이커머스"
+    },
+    title: {
+      "en": "Selling Children's Products in the US: How to Show CPSIA and CPC Compliance on Your Website (2026)",
+      "ko": "미국에서 어린이 제품 팔기: CPSIA · CPC 인증을 홈페이지에 표시하는 법 (2026)"
+    },
+    metaDescription: {
+      "en": "What CPSC rules mean for your online store: Children's Product Certificates, tracking labels, choking hazard warnings on product pages and July 2026 eFiling.",
+      "ko": "미국에서 만 12세 이하 어린이 제품을 온라인으로 팔 때 어린이 제품 인증서(CPC), 추적 라벨, 질식 위험 경고를 홈페이지 어디에 어떻게 보여줘야 하는지 정리했습니다."
+    },
+    author: "Steve Song",
+    image: "/blog/kids-product-cpsia-cpc-website-display-2026.png",
+    faq: [
+      {
+        "q": {
+          "en": "Do we have to post our Children's Product Certificate publicly on our website?",
+          "ko": "어린이 제품 인증서(CPC)를 홈페이지에 공개해야 하나요?"
+        },
+        "a": {
+          "en": "CPSC says a CPC must accompany each product or shipment, be furnished to each distributor or retailer, and be available to CPSC or CBP on request. It also says you can meet this electronically, for example through a dedicated website URL listed on your invoice, or by email. A public page is one option, not the only one.",
+          "ko": "CPSC는 CPC가 제품이나 선적마다 함께 가야 하고, 유통사와 소매점에 제공되어야 하며, CPSC나 미국 세관(CBP)이 요청하면 보여줄 수 있어야 한다고 안내합니다. 이것을 전자 방식, 예를 들어 송장에 적은 전용 웹 주소나 이메일로 해도 된다고 합니다. 공개 페이지는 여러 방법 중 하나입니다."
+        }
+      },
+      {
+        "q": {
+          "en": "Do we send our CPC to the CPSC for approval?",
+          "ko": "CPC는 CPSC에 제출해서 승인을 받아야 하나요?"
+        },
+        "a": {
+          "en": "No. According to CPSC, you do not submit the CPC to the agency and it does not need CPSC approval. It must be in English, contain seven required elements and be based on testing by a CPSC-accepted third-party lab. Separately, since July 8, 2026 importers of most regulated products must eFile certificate data with CBP.",
+          "ko": "아닙니다. CPSC 안내에 따르면 CPC는 기관에 제출하지 않고 승인도 필요 없습니다. 영어로, 7가지 필수 항목을 담아, CPSC가 인정한 외부 시험기관의 결과를 근거로 작성하면 됩니다. 다만 이와 별도로 2026년 7월 8일부터 대부분의 규제 제품 수입자는 인증서 정보를 세관에 전자 신고(eFiling)해야 합니다."
+        }
+      },
+      {
+        "q": {
+          "en": "Does a choking hazard warning have to appear on our online product page?",
+          "ko": "질식 위험 경고 문구를 온라인 상품 페이지에도 넣어야 하나요?"
+        },
+        "a": {
+          "en": "Yes, if the packaging needs one. Under 16 CFR 1500.20, toys and games with small parts, latex balloons, small balls or marbles that require a cautionary statement must carry the same statement in advertising that offers a direct way to buy, and that includes websites where shoppers can order online.",
+          "ko": "포장에 경고가 필요한 제품이라면 그렇습니다. 미국 연방규정 16 CFR 1500.20에 따라 작은 부품, 라텍스 풍선, 작은 공, 구슬이 들어간 장난감과 게임은 바로 구매할 수 있는 광고에도 같은 경고를 넣어야 하고, 온라인 주문이 되는 웹사이트도 여기에 포함됩니다."
+        }
+      }
+    ],
+    sections: {
+      "ko": [
+        {
+          "type": "intro",
+          "content": "한국에서 잘 팔리던 유아복, 장난감, 아이 식기를 미국 온라인몰에서 팔려고 하면 꼭 부딪히는 단어가 있습니다. CPSIA와 CPC입니다. CPSIA는 2008년에 만들어진 미국 소비자제품안전개선법이고, CPC는 그 법에 따라 만드는 어린이 제품 인증서입니다. 많은 사장님이 \"인증서를 받으면 끝\"이라고 생각하지만, 실제로는 인증서를 누구에게 어떻게 보여주는지, 상품 페이지에 무엇을 적어야 하는지까지 이어집니다. 이 글은 미국 소비자제품안전위원회(CPSC)의 공식 안내와 연방규정을 바탕으로, 홈페이지와 온라인몰에서 챙겨야 할 부분만 정리했습니다. 법률 자문이 아니라 웹사이트를 만드는 입장에서 본 체크리스트입니다."
+        },
+        {
+          "type": "h2",
+          "content": "1. 우리 제품이 \"어린이 제품\"인가요?"
+        },
+        {
+          "type": "p",
+          "content": "CPSC는 주로 만 12세 이하 어린이를 위해 디자인되었거나 그런 용도로 만든 제품을 어린이 제품으로 봅니다. 유아복, 아동복, 장난감, 아기 식기, 어린이용 학용품이 대표적입니다. 어른과 아이가 함께 쓰는 제품은 디자인, 포장, 광고에서 누구를 대상으로 하는지에 따라 판단이 달라질 수 있습니다. 그래서 상품 설명에 \"우리 아이를 위한\" 같은 표현을 쓰는 순간, 그 제품은 어린이 제품으로 보일 가능성이 커집니다. 홈페이지 문구도 규정 판단의 재료가 된다는 점을 기억하세요."
+        },
+        {
+          "type": "h2",
+          "content": "2. CPC는 무엇이고, 무엇을 담아야 하나요"
+        },
+        {
+          "type": "p",
+          "content": "CPC는 \"이 제품이 미국 어린이 제품 안전 규정을 지킨다\"고 미국 제조사나 수입자가 직접 서명하는 서류입니다. CPSC가 인정한 외부 시험기관에서 받은 시험 결과가 근거가 되어야 합니다. CPSC에 제출하거나 승인을 받는 서류는 아니고, 정해진 양식도 없습니다. 대신 영어로 써야 하고, 아래 7가지 항목이 정확하게 들어가야 합니다."
+        },
+        {
+          "type": "ul",
+          "content": "",
+          "items": [
+            "어떤 제품에 대한 인증서인지 (제품 식별 정보)",
+            "제품이 지키는 CPSC 어린이 제품 안전 규정 목록",
+            "인증하는 미국 제조사 또는 수입자 정보",
+            "시험 기록을 보관하는 담당자의 연락처",
+            "제조 날짜와 장소",
+            "시험 날짜와 장소",
+            "시험을 맡은 CPSC 인정 외부 시험기관 정보"
+          ]
+        },
+        {
+          "type": "p",
+          "content": "CPSC는 CPC가 제품이나 선적마다 함께 가야 하고, 유통사와 소매점에 제공되어야 하며, CPSC나 미국 세관(CBP)이 요청하면 보여줄 수 있어야 한다고 안내합니다. 종이로 줘도 되고, 송장에 적어 둔 전용 웹 주소나 이메일로 전자 방식으로 줘도 된다고 합니다. 바로 이 부분에서 홈페이지가 역할을 합니다."
+        },
+        {
+          "type": "h2",
+          "content": "3. 홈페이지에 CPC를 두는 방법"
+        },
+        {
+          "type": "p",
+          "content": "법이 모든 고객에게 CPC를 공개하라고 정한 것은 아닙니다. 하지만 미국 편집숍, 도매 바이어, 아마존 같은 판매처는 거의 항상 CPC를 요구합니다. 메일로 매번 PDF를 찾아 보내는 대신, 홈페이지에 정리해 두면 일이 훨씬 줄어듭니다. 많이 쓰는 방법은 세 가지입니다."
+        },
+        {
+          "type": "ul",
+          "content": "",
+          "items": [
+            "전용 \"Safety & Compliance\" 페이지: 제품 이름이나 모델 번호별로 CPC PDF를 올려 두는 페이지입니다. 송장과 도매 주문서에 이 주소를 적어 두면 CPSC가 말한 전자 방식 제공에 맞출 수 있습니다.",
+            "상품 페이지의 링크: 각 상품 페이지 하단에 \"Children's Product Certificate (PDF)\" 링크를 두는 방법입니다. 부모 고객에게도 신뢰를 줍니다.",
+            "도매 바이어 전용 페이지: 공개하고 싶지 않은 정보가 있다면 비밀번호가 걸린 바이어 페이지에 두고, 송장에 그 주소를 적는 방법도 있습니다."
+          ]
+        },
+        {
+          "type": "tip",
+          "content": "CPC는 제조 날짜와 장소가 들어가므로 생산 배치가 바뀌면 내용도 바뀔 수 있습니다. 파일 이름에 모델 번호와 생산 시기를 넣고, 예전 버전도 지우지 말고 보관하세요."
+        },
+        {
+          "type": "h2",
+          "content": "4. 2026년 7월부터 시작된 전자 신고(eFiling)"
+        },
+        {
+          "type": "p",
+          "content": "CPSC는 2026년 7월 8일부터 대부분의 규제 소비자 제품 수입자가 인증서 정보를 미국 세관에 전자로 신고해야 한다고 공지했습니다. 이제 인증서는 서랍 속 서류가 아니라 통관할 때 데이터로 넘어가는 정보입니다. 홈페이지에 올리는 CPC와 세관에 신고한 정보가 서로 다르면 바이어나 기관이 확인할 때 문제가 될 수 있습니다. 한 곳에서 관리한 같은 정보를 쓰는 것이 안전합니다."
+        },
+        {
+          "type": "h2",
+          "content": "5. 추적 라벨: 제품에 붙는 정보, 홈페이지에서 읽는 법"
+        },
+        {
+          "type": "p",
+          "content": "모든 어린이 제품에는 추적 라벨(tracking label)이 필요합니다. CPSC 안내에 따르면 제품과 포장에 가능한 한 영구적으로, 눈에 보이고 읽을 수 있게 붙어야 합니다. 여기서 알 수 있어야 하는 정보는 다음과 같습니다."
+        },
+        {
+          "type": "ul",
+          "content": "",
+          "items": [
+            "제조사, 수입자 또는 자체 브랜드 판매자 이름",
+            "생산 장소와 생산 날짜",
+            "배치 번호나 생산 차수 같은 제조 과정 정보",
+            "공장 주소처럼 출처를 찾는 데 도움이 되는 기타 정보"
+          ]
+        },
+        {
+          "type": "p",
+          "content": "이 정보는 코드 형태로 적어도 되지만, 소비자가 그 코드를 누구에게 물어보면 되는지 알 수 있어야 합니다. 그래서 홈페이지에 \"라벨 코드 읽는 법\" 안내와 문의 연락처를 두면 좋습니다. 리콜이 생겼을 때 부모가 자기 제품이 해당되는지 바로 확인할 수 있는 창구가 됩니다."
+        },
+        {
+          "type": "h2",
+          "content": "6. 상품 페이지의 질식 위험 경고"
+        },
+        {
+          "type": "p",
+          "content": "홈페이지 문구로 직접 지켜야 하는 규정도 있습니다. 작은 부품, 라텍스 풍선, 작은 공, 구슬이 들어간 장난감과 게임은 연방규정 16 CFR 1500.19와 1500.20에 따라 질식 위험(CHOKING HAZARD) 경고를 붙여야 합니다. CPSIA는 이 경고 의무를 인터넷 광고까지 넓혔습니다. 온라인으로 바로 주문할 수 있는 웹사이트는 \"바로 구매할 수 있는 광고\"에 포함되므로, 포장에 경고가 필요한 제품이라면 상품 페이지에도 같은 경고가 들어가야 합니다."
+        },
+        {
+          "type": "p",
+          "content": "여기서 \"작은 부품\"은 CPSC가 정한 작은 부품 시험 원통에 완전히 들어가는 물건을 말합니다. 규정은 경고를 눈에 잘 띄고 읽기 쉽게 쓰라고 합니다. 상품 사진 아래 작은 회색 글씨로 숨겨 두는 것보다, 상품 설명 첫머리나 구매 버튼 근처에 분명하게 두는 편이 안전합니다. 정확한 문구는 규정의 경고 양식과 시험기관 결과를 확인해 그대로 옮기세요."
+        },
+        {
+          "type": "tip",
+          "content": "Shopify를 쓴다면 메타필드(상품마다 추가 정보를 넣는 칸)에 \"권장 연령\", \"경고 문구\", \"CPC 링크\"를 만들어 두세요. 테마에서 자동으로 표시되게 하면 상품이 늘어나도 빠뜨리지 않습니다."
+        },
+        {
+          "type": "h2",
+          "content": "7. CPSC가 꼽은 온라인 판매의 흔한 위반"
+        },
+        {
+          "type": "p",
+          "content": "CPSC는 온라인 판매자를 위한 안내에서 전자상거래 수입 제품에서 자주 나오는 위반으로 다섯 가지를 꼽습니다. 홈페이지를 만들기 전에 이 목록부터 시험기관과 함께 점검하세요."
+        },
+        {
+          "type": "ul",
+          "content": "",
+          "items": [
+            "납 함량 기준, 그리고 페인트와 표면 코팅의 납 기준",
+            "어린이 잠옷의 불연성 기준",
+            "작은 부품, 풍선, 작은 공, 구슬의 질식 위험 경고",
+            "추적 라벨",
+            "인증서(어린이 제품은 CPC, 일반 제품은 GCC)"
+          ]
+        },
+        {
+          "type": "h2",
+          "content": "8. 영문 홈페이지 체크리스트"
+        },
+        {
+          "type": "ul",
+          "content": "",
+          "items": [
+            "상품마다 권장 연령이 적혀 있나요?",
+            "질식 위험 경고가 필요한 제품은 상품 페이지에 같은 경고가 잘 보이게 들어가 있나요?",
+            "CPC를 바이어와 판매처가 찾을 수 있는 주소가 있고, 그 주소가 송장에 적혀 있나요?",
+            "추적 라벨 코드를 읽는 법과 문의 연락처가 안내되어 있나요?",
+            "상품 설명 문구가 실제 대상 연령과 맞나요?",
+            "한국어 페이지와 영어 페이지의 정보가 서로 같나요? 두 언어 페이지는 hreflang(검색엔진에 언어별 같은 페이지임을 알려 주는 태그)으로 연결해 두세요."
+          ]
+        },
+        {
+          "type": "cta",
+          "content": "어린이 제품은 \"좋은 제품\"이라는 말보다 \"확인할 수 있는 정보\"가 부모와 바이어의 신뢰를 만듭니다. 인증과 시험은 시험기관과 통관 전문가에게 맡기고, 그 결과를 고객이 찾기 쉽게 보여주는 일은 홈페이지가 합니다. Zoe Lumos는 미국에서 한영 홈페이지와 Shopify 몰을 만들고 운영하며, 미국에 진출하는 한국 브랜드의 영문 상품 페이지와 인증 정보 페이지 구성을 돕고 있습니다."
+        }
+      ],
+      "en": [
+        {
+          "type": "intro",
+          "content": "When a Korean brand starts selling baby clothes, toys or kids' tableware in a US online store, two terms show up fast: CPSIA and CPC. The CPSIA is the Consumer Product Safety Improvement Act of 2008, and the CPC is the Children's Product Certificate required under it. Many owners assume the job ends once the certificate exists. In practice it continues into who gets to see the certificate, how they get it, and what your product pages have to say. This guide uses official CPSC guidance and the federal regulations to cover the parts that touch your website. It is a website builder's checklist, not legal advice."
+        },
+        {
+          "type": "h2",
+          "content": "1. Is your product a \"children's product\"?"
+        },
+        {
+          "type": "p",
+          "content": "The CPSC treats products designed or intended primarily for children 12 years of age or younger as children's products. Baby and kids' clothing, toys, baby tableware and children's school supplies are typical examples. For items used by both adults and kids, the answer can depend on the design, packaging and advertising. Once your product copy says something like \"made for your little one,\" the product looks more like a children's product. Your website wording is part of the evidence."
+        },
+        {
+          "type": "h2",
+          "content": "2. What a CPC is and what it must contain"
+        },
+        {
+          "type": "p",
+          "content": "A CPC is a document in which the US manufacturer or importer certifies that the product meets the applicable children's product safety rules. It must be based on test results from a CPSC-accepted third-party lab. You do not submit it to the CPSC, the agency does not approve it, and there is no required template. It must be in English and accurately include seven elements:"
+        },
+        {
+          "type": "ul",
+          "content": "",
+          "items": [
+            "Identification of the product covered by the certificate",
+            "Citation to each CPSC children's product safety rule the product is certified to",
+            "Identification of the US manufacturer or importer certifying compliance",
+            "Contact information for the person maintaining test records",
+            "Date and place of manufacture",
+            "Date(s) and place(s) of testing",
+            "Identification of the CPSC-accepted third-party lab that did the testing"
+          ]
+        },
+        {
+          "type": "p",
+          "content": "According to CPSC, a CPC must accompany each product or shipment, be furnished to each distributor or retailer, and be available to CPSC or CBP on request. You can do this with a hard copy or electronically, for example through a dedicated website URL listed on your invoice, or by email. That is where your website comes in."
+        },
+        {
+          "type": "h2",
+          "content": "3. Ways to host your CPC on your website"
+        },
+        {
+          "type": "p",
+          "content": "The rules do not require you to publish the CPC to every shopper. Still, boutiques, wholesale buyers and marketplaces such as Amazon almost always ask for it. Keeping certificates organized on your site saves you from digging up PDFs for every email. Three setups are common:"
+        },
+        {
+          "type": "ul",
+          "content": "",
+          "items": [
+            "A dedicated \"Safety & Compliance\" page with CPC PDFs listed by product name or model number. Put that URL on invoices and wholesale order forms to match the electronic option CPSC describes.",
+            "A link on each product page, such as \"Children's Product Certificate (PDF).\" Parents notice it too.",
+            "A password-protected buyer page, if some details should stay private, with that URL printed on your invoices."
+          ]
+        },
+        {
+          "type": "tip",
+          "content": "A CPC includes the date and place of manufacture, so it can change when the production batch changes. Name files by model number and production period, and keep older versions on file."
+        },
+        {
+          "type": "h2",
+          "content": "4. eFiling since July 2026"
+        },
+        {
+          "type": "p",
+          "content": "CPSC announced that starting July 8, 2026, importers of most regulated consumer products must electronically file certificate of compliance data with US Customs and Border Protection. Certificates are now data that travels with the import entry. If the CPC on your website does not match what was filed at customs, that becomes a problem when a buyer or agency checks. Manage the information in one place and reuse it everywhere."
+        },
+        {
+          "type": "h2",
+          "content": "5. Tracking labels: on the product, explained on the website"
+        },
+        {
+          "type": "p",
+          "content": "Every children's product needs a tracking label. CPSC says it must be visible, legible and permanently affixed to the product and its packaging to the extent practicable. The marks must let someone determine:"
+        },
+        {
+          "type": "ul",
+          "content": "",
+          "items": [
+            "The manufacturer, importer or private labeler name",
+            "Location and date of production",
+            "Manufacturing details such as a batch or run number",
+            "Any other information that helps identify the specific source, such as the factory address"
+          ]
+        },
+        {
+          "type": "p",
+          "content": "The information can be in code form, as long as consumers know who to contact to interpret the code. A short \"How to read our label code\" note with a contact address on your site covers this, and it gives parents a quick way to check their item if a recall happens."
+        },
+        {
+          "type": "h2",
+          "content": "6. Choking hazard warnings on product pages"
+        },
+        {
+          "type": "p",
+          "content": "One rule applies directly to your website copy. Toys and games that contain small parts, latex balloons, small balls or marbles need choking hazard warnings under 16 CFR 1500.19 and 1500.20. The CPSIA extended these cautionary statements to internet advertising. Websites that let shoppers order online count as advertising with a direct means of purchase, so if the packaging needs a warning, the product page needs the same one."
+        },
+        {
+          "type": "p",
+          "content": "A \"small part\" is any object that fits completely into the CPSC's small parts test cylinder. The rules call for warnings that are conspicuous and legible. Placing the warning at the top of the description or near the buy button is safer than tucking it under the photos in small gray text. Copy the exact wording from the regulation's warning formats and your lab results."
+        },
+        {
+          "type": "tip",
+          "content": "On Shopify, create metafields (extra per-product fields) for \"recommended age,\" \"warning text\" and \"CPC link,\" and have the theme display them automatically so nothing gets missed as the catalog grows."
+        },
+        {
+          "type": "h2",
+          "content": "7. Common violations CPSC sees in online sales"
+        },
+        {
+          "type": "p",
+          "content": "In its guide for online sellers, CPSC lists five violations it commonly finds in products imported by e-commerce firms. Review them with your testing lab before you build product pages."
+        },
+        {
+          "type": "ul",
+          "content": "",
+          "items": [
+            "Lead content limits, including lead in paint and surface coatings",
+            "Children's sleepwear flammability",
+            "Choking hazard labeling for small parts, balloons, small balls and marbles",
+            "Tracking labels",
+            "Certificates of compliance (CPC for children's products, GCC for general products)"
+          ]
+        },
+        {
+          "type": "h2",
+          "content": "8. English website checklist"
+        },
+        {
+          "type": "ul",
+          "content": "",
+          "items": [
+            "Does every product list a recommended age?",
+            "Do products that need a choking hazard warning show the same warning clearly on the product page?",
+            "Is there a URL where buyers and retailers can find your CPCs, and is it printed on your invoices?",
+            "Do you explain how to read your tracking label code and who to contact?",
+            "Does your product copy match the actual target age?",
+            "Do the Korean and English pages carry the same information? Connect them with hreflang, the tag that tells search engines two pages are language versions of each other."
+          ]
+        },
+        {
+          "type": "cta",
+          "content": "With children's products, parents and buyers trust information they can check more than claims of quality. Leave testing and certification to your lab and customs broker, and let your website make the results easy to find. Zoe Lumos builds and runs bilingual Korean-English websites and Shopify stores in the US, and helps Korean brands entering the US set up English product pages and compliance information pages."
+        }
+      ]
+    }
+  },
   // 2026-12-05 — Korean apparel / kidswear brands entering the US: Shopify vs Amazon vs wholesale (Faire). Sources: shopify.com/pricing, sell.amazon.com/pricing, Amazon Brand Registry eligibility, Faire brand help center + pricing update, CBP Federal Register 2025-16802 (de minimis suspension), FTC Textile Act labeling guide + rn.ftc.gov, CPSC CPC + tracking label FAQs.
   {
     slug: "korean-apparel-kids-brand-us-shopify-amazon-wholesale-2026",

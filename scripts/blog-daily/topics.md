@@ -10,7 +10,7 @@ Audience: doctors and clinics in Korea and the US, Korean B2B / apparel brands s
 - [x] 2026-12-03 clinic-geo-chatgpt-google-ai-overviews-2026 — ChatGPT · 구글 AI 개요에 우리 병원이 나오려면: 병원용 GEO(AI 검색 최적화) 가이드
 - [x] 2026-12-04 korean-b2b-english-website-rfq-moq-certification-2026 — 미국 진출 한국 B2B 기업의 영문 홈페이지: 바이어가 보는 RFQ · MOQ · 인증 페이지
 - [x] 2026-12-05 korean-apparel-kids-brand-us-shopify-amazon-wholesale-2026 — 한국 의류 · 유아복 브랜드 미국 진출: Shopify vs 아마존 vs 도매 사이트
-- [ ] 미국에서 어린이 제품 팔기: CPSIA · CPC 인증을 홈페이지에 표시하는 법
+- [x] 2026-12-06 kids-product-cpsia-cpc-website-display-2026 — 미국에서 어린이 제품 팔기: CPSIA · CPC 인증을 홈페이지에 표시하는 법
 - [ ] 병원 홈페이지 HIPAA: 문의 폼에서 받으면 안 되는 정보
 - [ ] 미국 병원 웹 접근성(ADA) 소송: 홈페이지에서 먼저 고칠 5가지
 - [ ] 네이버 블로그 vs 홈페이지 블로그: 병원은 어디에 글을 써야 하나
