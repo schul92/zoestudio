@@ -43,6 +43,301 @@ export interface BlogPost {
 }
 
 const allBlogPosts: BlogPost[] = [
+  // 2026-12-07 — HIPAA and clinic website contact forms. Sources: 45 CFR 160.103 (covered entity), HHS business associate guidance, Google Analytics HIPAA help page (answer/13297105), Hunton + MoFo summaries of AHA v. Becerra (N.D. Tex. June 20, 2024), AHA news 2024-08-29 (HHS will not appeal). 2019 Elite Dental fact already on site.
+  {
+    slug: "clinic-website-hipaa-contact-form-2026",
+    date: "2026-12-07",
+    updatedDate: "2026-12-07",
+    readTime: 8,
+    category: {
+      "en": "Industry Guide",
+      "ko": "업종별 가이드"
+    },
+    title: {
+      "en": "HIPAA and Your Clinic Website: What Your Contact Form Should Not Collect (2026)",
+      "ko": "병원 홈페이지 HIPAA: 문의 폼에서 받으면 안 되는 정보 (2026)"
+    },
+    metaDescription: {
+      "en": "What a US clinic's website contact form should and should not ask for under HIPAA, when a form vendor needs a BAA, and how GA4 and ad pixels fit in.",
+      "ko": "미국 병원 홈페이지 문의 폼에서 받으면 안 되는 정보, 폼 업체와 BAA가 필요한 경우, GA4와 광고 픽셀을 다룰 때 주의할 점을 HIPAA 기준으로 쉽게 정리했습니다."
+    },
+    author: "Steve Song",
+    image: "/blog/clinic-website-hipaa-contact-form-2026.png",
+    faq: [
+      {
+        "q": {
+          "en": "Does HIPAA apply to every clinic website in the US?",
+          "ko": "미국의 모든 병원 홈페이지에 HIPAA가 적용되나요?"
+        },
+        "a": {
+          "en": "HIPAA applies to covered entities. A health care provider is one if it sends health information electronically in standard transactions such as insurance claims, directly or through a billing company. Using email alone does not make a provider covered. Cash-only practices should still check state privacy laws with a lawyer.",
+          "ko": "HIPAA는 '적용 대상 기관(covered entity)'에 적용됩니다. 보험 청구 같은 표준 거래를 전자로 하는 의료 제공자가 여기에 들어가며, 청구 대행사를 통해 해도 마찬가지입니다. 이메일을 쓴다는 이유만으로 대상이 되지는 않습니다. 현금 진료만 하는 곳도 주(州) 개인정보 법은 변호사와 확인하세요."
+        }
+      },
+      {
+        "q": {
+          "en": "Can we use Google Analytics (GA4) on our clinic website?",
+          "ko": "병원 홈페이지에 구글 애널리틱스(GA4)를 써도 되나요?"
+        },
+        "a": {
+          "en": "Google says it does not offer a Business Associate Agreement for Google Analytics and that HIPAA-regulated customers must not send it protected health information. Google also says not to place GA tags on logged-in pages, or on public pages tied to health care services that are likely HIPAA-covered.",
+          "ko": "구글은 구글 애널리틱스에 대해 BAA(비즈니스 협력사 계약)를 맺어 주지 않으며, HIPAA 대상 기관은 환자 건강 정보를 보내면 안 된다고 안내합니다. 로그인해야 보는 페이지와, HIPAA 적용 가능성이 높은 진료 관련 공개 페이지에도 GA 태그를 넣지 말라고 합니다."
+        }
+      },
+      {
+        "q": {
+          "en": "Does our contact form vendor need to sign a BAA?",
+          "ko": "문의 폼 업체와 BAA를 꼭 맺어야 하나요?"
+        },
+        "a": {
+          "en": "If the vendor receives, stores or sends submissions that contain patient health information, it is a business associate and HIPAA requires a written agreement. According to HHS, a vendor that only sells software and never has access to the information is not a business associate.",
+          "ko": "폼 업체가 환자 건강 정보가 담긴 문의 내용을 받거나 저장하거나 전달한다면 비즈니스 협력사이고, HIPAA는 서면 계약을 요구합니다. 미국 보건복지부(HHS)에 따르면 소프트웨어만 팔고 정보에 접근하지 않는 업체는 비즈니스 협력사가 아닙니다."
+        }
+      }
+    ],
+    sections: {
+      "ko": [
+        {
+          "type": "intro",
+          "content": "미국 병원 홈페이지에는 대부분 문의 폼이 있습니다. 이름, 전화번호를 받고 \"어디가 불편하신가요?\" 같은 빈칸을 두는 경우가 많습니다. 그런데 이 빈칸 하나가 HIPAA 문제의 출발점이 될 수 있습니다. HIPAA는 미국의 환자 개인정보 보호법입니다. 이 글은 한인 병원과 치과 원장님이 문의 폼을 점검할 때 볼 항목을 쉽게 정리했습니다. 법률 자문은 아니며, 세부 판단은 담당 변호사와 확인하시기 바랍니다."
+        },
+        {
+          "type": "h2",
+          "content": "1. 우리 병원이 HIPAA 대상인지 먼저 확인"
+        },
+        {
+          "type": "p",
+          "content": "HIPAA는 '적용 대상 기관(covered entity)'에 적용됩니다. 건강보험, 청구 중개 기관, 그리고 보험 청구 같은 표준 거래를 전자로 하는 의료 제공자입니다. 청구 대행사를 통해 보험을 청구해도 병원이 직접 한 것으로 봅니다. 반대로 이메일을 쓴다는 이유만으로 대상이 되지는 않습니다. 보험을 받는 한인 치과, 내과, 한의원 대부분은 대상이라고 보고 준비하는 편이 안전합니다. 현금 진료만 하는 메디스파라면 HIPAA 대상이 아닐 수도 있지만, 주(州) 개인정보 법이 따로 있을 수 있으니 변호사와 확인하세요."
+        },
+        {
+          "type": "h2",
+          "content": "2. PHI란 무엇인가"
+        },
+        {
+          "type": "p",
+          "content": "HIPAA가 보호하는 정보를 PHI(Protected Health Information, 보호 대상 건강 정보)라고 부릅니다. 쉽게 말해 '누구인지 알 수 있는 정보'와 '건강이나 진료에 관한 정보'가 함께 있는 것입니다. 이름과 전화번호만 있으면 그냥 연락처입니다. 여기에 \"임플란트 상담 원해요, 당뇨약 먹고 있어요\"가 붙으면 건강 정보가 됩니다. 문의 폼은 이 두 가지가 한 화면에서 쉽게 합쳐지는 곳입니다."
+        },
+        {
+          "type": "h2",
+          "content": "3. 문의 폼에서 받지 않는 것이 좋은 정보"
+        },
+        {
+          "type": "ul",
+          "content": "",
+          "items": [
+            "증상, 진단명, 복용 중인 약을 자유롭게 쓰는 빈칸. 환자는 묻는 만큼 자세히 씁니다.",
+            "보험 회원 번호(Member ID)와 보험 카드 사진.",
+            "사회보장번호(SSN). 첫 문의 단계에서는 필요가 없습니다.",
+            "생년월일. 진료 내용과 같이 받으면 본인을 특정하기 쉬워집니다.",
+            "환부 사진이나 엑스레이 같은 파일 업로드.",
+            "기존 차트 번호나 지난 진료 기록."
+          ]
+        },
+        {
+          "type": "p",
+          "content": "첫 문의 폼은 이름, 전화번호나 이메일, 원하는 연락 방법, 편한 시간, 원하는 언어(한국어 또는 영어) 정도면 충분합니다. 진료 과목을 고르게 하고 싶다면 \"일반 진료 / 신환 예약 / 기타\"처럼 넓게 나누세요. 폼 위에는 \"건강 상태나 진료 내용은 적지 마시고, 자세한 내용은 전화로 말씀해 주세요\" 같은 안내 문구를 한국어와 영어로 넣습니다. 환자가 그래도 적을 수 있으니, 아래 3단계 점검도 같이 하셔야 합니다."
+        },
+        {
+          "type": "h2",
+          "content": "4. 폼 서비스, 이메일 알림, BAA"
+        },
+        {
+          "type": "p",
+          "content": "문의 폼에 들어온 내용은 어딘가에 저장되고, 보통 병원 이메일로 알림이 갑니다. 이 경로에 있는 업체가 환자 건강 정보를 받거나 저장하거나 전달한다면, HIPAA에서는 '비즈니스 협력사(business associate)'가 됩니다. 이 경우 병원은 그 업체와 서면 계약을 맺어야 하는데, 이것을 BAA(Business Associate Agreement)라고 합니다. 미국 보건복지부(HHS)는 소프트웨어만 팔고 정보에 접근하지 않는 업체는 비즈니스 협력사가 아니라고 설명합니다."
+        },
+        {
+          "type": "ul",
+          "content": "",
+          "items": [
+            "폼 제출 내용이 웹사이트 빌더, 폼 플러그인, 이메일 서비스 중 어디에 저장되는지 확인합니다.",
+            "그 업체가 BAA를 제공하는지, 제공한다면 어떤 요금제에서 가능한지 확인합니다.",
+            "BAA가 없는 서비스라면 폼에서 건강 정보를 받지 않도록 질문을 줄입니다.",
+            "알림 이메일 본문에 문의 내용 전체가 담기지 않도록 설정할 수 있는지 봅니다."
+          ]
+        },
+        {
+          "type": "h2",
+          "content": "문의 폼과 신환 등록 폼은 따로 생각하기"
+        },
+        {
+          "type": "p",
+          "content": "첫 문의와 진료 전 서류는 목적이 다릅니다. 첫 문의는 \"연락 주세요\"까지만 받으면 됩니다. 병력, 복용 약, 보험 정보가 들어가는 신환 등록 서류(intake form)는 진료에 꼭 필요한 정보입니다. 이런 서류는 홈페이지의 일반 문의 폼으로 받지 말고, BAA를 맺은 전자 차트(EHR)나 환자 포털, 예약 시스템의 등록 기능을 쓰는 것이 좋습니다. 그렇게 하면 홈페이지에는 연락처만 남고, 민감한 정보는 처음부터 보안이 갖춰진 곳으로 갑니다. 이미 쓰고 있는 예약 시스템이 있다면, 그 업체가 BAA를 제공하는지 먼저 물어보세요."
+        },
+        {
+          "type": "h2",
+          "content": "환자가 그래도 건강 정보를 적어 보냈다면"
+        },
+        {
+          "type": "p",
+          "content": "안내 문구를 넣어도 일부 환자는 증상을 자세히 적습니다. 이때는 받은 내용을 필요 이상으로 퍼뜨리지 않는 것이 중요합니다. 문의 내용을 직원 개인 휴대폰 문자나 개인 이메일로 다시 보내지 마세요. 단체 메신저 방에 캡처해서 올리는 것도 피합니다. 답장은 \"전화로 자세히 안내드리겠습니다\" 정도로 짧게 하고, 진료와 관련된 이야기는 전화나 BAA가 있는 시스템 안에서 이어가세요. 오래된 문의 기록을 얼마나 보관하고 언제 지울지도 정해 두면 좋습니다."
+        },
+        {
+          "type": "h2",
+          "content": "5. GA4와 광고 픽셀"
+        },
+        {
+          "type": "p",
+          "content": "GA4는 구글 애널리틱스 4, 즉 홈페이지 방문자를 분석하는 구글 도구입니다. 광고 픽셀은 페이스북(메타)이나 구글 광고가 방문 기록을 가져가도록 심는 코드입니다. 구글은 공식 도움말에서 구글 애널리틱스에 대해 BAA를 제공하지 않으며, HIPAA 대상 기관은 PHI로 볼 수 있는 데이터를 구글에 보내면 안 된다고 적고 있습니다. 로그인해야 보이는 페이지(환자 포털 등)에는 GA 태그를 넣지 말라고 하고, 진료와 관련된 공개 페이지도 HIPAA 적용 가능성이 더 높다고 보고 태그를 넣지 말라고 안내합니다."
+        },
+        {
+          "type": "p",
+          "content": "실무에서 가장 흔한 문제는 '폼 제출' 이벤트입니다. 문의가 몇 건 들어왔는지 세는 것과, 폼에 적힌 내용이 분석 도구로 넘어가는 것은 전혀 다릅니다. 이벤트 이름이나 URL에 입력값, 진료 과목, 이메일 주소가 들어가지 않는지 개발자에게 확인을 요청하세요."
+        },
+        {
+          "type": "h2",
+          "content": "6. 2024년 판결 이후에도 남은 것"
+        },
+        {
+          "type": "p",
+          "content": "HHS 민권국은 2022년 12월 1일 병원 홈페이지의 추적 기술(tracking technology)에 대한 안내문을 냈고, 2024년 3월 18일 개정했습니다. 2024년 6월 20일 텍사스 연방 법원은 미국병원협회(AHA)가 낸 소송에서, IP 주소와 로그인 없는 공개 건강 페이지 방문 기록을 합친 것을 PHI로 볼 수 있다는 부분을 무효로 판단했습니다. AHA에 따르면 HHS는 2024년 8월 항소하지 않기로 했습니다. 다만 법률 회사들의 분석에 따르면 나머지 내용은 유효합니다. 환자 정보를 수집하는 추적 도구 업체와는 BAA가 필요하고, HIPAA 보안 규칙(Security Rule)도 지켜야 합니다. 판결이 문의 폼이나 환자 포털에 건강 정보를 마음대로 보내도 된다는 뜻은 아닙니다."
+        },
+        {
+          "type": "tip",
+          "content": "문의 폼만큼 자주 놓치는 곳이 구글 리뷰 답글입니다. 2019년 텍사스 댈러스의 Elite Dental Associates는 리뷰 답글에서 환자 정보를 공개해 1만 달러를 내고 합의했습니다. 답글에는 환자의 이름, 방문, 치료 내용을 쓰지 마세요."
+        },
+        {
+          "type": "h2",
+          "content": "7. 오늘 바로 할 수 있는 점검 순서"
+        },
+        {
+          "type": "ul",
+          "content": "",
+          "items": [
+            "홈페이지의 모든 폼(문의, 예약, 신환 등록)을 열어 질문 목록을 적어 봅니다.",
+            "증상, 약, 보험 번호, SSN, 파일 업로드 칸이 있으면 빼거나 전화 상담으로 돌립니다.",
+            "폼 위에 한국어 · 영어 안내 문구를 넣습니다.",
+            "폼 데이터가 저장되는 업체와 BAA 여부를 확인합니다.",
+            "GA4, 메타 픽셀, 구글 광고 태그가 어떤 페이지에 있는지 목록을 만들고, 로그인 페이지와 예약 페이지에서는 빼는 방향으로 검토합니다.",
+            "결과를 문서로 남기고, 변호사나 HIPAA 담당자와 한 번 검토합니다."
+          ]
+        },
+        {
+          "type": "cta",
+          "content": "문의 폼은 환자가 병원에 처음 말을 거는 곳입니다. 질문을 적게, 정확하게 받을수록 환자도 편하고 병원도 안전합니다. Zoe Lumos는 미국과 한국에서 병원 · 치과 한영 홈페이지를 만들고 운영하며, 문의 폼 구성과 GA4 · 광고 태그 설정 점검을 함께 돕고 있습니다."
+        }
+      ],
+      "en": [
+        {
+          "type": "intro",
+          "content": "Almost every US clinic website has a contact form. Most ask for a name and phone number, and many add a box like \"What brings you in?\" That one box can be where a HIPAA problem starts. HIPAA is the US federal law that protects patient privacy. This guide walks Korean-American clinic and dental practice owners through what to check on their contact forms. It is not legal advice, so confirm the details with your attorney."
+        },
+        {
+          "type": "h2",
+          "content": "1. First, check whether HIPAA applies to you"
+        },
+        {
+          "type": "p",
+          "content": "HIPAA applies to covered entities: health plans, health care clearinghouses, and health care providers that send health information electronically in standard transactions such as insurance claims. If a billing company submits your claims, you are still treated as doing it yourself. Using email alone does not make a provider covered. Most Korean-American dental, internal medicine and acupuncture practices that accept insurance should plan as if they are covered. A cash-only med spa may fall outside HIPAA, but state privacy laws can still apply, so check with a lawyer."
+        },
+        {
+          "type": "h2",
+          "content": "2. What counts as PHI"
+        },
+        {
+          "type": "p",
+          "content": "The information HIPAA protects is called PHI, protected health information. Put simply, it is information that identifies a person combined with information about their health or care. A name and a phone number on their own are contact details. Add \"I'd like an implant consult and I take diabetes medication\" and it becomes health information. A contact form is a place where those two things easily end up on the same screen."
+        },
+        {
+          "type": "h2",
+          "content": "3. What your contact form should avoid collecting"
+        },
+        {
+          "type": "ul",
+          "content": "",
+          "items": [
+            "Open text boxes for symptoms, diagnoses or current medications. Patients will write as much as you ask for.",
+            "Insurance member ID numbers and photos of insurance cards.",
+            "Social Security numbers. You don't need them at the first inquiry.",
+            "Date of birth. Combined with a reason for the visit, it makes a person easy to identify.",
+            "File uploads such as photos of a condition or X-rays.",
+            "Chart numbers or details of past visits."
+          ]
+        },
+        {
+          "type": "p",
+          "content": "A first-contact form only needs a name, phone or email, preferred contact method, best time to reach them, and preferred language (Korean or English). If you want people to choose a service, keep the options broad, such as \"General visit / New patient appointment / Other\". Above the form, add a short note in Korean and English: \"Please don't include health details here. We'll discuss them by phone.\" Patients may still type them in, so do the checks in step 4 as well."
+        },
+        {
+          "type": "h2",
+          "content": "4. Form services, email notifications and BAAs"
+        },
+        {
+          "type": "p",
+          "content": "Form submissions get stored somewhere, and a notification usually goes to the practice's inbox. If a vendor along that path receives, stores or transmits patient health information, it is a business associate under HIPAA. You then need a written contract with that vendor, called a Business Associate Agreement (BAA). HHS explains that a vendor that only sells software and never has access to the information is not a business associate."
+        },
+        {
+          "type": "ul",
+          "content": "",
+          "items": [
+            "Find out where submissions are stored: your website builder, a form plugin or an email service.",
+            "Ask whether that vendor offers a BAA and on which plan.",
+            "If the service doesn't offer one, trim the form so it doesn't collect health information.",
+            "See whether notification emails can leave out the full text of the submission."
+          ]
+        },
+        {
+          "type": "h2",
+          "content": "Keep contact forms and new patient forms separate"
+        },
+        {
+          "type": "p",
+          "content": "A first inquiry and pre-visit paperwork serve different purposes. A first inquiry only needs enough to call the person back. A new patient intake form, with medical history, medications and insurance details, holds information you do need for care. Collect it through an electronic health record (EHR), patient portal or booking system that has signed a BAA, rather than through the website's general contact form. That way the website only holds contact details, and sensitive information goes straight to a system built to protect it. If you already use a booking system, ask that vendor first whether it offers a BAA."
+        },
+        {
+          "type": "h2",
+          "content": "If a patient sends health details anyway"
+        },
+        {
+          "type": "p",
+          "content": "Even with a note on the form, some patients will describe their symptoms in detail. What matters then is not spreading that information further than needed. Don't forward submissions to staff members' personal phones or personal email accounts, and don't post screenshots in group chats. Keep the reply short, such as \"We'll call you to go over the details,\" and continue anything about care by phone or inside a system covered by a BAA. It also helps to decide how long you keep old inquiries and when you delete them."
+        },
+        {
+          "type": "h2",
+          "content": "5. GA4 and ad pixels"
+        },
+        {
+          "type": "p",
+          "content": "GA4 is Google Analytics 4, Google's tool for measuring website visitors. An ad pixel is a snippet of code that lets Meta (Facebook) or Google Ads record visits. Google's help page says it does not offer a Business Associate Agreement for Google Analytics and that HIPAA-regulated entities must not expose any data to Google that may be PHI. It says GA tags should not go on logged-in pages such as patient portals, and that public pages related to health care services are more likely to be HIPAA-covered, so tags should stay off those too."
+        },
+        {
+          "type": "p",
+          "content": "The most common issue in practice is the form submission event. Counting how many inquiries came in is very different from sending what was typed in the form to an analytics tool. Ask your developer to confirm that event names and URLs never carry form values, service choices or email addresses."
+        },
+        {
+          "type": "h2",
+          "content": "6. What still stands after the 2024 ruling"
+        },
+        {
+          "type": "p",
+          "content": "The HHS Office for Civil Rights issued a bulletin on online tracking technologies on December 1, 2022, and revised it on March 18, 2024. On June 20, 2024, a federal court in Texas, ruling in a case brought by the American Hospital Association, vacated the part saying that an IP address combined with a visit to a public, unauthenticated health page could be PHI. According to the AHA, HHS decided in August 2024 not to appeal. Law firm analyses note that the rest of the guidance remains in effect: you still need a BAA with tracking vendors that collect PHI, and you still need to follow the HIPAA Security Rule. The ruling does not let you send health information from contact forms or patient portals to third parties."
+        },
+        {
+          "type": "tip",
+          "content": "Google review replies are missed as often as contact forms. In 2019 Elite Dental Associates in Dallas paid $10,000 to settle after disclosing patient information while responding to reviews. Leave a patient's name, visit and treatment out of every reply."
+        },
+        {
+          "type": "h2",
+          "content": "7. A checklist you can run today"
+        },
+        {
+          "type": "ul",
+          "content": "",
+          "items": [
+            "Open every form on the site (contact, booking, new patient) and list each question.",
+            "Remove boxes for symptoms, medications, insurance numbers, SSNs and file uploads, or move them to a phone call.",
+            "Add a Korean and English note above each form.",
+            "Confirm where form data is stored and whether that vendor has signed a BAA.",
+            "List which pages carry GA4, the Meta pixel and Google Ads tags, and plan to remove them from logged-in and booking pages.",
+            "Write the results down and review them once with your attorney or HIPAA officer."
+          ]
+        },
+        {
+          "type": "cta",
+          "content": "A contact form is where a patient first speaks to your practice. Asking fewer, clearer questions is easier for patients and safer for you. Zoe Lumos builds and runs bilingual Korean-English websites for clinics and dental practices in the US and Korea, and helps review contact forms and GA4 and ad tag setups."
+        }
+      ]
+    }
+  },
   // 2026-12-06 — Selling children's products in the US: how CPSIA / CPC / tracking labels / choking warnings show up on a website. Sources: cpsc.gov CPC page (7 elements, eFiling banner), CPSC Common Ecommerce Safety Violations, CPSC tracking-label page, 16 CFR 1500.19 / 1500.20 (LII).
   {
     slug: "kids-product-cpsia-cpc-website-display-2026",
