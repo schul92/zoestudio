@@ -43,6 +43,313 @@ export interface BlogPost {
 }
 
 const allBlogPosts: BlogPost[] = [
+  // 2026-12-08 — ADA web accessibility for US clinics. Sources: Seyfarth Shaw ADA Title III blog 2026-03-25 (3,117 federal website suits in 2025, +27% from 2,452; 36% of 8,667), DOJ web guidance ada.gov 2022-03-18, HHS IFR 91 FR (2026-05-11, doc 2026-09266) 45 CFR Part 84 dates, 42 U.S.C. 12181(7)(F).
+  {
+    slug: "clinic-website-ada-accessibility-lawsuit-fixes-2026",
+    date: "2026-12-08",
+    updatedDate: "2026-12-08",
+    readTime: 8,
+    category: {
+      "en": "Industry Guide",
+      "ko": "업종별 가이드"
+    },
+    title: {
+      "en": "ADA Website Lawsuits and US Clinics: 5 Things to Fix on Your Website First (2026)",
+      "ko": "미국 병원 웹 접근성(ADA) 소송: 홈페이지에서 먼저 고칠 5가지 (2026)"
+    },
+    metaDescription: {
+      "en": "Website accessibility suits hit 3,117 in US federal courts in 2025. Five fixes for clinic websites: alt text, contrast, keyboard use, forms and captions.",
+      "ko": "2025년 미국 연방법원 웹 접근성 소송은 3,117건이었습니다. 병원 홈페이지에서 먼저 고칠 5가지(대체 텍스트, 색 대비, 키보드, 폼, 자막)를 쉽게 정리했습니다."
+    },
+    author: "Steve Song",
+    image: "/blog/clinic-website-ada-accessibility-lawsuit-fixes-2026.png",
+    faq: [
+      {
+        "q": {
+          "en": "Does the ADA apply to a small private clinic's website?",
+          "ko": "작은 개인 병원 홈페이지에도 ADA가 적용되나요?"
+        },
+        "a": {
+          "en": "The ADA lists the professional office of a health care provider as a public accommodation under Title III. The Justice Department's 2022 guidance says businesses open to the public must give people with disabilities full and equal access, and that an inaccessible website can limit it. There is no detailed DOJ regulation for private business websites yet, so most clinics use WCAG as the working standard.",
+          "ko": "ADA는 의료 제공자의 진료실을 Title III의 '공공 편의시설'로 정하고 있습니다. 미국 법무부(DOJ)의 2022년 안내는 일반인이 이용하는 사업체는 장애인에게도 같은 이용 기회를 줘야 하고, 접근이 어려운 홈페이지가 이를 막을 수 있다고 설명합니다. 민간 홈페이지에 대한 세부 규정은 아직 없어서, 보통 WCAG를 기준으로 삼습니다."
+        }
+      },
+      {
+        "q": {
+          "en": "What is the HHS Section 504 web accessibility deadline for clinics?",
+          "ko": "HHS 섹션 504 웹 접근성 기한은 언제인가요?"
+        },
+        "a": {
+          "en": "Clinics that receive federal financial assistance from HHS must meet WCAG 2.1 Level AA under 45 CFR Part 84. An interim final rule published May 11, 2026 moved the dates to May 11, 2027 for recipients with 15 or more employees and May 10, 2028 for those with fewer than 15.",
+          "ko": "미국 보건복지부(HHS)의 연방 재정 지원을 받는 병원은 45 CFR Part 84에 따라 WCAG 2.1 AA 기준을 맞춰야 합니다. 2026년 5월 11일 공고된 임시 최종 규칙으로 기한이 직원 15명 이상은 2027년 5월 11일, 15명 미만은 2028년 5월 10일로 미뤄졌습니다."
+        }
+      },
+      {
+        "q": {
+          "en": "Is installing an accessibility widget enough?",
+          "ko": "접근성 위젯(플러그인)만 설치하면 되나요?"
+        },
+        "a": {
+          "en": "A widget does not change the page code underneath. Missing alt text, unlabeled form fields and menus that only work with a mouse still have to be fixed in the site itself. Check the five items in this post on the actual pages.",
+          "ko": "위젯은 홈페이지의 원래 코드를 바꾸지 않습니다. 대체 텍스트가 빠진 이미지, 이름표 없는 입력칸, 마우스로만 열리는 메뉴는 홈페이지 자체에서 고쳐야 합니다. 이 글의 5가지를 실제 페이지에서 확인해 보세요."
+        }
+      }
+    ],
+    sections: {
+      "ko": [
+        {
+          "type": "intro",
+          "content": "미국에서 홈페이지 때문에 소송을 당하는 사업체가 매년 늘고 있습니다. 이유는 '장애가 있는 사람이 홈페이지를 쓸 수 없다'는 것입니다. 이것을 웹 접근성이라고 하고, 근거가 되는 법이 ADA(미국 장애인법)입니다. 병원도 예외가 아닙니다. 이 글은 미국에서 병원이나 치과를 운영하는 한인 원장님이 홈페이지에서 먼저 고칠 5가지를 쉽게 정리했습니다. 법률 자문은 아니며, 세부 판단은 담당 변호사와 확인하시기 바랍니다."
+        },
+        {
+          "type": "h2",
+          "content": "소송은 얼마나 많은가"
+        },
+        {
+          "type": "p",
+          "content": "ADA 소송을 매년 집계하는 로펌 Seyfarth Shaw에 따르면, 2025년 미국 연방법원에 제기된 웹 접근성 소송은 3,117건이었습니다. 2024년 2,452건보다 27% 늘었습니다. 같은 해 연방법원에 접수된 ADA Title III 소송 8,667건 가운데 36%가 홈페이지 관련이었습니다. 주(州) 법원에 제기된 소송은 이 숫자에 들어가지 않습니다."
+        },
+        {
+          "type": "h2",
+          "content": "병원 홈페이지에도 적용되는 이유"
+        },
+        {
+          "type": "p",
+          "content": "ADA Title III는 일반인이 이용하는 사업체에 적용됩니다. 법 조문은 '의료 제공자의 진료실'을 이런 공공 편의시설의 하나로 적고 있습니다. 미국 법무부(DOJ)는 2022년 3월 18일 웹 접근성 안내를 내고, 일반인을 상대하는 사업체는 장애인에게도 같은 이용 기회를 줘야 하며, 접근이 어려운 홈페이지가 이를 막을 수 있다고 설명했습니다. 다만 민간 사업체 홈페이지에 대한 세부 규정은 아직 없다고 밝혔습니다. 그래서 실무에서는 WCAG를 기준으로 씁니다. WCAG는 국제 웹 접근성 지침이고, 가장 많이 쓰는 단계가 'AA'입니다."
+        },
+        {
+          "type": "p",
+          "content": "메디케이드처럼 보건복지부(HHS)의 연방 재정 지원을 받는 병원은 규정이 하나 더 있습니다. 재활법 504조를 따르는 45 CFR Part 84 규칙으로, 홈페이지와 모바일 앱이 WCAG 2.1 AA를 맞추도록 정했습니다. 원래 기한은 2026년 5월이었지만, 2026년 5월 11일 공고된 임시 최종 규칙으로 1년 미뤄졌습니다. 직원 15명 이상은 2027년 5월 11일, 15명 미만은 2028년 5월 10일입니다. 기한이 미뤄졌을 뿐 기준은 그대로입니다."
+        },
+        {
+          "type": "h2",
+          "content": "먼저 고칠 5가지"
+        },
+        {
+          "type": "p",
+          "content": "아래 5가지는 DOJ 안내에 '흔한 홈페이지 장벽'으로 나온 항목입니다. 개발자가 아니어도 직접 확인해 볼 수 있습니다."
+        },
+        {
+          "type": "h2",
+          "content": "1. 이미지에 대체 텍스트(alt text) 넣기"
+        },
+        {
+          "type": "p",
+          "content": "앞이 잘 보이지 않는 분은 화면 낭독기(스크린 리더)라는 프로그램으로 홈페이지를 듣습니다. 이 프로그램은 사진을 볼 수 없어서, 사진마다 붙은 짧은 설명을 대신 읽습니다. 이 설명이 대체 텍스트입니다. 원장님 사진에는 \"김OO 원장\", 진료실 사진에는 \"치과 진료실 내부\"처럼 짧게 적습니다. 글자가 들어간 배너 이미지는 특히 중요합니다. 진료 시간이나 전화번호를 그림으로만 넣었다면, 같은 내용을 글자로도 적어 주세요. 대체 텍스트는 구글 이미지 검색에도 도움이 됩니다."
+        },
+        {
+          "type": "h2",
+          "content": "2. 글자와 배경의 색 대비"
+        },
+        {
+          "type": "p",
+          "content": "연한 회색 글씨를 흰 배경에 쓰면 세련돼 보이지만, 시력이 약한 분은 읽기 어렵습니다. WCAG AA는 일반 글자의 명암 대비를 4.5:1 이상으로 정하고 있습니다. 무료 대비 검사 도구에 글자색과 배경색을 넣으면 바로 숫자가 나옵니다. 색깔만으로 정보를 전하는 것도 피하세요. \"빨간 칸은 필수\"라고만 쓰지 말고 \"필수\"라는 글자를 함께 적습니다."
+        },
+        {
+          "type": "h2",
+          "content": "3. 마우스 없이 키보드로 쓸 수 있는가"
+        },
+        {
+          "type": "p",
+          "content": "손을 쓰기 어렵거나 화면 낭독기를 쓰는 분은 마우스 대신 키보드로 홈페이지를 움직입니다. 직접 해 보세요. 홈페이지를 열고 Tab 키만 눌러서 메뉴, 예약 버튼, 전화 링크까지 갈 수 있는지 봅니다. 지금 어디에 있는지 테두리가 보여야 하고, Enter 키로 눌러져야 합니다. 마우스를 올려야만 열리는 메뉴, 닫기 버튼이 없는 팝업은 자주 걸리는 부분입니다."
+        },
+        {
+          "type": "h2",
+          "content": "4. 문의 · 예약 폼에 이름표와 오류 안내"
+        },
+        {
+          "type": "p",
+          "content": "병원 홈페이지에서 가장 중요한 곳이 문의 폼과 예약 폼입니다. 입력칸 안에 회색 글씨로 \"이름\"이라고만 써 두면, 글자를 치는 순간 사라지고 화면 낭독기도 제대로 읽지 못할 수 있습니다. 칸마다 보이는 이름표(label)를 붙이세요. 잘못 입력했을 때는 \"전화번호를 숫자로 입력해 주세요\"처럼 무엇이 틀렸는지 글자로 알려 줘야 합니다. 그림 문자를 맞히는 보안 확인(CAPTCHA)만 있는 폼도 다시 보세요. 폼에서 어떤 정보를 받을지는 지난 HIPAA 글을 참고하시면 됩니다."
+        },
+        {
+          "type": "h2",
+          "content": "5. 영상에는 자막"
+        },
+        {
+          "type": "p",
+          "content": "원장님 인사 영상이나 진료 과정 안내 영상을 올렸다면 자막이 필요합니다. 듣기 어려운 분은 자막이 없으면 내용을 알 수 없습니다. 유튜브 자동 자막은 의학 용어나 한국어에서 틀리는 경우가 많으니 한 번 읽고 고쳐 주세요. 한국어 영상이라면 한국어 자막과 영어 자막을 같이 두면 한인 환자와 영어권 환자 모두에게 편합니다."
+        },
+        {
+          "type": "ul",
+          "content": "",
+          "items": [
+            "Tab 키로 메뉴, 예약 버튼, 전화 링크까지 갈 수 있는가",
+            "모든 사진과 배너에 대체 텍스트가 있는가",
+            "연한 회색 글씨가 4.5:1 대비를 넘는가",
+            "폼 칸마다 보이는 이름표와 오류 안내가 있는가",
+            "영상에 자막이 있는가"
+          ]
+        },
+        {
+          "type": "tip",
+          "content": "접근성 위젯(화면 구석의 사람 모양 버튼)만 달면 끝난다고 생각하기 쉽습니다. 위젯은 홈페이지의 원래 코드를 바꾸지 않습니다. 대체 텍스트, 폼 이름표, 키보드 이동은 홈페이지 자체에서 고쳐야 합니다."
+        },
+        {
+          "type": "h2",
+          "content": "한국어 · 영어 홈페이지라면 더 볼 것"
+        },
+        {
+          "type": "p",
+          "content": "한인 병원 홈페이지는 한국어와 영어 페이지가 함께 있는 경우가 많습니다. 이때 놓치기 쉬운 부분이 세 가지 있습니다."
+        },
+        {
+          "type": "ul",
+          "content": "",
+          "items": [
+            "페이지 언어 표시. 홈페이지 코드에는 이 페이지가 어떤 언어인지 적는 칸(lang 속성)이 있습니다. 한국어 페이지에 영어로 표시되어 있으면 화면 낭독기가 한글을 영어 발음으로 읽어 알아들을 수 없습니다. 한국어 페이지는 ko, 영어 페이지는 en으로 맞춰야 합니다. 구글이 언어별 페이지를 구분하는 hreflang 설정과는 다른 것이니 둘 다 확인하세요.",
+            "링크 문구. \"여기를 클릭\", \"자세히 보기\"만 여러 개 있으면 화면 낭독기로 링크 목록을 들을 때 어디로 가는 링크인지 알 수 없습니다. \"임플란트 진료 안내 보기\"처럼 어디로 가는지 글자로 적습니다.",
+            "제목 순서. 큰 제목, 중간 제목, 작은 제목을 순서대로 쓰면 화면 낭독기 사용자가 제목만 골라 들으며 원하는 곳으로 갈 수 있습니다. 글자를 크게 보이려고 제목 태그를 쓰거나, 제목을 그냥 굵은 글씨로만 처리하면 이 기능이 깨집니다."
+          ]
+        },
+        {
+          "type": "h2",
+          "content": "접근성 안내 페이지 만들기"
+        },
+        {
+          "type": "p",
+          "content": "고칠 부분을 고친 뒤에는 홈페이지 맨 아래에 '접근성 안내(Accessibility)' 페이지를 연결해 두세요. 내용은 길 필요가 없습니다. 어떤 기준(WCAG 2.1 AA)을 목표로 하는지, 홈페이지를 쓰다가 불편한 점이 있으면 어디로 연락하면 되는지, 그 경우 전화로 예약이나 안내를 대신 도와드린다는 내용 정도면 됩니다. 연락처는 실제로 전화를 받는 번호와 실제로 확인하는 이메일이어야 합니다. 한국어와 영어로 모두 적어 두면 한인 환자와 영어권 환자 모두 찾을 수 있습니다."
+        },
+        {
+          "type": "h2",
+          "content": "어디서부터 시작할까"
+        },
+        {
+          "type": "p",
+          "content": "모든 페이지를 한 번에 고치기는 어렵습니다. 환자가 많이 보는 순서대로 하세요. 첫 화면, 진료 안내, 오시는 길과 진료 시간, 문의 · 예약 폼입니다. 구글 크롬에 들어 있는 라이트하우스(Lighthouse)로 접근성 점수를 먼저 보고, 위의 5가지를 사람이 직접 확인합니다. 자동 검사는 대체 텍스트가 있는지는 알려 주지만, 그 설명이 맞는지는 알려 주지 않습니다. 새 홈페이지를 만든다면 처음부터 WCAG 2.1 AA를 조건으로 넣는 것이 나중에 고치는 것보다 쉽습니다."
+        },
+        {
+          "type": "cta",
+          "content": "글자가 잘 보이고, 폼이 쉽고, 영상에 자막이 있으면 장애가 있는 환자뿐 아니라 연세 드신 부모님을 모시고 오는 환자도 편합니다. Zoe Lumos는 미국과 한국에서 병원 · 치과 한영 홈페이지를 만들고 운영하며, 접근성 점검과 수정도 함께 돕고 있습니다."
+        }
+      ],
+      "en": [
+        {
+          "type": "intro",
+          "content": "Every year more US businesses are sued over their websites. The claim is that people with disabilities cannot use the site. This is called web accessibility, and the law behind it is the ADA, the Americans with Disabilities Act. Clinics are not exempt. This post is for Korean-American physicians and dentists in the US and lists the five things to fix first on a clinic website. It is not legal advice; check the details with your attorney."
+        },
+        {
+          "type": "h2",
+          "content": "How many lawsuits are there?"
+        },
+        {
+          "type": "p",
+          "content": "According to Seyfarth Shaw, the law firm that tracks ADA filings every year, plaintiffs filed 3,117 website accessibility lawsuits in US federal court in 2025. That is 27% more than the 2,452 filed in 2024. Website cases made up 36% of the 8,667 ADA Title III suits filed in federal court that year. Suits filed in state courts are not in that count."
+        },
+        {
+          "type": "h2",
+          "content": "Why it applies to clinic websites"
+        },
+        {
+          "type": "p",
+          "content": "ADA Title III covers businesses open to the public, and the statute names the professional office of a health care provider as one of those public accommodations. In guidance published March 18, 2022, the Justice Department said businesses open to the public must give people with disabilities full and equal enjoyment of their services, and that an inaccessible website can limit that. It also said there is no DOJ regulation with detailed standards for private business websites. In practice, WCAG is the standard everyone works to. WCAG is the international web accessibility guideline, and Level AA is the level most often used."
+        },
+        {
+          "type": "p",
+          "content": "Clinics that receive federal financial assistance from HHS, such as Medicaid, have one more rule. Under 45 CFR Part 84, which carries out Section 504 of the Rehabilitation Act, websites and mobile apps must meet WCAG 2.1 Level AA. The original deadline was May 2026, but an interim final rule published May 11, 2026 pushed it back a year: May 11, 2027 for recipients with 15 or more employees, and May 10, 2028 for those with fewer than 15. Only the dates moved. The standard did not change."
+        },
+        {
+          "type": "h2",
+          "content": "The five fixes to start with"
+        },
+        {
+          "type": "p",
+          "content": "These five come from the list of common website barriers in the DOJ guidance. You can check each one yourself without being a developer."
+        },
+        {
+          "type": "h2",
+          "content": "1. Add alt text to images"
+        },
+        {
+          "type": "p",
+          "content": "People who are blind or have low vision often listen to websites through a screen reader. The software cannot see photos, so it reads a short description attached to each image instead. That description is alt text. Keep it short: \"Dr. Kim, dentist\" for a doctor's photo, \"dental treatment room\" for an office photo. Banners with text inside the image matter most. If your hours or phone number appear only as a picture, put the same information on the page as real text. Alt text also helps in Google Image search."
+        },
+        {
+          "type": "h2",
+          "content": "2. Color contrast between text and background"
+        },
+        {
+          "type": "p",
+          "content": "Light gray text on white looks refined, but it is hard to read with weaker eyesight. WCAG AA sets a contrast ratio of at least 4.5:1 for normal text. A free contrast checker gives you the number as soon as you enter the two colors. Also avoid using color alone to carry meaning. Instead of \"red fields are required\", write the word \"Required\" next to each field."
+        },
+        {
+          "type": "h2",
+          "content": "3. Can the site be used without a mouse?"
+        },
+        {
+          "type": "p",
+          "content": "People who have trouble using their hands, and many screen reader users, move through a site with the keyboard. Try it: open your site and press only the Tab key. You should be able to reach the menu, the booking button and the phone link. A visible outline should show where you are, and Enter should activate each item. Menus that open only on mouse hover and pop-ups with no close button are common problems."
+        },
+        {
+          "type": "h2",
+          "content": "4. Labels and error messages on contact and booking forms"
+        },
+        {
+          "type": "p",
+          "content": "The contact and booking forms are the most important parts of a clinic website. If a field only has gray placeholder text such as \"Name\" inside it, the hint disappears as soon as someone starts typing, and a screen reader may not read it correctly. Give every field a visible label. When something is entered wrong, say what is wrong in text, such as \"Please enter your phone number using digits only.\" Also look again at forms protected only by an image CAPTCHA. For which information a form should collect at all, see our earlier HIPAA post."
+        },
+        {
+          "type": "h2",
+          "content": "5. Captions on videos"
+        },
+        {
+          "type": "p",
+          "content": "If you post a welcome video from the doctor or a video explaining a visit, it needs captions. Without them, patients who are deaf or hard of hearing cannot follow it. YouTube's automatic captions often get medical terms and Korean wrong, so read them through and correct them. For a Korean-language video, offering both Korean and English captions serves Korean-speaking and English-speaking patients alike."
+        },
+        {
+          "type": "ul",
+          "content": "",
+          "items": [
+            "Can you reach the menu, booking button and phone link with the Tab key?",
+            "Does every photo and banner have alt text?",
+            "Does your light gray text pass 4.5:1 contrast?",
+            "Does every form field have a visible label and a clear error message?",
+            "Do your videos have captions?"
+          ]
+        },
+        {
+          "type": "tip",
+          "content": "It is tempting to think an accessibility widget, the little person icon in the corner of the screen, solves everything. A widget does not change the page code underneath. Alt text, form labels and keyboard navigation have to be fixed in the site itself."
+        },
+        {
+          "type": "h2",
+          "content": "More to check on a Korean-English website"
+        },
+        {
+          "type": "p",
+          "content": "Many Korean-American clinic websites have both Korean and English pages. Three things are easy to miss."
+        },
+        {
+          "type": "ul",
+          "content": "",
+          "items": [
+            "Page language. The site code has a field, the lang attribute, that says which language a page is in. If a Korean page is marked as English, a screen reader will read Korean text with English pronunciation and nobody can follow it. Korean pages should be set to ko and English pages to en. This is separate from hreflang, which tells Google which page is for which language, so check both.",
+            "Link text. A page full of \"Click here\" and \"Learn more\" links is confusing when a screen reader lists the links, because none of them say where they go. Write the destination in the link, such as \"See our dental implant services.\"",
+            "Heading order. Using large, medium and small headings in order lets screen reader users jump from heading to heading to find what they need. Using a heading tag just to make text big, or making headings plain bold text, breaks this."
+          ]
+        },
+        {
+          "type": "h2",
+          "content": "Add an accessibility page"
+        },
+        {
+          "type": "p",
+          "content": "Once the fixes are in, link an Accessibility page from the footer. It does not need to be long. Say which standard you aim for (WCAG 2.1 AA), how patients can reach you if something on the site does not work for them, and that staff can help with booking or information by phone instead. The phone number should be one someone answers, and the email one someone reads. Writing it in both Korean and English lets Korean-speaking and English-speaking patients find it."
+        },
+        {
+          "type": "h2",
+          "content": "Where to start"
+        },
+        {
+          "type": "p",
+          "content": "Fixing every page at once is hard. Go in the order patients use them: the home page, service pages, location and hours, then the contact and booking forms. Run Lighthouse, which is built into Google Chrome, to get an accessibility score, then check the five items above by hand. An automated test can tell you whether alt text exists, but not whether it describes the image correctly. If you are building a new site, writing WCAG 2.1 AA into the requirements from the start is easier than fixing it later."
+        },
+        {
+          "type": "cta",
+          "content": "Readable text, simple forms and captioned videos help patients with disabilities, and they also help the patient who brings an elderly parent to the appointment. Zoe Lumos builds and runs bilingual Korean-English websites for clinics and dental practices in the US and Korea, and helps with accessibility reviews and fixes."
+        }
+      ]
+    },
+  },
   // 2026-12-07 — HIPAA and clinic website contact forms. Sources: 45 CFR 160.103 (covered entity), HHS business associate guidance, Google Analytics HIPAA help page (answer/13297105), Hunton + MoFo summaries of AHA v. Becerra (N.D. Tex. June 20, 2024), AHA news 2024-08-29 (HHS will not appeal). 2019 Elite Dental fact already on site.
   {
     slug: "clinic-website-hipaa-contact-form-2026",
