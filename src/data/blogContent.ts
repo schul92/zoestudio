@@ -43,6 +43,293 @@ export interface BlogPost {
 }
 
 const allBlogPosts: BlogPost[] = [
+  // 2026-12-09 — Naver blog vs website blog for clinics. Facts reused from site posts: naver-marketing-glossary-2026 (brand vs distribution blogs, Search Advisor), medical-ad-pre-review-blog-instagram-naver-ads-2026 (Med. Act 57, 100k daily users platform test, Jan 2025 MOHW per-post reply). No new statistics.
+  {
+    slug: "naver-blog-vs-website-blog-clinic-2026",
+    date: "2026-12-09",
+    updatedDate: "2026-12-09",
+    readTime: 8,
+    category: {
+      "en": "Naver Marketing",
+      "ko": "네이버 마케팅"
+    },
+    title: {
+      "en": "Naver Blog or Website Blog? Where a Clinic Should Publish Its Articles (2026)",
+      "ko": "네이버 블로그 vs 홈페이지 블로그: 병원은 어디에 글을 써야 하나 (2026)"
+    },
+    metaDescription: {
+      "en": "Naver blog or a blog on your clinic website? Who owns each, how each gets found on Naver and Google, medical-ad review rules, and a simple way to run both.",
+      "ko": "병원 글은 네이버 블로그에 쓸까, 홈페이지 블로그에 쓸까? 글의 주인, 네이버 · 구글 검색 노출, 의료광고 심의 기준, 두 곳을 같이 운영하는 순서를 정리했습니다."
+    },
+    author: "Steve Song",
+    image: "/blog/naver-blog-vs-website-blog-clinic-2026.png",
+    faq: [
+      {
+        "q": {
+          "en": "Can I post the same article on both the Naver blog and our website?",
+          "ko": "같은 글을 네이버 블로그와 홈페이지에 둘 다 올려도 되나요?"
+        },
+        "a": {
+          "en": "You can, but the two copies compete with each other in search. It works better to keep the full, detailed article on the website and write a shorter Naver post in a different shape, such as a Q&A or a checklist, that links to the full page.",
+          "ko": "올릴 수는 있지만 같은 글 두 개가 검색에서 서로 경쟁하게 됩니다. 자세한 원문은 홈페이지에 두고, 네이버 블로그에는 질문 답변이나 체크리스트처럼 모양을 바꾼 짧은 글을 쓰고 원문 링크를 거는 편이 낫습니다."
+        }
+      },
+      {
+        "q": {
+          "en": "Does a clinic blog post need medical-ad pre-review?",
+          "ko": "병원 블로그 글도 의료광고 사전심의를 받아야 하나요?"
+        },
+        "a": {
+          "en": "It depends on the post. Korean law firms report a January 2025 Ministry of Health and Welfare reply saying review is judged post by post: pure medical information is not subject to review, while a post that promotes your clinic's treatment is. Article 56 bans such as patient testimonials and before/after photos apply on every channel.",
+          "ko": "글마다 다릅니다. 법무법인들이 전한 2025년 1월 보건복지부 회신에 따르면 심의 대상은 게시물 하나하나로 판단합니다. 의학 정보만 담은 글은 대상이 아니고, 우리 병원 진료를 권하는 글은 대상입니다. 치료 후기, 전후 사진 같은 56조 금지 내용은 어느 채널이든 쓸 수 없습니다."
+        }
+      },
+      {
+        "q": {
+          "en": "Our agency runs a blog under its own ID. Is that a problem?",
+          "ko": "대행사가 자기 아이디로 블로그를 운영해 주는데 괜찮나요?"
+        },
+        "a": {
+          "en": "The posts stay with the account that wrote them. When the contract ends or the agency deletes the account, the posts can disappear. Open the blog under the clinic's own account and invite the agency to work on it.",
+          "ko": "글은 글을 쓴 계정에 남습니다. 계약이 끝나거나 대행사가 계정을 지우면 글도 함께 사라질 수 있습니다. 블로그는 병원 명의 계정으로 만들고, 대행사는 그 블로그에서 일하게 하세요."
+        }
+      }
+    ],
+    sections: {
+      "ko": [
+        {
+          "type": "intro",
+          "content": "\"병원 블로그를 시작하려는데 네이버 블로그에 써야 하나요, 홈페이지에 써야 하나요?\" 원장님들이 자주 묻는 질문입니다. 두 곳은 쓰임이 다릅니다. 네이버 블로그는 네이버 안에서 빨리 보이는 곳이고, 홈페이지 블로그는 병원이 직접 갖고 있는 곳입니다. 이 글은 글의 주인, 검색 노출, 의료광고 규칙, 운영 순서를 기준으로 어디에 무엇을 쓰면 좋은지 정리했습니다."
+        },
+        {
+          "type": "h2",
+          "content": "두 블로그는 무엇이 다른가"
+        },
+        {
+          "type": "ul",
+          "content": "",
+          "items": [
+            "네이버 블로그: blog.naver.com 주소 안에 있는 블로그입니다. 네이버 서비스라서 네이버 검색에 자연스럽게 섞여 나옵니다. 디자인과 기능은 네이버가 정한 틀 안에서만 바꿀 수 있습니다.",
+            "홈페이지 블로그: 병원 주소(예: 병원이름.com/blog) 안에 있는 글 모음입니다. 글을 읽던 환자가 바로 옆의 진료 안내, 오시는 길, 예약 버튼으로 넘어갈 수 있습니다. 네이버와 구글에 보이려면 따로 등록 작업이 필요합니다."
+          ]
+        },
+        {
+          "type": "h2",
+          "content": "1. 글은 누구의 것으로 남는가"
+        },
+        {
+          "type": "p",
+          "content": "가장 먼저 볼 부분입니다. 네이버 블로그 글은 그 글을 쓴 네이버 계정에 붙어 있습니다. 병원 명의로 만든 블로그(브랜드 블로그)라면 글이 병원 것으로 남습니다. 그런데 대행사가 자기 아이디나 빌린 아이디로 운영하는 블로그(흔히 최적화 블로그, 배포 블로그라고 부릅니다)라면 사정이 다릅니다. 계약이 끝나거나 대행사가 계정을 지우면 몇 년 쌓은 글이 한꺼번에 사라질 수 있습니다."
+        },
+        {
+          "type": "p",
+          "content": "홈페이지 블로그는 병원 도메인 안에 있습니다. 도메인과 호스팅 계정이 병원 명의라면 글도 병원이 갖습니다. 제작사를 바꿔도 글을 옮길 수 있습니다. 그래서 도메인을 누구 이름으로 샀는지, 관리자 계정을 병원이 갖고 있는지 꼭 확인하세요."
+        },
+        {
+          "type": "h2",
+          "content": "2. 검색에서 어떻게 찾아지는가"
+        },
+        {
+          "type": "p",
+          "content": "네이버 블로그는 처음부터 네이버 검색 안에 있습니다. 동네 이름과 진료 과목을 함께 검색하는 환자에게 빨리 닿을 수 있는 곳입니다. 대신 같은 검색어를 노리는 블로그가 아주 많아서, 글 하나가 오래 위에 머물기는 어렵습니다."
+        },
+        {
+          "type": "p",
+          "content": "홈페이지 블로그는 등록을 해야 검색엔진이 잘 찾아옵니다. 네이버는 서치어드바이저, 구글은 서치 콘솔에 홈페이지를 등록합니다. 둘 다 무료 도구이고, 홈페이지 주인이라는 것을 확인한 뒤 사이트맵을 냅니다. 사이트맵은 홈페이지에 있는 페이지 주소 목록 파일입니다. 서치어드바이저에는 RSS(새 글 목록 파일)도 낼 수 있어서, 새 글을 올리면 네이버가 더 빨리 알아챌 수 있습니다."
+        },
+        {
+          "type": "p",
+          "content": "홈페이지 글은 구조화 데이터도 붙일 수 있습니다. 구조화 데이터는 '이 글의 제목, 작성자, 날짜, 병원 이름'을 검색엔진이 읽는 형식으로 정리해 둔 코드입니다. 미국에서 진료하는 병원이라면 한국어 글과 영어 글을 짝지어 주는 hreflang 표시도 홈페이지에서만 할 수 있습니다. hreflang은 \"이 페이지의 영어판은 저 주소\"라고 검색엔진에 알려 주는 표시입니다. 구글이나 ChatGPT 같은 AI 검색이 병원 정보를 읽어 갈 때도 정리된 홈페이지가 유리합니다."
+        },
+        {
+          "type": "h2",
+          "content": "3. 의료광고 규칙은 어디나 같습니다"
+        },
+        {
+          "type": "p",
+          "content": "어디에 쓰든 의료법은 똑같이 적용됩니다. 의료법 56조는 치료 후기, 치료 전후 사진, 미끼처럼 쓰는 할인 가격, '최고' 같은 표현을 막고 있습니다. '전문'이라는 말은 해당 전문의만 쓸 수 있습니다. 블로그 글에서 이런 표현이 가장 자주 걸립니다."
+        },
+        {
+          "type": "p",
+          "content": "사전심의도 확인해야 합니다. 의료법 57조는 하루 평균 이용자가 10만 명 이상인 인터넷 매체의 의료광고를 심의 대상으로 정합니다. 이 기준은 블로그 계정 하나가 아니라 플랫폼 전체에 적용되어서, 네이버 블로그는 이 기준을 넘는 매체에 들어갑니다. 법무법인들이 전한 2025년 1월 보건복지부 회신에 따르면, 심의 대상인지는 글 하나하나로 판단합니다. 의학 정보만 담은 글은 대상이 아니고, 우리 병원 진료를 권하는 글은 대상입니다."
+        },
+        {
+          "type": "tip",
+          "content": "어느 채널이든 글을 올리기 전에 한 번만 물어보세요. \"이 글에 환자 후기, 전후 사진, 가격 미끼, '최고' 같은 말이 있나?\" 하나라도 있으면 빼고, 병원 진료를 권하는 글이면 심의를 먼저 받습니다."
+        },
+        {
+          "type": "h2",
+          "content": "4. 무엇을 어디에 쓰면 좋은가"
+        },
+        {
+          "type": "ul",
+          "content": "홈페이지 블로그에 두면 좋은 글",
+          "items": [
+            "오래 읽히는 기본 정보: 진료 과정 안내, 치료 전 준비 사항, 치료 후 주의 사항",
+            "환자가 자주 묻는 질문과 답(FAQ)",
+            "진료 항목별 안내 페이지와 이어지는 설명 글",
+            "미국 병원이라면 한국어 · 영어 두 언어로 쓴 글"
+          ]
+        },
+        {
+          "type": "ul",
+          "content": "네이버 블로그에 두면 좋은 글",
+          "items": [
+            "진료 시간 변경, 휴진, 새 장비 도입 같은 병원 소식",
+            "홈페이지 글을 짧게 줄인 요약이나 체크리스트, 그리고 원문 링크",
+            "동네 이름이 들어간 오시는 길, 주차 안내"
+          ]
+        },
+        {
+          "type": "p",
+          "content": "같은 글을 두 곳에 그대로 복사하는 것은 피하세요. 같은 글 두 개가 검색에서 서로 경쟁하고, 어느 쪽이 원문인지 검색엔진이 헷갈릴 수 있습니다. 원문은 홈페이지에 두고, 네이버에는 모양을 바꾼 짧은 글을 쓰는 방식이 관리하기도 쉽습니다."
+        },
+        {
+          "type": "h2",
+          "content": "5. 시간이 부족한 병원을 위한 순서"
+        },
+        {
+          "type": "ul",
+          "content": "",
+          "items": [
+            "1단계: 홈페이지를 서치어드바이저와 구글 서치 콘솔에 등록하고 사이트맵을 냅니다.",
+            "2단계: 네이버 블로그를 병원 명의 계정으로 만듭니다. 대행사나 직원은 그 블로그에서 일하게 합니다.",
+            "3단계: 홈페이지에 기본 글을 먼저 채웁니다. 환자가 가장 많이 묻는 질문부터 시작하면 됩니다.",
+            "4단계: 홈페이지 글 하나를 올릴 때마다 네이버 블로그에 짧은 글을 하나 씁니다.",
+            "5단계: 서치어드바이저, 서치 콘솔, GA4에서 어떤 글로 환자가 들어오는지 봅니다. GA4는 구글의 무료 방문자 분석 도구입니다."
+          ]
+        },
+        {
+          "type": "h2",
+          "content": "정리"
+        },
+        {
+          "type": "p",
+          "content": "둘 중 하나만 고르라면 질문을 바꿔 보세요. \"5년 뒤에도 이 글이 병원 것으로 남아 있을까?\" 그렇다면 원문은 홈페이지에 둡니다. 네이버 블로그는 국내 환자에게 빨리 닿는 통로로 씁니다. 두 곳 모두 의료광고 규칙은 같으니, 글을 올리기 전 확인 습관만 들이면 됩니다."
+        },
+        {
+          "type": "cta",
+          "content": "조이루모스는 병원 홈페이지 블로그 구조, 서치어드바이저 · 구글 서치 콘솔 등록, 구조화 데이터와 hreflang 설정을 함께 진행합니다. 지금 운영 중인 블로그가 누구 명의인지부터 같이 확인해 드립니다."
+        }
+      ],
+      "en": [
+        {
+          "type": "intro",
+          "content": "\"We want to start a clinic blog. Should we write on Naver blog or on our own website?\" Clinic owners ask us this often. The two places do different jobs. A Naver blog gets seen quickly inside Naver. A website blog is something the clinic owns outright. This post compares them on ownership, search visibility, medical-ad rules and workflow, and suggests what to publish where."
+        },
+        {
+          "type": "h2",
+          "content": "How the two blogs differ"
+        },
+        {
+          "type": "ul",
+          "content": "",
+          "items": [
+            "Naver blog: a blog that lives at a blog.naver.com address. Because it is a Naver service, its posts appear naturally in Naver search. You can change the design and features only within Naver's templates.",
+            "Website blog: a set of articles on the clinic's own domain (for example yourclinic.com/blog). A reader can move straight to treatment pages, directions or the booking button. It needs to be registered separately to be found well on Naver and Google."
+          ]
+        },
+        {
+          "type": "h2",
+          "content": "1. Who the posts belong to"
+        },
+        {
+          "type": "p",
+          "content": "Start here. A Naver blog post is tied to the Naver account that wrote it. If the blog was opened under the clinic's own account (a brand blog), the posts stay with the clinic. If an agency runs it under its own or a borrowed ID (often called an optimized or distribution blog), years of posts can vanish at once when the contract ends or the agency deletes the account."
+        },
+        {
+          "type": "p",
+          "content": "A website blog sits on the clinic's domain. If the domain and hosting account are in the clinic's name, the posts are the clinic's, and you can move them when you change web vendors. Check whose name the domain was bought under and whether the clinic holds the admin login."
+        },
+        {
+          "type": "h2",
+          "content": "2. How each one gets found in search"
+        },
+        {
+          "type": "p",
+          "content": "A Naver blog is inside Naver search from day one, so it can reach patients who search a neighborhood name plus a treatment quickly. The catch is that a great many blogs target the same searches, so a single post rarely stays near the top for long."
+        },
+        {
+          "type": "p",
+          "content": "A website blog does best once it is registered. On Naver you use Search Advisor, on Google you use Search Console. Both are free. You verify that you own the site, then submit a sitemap, a file listing the page addresses on your site. Search Advisor also accepts an RSS feed, a file listing your newest posts, which helps Naver notice new articles sooner."
+        },
+        {
+          "type": "p",
+          "content": "Website articles can also carry structured data, code that tells search engines the title, author, date and clinic name in a format they read. For clinics practicing in the US, hreflang tags, which tell search engines \"the English version of this page is at that address,\" can be set only on your own website. When Google or AI search tools like ChatGPT read clinic information, a well-organized website gives them more to work with."
+        },
+        {
+          "type": "h2",
+          "content": "3. Medical-ad rules are the same everywhere"
+        },
+        {
+          "type": "p",
+          "content": "Korean medical law applies wherever you publish. Article 56 of the Medical Service Act bans patient testimonials, before-and-after photos, discount prices used as bait and claims like \"best.\" The word \"specialist\" (jeonmun) may be used only by board-certified specialists in that field. Blog posts trip over these rules more than any other format."
+        },
+        {
+          "type": "p",
+          "content": "Pre-review matters too. Article 57 requires pre-review for medical ads on internet media averaging 100,000 or more daily users. That test applies to the platform as a whole, not to one blog account, and Naver blog is above it. Korean law firms report a January 2025 Ministry of Health and Welfare reply saying review is judged post by post: a post with only medical information is not subject to review, while a post that promotes your clinic's treatment is."
+        },
+        {
+          "type": "tip",
+          "content": "Before any post goes up, on any channel, ask one question: \"Does this include patient reviews, before/after photos, bait pricing or words like 'best'?\" If yes, remove them. If the post promotes your treatment, get it reviewed first."
+        },
+        {
+          "type": "h2",
+          "content": "4. What to publish where"
+        },
+        {
+          "type": "ul",
+          "content": "Best kept on the website blog",
+          "items": [
+            "Evergreen information: how a treatment works, how to prepare, aftercare",
+            "Answers to the questions patients ask most (FAQ)",
+            "Articles that connect to each treatment page",
+            "For US clinics, articles in both Korean and English"
+          ]
+        },
+        {
+          "type": "ul",
+          "content": "Best kept on the Naver blog",
+          "items": [
+            "Clinic news: hour changes, closures, new equipment",
+            "Short summaries or checklists of website articles, with a link to the full page",
+            "Directions and parking with the neighborhood name"
+          ]
+        },
+        {
+          "type": "p",
+          "content": "Avoid copying the same article to both places word for word. The two copies compete in search, and search engines can get confused about which one is the original. Keeping the original on the website and writing a reshaped short post for Naver is also easier to manage."
+        },
+        {
+          "type": "h2",
+          "content": "5. An order of work for busy clinics"
+        },
+        {
+          "type": "ul",
+          "content": "",
+          "items": [
+            "Step 1: Register the website in Naver Search Advisor and Google Search Console and submit a sitemap.",
+            "Step 2: Open the Naver blog under the clinic's own account. Agencies and staff work inside that blog.",
+            "Step 3: Fill the website with core articles first. Start with the questions patients ask most.",
+            "Step 4: Each time a website article goes up, write one short Naver blog post that points to it.",
+            "Step 5: Use Search Advisor, Search Console and GA4 (Google's free visitor analytics tool) to see which articles bring patients in."
+          ]
+        },
+        {
+          "type": "h2",
+          "content": "Summary"
+        },
+        {
+          "type": "p",
+          "content": "If you must pick one, change the question: \"Will this article still belong to the clinic five years from now?\" If that matters, keep the original on your website. Use the Naver blog as the fast route to patients in Korea. The medical-ad rules are the same on both, so the habit that matters most is checking each post before it goes up."
+        },
+        {
+          "type": "cta",
+          "content": "Zoe Lumos sets up clinic website blogs together with Naver Search Advisor and Google Search Console registration, structured data and hreflang. We can start by checking whose name your current blog is under."
+        }
+      ]
+    }
+  },
   // 2026-12-08 — ADA web accessibility for US clinics. Sources: Seyfarth Shaw ADA Title III blog 2026-03-25 (3,117 federal website suits in 2025, +27% from 2,452; 36% of 8,667), DOJ web guidance ada.gov 2022-03-18, HHS IFR 91 FR (2026-05-11, doc 2026-09266) 45 CFR Part 84 dates, 42 U.S.C. 12181(7)(F).
   {
     slug: "clinic-website-ada-accessibility-lawsuit-fixes-2026",
