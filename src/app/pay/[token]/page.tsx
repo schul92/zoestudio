@@ -231,6 +231,9 @@ export default async function PayPage({
     } else if (period === 'year') {
       periodKo = '연 정기 결제'
       periodEn = 'Yearly retainer'
+    } else if (price.metadata?.zl_anchor_day === 'last') {
+      periodKo = '월 정기 결제 · 매월 말일'
+      periodEn = 'Monthly, on the last day of each month'
     }
 
     services = parseServices(typeof price.metadata?.zl_services === 'string' ? price.metadata.zl_services : null)

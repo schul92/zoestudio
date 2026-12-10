@@ -123,12 +123,35 @@ export async function POST(req: Request) {
   // and the subscription trials until the anchor, then bills on it every period.
   // (Checkout rejects proration_behavior 'none' alongside one-time prices, so
   // billing_cycle_anchor can't be used here.)
-  const anchor = Number(price.metadata.zl_anchor ?? 0)
-  const anchored = price.recurring && anchor > Math.floor(Date.now() / 1000)
+  //
+  // zl_anchor_day=last renews on the last day of every month (17:00 UTC, noon Eastern). The first charge covers the
+  // days until then at the daily rate of that month, rounded to the dollar, so starting mid-month costs no one a
+  // part-month. Stripe bills a 31st anchor on the last day of shorter months (Feb 28, Apr 30) and returns to the 31st
+  // after. Checkout wants trial_end at least 48 hours out, so inside that window the first charge runs to the next
+  // month's last day.
+  const nowSec = Math.floor(Date.now() / 1000)
+  const lastDay = Boolean(price.recurring) && price.metadata.zl_anchor_day === 'last'
+  const monthEnd = (ahead: number) => {
+    const d = new Date(nowSec * 1000)
+    return Date.UTC(d.getUTCFullYear(), d.getUTCMonth() + 1 + ahead, 0, 17) / 1000
+  }
+  let anchor = Number(price.metadata.zl_anchor ?? 0)
+  if (lastDay) {
+    anchor = monthEnd(0)
+    if (anchor - nowSec < 49 * 3600) anchor = monthEnd(1)
+  }
+  const anchored = price.recurring && anchor > nowSec
   const amount = fmtUSD(unit)
   const anchorDate = new Date(anchor * 1000)
   const anchorEn = anchorDate.toLocaleDateString('en-US', { month: 'short', day: 'numeric', timeZone: 'America/Chicago' })
   const anchorDay = anchorDate.toLocaleDateString('en-US', { day: 'numeric', timeZone: 'America/Chicago' })
+  const monthDays = anchorDate.getUTCDate()
+  const firstUnit = lastDay ? Math.max(100, Math.round((unit * (anchor - nowSec)) / (monthDays * 86400) / 100) * 100) : unit
+  const first = fmtUSD(firstUnit)
+  const firstLabel = lastDay ? `First period, until ${anchorEn} (by the day)` : `First month (until ${anchorEn})`
+  const anchorMessage = lastDay
+    ? `오늘 ${first} (${anchorEn}까지 날짜만큼), 이후 매월 말일 ${amount} 자동 결제 (첫 자동 결제 ${anchorEn}). · Today: ${first} for the days through ${anchorEn}. Then ${amount} on the last day of every month, starting ${anchorEn}.`
+    : `오늘 첫 달 ${amount} 결제, 이후 매월 ${anchorDay}일 ${amount} 자동 결제 (첫 자동 결제 ${anchorEn}). · Today: ${amount} for the first month. Then ${amount} every month starting ${anchorEn}.`
 
   const session = price.recurring
     ? await s.checkout.sessions.create({
@@ -140,8 +163,8 @@ export async function POST(req: Request) {
                 {
                   price_data: {
                     currency: price.currency,
-                    product_data: { name: `First month (until ${anchorEn})` },
-                    unit_amount: unit,
+                    product_data: { name: firstLabel },
+                    unit_amount: firstUnit,
                   },
                   quantity: 1,
                 },
@@ -149,9 +172,7 @@ export async function POST(req: Request) {
               // Stripe labels a trial checkout "Try … / Pay and start trial";
               // spell out what is actually charged so it doesn't read as free.
               custom_text: {
-                submit: {
-                  message: `오늘 첫 달 ${amount} 결제, 이후 매월 ${anchorDay}일 ${amount} 자동 결제 (첫 자동 결제 ${anchorEn}). · Today: ${amount} for the first month. Then ${amount} every month starting ${anchorEn}.`,
-                },
+                submit: { message: anchorMessage },
               },
             }
           : {}),
