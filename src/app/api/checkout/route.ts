@@ -149,8 +149,9 @@ export async function POST(req: Request) {
   const firstUnit = lastDay ? Math.max(100, Math.round((unit * (anchor - nowSec)) / (monthDays * 86400) / 100) * 100) : unit
   const first = fmtUSD(firstUnit)
   const firstLabel = lastDay ? `First period, until ${anchorEn} (by the day)` : `First month (until ${anchorEn})`
+  const anchorKo = anchorDate.toLocaleDateString('ko-KR', { month: 'long', day: 'numeric', timeZone: 'America/Chicago' })
   const anchorMessage = lastDay
-    ? `오늘 ${first} (${anchorEn}까지 날짜만큼), 이후 매월 말일 ${amount} 자동 결제 (첫 자동 결제 ${anchorEn}). · Today: ${first} for the days through ${anchorEn}. Then ${amount} on the last day of every month, starting ${anchorEn}.`
+    ? `오늘 ${first} (${anchorKo}까지 날짜만큼), 이후 매월 말일 ${amount} 자동 결제 (첫 자동 결제 ${anchorKo}). · Today: ${first} for the days through ${anchorEn}. Then ${amount} on the last day of every month, starting ${anchorEn}.`
     : `오늘 첫 달 ${amount} 결제, 이후 매월 ${anchorDay}일 ${amount} 자동 결제 (첫 자동 결제 ${anchorEn}). · Today: ${amount} for the first month. Then ${amount} every month starting ${anchorEn}.`
 
   const session = price.recurring
