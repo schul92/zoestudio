@@ -43,6 +43,173 @@ export interface BlogPost {
 }
 
 const allBlogPosts: BlogPost[] = [
+  // 2026-12-10 — Google Ads conversion tracking for clinics (calls, bookings, GA4). Sources read today: Google Ads Help 6100664 (4 call conversion types, min call length, mobile clicks only), 2382961 (forwarding number countries: US listed, KR not), 10632359 (GA4 key events import, auto-tagging, secondary by default), adspolicy 16701855 (health in personalized advertising). GA/HIPAA wording reused from clinic-website-hipaa-contact-form-2026.
+  {
+    slug: "google-ads-conversion-tracking-clinic-calls-bookings-2026",
+    date: "2026-12-10",
+    updatedDate: "2026-12-10",
+    readTime: 9,
+    category: {
+      "en": "Industry Guide",
+      "ko": "업종별 가이드"
+    },
+    title: {
+      "en": "Google Ads Conversion Tracking for Clinics: Counting Calls and Bookings with GA4 (2026)",
+      "ko": "구글 광고 전환추적: 병원 전화 · 예약 클릭을 성과로 잡는 법 (GA4, 2026)"
+    },
+    metaDescription: {
+      "en": "How a clinic can count phone calls, booking clicks and form leads from Google Ads: call conversion types, GA4 key events, HIPAA cautions and health ad policy.",
+      "ko": "구글 광고를 하는 병원이 전화, 예약 버튼, 문의 접수를 성과로 잡는 방법. 전화 전환 4가지, GA4 주요 이벤트 가져오기, HIPAA 주의점, 건강 광고 정책까지 정리했습니다."
+    },
+    author: "Steve Song",
+    image: "/blog/google-ads-conversion-tracking-clinic-calls-bookings-2026.png",
+    faq: [
+      {
+        "q": {
+          "en": "Does a tap on our phone number mean the patient actually called?",
+          "ko": "휴대폰에서 전화번호를 누르면 실제로 통화한 건가요?"
+        },
+        "a": {
+          "en": "Not necessarily. Google Ads Help says that for clicks on a number on your mobile website it can only track the clicks, not the calls themselves. To count real calls that lasted a set time, use call assets in your ads or a Google forwarding number on your website.",
+          "ko": "꼭 그렇지는 않습니다. 구글 광고 도움말은 모바일 홈페이지의 번호 클릭은 클릭만 잡을 수 있고 실제 통화는 잡지 못한다고 안내합니다. 일정 시간 이상 이어진 진짜 통화를 세려면 광고의 전화번호(콜 애셋)나 홈페이지의 구글 착신 번호를 쓰세요."
+        }
+      },
+      {
+        "q": {
+          "en": "Can a clinic in Seoul use Google forwarding numbers?",
+          "ko": "서울 병원도 구글 착신 번호를 쓸 수 있나요?"
+        },
+        "a": {
+          "en": "When we checked Google's help page in December 2026, the United States was on the list of countries where forwarding numbers are available and South Korea was not. A clinic in Korea can still track number clicks and booking or inquiry completions.",
+          "ko": "2026년 12월에 구글 도움말을 확인했을 때 착신 번호 사용 국가 목록에 미국은 있고 한국은 없었습니다. 한국 병원은 번호 클릭과 예약 · 문의 완료를 추적하는 방식으로 잡으면 됩니다."
+        }
+      },
+      {
+        "q": {
+          "en": "Can our clinic run remarketing ads to past website visitors?",
+          "ko": "홈페이지 방문자에게 다시 광고를 보여 주는 리마케팅을 써도 되나요?"
+        },
+        "a": {
+          "en": "Usually not for treatment ads. Google treats health as a sensitive interest category. Ads in that category cannot use Customer Match or advertiser-curated audiences such as website visitor lists. Predefined Google audiences and location targeting are still allowed.",
+          "ko": "진료 광고라면 대부분 쓸 수 없습니다. 구글은 건강을 민감한 관심 분야로 봅니다. 이 분야 광고는 고객 목록 타겟팅(Customer Match)과 홈페이지 방문자 목록 같은 광고주가 만든 잠재고객을 쓸 수 없습니다. 구글이 미리 만든 잠재고객과 지역 타겟팅은 쓸 수 있습니다."
+        }
+      }
+    ],
+    sections: {
+      "ko": [
+        { "type": "intro", "content": "구글 광고를 하는 원장님께 \"지난달 광고로 환자가 몇 분 오셨나요?\" 하고 여쭤보면 바로 답하기 어려운 경우가 많습니다. 광고 화면에는 클릭 수와 비용은 나오는데, 전화나 예약 칸은 비어 있습니다. 전환추적을 설정하지 않았기 때문입니다. 전환은 광고를 보고 들어온 사람이 병원이 바라는 행동을 한 것을 말합니다. 전화를 걸거나, 예약 버튼을 누르거나, 문의를 남기는 일입니다. 이 글은 미국에서 구글 광고를 하는 한인 병원 · 치과를 기준으로, 전화와 예약을 성과로 잡는 순서를 정리했습니다. GA4 설정, 구글 광고 정책, HIPAA 주의점도 함께 봅니다." },
+        { "type": "h2", "content": "1. 전환이 비어 있으면 생기는 일" },
+        { "type": "p", "content": "전환이 없으면 광고 계정이 알 수 있는 것은 클릭뿐입니다. 어떤 검색어에서 전화가 왔는지, 어느 지역 광고에서 예약이 나왔는지 알 길이 없습니다. 구글의 자동 입찰도 계정에 쌓인 전환 기록을 보고 움직입니다. 기록이 없으면 결국 클릭이 잘 나오는 쪽으로 예산이 흘러갑니다. 광고비를 늘릴지 줄일지도 감으로 정하게 됩니다." },
+        { "type": "p", "content": "반대로 전화와 예약이 잡히기 시작하면 질문이 단순해집니다. \"이 검색어에 한 달 얼마를 썼고, 전화가 몇 통 왔나?\" 이 숫자만 있어도 끌 광고와 늘릴 광고가 보입니다." },
+        { "type": "h2", "content": "2. 병원이 잡아야 할 전환 세 가지" },
+        { "type": "ul", "content": "", "items": [
+          "전화: 광고나 홈페이지를 보고 병원에 건 전화입니다. 한인 병원은 아직 전화로 예약하는 환자가 많아서 가장 중요합니다.",
+          "예약: 온라인 예약을 끝까지 마친 것, 또는 예약 버튼을 누른 것입니다.",
+          "문의: 문의 폼을 보내고 감사 페이지에 도착한 것입니다."
+        ] },
+        { "type": "p", "content": "처음부터 많이 만들 필요는 없습니다. 실제 환자로 이어지는 행동 두세 개면 충분합니다. 페이지를 몇 장 봤는지, 화면을 얼마나 내렸는지 같은 가벼운 행동은 성과에 넣지 않는 편이 좋습니다. 이런 것까지 전환으로 두면 숫자는 커지지만 광고가 실제로 환자를 데려오는지는 더 흐려집니다." },
+        { "type": "h2", "content": "3. 전화는 네 가지 방식으로 잡힙니다" },
+        { "type": "p", "content": "구글 광고 도움말은 전화 전환을 네 종류로 나눕니다. 병원 상황에 맞는 것을 골라 쓰면 됩니다." },
+        { "type": "ul", "content": "", "items": [
+          "광고에서 바로 건 전화: 전화 전용 광고, 또는 광고 아래 붙는 전화번호(콜 애셋)와 위치 정보에서 건 전화입니다. 환자가 홈페이지에 들어오지 않고 바로 거는 경우입니다.",
+          "홈페이지 번호로 건 전화: 광고를 누르고 홈페이지에 온 사람에게 원래 번호 대신 구글 착신 번호(Google forwarding number)를 보여 줍니다. 그 번호로 걸린 전화는 병원 원래 번호로 연결되고, 구글은 어떤 광고에서 왔는지 기록합니다. 홈페이지에 작은 코드를 하나 더 넣어야 합니다.",
+          "모바일 홈페이지의 번호 클릭: 휴대폰에서 전화번호를 누른 횟수를 셉니다. 구글은 이 방식이 클릭만 잡고 실제 통화는 잡지 못한다고 안내합니다.",
+          "다른 시스템에서 가져오기: 이미 쓰는 통화 추적 서비스가 있다면 그 기록을 구글 광고로 가져옵니다."
+        ] },
+        { "type": "p", "content": "앞의 두 방식은 '최소 통화 시간'을 병원이 직접 정합니다. 정한 시간 이상 이어진 통화만 전환으로 셉니다. 잘못 걸린 전화나 바로 끊긴 전화를 빼기 위한 장치입니다. 실제 통화 길이는 구글 광고 보고서의 통화 세부정보에서 볼 수 있습니다. 처음 몇 주는 이 기록을 보고 기준이 너무 높거나 낮지 않은지 조정하세요. 기준을 너무 길게 잡으면 짧은 예약 전화까지 빠질 수 있습니다." },
+        { "type": "tip", "content": "구글 착신 번호는 미국에서 쓸 수 있습니다. 2026년 12월에 확인한 구글 도움말의 국가 목록에는 한국이 없었습니다. 한국 병원이 구글 광고를 한다면 번호 클릭과 예약 · 문의 완료 추적을 중심으로 잡으세요." },
+        { "type": "h2", "content": "4. 예약 · 문의는 GA4로 잡고 구글 광고로 가져옵니다" },
+        { "type": "p", "content": "GA4는 구글 애널리틱스 4, 구글의 무료 방문자 분석 도구입니다. GA4에서는 중요한 행동을 '주요 이벤트(key event)'로 표시합니다. 예약 완료나 문의 접수를 주요 이벤트로 만든 뒤 구글 광고로 가져오면 광고 성과로 잡힙니다. 순서는 다음과 같습니다." },
+        { "type": "ul", "content": "", "items": [
+          "GA4와 구글 광고 계정을 연결합니다. GA4 속성에 관리자나 편집자 권한이 있어야 합니다.",
+          "구글 광고에서 자동 태그(auto-tagging)를 켭니다. 광고 클릭마다 표시를 붙여서 GA4가 광고에서 온 방문을 알아보게 하는 기능입니다.",
+          "GA4에서 예약 완료, 문의 접수, 전화번호 클릭을 이벤트로 만들고 주요 이벤트로 표시합니다. 예약 · 문의 뒤에 뜨는 감사 페이지 도착을 기준으로 삼으면 가장 깔끔합니다.",
+          "주요 이벤트를 구글 광고 전환으로 가져옵니다.",
+          "가져온 전환이 '보조(secondary)'인지 '기본(primary)'인지 확인합니다. 구글은 GA4 화면에서 만든 전환을 중복 계산을 막기 위해 보조로 둔다고 안내합니다. 입찰에 쓰려면 구글 광고에서 기본으로 바꿔야 합니다."
+        ] },
+        { "type": "p", "content": "같은 행동을 두 번 세지 않게 주의하세요. 구글 광고 태그로 예약을 이미 잡고 있는데 GA4 예약 이벤트까지 기본 전환으로 두면, 예약 한 건이 두 건으로 보입니다. 같은 행동은 하나만 기본으로 두세요." },
+        { "type": "p", "content": "외부 예약 시스템을 쓰는 병원도 많습니다. 이 경우 예약 완료 화면이 다른 주소에 있어서 코드를 넣지 못할 수 있습니다. 먼저 예약 업체에 완료 화면에 추적 코드를 넣을 수 있는지 물어보세요. 어렵다면 홈페이지의 예약 버튼 클릭을 대신 잡습니다. 이때 버튼 클릭은 실제 예약보다 숫자가 크게 나온다는 점을 염두에 두고 보세요." },
+        { "type": "h2", "content": "5. 미국 병원은 HIPAA를 함께 봐야 합니다" },
+        { "type": "p", "content": "HIPAA는 미국의 환자 개인정보 보호법입니다. 구글은 구글 애널리틱스에 대해 BAA(비즈니스 협력사 계약)를 맺어 주지 않으며, HIPAA 대상 기관은 환자 건강 정보를 보내면 안 된다고 안내합니다. 로그인해야 보는 페이지와, HIPAA 적용 가능성이 높은 진료 관련 공개 페이지에도 GA 태그를 넣지 말라고 합니다. 전환추적을 설치하기 전에 아래를 점검하세요." },
+        { "type": "ul", "content": "", "items": [
+          "이벤트 이름에 진료 내용을 넣지 마세요. 진료 과목이 드러나는 이름 대신 booking_complete처럼 중립적인 이름을 씁니다.",
+          "문의 폼 내용이 주소창(URL)에 붙어서 넘어가지 않는지 확인합니다. 이름이나 증상이 주소에 남으면 분석 도구로 함께 전송될 수 있습니다.",
+          "환자 포털이나 로그인 후 페이지에는 태그를 넣지 않습니다.",
+          "어느 페이지에 태그를 둘지는 담당 변호사와 정하세요. 이 글은 법률 자문이 아닙니다."
+        ] },
+        { "type": "h2", "content": "6. 병원 광고에서는 리마케팅이 막혀 있습니다" },
+        { "type": "p", "content": "리마케팅은 홈페이지에 왔던 사람에게 다른 사이트에서 광고를 다시 보여 주는 방식입니다. 구글 광고 정책은 건강을 '민감한 관심 분야'로 봅니다. 정책 예시에는 성형 수술, 수술, 주사 같은 침습적 의료 시술과 만성 질환 치료가 들어 있습니다. 이런 광고에는 고객 목록 타겟팅(Customer Match)을 쓸 수 없고, 홈페이지 방문자 목록처럼 광고주가 만든 잠재고객도 쓸 수 없습니다. 구글이 미리 만든 잠재고객과 지역 타겟팅은 쓸 수 있습니다." },
+        { "type": "p", "content": "그래서 병원의 전환추적은 주로 검색 광고를 다듬는 데 쓰입니다. 어떤 검색어와 지역에서 전화와 예약이 나오는지 보고, 성과가 없는 검색어는 빼고 예산을 옮깁니다." },
+        { "type": "h2", "content": "7. 설치한 뒤 꼭 확인할 것" },
+        { "type": "ul", "content": "", "items": [
+          "휴대폰으로 홈페이지에 들어가 전화번호를 눌러 보고, GA4 실시간 보고서에 이벤트가 뜨는지 봅니다.",
+          "테스트 예약이나 문의를 하나 넣고 감사 페이지 이벤트가 잡히는지 봅니다. 테스트 기록이라는 것을 직원들에게 미리 알려 두세요.",
+          "구글 광고의 전환 화면에서 각 전환의 상태와 기본 · 보조 설정을 확인합니다.",
+          "전화 전환은 최소 통화 시간이 병원 상황에 맞는지 확인합니다.",
+          "한 달에 한 번, 광고에 잡힌 전화 · 예약 수와 실제 예약 장부를 나란히 놓고 비교합니다. 차이가 크면 설정부터 다시 봅니다."
+        ] },
+        { "type": "p", "content": "설정은 한 번으로 끝나지 않습니다. 홈페이지 디자인을 바꾸거나 예약 시스템을 옮기면 추적 코드가 함께 빠지는 일이 흔합니다. 홈페이지를 고친 주에는 위 확인을 한 번 더 해 보세요. 제작사와 계약할 때 전환 설정을 옮기는 일이 작업 범위에 들어 있는지도 확인해 두면 좋습니다." },
+        { "type": "tip", "content": "전환 숫자는 설치하자마자 광고 화면에 나오지 않을 수 있습니다. GA4 주요 이벤트는 가져온 뒤 광고 계정에 반영되기까지 시간이 걸리니, 설치 당일에 숫자가 없다고 바로 다시 설치하지 마세요." },
+        { "type": "cta", "content": "조이루모스는 미국 한인 병원 · 치과 홈페이지의 GA4 설정과 구글 광고 전화 · 예약 전환을 HIPAA 주의점과 함께 점검합니다. 지금 계정에서 무엇이 잡히고 무엇이 빠져 있는지부터 같이 확인해 드립니다." }
+      ],
+      "en": [
+        { "type": "intro", "content": "Ask a clinic owner who runs Google Ads how many patients the ads brought in last month, and the answer is often hard to give. The ads screen shows clicks and cost, while the columns for calls and bookings stay empty. That happens when conversion tracking was never set up. A conversion is an action you want from someone who came from an ad: a phone call, a tap on the booking button, or a submitted inquiry. This guide walks Korean-American clinics and dental offices in the US through counting calls and bookings as results, with GA4 setup, Google's ad policy and HIPAA cautions along the way." },
+        { "type": "h2", "content": "1. What happens when conversions are empty" },
+        { "type": "p", "content": "Without conversions, the only thing your ad account knows is clicks. You cannot tell which search term led to a call or which area produced a booking. Google's automated bidding also works from the conversion history in your account. With no history, budget drifts toward whatever gets clicks, and decisions about spending more or less come down to gut feeling." },
+        { "type": "p", "content": "Once calls and bookings start showing up, the question gets simple: how much did we spend on this search term last month, and how many calls came from it? That number alone shows which ads to pause and which to grow." },
+        { "type": "h2", "content": "2. Three conversions a clinic should track" },
+        { "type": "ul", "content": "", "items": [
+          "Calls: phone calls to the clinic from an ad or the website. Many Korean-American patients still book by phone, so this matters most.",
+          "Bookings: a completed online booking, or a tap on the booking button.",
+          "Inquiries: a submitted contact form that lands on the thank-you page."
+        ] },
+        { "type": "p", "content": "You do not need many. Two or three actions that lead to real patients are enough. Leave out light actions such as pages viewed or scroll depth. Counting those makes the numbers bigger and makes it harder to see whether ads bring patients." },
+        { "type": "h2", "content": "3. Calls can be tracked four ways" },
+        { "type": "p", "content": "Google Ads Help splits call conversions into four types. Pick the ones that fit your clinic." },
+        { "type": "ul", "content": "", "items": [
+          "Calls from ads: calls placed straight from call-only ads, or from call and location assets attached to your ads, without visiting the website.",
+          "Calls to a number on your website: people who click an ad and reach your site see a Google forwarding number in place of your regular number. Calls route to your real line, and Google records which ad they came from. This needs an extra snippet on the site.",
+          "Clicks on a number on your mobile website: counts taps on your phone number. Google says it can only track these clicks, not the calls themselves.",
+          "Imported calls: if you already use a call tracking service, you can import its records into Google Ads."
+        ] },
+        { "type": "p", "content": "For the first two types you set a minimum call length, and only calls at least that long count as conversions. This filters out wrong numbers and hang-ups. Actual call lengths appear in the call details report in Google Ads. Watch them for the first few weeks and adjust. A threshold set too high can drop short booking calls." },
+        { "type": "tip", "content": "Google forwarding numbers are available in the United States. When we checked Google's help page in December 2026, South Korea was not on the country list. A clinic in Korea running Google Ads should focus on number clicks and booking or inquiry completions." },
+        { "type": "h2", "content": "4. Track bookings and inquiries in GA4, then import them" },
+        { "type": "p", "content": "GA4 is Google Analytics 4, Google's free visitor analytics tool. In GA4 you mark important actions as key events. Turn booking completions and inquiry submissions into key events, import them into Google Ads, and they count as ad results. The steps:" },
+        { "type": "ul", "content": "", "items": [
+          "Link GA4 and Google Ads. You need admin or editor access to the GA4 property.",
+          "Turn on auto-tagging in Google Ads. It tags each ad click so GA4 can recognize visits that came from ads.",
+          "In GA4, create events for booking completion, inquiry submission and phone number clicks, and mark them as key events. Reaching the thank-you page after a booking or inquiry is the cleanest trigger.",
+          "Import those key events into Google Ads as conversions.",
+          "Check whether each imported conversion is primary or secondary. Google says conversions created from the Analytics interface are set to secondary to prevent double counting. To use one for bidding, switch it to primary in Google Ads."
+        ] },
+        { "type": "p", "content": "Watch for double counting. If a Google Ads tag already tracks bookings and the GA4 booking event is also primary, one booking shows up as two. Keep only one primary conversion per action." },
+        { "type": "p", "content": "Many clinics use an outside booking system, and its confirmation screen may live on another domain where you cannot add code. Ask the booking vendor first whether a tracking tag can go on the confirmation screen. If not, track taps on your site's booking button. Expect button taps to run higher than completed bookings." },
+        { "type": "h2", "content": "5. US clinics need to check HIPAA too" },
+        { "type": "p", "content": "HIPAA is the US patient privacy law. Google says it does not offer a Business Associate Agreement (BAA) for Google Analytics and that HIPAA-regulated customers must not send it protected health information. Google also says not to place GA tags on logged-in pages, or on public pages tied to health care services that are likely HIPAA-covered. Before you install tracking, check the following." },
+        { "type": "ul", "content": "", "items": [
+          "Keep treatment details out of event names. Use a neutral name such as booking_complete in place of one that reveals a specialty.",
+          "Make sure form contents are not passed along in the page address (URL). A name or symptom left in a URL can be sent to analytics tools with it.",
+          "Do not put tags on patient portals or pages behind a login.",
+          "Decide with your attorney which pages carry tags. This article is not legal advice."
+        ] },
+        { "type": "h2", "content": "6. Remarketing is off the table for most clinic ads" },
+        { "type": "p", "content": "Remarketing shows ads on other sites to people who visited your website. Google's ad policy treats health as a sensitive interest category. Its examples include invasive procedures such as cosmetic surgery, surgical procedures and injections, along with treatments for chronic conditions. Ads in this category cannot use Customer Match or advertiser-curated audiences such as website visitor lists. Predefined Google audiences and location targeting are still allowed." },
+        { "type": "p", "content": "So a clinic's conversion tracking mostly serves search ads. You see which search terms and areas bring calls and bookings, cut the terms that bring nothing, and move budget to the ones that work." },
+        { "type": "h2", "content": "7. What to check after setup" },
+        { "type": "ul", "content": "", "items": [
+          "Open the website on a phone, tap the phone number, and see whether the event shows in GA4's realtime report.",
+          "Submit one test booking or inquiry and confirm the thank-you page event fires. Tell your front desk ahead of time that it is a test.",
+          "In Google Ads, check each conversion's status and its primary or secondary setting.",
+          "For call conversions, check that the minimum call length suits your clinic.",
+          "Once a month, put the calls and bookings counted in Google Ads next to your actual appointment book. If the gap is large, review the setup first."
+        ] },
+        { "type": "p", "content": "Setup is not a one-time job. Tracking code often drops out when a website gets redesigned or the booking system changes. In any week you change the site, run the checks above again. When you sign with a web agency, confirm that moving your conversion setup is part of the scope." },
+        { "type": "tip", "content": "Conversion numbers may not appear in the ads screen right after setup. Imported GA4 key events take time to show up in your ad account, so do not reinstall everything just because the numbers are empty on day one." },
+        { "type": "cta", "content": "Zoe Lumos reviews GA4 and Google Ads call and booking conversions for Korean-American clinic and dental websites in the US, with HIPAA cautions in mind. We can start by checking what your account counts today and what it misses." }
+      ]
+    }
+  },
   // 2026-12-09 — Naver blog vs website blog for clinics. Facts reused from site posts: naver-marketing-glossary-2026 (brand vs distribution blogs, Search Advisor), medical-ad-pre-review-blog-instagram-naver-ads-2026 (Med. Act 57, 100k daily users platform test, Jan 2025 MOHW per-post reply). No new statistics.
   {
     slug: "naver-blog-vs-website-blog-clinic-2026",

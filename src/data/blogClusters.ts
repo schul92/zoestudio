@@ -26,6 +26,7 @@ export const PILLARS = {
       'clinic-geo-chatgpt-google-ai-overviews-2026',
       'clinic-website-hipaa-contact-form-2026',
       'clinic-website-ada-accessibility-lawsuit-fixes-2026',
+      'google-ads-conversion-tracking-clinic-calls-bookings-2026',
       'korean-dental-practice-website-guide',
       'korean-medical-clinic-online-booking-system-guide',
       'korean-medspa-aesthetic-clinic-website',
@@ -279,6 +280,7 @@ export const POST_TO_PILLAR: Record<string, PillarKey> = {
   'clinic-geo-chatgpt-google-ai-overviews-2026': 'clinic-marketing',
   'clinic-website-hipaa-contact-form-2026': 'clinic-marketing',
   'clinic-website-ada-accessibility-lawsuit-fixes-2026': 'clinic-marketing',
+  'google-ads-conversion-tracking-clinic-calls-bookings-2026': 'clinic-marketing',
   'google-ads-korean-business': 'kakaotalk-marketing',
   'google-ads-vs-meta-ads-korean-business-2026': 'kakaotalk-marketing',
 
