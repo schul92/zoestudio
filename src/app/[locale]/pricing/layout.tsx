@@ -20,12 +20,12 @@ export async function generateMetadata({
     en: {
       title: 'Pricing — Transparent Website & Care Plans | Zoe Lumos',
       description:
-        'Website pricing in plain numbers: monthly care plans from $49 (Basic, Care $129, Grow $199, Scale $499) and one-time builds from $500 to $2,400.',
+        'Website pricing in plain numbers: monthly care plans from $59 (Basic, Care $149, Grow $249, Scale $599) and one-time builds from $900 to $4,500.',
     },
     ko: {
       title: '가격 — 투명한 웹사이트 제작·관리 비용 | ZOE LUMOS',
       description:
-        '홈페이지 제작 · 관리 가격표. 월 관리 플랜 $49부터 (Care $129 · Grow $199 · Scale $499), 일회성 제작 $500–$2,400. 12개월 약정 시 셋업비 면제.',
+        '홈페이지 제작 · 관리 가격표. 월 관리 플랜 $59부터 (Care $149 · Grow $249 · Scale $599), 일회성 제작 $900–$4,500. 12개월 약정 시 셋업비 면제.',
     },
   }[locale]
 

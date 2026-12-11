@@ -52,7 +52,7 @@ export default function EcommercePage({ params }: { params: { locale: string } }
     hasOfferCatalog: {
       '@type': 'OfferCatalog',
       itemListElement: [
-        { '@type': 'Offer', itemOffered: { '@type': 'Service', name: 'Shopify Store' }, price: '3000', priceCurrency: 'USD' },
+        { '@type': 'Offer', itemOffered: { '@type': 'Service', name: 'Shopify Store' }, price: '2900', priceCurrency: 'USD' },
         { '@type': 'Offer', itemOffered: { '@type': 'Service', name: 'Custom E-commerce' }, price: '5000', priceCurrency: 'USD' },
       ],
     },
@@ -68,8 +68,8 @@ export default function EcommercePage({ params }: { params: { locale: string } }
         acceptedAnswer: {
           '@type': 'Answer',
           text: isKorean
-            ? 'Shopify 기반 쇼핑몰은 $1,800-$2,400입니다. 대규모·커스텀 이커머스(ERP/POS 연동, 멀티벤더 등)는 맞춤 견적으로 진행하며, 월 관리 플랜 12개월 약정 시 제작 셋업비가 면제됩니다.'
-            : 'Shopify stores run $1,800-$2,400. Larger custom e-commerce builds (ERP/POS integration, multi-vendor, etc.) are quoted individually, and a 12-month monthly care-plan commitment waives the build setup fee.',
+            ? 'Shopify 기반 쇼핑몰은 $2,900-$4,500입니다. 대규모·커스텀 이커머스(ERP/POS 연동, 멀티벤더 등)는 맞춤 견적으로 진행하며, 월 관리 플랜 12개월 약정 시 제작 셋업비가 면제됩니다.'
+            : 'Shopify stores run $2,900-$4,500. Larger custom e-commerce builds (ERP/POS integration, multi-vendor, etc.) are quoted individually, and a 12-month monthly care-plan commitment waives the build setup fee.',
         },
       },
       {
@@ -98,7 +98,7 @@ export default function EcommercePage({ params }: { params: { locale: string } }
   const packages = [
     {
       name: isKorean ? 'Shopify 스토어' : 'Shopify Store',
-      price: '$1,800–2,400',
+      price: '$2,900–4,500',
       desc: isKorean ? '온라인 스토어 제작' : 'Online store build',
       popular: true,
       features: isKorean
@@ -107,7 +107,7 @@ export default function EcommercePage({ params }: { params: { locale: string } }
     },
     {
       name: isKorean ? '스토어 + 관리 플랜' : 'Store + Care Plan',
-      price: isKorean ? '월 $199부터' : 'From $199/mo',
+      price: isKorean ? '월 $249부터' : 'From $249/mo',
       desc: isKorean ? '제작 + 지속 성장 관리' : 'Build + ongoing growth',
       features: isKorean
         ? ['12개월 약정 시 제작 셋업비 면제', 'Grow 플랜: 월 2시간 수정', 'GA4 리포트 + SEO 모니터링', '구글 비즈니스 프로필 관리', '언제든 해지 가능']

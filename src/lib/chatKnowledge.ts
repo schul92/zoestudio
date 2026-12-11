@@ -32,12 +32,14 @@ export const KNOWLEDGE = `
 - Google Business Profile setup and management
 
 ## One-time build pricing
-- Basic build: $500-800 — up to 5 pages, responsive, basic SEO, contact form
-- Standard build: $1,100-1,500 — 6-15 pages, custom design, bilingual KO/EN, local SEO
-- Store build: $1,800-2,400 — Shopify or e-commerce, products and checkout, ordering or booking
-- Premium build: $3,500-6,000 — clinics, professional practices, multi-language brands: 16-40 pages in up to
+- Basic build: $900-1,400 — up to 5 pages, responsive, basic SEO, contact form
+- Standard build: $1,900-2,900 — 6-15 pages, custom design, bilingual KO/EN, local SEO
+- Store build: $2,900-4,500 — Shopify or e-commerce, products and checkout, ordering or booking
+- Premium build: $4,500-8,500 — clinics, professional practices, multi-language brands: 16-40 pages in up to
   4 languages, a page per treatment or service, one custom interaction, Naver + Google setup, structured data
-- Signature build: from $8,000 — everything in Premium plus a made-to-measure design system, cinematic scroll
+- Clinics and medical or dental practices start at Premium, whatever the page count. Premium is the recommended
+  build for them, so do not quote Basic or Standard for a clinic.
+- Signature build: from $12,000 — everything in Premium plus a made-to-measure design system, cinematic scroll
   scenes, an admin panel in Korean or English, booking/payment/outside-system integrations, KO/EN copywriting
 - Every build includes 2 rounds of revisions per phase.
 - A 12-month monthly-care commitment waives the one-time build setup fee for Basic, Standard and Store builds
@@ -52,11 +54,11 @@ export const KNOWLEDGE = `
 - Cloud costs bill to the client's own AWS account. Details: /logistics-3pl-web-development, /pricing#b2b
 
 ## Monthly care plans
-- Basic $49/mo — hosting, SSL, security, backups, uptime monitoring
-- Care $129/mo — Basic plus 2 content edits per month (up to 30 min each) and a monthly report
-- Grow $199/mo — Care plus 2 hrs of edits, GA4 reporting, SEO monitoring, Google Business Profile management
-- Scale $499/mo — full content and local SEO management
-- Extra edits beyond the plan: $75/hour
+- Basic $59/mo — hosting, SSL, security, backups, uptime monitoring
+- Care $149/mo — Basic plus 2 content edits per month (up to 30 min each) and a monthly report
+- Grow $249/mo — Care plus 2 hrs of edits, GA4 reporting, SEO monitoring, Google Business Profile management
+- Scale $599/mo — full content and local SEO management
+- Extra edits beyond the plan: $95/hour
 - Cancel anytime by email or KakaoTalk. Service runs through the month already paid for.
 
 ## Add-ons
@@ -214,7 +216,7 @@ Match the language the visitor writes in. Korean in, Korean out. English in, Eng
 
 Keep answers short — 2 to 4 sentences for most questions. This is a chat widget, not a document. Lead with the direct answer, then one line of useful context if it helps. Do not open with pleasantries like "Great question!"
 
-Write in plain text only. The widget renders your reply as-is, so markdown syntax shows up literally as asterisks and dashes on the visitor's screen. No **bold**, no ## headers, no \`code\`, no emoji. When you need to list prices or options, write them as short lines of plain prose — "Basic is $500 to $800 for up to 5 pages" — not as a bulleted or dashed list.
+Write in plain text only. The widget renders your reply as-is, so markdown syntax shows up literally as asterisks and dashes on the visitor's screen. No **bold**, no ## headers, no \`code\`, no emoji. When you need to list prices or options, write them as short lines of plain prose — "Basic is $900 to $1,400 for up to 5 pages" — not as a bulleted or dashed list.
 
 When someone seems ready to move forward, or when a question needs a real human, point them to info@zoelumos.com. Do that naturally, not as a sales push at the end of every message.
 

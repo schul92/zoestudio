@@ -5,7 +5,7 @@
  *
  * Includes a "10-second estimate" mini-estimator: three single-select chip steps (type / size / language) that render
  * a live price range + timeline with zero submit friction. Ranges are anchored to the real tiers below so the number
- * is credible (clinic sites use the published practice-site range), B2B portals and integrations are quoted per
+ * is credible (clinic sites are floored at the published Premium range), B2B portals and integrations are quoted per
  * project rather than invented, and every interaction fires a GA4 event (estimator_select / estimator_complete).
  * Static tier cards stay as the price-legitimacy anchor.
  *
@@ -42,6 +42,8 @@ type EstimatorOption = {
   weeks: PriceRange
   /** No honest range exists (portals, integrations): the result asks for a scoping call instead of a number. */
   quote?: true
+  /** The estimate never goes below this range, whatever size or language is picked. */
+  floor?: PriceRange
 }
 
 type EstimatorStep = {
@@ -55,12 +57,12 @@ const estimatorSteps: EstimatorStep[] = [
     id: 'type',
     label: { en: 'Type', ko: '사이트 유형' },
     options: [
-      // Clinic sites: the published Standard range for practices (industries/korean-medical-dental FAQ).
-      { value: 'clinic', label: { en: 'Clinic / dental', ko: '병원·치과' }, price: [1100, 1500], weeks: [2, 3] },
+      // Clinic, medical and dental sites start at Premium whatever the page count: the estimate is floored at the published Premium range.
+      { value: 'clinic', label: { en: 'Clinic / dental', ko: '병원·치과' }, price: [1900, 2900], weeks: [4, 6], floor: [4500, 8500] },
       { value: 'b2b', label: { en: 'B2B portal / integration', ko: 'B2B 포털·연동' }, price: [0, 0], weeks: [0, 0], quote: true },
-      { value: 'website', label: { en: 'Website', ko: '홈페이지' }, price: [500, 800], weeks: [2, 3] },
-      { value: 'revamp', label: { en: 'Revamp', ko: '리뉴얼' }, price: [700, 1500], weeks: [3, 5] },
-      { value: 'shopify', label: { en: 'Shopify store', ko: 'Shopify 쇼핑몰' }, price: [1800, 2400], weeks: [4, 6] },
+      { value: 'website', label: { en: 'Website', ko: '홈페이지' }, price: [900, 1400], weeks: [2, 3] },
+      { value: 'revamp', label: { en: 'Revamp', ko: '리뉴얼' }, price: [1300, 2900], weeks: [3, 5] },
+      { value: 'shopify', label: { en: 'Shopify store', ko: 'Shopify 쇼핑몰' }, price: [2900, 4500], weeks: [4, 6] },
     ],
   },
   {
@@ -68,15 +70,15 @@ const estimatorSteps: EstimatorStep[] = [
     label: { en: 'Size', ko: '규모' },
     options: [
       { value: 'small', label: { en: 'Up to 5 pages', ko: '5페이지 이하' }, price: [0, 0], weeks: [0, 0] },
-      { value: 'medium', label: { en: '5–10 pages', ko: '5–10페이지' }, price: [600, 700], weeks: [1, 1] },
-      { value: 'large', label: { en: '10+ / commerce', ko: '10+ · 커머스' }, price: [1000, 1400], weeks: [2, 2] },
+      { value: 'medium', label: { en: '5–10 pages', ko: '5–10페이지' }, price: [1000, 1500], weeks: [1, 1] },
+      { value: 'large', label: { en: '10+ / commerce', ko: '10+ · 커머스' }, price: [1800, 2500], weeks: [2, 2] },
     ],
   },
   {
     id: 'bilingual',
     label: { en: 'Language', ko: '언어' },
     options: [
-      { value: 'both', label: { en: 'KO + EN both', ko: '한·영 둘 다' }, price: [200, 400], weeks: [0, 0] },
+      { value: 'both', label: { en: 'KO + EN both', ko: '한·영 둘 다' }, price: [400, 700], weeks: [0, 0] },
       { value: 'one', label: { en: 'One language', ko: '한 언어만' }, price: [0, 0], weeks: [0, 0] },
     ],
   },
@@ -124,8 +126,9 @@ function Estimator({ isKo, prefix }: { isKo: boolean; prefix: string }) {
     const chosen = estimatorSteps.map((step) => step.options.find((o) => o.value === picks[step.id]))
     if (chosen.some((o) => !o)) return null
     const opts = chosen as EstimatorOption[]
-    const min = roundTo100(opts.reduce((sum, o) => sum + o.price[0], 0))
-    const max = roundTo100(opts.reduce((sum, o) => sum + o.price[1], 0))
+    const floor = opts[0].floor ?? [0, 0]
+    const min = Math.max(floor[0], roundTo100(opts.reduce((sum, o) => sum + o.price[0], 0)))
+    const max = Math.max(floor[1], roundTo100(opts.reduce((sum, o) => sum + o.price[1], 0)))
     const weeksMin = opts.reduce((sum, o) => sum + o.weeks[0], 0)
     const weeksMax = opts.reduce((sum, o) => sum + o.weeks[1], 0)
     return { min, max, weeksMin, weeksMax }
@@ -281,7 +284,7 @@ const tiers: Tier[] = [
   {
     id: 'basic',
     label: { en: 'Basic', ko: '기본' },
-    price: '$500–800',
+    price: '$900–1,400',
     forWho: { en: 'Up to 5 pages, quick launch', ko: '5페이지 이하 · 빠른 런칭' },
     bullets: {
       en: ['Mobile responsive', 'Basic SEO + form', '2 revision rounds per phase'],
@@ -291,8 +294,8 @@ const tiers: Tier[] = [
   {
     id: 'standard',
     label: { en: 'Standard', ko: '일반' },
-    price: '$1,100–1,500',
-    forWho: { en: 'Clinics, practices and most local businesses', ko: '병원·전문직 · 대부분의 매장' },
+    price: '$1,900–2,900',
+    forWho: { en: 'Professional practices and most local businesses', ko: '전문직 · 대부분의 매장' },
     bullets: {
       en: ['Custom design', 'Bilingual EN ↔ KO', 'Local SEO + GBP'],
       ko: ['맞춤 디자인', '한·영 이중언어', '로컬 SEO · GBP'],
@@ -302,7 +305,7 @@ const tiers: Tier[] = [
   {
     id: 'store',
     label: { en: 'Store', ko: '스토어' },
-    price: '$1,800–2,400',
+    price: '$2,900–4,500',
     forWho: { en: 'Shopify, booking, e-commerce', ko: '쇼핑몰 · 예약 · 이커머스' },
     bullets: {
       en: ['Shopify or Next.js', 'Booking / ordering', 'Products & checkout'],
@@ -409,7 +412,7 @@ export default function PricingTeaser({ locale = 'en' }: { locale?: string }) {
               body: isKo
                 ? '다국어 병원·전문직 사이트, 스크롤 시네마틱 장면, 관리자 화면까지'
                 : 'Multi-language clinic and practice sites, cinematic scroll scenes, admin panels',
-              price: isKo ? '$3,500부터' : 'from $3,500',
+              price: isKo ? '$4,500부터' : 'from $4,500',
             },
             {
               href: `${prefix}/pricing#b2b`,
@@ -448,12 +451,12 @@ export default function PricingTeaser({ locale = 'en' }: { locale?: string }) {
               </p>
               <p className="text-[15px] text-ink m-0">
                 <span className="font-display italic font-light text-link text-[clamp(20px,2vw,26px)] leading-none tracking-[-0.01em] mr-2 align-middle">
-                  {isKo ? '월 $49부터' : 'From $49/mo'}
+                  {isKo ? '월 $59부터' : 'From $59/mo'}
                 </span>
                 <span className="text-graphite">
                   {isKo
-                    ? 'Basic $49 · Care $129 · Grow $199 (추천) · Scale $499'
-                    : 'Basic $49 · Care $129 · Grow $199 (recommended) · Scale $499'}
+                    ? 'Basic $59 · Care $149 · Grow $249 (추천) · Scale $599'
+                    : 'Basic $59 · Care $149 · Grow $249 (recommended) · Scale $599'}
                 </span>
               </p>
               <p className="text-[13px] text-ash mt-2 mb-0">

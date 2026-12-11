@@ -10750,7 +10750,7 @@ const allBlogPosts: BlogPost[] = [
         {
           type: 'p',
           content:
-            'Website pricing in 2026 varies widely depending on complexity, the agency you choose, and whether the content is bilingual. At ZOE LUMOS, builds for Korean-American businesses start at $500–$800 for a simple site of up to 5 pages. A standard business website — think a restaurant, nail salon, law firm, or medical practice — with custom design, bilingual content, and local SEO is our Standard tier at $1,100–$1,500. Sites that need Shopify or e-commerce — products, payments, and orders or bookings — are our Store tier at $1,800–$2,400.',
+            'Website pricing in 2026 varies widely depending on complexity, the agency you choose, and whether the content is bilingual. At ZOE LUMOS, builds for Korean-American businesses start at $900–$1,400 for a simple site of up to 5 pages. A standard business website — think a restaurant, nail salon, or law firm — with custom design, bilingual content, and local SEO is our Standard tier at $1,900–$2,900. Sites that need Shopify or e-commerce — products, payments, and orders or bookings — are our Store tier at $2,900–$4,500.',
         },
         {
           type: 'p',
@@ -10761,10 +10761,10 @@ const allBlogPosts: BlogPost[] = [
           type: 'ul',
           content: 'ZOE LUMOS 2026 website pricing tiers:',
           items: [
-            'Basic — $500–$800: up to 5 responsive pages, basic SEO, contact form',
-            'Standard — $1,100–$1,500: 6–15 pages, custom design, bilingual Korean/English, local SEO',
-            'Store — $1,800–$2,400: Shopify/e-commerce with products, payments, and orders or bookings',
-            'Monthly care plans — $49–$499/mo: Basic $49 (hosting & security), Care $129 (maintenance + 2 edits/mo), Grow $199 (content edits, GA4 report, SEO monitoring, Google Business Profile), Scale $499 (content + local SEO engine)',
+            'Basic — $900–$1,400: up to 5 responsive pages, basic SEO, contact form',
+            'Standard — $1,900–$2,900: 6–15 pages, custom design, bilingual Korean/English, local SEO',
+            'Store — $2,900–$4,500: Shopify/e-commerce with products, payments, and orders or bookings',
+            'Monthly care plans — $59–$599/mo: Basic $59 (hosting & security), Care $149 (maintenance + 2 edits/mo), Grow $249 (content edits, GA4 report, SEO monitoring, Google Business Profile), Scale $599 (content + local SEO engine)',
           ],
         },
         {
@@ -10894,7 +10894,7 @@ const allBlogPosts: BlogPost[] = [
         {
           type: 'p',
           content:
-            '2026년 웹사이트 제작 비용은 복잡도, 선택하는 업체, 이중언어 포함 여부에 따라 크게 다릅니다. ZOE LUMOS의 한인 비즈니스 웹사이트 제작은 5페이지 이하 단순 사이트 기준 $500~$800부터 시작합니다. 레스토랑, 네일샵, 법률 사무소, 의원 등의 표준 비즈니스 웹사이트 — 맞춤 디자인, 이중언어 콘텐츠, 로컬 SEO 포함 — 는 일반 등급 $1,100~$1,500입니다. Shopify·이커머스(상품, 결제, 주문/예약)가 필요한 사이트는 스토어 등급 $1,800~$2,400입니다.',
+            '2026년 웹사이트 제작 비용은 복잡도, 선택하는 업체, 이중언어 포함 여부에 따라 크게 다릅니다. ZOE LUMOS의 한인 비즈니스 웹사이트 제작은 5페이지 이하 단순 사이트 기준 $900~$1,400부터 시작합니다. 레스토랑, 네일샵, 법률 사무소 등의 표준 비즈니스 웹사이트 — 맞춤 디자인, 이중언어 콘텐츠, 로컬 SEO 포함 — 는 일반 등급 $1,900~$2,900입니다. Shopify·이커머스(상품, 결제, 주문/예약)가 필요한 사이트는 스토어 등급 $2,900~$4,500입니다.',
         },
         {
           type: 'p',
@@ -10905,10 +10905,10 @@ const allBlogPosts: BlogPost[] = [
           type: 'ul',
           content: 'ZOE LUMOS 2026 웹사이트 가격 구조:',
           items: [
-            '기본 — $500~$800: 5페이지 이하 반응형, 기본 SEO, 문의 폼',
-            '일반 — $1,100~$1,500: 6~15페이지, 맞춤 디자인, 한·영 이중언어, 로컬 SEO',
-            '스토어 — $1,800~$2,400: Shopify·이커머스 상품, 결제, 주문/예약',
-            '월 관리 플랜 — $49~$499/월: Basic $49(호스팅·보안), Care $129(유지보수 + 월 2회 수정), Grow $199(콘텐츠 수정, GA4 리포트, SEO 모니터링, 구글 비즈니스 프로필 관리), Scale $499(콘텐츠 + 로컬 SEO 엔진)',
+            '기본 — $900~$1,400: 5페이지 이하 반응형, 기본 SEO, 문의 폼',
+            '일반 — $1,900~$2,900: 6~15페이지, 맞춤 디자인, 한·영 이중언어, 로컬 SEO',
+            '스토어 — $2,900~$4,500: Shopify·이커머스 상품, 결제, 주문/예약',
+            '월 관리 플랜 — $59~$599/월: Basic $59(호스팅·보안), Care $149(유지보수 + 월 2회 수정), Grow $249(콘텐츠 수정, GA4 리포트, SEO 모니터링, 구글 비즈니스 프로필 관리), Scale $599(콘텐츠 + 로컬 SEO 엔진)',
           ],
         },
         {
@@ -11515,8 +11515,8 @@ const allBlogPosts: BlogPost[] = [
       ko: '2026년 뉴저지·뉴욕 웹사이트 제작 비용 완전 분석',
     },
     metaDescription: {
-      en: 'Transparent 2026 website pricing for Korean businesses in NJ and NY. Compare costs, understand what you get, and see our published $500–$2,400 builds and $49–$499/mo care plans.',
-      ko: '2026년 뉴저지·뉴욕 한인 비즈니스 웹사이트 제작 비용 완전 분석. 시장 가격 비교와 조이루모스 공개 가격(제작 $500~$2,400, 월 $49~$499) 안내.',
+      en: 'Transparent 2026 website pricing for Korean businesses in NJ and NY. Compare costs, understand what you get, and see our published $900–$4,500 builds and $59–$599/mo care plans.',
+      ko: '2026년 뉴저지·뉴욕 한인 비즈니스 웹사이트 제작 비용 완전 분석. 시장 가격 비교와 조이루모스 공개 가격(제작 $900~$4,500, 월 $59~$599) 안내.',
     },
     author: 'Steve Song',
     sections: {
@@ -11533,21 +11533,21 @@ const allBlogPosts: BlogPost[] = [
         {
           type: 'p',
           content:
-            'For a Korean-American small business in Fort Lee, Palisades Park, Flushing, or Manhattan, website builds at ZOE LUMOS fall into three published tiers. The Basic tier ($500–$800) covers a clean, mobile-responsive website of up to 5 pages with basic SEO and a contact form. This is appropriate for a new business, a startup testing the market, or a service business that primarily gets customers through word-of-mouth but wants a professional online presence.',
+            'For a Korean-American small business in Fort Lee, Palisades Park, Flushing, or Manhattan, website builds at ZOE LUMOS fall into three published tiers. The Basic tier ($900–$1,400) covers a clean, mobile-responsive website of up to 5 pages with basic SEO and a contact form. This is appropriate for a new business, a startup testing the market, or a service business that primarily gets customers through word-of-mouth but wants a professional online presence.',
         },
         {
           type: 'p',
           content:
-            'The Standard tier ($1,100–$1,500) is the most popular choice for established Korean-American businesses. It covers 6–15 pages with custom design, bilingual Korean and English content, and local SEO, and it is designed to rank well in local searches and generate consistent leads from the start. The Store tier ($1,800–$2,400) adds Shopify or e-commerce: products, payments, and orders or bookings.',
+            'The Standard tier ($1,900–$2,900) is the most popular choice for established Korean-American businesses. It covers 6–15 pages with custom design, bilingual Korean and English content, and local SEO, and it is designed to rank well in local searches and generate consistent leads from the start. The Store tier ($2,900–$4,500) adds Shopify or e-commerce: products, payments, and orders or bookings.',
         },
         {
           type: 'ul',
           content: 'ZOE LUMOS 2026 website pricing at a glance:',
           items: [
-            'Basic — $500–$800: up to 5 responsive pages, basic SEO, contact form',
-            'Standard — $1,100–$1,500: 6–15 pages, custom design, bilingual Korean/English, local SEO',
-            'Store — $1,800–$2,400: Shopify/e-commerce with products, payments, and orders or bookings',
-            'Monthly care plans — $49–$499/mo: Basic $49 (hosting & security), Care $129 (maintenance + 2 edits/mo), Grow $199 (content edits, GA4 report, SEO monitoring, Google Business Profile), Scale $499 (content + local SEO engine)',
+            'Basic — $900–$1,400: up to 5 responsive pages, basic SEO, contact form',
+            'Standard — $1,900–$2,900: 6–15 pages, custom design, bilingual Korean/English, local SEO',
+            'Store — $2,900–$4,500: Shopify/e-commerce with products, payments, and orders or bookings',
+            'Monthly care plans — $59–$599/mo: Basic $59 (hosting & security), Care $149 (maintenance + 2 edits/mo), Grow $249 (content edits, GA4 report, SEO monitoring, Google Business Profile), Scale $599 (content + local SEO engine)',
           ],
         },
         {
@@ -11562,7 +11562,7 @@ const allBlogPosts: BlogPost[] = [
         {
           type: 'p',
           content:
-            'Custom design versus template-based design is another major cost variable. Template-based websites using premium themes (Squarespace, Webflow templates, premium WordPress themes) can produce attractive, functional results at lower cost. Custom-designed websites built from the ground up offer a unique brand identity, better performance optimization, and more precise control over the user experience — but they take longer and cost more. For most Korean small businesses, a custom-designed Standard build ($1,100–$1,500) offers the best balance of quality, uniqueness, and cost.',
+            'Custom design versus template-based design is another major cost variable. Template-based websites using premium themes (Squarespace, Webflow templates, premium WordPress themes) can produce attractive, functional results at lower cost. Custom-designed websites built from the ground up offer a unique brand identity, better performance optimization, and more precise control over the user experience — but they take longer and cost more. For most Korean small businesses, a custom-designed Standard build ($1,900–$2,900) offers the best balance of quality, uniqueness, and cost.',
         },
         {
           type: 'h2',
@@ -11590,7 +11590,7 @@ const allBlogPosts: BlogPost[] = [
         {
           type: 'p',
           content:
-            'A professional Korean-American business website package from ZOE LUMOS at the $1,100–$1,500 Standard tier includes: custom design mockups before development begins, professional bilingual copywriting in Korean and English, mobile-first responsive development, SSL certificate installation, on-page SEO for all pages (title tags, meta descriptions, header structure, image alt text), local business schema markup, Google Business Profile optimization with Korean-language content, Google Analytics 4 setup with goal tracking, Google Search Console setup and submission, XML sitemap and robots.txt, and 30 days of post-launch support for minor revisions and bug fixes.',
+            'A professional Korean-American business website package from ZOE LUMOS at the $1,900–$2,900 Standard tier includes: custom design mockups before development begins, professional bilingual copywriting in Korean and English, mobile-first responsive development, SSL certificate installation, on-page SEO for all pages (title tags, meta descriptions, header structure, image alt text), local business schema markup, Google Business Profile optimization with Korean-language content, Google Analytics 4 setup with goal tracking, Google Search Console setup and submission, XML sitemap and robots.txt, and 30 days of post-launch support for minor revisions and bug fixes.',
         },
         {
           type: 'p',
@@ -11609,7 +11609,7 @@ const allBlogPosts: BlogPost[] = [
         {
           type: 'p',
           content:
-            'That said, ZOE LUMOS serves Korean-American businesses across the country — in LA Koreatown, Atlanta, Dallas, Houston, and Chicago — with the same pricing structure as NJ/NY clients. Because we work remotely and our team is based in Fort Lee, NJ, geography does not significantly affect our pricing. A Korean restaurant in Atlanta can get the same quality bilingual website as one in Fort Lee on the same $1,100–$1,500 Standard tier. We believe Korean-American businesses in every market deserve access to high-quality, culturally fluent digital marketing.',
+            'That said, ZOE LUMOS serves Korean-American businesses across the country — in LA Koreatown, Atlanta, Dallas, Houston, and Chicago — with the same pricing structure as NJ/NY clients. Because we work remotely and our team is based in Fort Lee, NJ, geography does not significantly affect our pricing. A Korean restaurant in Atlanta can get the same quality bilingual website as one in Fort Lee on the same $1,900–$2,900 Standard tier. We believe Korean-American businesses in every market deserve access to high-quality, culturally fluent digital marketing.',
         },
         {
           type: 'h2',
@@ -11623,12 +11623,12 @@ const allBlogPosts: BlogPost[] = [
         {
           type: 'p',
           content:
-            'ZOE LUMOS monthly care plans start at $49/month (Basic: hosting and security), then $129/month (Care: maintenance plus 2 edits a month) and $199/month (Grow: content edits, a GA4 report, SEO monitoring, and Google Business Profile management). Scale at $499/month adds a full content and local SEO engine. Investing in proper website maintenance prevents the much more costly scenario of a hacked site, a crashed site during peak hours, or a site that gradually loses its Google ranking due to technical decay.',
+            'ZOE LUMOS monthly care plans start at $59/month (Basic: hosting and security), then $149/month (Care: maintenance plus 2 edits a month) and $249/month (Grow: content edits, a GA4 report, SEO monitoring, and Google Business Profile management). Scale at $599/month adds a full content and local SEO engine. Investing in proper website maintenance prevents the much more costly scenario of a hacked site, a crashed site during peak hours, or a site that gradually loses its Google ranking due to technical decay.',
         },
         {
           type: 'cta',
           content:
-            'Looking for transparent, honest pricing on a bilingual Korean-American business website in NJ or NY? ZOE LUMOS publishes every price: builds from $500 to $2,400 and care plans from $49/month, with no hidden fees. Contact us for a free project estimate.',
+            'Looking for transparent, honest pricing on a bilingual Korean-American business website in NJ or NY? ZOE LUMOS publishes every price: builds from $900 to $4,500 and care plans from $59/month, with no hidden fees. Contact us for a free project estimate.',
         },
       ],
       ko: [
@@ -11644,16 +11644,16 @@ const allBlogPosts: BlogPost[] = [
         {
           type: 'p',
           content:
-            '포트리, 팰리세이즈 파크, 플러싱, 맨해튼의 한인 소규모 비즈니스의 경우 조이루모스의 웹사이트 제작은 세 가지 공개 등급으로 나뉩니다. 기본 등급($500~$800)은 기본 SEO와 문의 폼이 포함된 깔끔한 모바일 반응형 5페이지 이하 웹사이트입니다. 신규 비즈니스, 시장을 테스트하는 스타트업, 또는 주로 입소문으로 고객을 유치하지만 전문적인 온라인 존재감을 원하는 서비스 업체에 적합합니다.',
+            '포트리, 팰리세이즈 파크, 플러싱, 맨해튼의 한인 소규모 비즈니스의 경우 조이루모스의 웹사이트 제작은 세 가지 공개 등급으로 나뉩니다. 기본 등급($900~$1,400)은 기본 SEO와 문의 폼이 포함된 깔끔한 모바일 반응형 5페이지 이하 웹사이트입니다. 신규 비즈니스, 시장을 테스트하는 스타트업, 또는 주로 입소문으로 고객을 유치하지만 전문적인 온라인 존재감을 원하는 서비스 업체에 적합합니다.',
         },
         {
           type: 'ul',
           content: 'ZOE LUMOS 2026 웹사이트 가격 요약:',
           items: [
-            '기본 — $500~$800: 5페이지 이하 반응형, 기본 SEO, 문의 폼',
-            '일반 — $1,100~$1,500: 6~15페이지, 맞춤 디자인, 한·영 이중언어, 로컬 SEO',
-            '스토어 — $1,800~$2,400: Shopify·이커머스 상품, 결제, 주문/예약',
-            '월 관리 플랜 — $49~$499/월: Basic $49(호스팅·보안), Care $129(유지보수 + 월 2회 수정), Grow $199(콘텐츠 수정, GA4 리포트, SEO 모니터링, 구글 비즈니스 프로필 관리), Scale $499(콘텐츠 + 로컬 SEO 엔진)',
+            '기본 — $900~$1,400: 5페이지 이하 반응형, 기본 SEO, 문의 폼',
+            '일반 — $1,900~$2,900: 6~15페이지, 맞춤 디자인, 한·영 이중언어, 로컬 SEO',
+            '스토어 — $2,900~$4,500: Shopify·이커머스 상품, 결제, 주문/예약',
+            '월 관리 플랜 — $59~$599/월: Basic $59(호스팅·보안), Care $149(유지보수 + 월 2회 수정), Grow $249(콘텐츠 수정, GA4 리포트, SEO 모니터링, 구글 비즈니스 프로필 관리), Scale $599(콘텐츠 + 로컬 SEO 엔진)',
           ],
         },
         {
@@ -11686,7 +11686,7 @@ const allBlogPosts: BlogPost[] = [
         {
           type: 'p',
           content:
-            'ZOE LUMOS의 $1,100~$1,500 일반 등급 전문 한인 비즈니스 웹사이트 패키지에는 다음이 포함됩니다: 개발 전 커스텀 디자인 목업, 한국어·영어 전문 이중언어 카피라이팅, 모바일 우선 반응형 개발, SSL 인증서 설치, 모든 페이지 온페이지 SEO(타이틀 태그, 메타 설명, 헤더 구조, 이미지 대체 텍스트), 로컬 비즈니스 스키마 마크업, 한국어 콘텐츠가 포함된 구글 비즈니스 프로필 최적화, 목표 추적 포함 구글 애널리틱스 4 설정, 구글 서치 콘솔 설정 및 제출, XML 사이트맵 및 robots.txt, 사소한 수정 및 버그 수정을 위한 30일 출시 후 지원.',
+            'ZOE LUMOS의 $1,900~$2,900 일반 등급 전문 한인 비즈니스 웹사이트 패키지에는 다음이 포함됩니다: 개발 전 커스텀 디자인 목업, 한국어·영어 전문 이중언어 카피라이팅, 모바일 우선 반응형 개발, SSL 인증서 설치, 모든 페이지 온페이지 SEO(타이틀 태그, 메타 설명, 헤더 구조, 이미지 대체 텍스트), 로컬 비즈니스 스키마 마크업, 한국어 콘텐츠가 포함된 구글 비즈니스 프로필 최적화, 목표 추적 포함 구글 애널리틱스 4 설정, 구글 서치 콘솔 설정 및 제출, XML 사이트맵 및 robots.txt, 사소한 수정 및 버그 수정을 위한 30일 출시 후 지원.',
         },
         {
           type: 'h2',
@@ -11709,12 +11709,12 @@ const allBlogPosts: BlogPost[] = [
         {
           type: 'p',
           content:
-            'ZOE LUMOS 월 관리 플랜은 Basic $49/월(호스팅·보안)부터 Care $129/월(유지보수 + 월 2회 수정), Grow $199/월(콘텐츠 수정, GA4 리포트, SEO 모니터링, 구글 비즈니스 프로필 관리)까지 있으며, 콘텐츠와 로컬 SEO를 통째로 맡기시려면 Scale $499/월을 선택하시면 됩니다.',
+            'ZOE LUMOS 월 관리 플랜은 Basic $59/월(호스팅·보안)부터 Care $149/월(유지보수 + 월 2회 수정), Grow $249/월(콘텐츠 수정, GA4 리포트, SEO 모니터링, 구글 비즈니스 프로필 관리)까지 있으며, 콘텐츠와 로컬 SEO를 통째로 맡기시려면 Scale $599/월을 선택하시면 됩니다.',
         },
         {
           type: 'cta',
           content:
-            'NJ 또는 NY에서 투명하고 솔직한 이중언어 한인 비즈니스 웹사이트 가격을 찾고 계신가요? ZOE LUMOS는 모든 가격을 공개합니다. 제작 $500~$2,400, 월 관리 플랜 $49부터, 숨겨진 비용 없음. 무료 프로젝트 견적을 받으세요.',
+            'NJ 또는 NY에서 투명하고 솔직한 이중언어 한인 비즈니스 웹사이트 가격을 찾고 계신가요? ZOE LUMOS는 모든 가격을 공개합니다. 제작 $900~$4,500, 월 관리 플랜 $59부터, 숨겨진 비용 없음. 무료 프로젝트 견적을 받으세요.',
         },
       ],
     },
@@ -11884,7 +11884,7 @@ const allBlogPosts: BlogPost[] = [
         { type: 'p', content: 'Most businesses compare quotes based on initial cost. Smart businesses compare 3-year total cost of ownership (TCO) because that is what actually matters. Here are three realistic examples:' },
         { type: 'p', content: 'Scenario A: "Cheap" $99/month DIY-style platform — 3-year cost: $3,564. No ownership. Limited customization. Migration when you leave can cost $1,000–$3,000 more.' },
         { type: 'p', content: 'Scenario B: Mid-tier freelancer $2,500 build + $20/month hosting + DIY maintenance — 3-year cost: $3,220. You own everything. Risk: freelancer may not be available when you need fixes. Security maintenance is your responsibility.' },
-        { type: 'p', content: 'Scenario C: Modern agency like ZOE LUMOS, $1,500 Standard build + $129/month Care plan — 3-year cost: $6,144. You own everything. Site is always up-to-date, secure, backed up, and supported. For a business generating $200,000+ annual revenue, the extra ~$2,900 over 3 years pays itself back in one lost customer saved from a broken site or dropped Google ranking.' },
+        { type: 'p', content: 'Scenario C: Modern agency like ZOE LUMOS, $2,900 Standard build + $149/month Care plan — 3-year cost: $8,264. You own everything. Site is always up-to-date, secure, backed up, and supported. For a business generating $200,000+ annual revenue, the extra ~$5,000 over 3 years pays itself back in one lost customer saved from a broken site or dropped Google ranking.' },
         { type: 'h2', content: 'What should a small business actually budget for year 1?' },
         { type: 'p', content: 'A realistic year-one budget for a Korean-American small business website in 2026:' },
         { type: 'ul', content: '', items: [
@@ -11895,7 +11895,7 @@ const allBlogPosts: BlogPost[] = [
           'Optional SEO: $0–$6,000 ($0–$500/month)',
           '— Total year 1: $2,115–$12,055',
         ] },
-        { type: 'p', content: 'On our published pricing, a typical year 1 — a Standard build ($1,100–$1,500) plus a Care or Grow plan ($129–$199/month) — comes to about $2,600–$3,900. SEO is typically added in year 2 once the site is stable and the business is ready to scale.' },
+        { type: 'p', content: 'On our published pricing, a typical year 1 — a Standard build ($1,900–$2,900) plus a Care or Grow plan ($149–$249/month) — comes to about $3,700–$5,900. SEO is typically added in year 2 once the site is stable and the business is ready to scale.' },
         { type: 'h2', content: 'How to compare agency quotes apples-to-apples' },
         { type: 'p', content: 'When you receive multiple quotes, normalize them into this table: 1) build cost, 2) number of pages, 3) languages included, 4) revisions allowed, 5) content writing included? 6) who owns the domain and files, 7) monthly maintenance cost and what it covers, 8) cost to make post-launch changes, 9) migration/export policy if you leave, 10) response time for support requests. If any agency cannot answer all ten clearly in writing, that itself is the answer.' },
         { type: 'cta', content: 'ZOE LUMOS quotes always include a written line-item scope, ownership terms, and 3-year TCO on request. No hidden fees, no proprietary platform traps. Book a free consultation and we will send you a detailed quote you can compare against any other agency.' },
@@ -11933,7 +11933,7 @@ const allBlogPosts: BlogPost[] = [
         { type: 'p', content: '대부분의 사업자는 초기 비용만 비교합니다. 똑똑한 사업자는 3년 총 소유 비용(TCO)으로 비교합니다. 현실적인 세 가지 시나리오:' },
         { type: 'p', content: '시나리오 A: "저렴한" 월 $99 DIY 플랫폼 — 3년 총액 $3,564. 소유권 없음. 커스터마이징 제한. 떠날 때 마이그레이션 비용 $1,000~$3,000 추가 가능.' },
         { type: 'p', content: '시나리오 B: 중급 프리랜서 $2,500 제작 + 월 $20 호스팅 + DIY 유지보수 — 3년 총액 $3,220. 모든 것 소유. 리스크: 프리랜서가 수정 필요할 때 연락 안 될 수 있음. 보안 유지보수가 본인 책임.' },
-        { type: 'p', content: '시나리오 C: ZOE LUMOS 같은 모던 에이전시 $1,500 일반 등급 제작 + 월 $129 Care 플랜 — 3년 총액 $6,144. 모든 것 소유. 사이트 항상 최신 상태, 보안, 백업, 지원 포함. 연매출 $20만+ 비즈니스에서는 3년간 추가 약 $2,900가 "고장난 사이트로 놓친 고객 1명"만 방지해도 본전.' },
+        { type: 'p', content: '시나리오 C: ZOE LUMOS 같은 모던 에이전시 $2,900 일반 등급 제작 + 월 $149 Care 플랜 — 3년 총액 $8,264. 모든 것 소유. 사이트 항상 최신 상태, 보안, 백업, 지원 포함. 연매출 $20만+ 비즈니스에서는 3년간 추가 약 $5,000가 "고장난 사이트로 놓친 고객 1명"만 방지해도 본전.' },
         { type: 'h2', content: '1년차에 얼마를 잡아야 할까?' },
         { type: 'p', content: '2026년 미국 한인 소상공업 웹사이트의 현실적인 1년차 예산:' },
         { type: 'ul', content: '', items: [
@@ -11944,7 +11944,7 @@ const allBlogPosts: BlogPost[] = [
           '선택 SEO: $0~$6,000 (월 $0~$500)',
           '— 1년차 총합: $2,115~$12,055',
         ] },
-        { type: 'p', content: '공개 가격 기준으로 일반 등급 제작($1,100~$1,500)에 Care 또는 Grow 플랜(월 $129~$199)을 더하면 1년차는 약 $2,600~$3,900입니다. SEO는 보통 사이트가 안정되고 비즈니스가 성장 준비가 된 2년차에 추가합니다.' },
+        { type: 'p', content: '공개 가격 기준으로 일반 등급 제작($1,900~$2,900)에 Care 또는 Grow 플랜(월 $149~$249)을 더하면 1년차는 약 $3,700~$5,900입니다. SEO는 보통 사이트가 안정되고 비즈니스가 성장 준비가 된 2년차에 추가합니다.' },
         { type: 'h2', content: '여러 견적을 공정하게 비교하는 방법' },
         { type: 'p', content: '여러 견적을 받으면 다음 10가지 항목으로 정규화해 비교하세요: 1) 제작 비용, 2) 페이지 수, 3) 포함 언어, 4) 허용 수정 횟수, 5) 콘텐츠 작성 포함 여부, 6) 도메인/파일 소유권, 7) 월 유지보수 비용과 범위, 8) 런칭 후 수정 비용, 9) 이탈 시 마이그레이션/내보내기 정책, 10) 지원 요청 응답 시간. 이 10가지를 서면으로 명확히 답변 못 하는 에이전시라면, 그 자체가 답입니다.' },
         { type: 'cta', content: 'ZOE LUMOS 견적에는 항상 서면 항목별 범위, 소유권 조건, 요청 시 3년 TCO가 포함됩니다. 숨은 비용 없음, 독점 플랫폼 함정 없음. 무료 상담을 예약하시면 다른 에이전시와 비교 가능한 상세 견적을 보내 드립니다.' },
@@ -16293,7 +16293,7 @@ const allBlogPosts: BlogPost[] = [
     },
     author: 'Steve Song',
     faq: [
-      { q: { en: 'How much does a Korean business website cost in California?', ko: '캘리포니아 한인 비즈니스 웹사이트 비용은?' }, a: { en: 'Fixed pricing — Starter $1,000, Plus $2,000–$3,000 (most LA/OC small businesses), Pro $3,000–$6,000 for restaurants and booking sites. SEO from $500/month. California competition is real, so budget for ongoing local SEO, not just the build.', ko: '고정 가격 — 스타터 $1,000, 플러스 $2,000–$3,000(대부분의 LA/OC 소상공인), 식당·예약 사이트는 프로 $3,000–$6,000. SEO 월 $500부터. 캘리포니아는 경쟁이 실제로 있어 구축뿐 아니라 지속적 로컬 SEO 예산을 잡으세요.' } },
+      { q: { en: 'How much does a Korean business website cost in California?', ko: '캘리포니아 한인 비즈니스 웹사이트 비용은?' }, a: { en: 'Fixed pricing — Basic $900–$1,400, Standard $1,900–$2,900 (most LA/OC small businesses), Store $2,900–$4,500 for Shopify and e-commerce. SEO from $500/month. California competition is real, so budget for ongoing local SEO, not just the build.', ko: '고정 가격 — 기본 $900–$1,400, 일반 $1,900–$2,900(대부분의 LA/OC 소상공인), Shopify·이커머스는 스토어 $2,900–$4,500. SEO 월 $500부터. 캘리포니아는 경쟁이 실제로 있어 구축뿐 아니라 지속적 로컬 SEO 예산을 잡으세요.' } },
       { q: { en: 'Which California cities have the most Korean businesses?', ko: '캘리포니아에서 한인 비즈니스가 가장 많은 도시는?' }, a: { en: 'LA Koreatown (Wilshire/Western) is the densest commercial district. Orange County — Buena Park, Fullerton, Garden Grove, Irvine — is the suburban hub. The Bay Area (Santa Clara, San Jose) and San Diego have growing communities.', ko: 'LA 코리아타운(윌셔/웨스턴)이 가장 밀집된 상권. 오렌지카운티 — 뷰에나파크, 풀러턴, 가든그로브, 어바인 — 가 교외 허브. 베이 지역(산타클라라, 산호세)과 샌디에이고도 성장 중입니다.' } },
       { q: { en: 'Do I need a bilingual site in California?', ko: '캘리포니아에서 이중언어 사이트가 필요한가요?' }, a: { en: 'Yes. California Korean customers split between first-generation (search in Korean, use KakaoTalk) and 1.5/second generation (search in English with Korean intent). A correct bilingual site with hreflang wins both — single-language sites leave 40–60% of search on the table.', ko: '네. 캘리포니아 한인 손님은 1세대(한국어 검색, 카카오톡)와 1.5·2세(한인 의도 영어 검색)로 나뉩니다. 올바른 hreflang의 이중언어 사이트가 양쪽을 잡습니다 — 한 언어 사이트는 검색의 40~60%를 놓칩니다.' } },
       { q: { en: 'Can you build for a California business from New Jersey?', ko: '뉴저지에서 캘리포니아 비즈니스를 만들 수 있나요?' }, a: { en: 'Yes — 100% remote with Zoom and KakaoTalk, in Korean or English, 6-week average. We serve LA, OC, the Bay Area, and San Diego the same way we serve the East Coast.', ko: '네 — Zoom·카카오톡으로 100% 원격, 한국어·영어, 평균 6주. LA, OC, 베이 지역, 샌디에이고를 동부와 동일하게 서비스합니다.' } },
@@ -16356,7 +16356,7 @@ const allBlogPosts: BlogPost[] = [
     author: 'Steve Song',
     faq: [
       { q: { en: 'Manhattan Koreatown or Flushing — which matters for my NYC business?', ko: '맨해튼 코리아타운 vs 플러싱 — 내 뉴욕 비즈니스엔 어디가 중요한가요?' }, a: { en: "Depends on your customers. Manhattan's 32nd Street is restaurants, nightlife, and tourists/office workers; Flushing's Northern Blvd is the dense residential and grocery core in Queens. Target the one your customers actually live or visit in — and name that neighborhood, not just \"New York.\"", ko: "손님에 따라 다릅니다. 맨해튼 32가는 식당·야간·관광/직장인; 플러싱 노던 블러바드는 퀸즈의 밀집 주거·식료품 중심. 손님이 실제 사는·방문하는 곳을 타깃하고, \"뉴욕\"이 아니라 그 동네를 명시하세요." } },
-      { q: { en: 'How much does a Korean website cost in NYC?', ko: '뉴욕 한인 웹사이트 비용은?' }, a: { en: 'Fixed pricing — Starter $1,000, Plus $2,000–$3,000 (most businesses), Pro $3,000–$6,000 for restaurants/booking. SEO from $500/month. NYC is competitive, so plan for ongoing local SEO.', ko: '고정 가격 — 스타터 $1,000, 플러스 $2,000–$3,000(대부분), 식당·예약은 프로 $3,000–$6,000. SEO 월 $500부터. 뉴욕은 경쟁적이라 지속적 로컬 SEO를 계획하세요.' } },
+      { q: { en: 'How much does a Korean website cost in NYC?', ko: '뉴욕 한인 웹사이트 비용은?' }, a: { en: 'Fixed pricing — Basic $900–$1,400, Standard $1,900–$2,900 (most businesses), Store $2,900–$4,500 for Shopify and e-commerce. SEO from $500/month. NYC is competitive, so plan for ongoing local SEO.', ko: '고정 가격 — 기본 $900–$1,400, 일반 $1,900–$2,900(대부분), Shopify·이커머스는 스토어 $2,900–$4,500. SEO 월 $500부터. 뉴욕은 경쟁적이라 지속적 로컬 SEO를 계획하세요.' } },
       { q: { en: 'Do you serve Long Island and Bergen County NJ too?', ko: '롱아일랜드와 뉴저지 버겐카운티도 서비스하나요?' }, a: { en: 'Yes — the NYC Korean market spills into Long Island (Bayside, Great Neck) and across the river into Bergen County NJ (Fort Lee, Palisades Park). We serve the whole tri-state Korean corridor.', ko: '네 — 뉴욕 한인 시장은 롱아일랜드(베이사이드, 그레이트넥)와 강 건너 뉴저지 버겐카운티(포트리, 팰리세이즈파크)로 이어집니다. 트라이스테이트 한인 상권 전체를 서비스합니다.' } },
       { q: { en: 'Can NYC customers find me through ChatGPT?', ko: '뉴욕 손님이 ChatGPT로 나를 찾을 수 있나요?' }, a: { en: 'Only if your site is built for it — FAQ schema, direct answers, llms.txt. We build every site for AI search (GEO) so customers asking AI "best korean [service] in flushing" can find and cite you.', ko: '사이트가 그렇게 만들어져야만 — FAQ 스키마, 직답, llms.txt. 우리는 모든 사이트를 AI 검색(GEO)용으로 만들어 "best korean [업종] in flushing"을 묻는 손님이 당신을 찾고 인용하게 합니다.' } },
     ],
@@ -16418,7 +16418,7 @@ const allBlogPosts: BlogPost[] = [
     author: 'Steve Song',
     faq: [
       { q: { en: 'Why is Bergen County so competitive for Korean businesses?', ko: '버겐카운티는 왜 한인 비즈니스 경쟁이 치열한가요?' }, a: { en: 'Palisades Park is over 50% Korean — the densest Korean enclave in the Western Hemisphere — with Fort Lee, Leonia, and Closter close behind. That means many Korean businesses per town fighting the same searches. The upside: abundant high-intent customers; the challenge: generic optimization loses.', ko: '팰리세이즈파크는 50% 이상이 한인 — 서반구 최밀집 한인 거주지 — 이고 포트리, 리오니아, 클로스터가 뒤를 잇습니다. 타운마다 한인 비즈니스가 같은 검색을 두고 싸운다는 뜻. 장점은 높은 의도 손님이 풍부; 과제는 일반 최적화로는 진다는 것.' } },
-      { q: { en: 'How much does a Korean website cost in NJ?', ko: '뉴저지 한인 웹사이트 비용은?' }, a: { en: 'Fixed pricing — Starter $1,000, Plus $2,000–$3,000 (most Bergen County businesses), Pro $3,000–$6,000 for restaurants/booking. SEO from $500/month — essential in a market this competitive.', ko: '고정 가격 — 스타터 $1,000, 플러스 $2,000–$3,000(대부분의 버겐카운티 비즈니스), 식당·예약은 프로 $3,000–$6,000. SEO 월 $500부터 — 이 경쟁 시장에선 필수.' } },
+      { q: { en: 'How much does a Korean website cost in NJ?', ko: '뉴저지 한인 웹사이트 비용은?' }, a: { en: 'Fixed pricing — Basic $900–$1,400, Standard $1,900–$2,900 (most Bergen County businesses), Store $2,900–$4,500 for Shopify and e-commerce. SEO from $500/month — essential in a market this competitive.', ko: '고정 가격 — 기본 $900–$1,400, 일반 $1,900–$2,900(대부분의 버겐카운티 비즈니스), Shopify·이커머스는 스토어 $2,900–$4,500. SEO 월 $500부터 — 이 경쟁 시장에선 필수.' } },
       { q: { en: 'Which Bergen County towns should I target?', ko: '버겐카운티 어느 타운을 타깃해야 하나요?' }, a: { en: "The two or three closest to your storefront, with real pages each — Fort Lee, Palisades Park, Leonia, Englewood, Ridgefield. Name the town, not \"North Jersey.\" A Fort Lee business should own \"korean [service] fort lee\" first, then extend.", ko: "매장에서 가장 가까운 2~3개 타운을 각각 진짜 페이지로 — 포트리, 팰리세이즈파크, 리오니아, 잉글우드, 리지필드. \"North Jersey\"가 아니라 타운을 명시. 포트리 비즈니스는 \"korean [업종] fort lee\"를 먼저 장악하고 확장하세요." } },
       { q: { en: 'Are you local to New Jersey?', ko: '뉴저지 현지인가요?' }, a: { en: 'Yes — ZOE LUMOS is based in Fort Lee, NJ. We know this market firsthand, and most of our case studies (TJ Flowers, Salt & Polish) are Bergen County businesses.', ko: '네 — ZOE LUMOS는 뉴저지 포트리에 있습니다. 이 시장을 직접 알고, 우리 케이스 스터디 대부분(TJ Flowers, Salt & Polish)이 버겐카운티 비즈니스입니다.' } },
     ],

@@ -36,7 +36,7 @@ export default function GAWebsitePage({ params }: { params: { locale: string } }
   const locale = params.locale as 'en' | 'ko'
   const baseUrl = SITE_URL
   const ko = locale === 'ko'
-  const schema = { '@context': 'https://schema.org', '@type': 'ProfessionalService', name: 'ZOE LUMOS - Georgia Website Design', description: ko ? '조지아 한인 비즈니스를 위한 웹사이트 제작 전문' : 'Website design for Korean-American businesses in Georgia', url: `${baseUrl}/${ko ? 'ko/' : ''}ga-website`, email: 'info@zoelumos.com', areaServed: [{ '@type': 'City', name: 'Atlanta' }, { '@type': 'City', name: 'Duluth' }, { '@type': 'City', name: 'Suwanee' }, { '@type': 'City', name: 'Johns Creek' }], priceRange: '$500-$2,400' }
+  const schema = { '@context': 'https://schema.org', '@type': 'ProfessionalService', name: 'ZOE LUMOS - Georgia Website Design', description: ko ? '조지아 한인 비즈니스를 위한 웹사이트 제작 전문' : 'Website design for Korean-American businesses in Georgia', url: `${baseUrl}/${ko ? 'ko/' : ''}ga-website`, email: 'info@zoelumos.com', areaServed: [{ '@type': 'City', name: 'Atlanta' }, { '@type': 'City', name: 'Duluth' }, { '@type': 'City', name: 'Suwanee' }, { '@type': 'City', name: 'Johns Creek' }], priceRange: '$900-$4,500' }
 
   return (
     <>

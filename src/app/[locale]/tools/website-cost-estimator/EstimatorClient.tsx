@@ -52,35 +52,35 @@ const copy = {
     resultEyebrow: 'Your estimate',
     estimateNote: 'One-time build, USD · varies by project scope',
     recommended: 'Matching tier',
-    tiers: { basic: 'Basic ($500–800)', standard: 'Standard ($1,100–1,500)', store: 'Store ($1,800–2,400)', custom: 'Custom quote' },
+    tiers: { basic: 'Basic ($900–1,400)', standard: 'Standard ($1,900–2,900)', store: 'Store ($2,900–4,500)', custom: 'Custom quote' },
     monthlyHeading: 'Monthly care plans',
-    monthlyFrom: 'From $49/mo',
+    monthlyFrom: 'From $59/mo',
     monthlyFraming: 'Commit to 12 months and your website build setup fee is waived.',
     monthlyBadge: 'Recommended',
     monthlyPlans: [
       {
         name: 'Basic',
-        price: '$49/mo',
-        desc: 'Hosting + SSL + security & backups + monitoring. No content edits — $75/hr or upgrade when needed.',
+        price: '$59/mo',
+        desc: 'Hosting + SSL + security & backups + monitoring. No content edits — $95/hr or upgrade when needed.',
       },
       {
         name: 'Care',
-        price: '$129/mo',
+        price: '$149/mo',
         desc: 'Everything in Basic + 2 content edits/mo (up to 30 min each) + monthly report.',
       },
       {
         name: 'Grow',
-        price: '$199/mo',
+        price: '$249/mo',
         recommended: true,
         desc: 'Everything in Care + 2 hrs of edits/mo + GA4 analytics report + SEO monitoring + Google Business Profile management.',
       },
       {
         name: 'Scale',
-        price: '$499/mo',
+        price: '$599/mo',
         desc: 'Everything in Grow + 4 content pieces/mo (blog or social) + local SEO + review management + quarterly strategy session.',
       },
     ] as MonthlyPlan[],
-    monthlyAddons: 'Add-ons: Google Ads management +$150~/mo · booking system care +$50/mo · extra edits $75/hr',
+    monthlyAddons: 'Add-ons: Google Ads management +$150~/mo · booking system care +$50/mo · extra edits $95/hr',
     monthlyNote: 'Prices vary by scope — final quote confirmed in a free consult.',
     monthlyCta: 'Start with a free consult',
     ctaTitle: 'Want this quote in writing?',
@@ -131,35 +131,35 @@ const copy = {
     resultEyebrow: '예상 견적',
     estimateNote: '일회성 제작, USD · 프로젝트 범위에 따라 변동',
     recommended: '해당 패키지',
-    tiers: { basic: '기본 ($500–800)', standard: '일반 ($1,100–1,500)', store: '스토어 ($1,800–2,400)', custom: '맞춤 견적' },
+    tiers: { basic: '기본 ($900–1,400)', standard: '일반 ($1,900–2,900)', store: '스토어 ($2,900–4,500)', custom: '맞춤 견적' },
     monthlyHeading: '월 관리 플랜',
-    monthlyFrom: '월 $49부터',
+    monthlyFrom: '월 $59부터',
     monthlyFraming: '12개월 약정 시 웹사이트 제작 셋업비 면제.',
     monthlyBadge: '추천',
     monthlyPlans: [
       {
         name: 'Basic',
-        price: '월 $49',
-        desc: '호스팅 + SSL + 보안·백업 + 모니터링. 콘텐츠 수정 없음 — 필요 시 $75/시간 또는 상위 플랜.',
+        price: '월 $59',
+        desc: '호스팅 + SSL + 보안·백업 + 모니터링. 콘텐츠 수정 없음 — 필요 시 $95/시간 또는 상위 플랜.',
       },
       {
         name: 'Care',
-        price: '월 $129',
+        price: '월 $149',
         desc: 'Basic 전부 + 월 2회 콘텐츠 수정(회당 30분 이내) + 월간 리포트.',
       },
       {
         name: 'Grow',
-        price: '월 $199',
+        price: '월 $249',
         recommended: true,
         desc: 'Care 전부 + 월 2시간 수정 + GA4 분석 리포트 + SEO 모니터링 + 구글 비즈니스 프로필 관리.',
       },
       {
         name: 'Scale',
-        price: '월 $499',
+        price: '월 $599',
         desc: 'Grow 전부 + 콘텐츠 제작 월 4회(블로그 또는 소셜) + 로컬 SEO + 리뷰 관리 + 분기 전략 상담.',
       },
     ] as MonthlyPlan[],
-    monthlyAddons: '애드온: 구글 광고 운영 +$150~/월 · 예약 시스템 관리 +$50/월 · 추가 수정 $75/시간',
+    monthlyAddons: '애드온: 구글 광고 운영 +$150~/월 · 예약 시스템 관리 +$50/월 · 추가 수정 $95/시간',
     monthlyNote: '가격은 범위·스코프에 따라 다르며, 최종 견적은 무료 상담에서 확정됩니다.',
     monthlyCta: '무료 상담으로 시작',
     ctaTitle: '이 견적을 서면으로 받아보시겠어요?',
@@ -173,10 +173,10 @@ const copy = {
   },
 }
 
-const BASE: Record<ProjectType, number> = { new: 600, redesign: 750, ecommerce: 1400, landing: 400 }
-const PAGES: Record<PageBand, number> = { s: 0, m: 250, l: 700, xl: 1400 }
+const BASE: Record<ProjectType, number> = { new: 1150, redesign: 1400, ecommerce: 2400, landing: 750 }
+const PAGES: Record<PageBand, number> = { s: 0, m: 450, l: 1250, xl: 2500 }
 const FEAT: Record<Feature, number> = {
-  bilingual: 200, ecommerce: 600, booking: 300, kakaotalk: 150, cms: 250, seo: 250, custom: 400,
+  bilingual: 350, ecommerce: 1100, booking: 550, kakaotalk: 150, cms: 450, seo: 450, custom: 700,
 }
 
 const round50 = (n: number) => Math.round(n / 50) * 50
@@ -206,10 +206,10 @@ export default function EstimatorClient({ locale = 'en' }: { locale?: 'en' | 'ko
       subtotal += FEAT[f]
     })
     if (time === 'rush') subtotal *= 1.25
-    const lo = round50(subtotal * 0.85)
-    const hi = round50(subtotal * 1.15)
+    const lo = round50(subtotal * 0.8)
+    const hi = round50(subtotal * 1.2)
     const tierKey: keyof typeof t.tiers =
-      hi <= 800 ? 'basic' : hi <= 1600 ? 'standard' : hi <= 2600 ? 'store' : 'custom'
+      hi <= 1400 ? 'basic' : hi <= 3000 ? 'standard' : hi <= 4600 ? 'store' : 'custom'
     return { low: lo, high: hi, tier: t.tiers[tierKey] }
   }, [type, band, feats, time, t])
 

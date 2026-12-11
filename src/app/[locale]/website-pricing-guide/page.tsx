@@ -208,8 +208,8 @@ export default function WebsitePricingGuidePage({ params }: { params: { locale: 
       : "Whoever you hire — even if it isn't us — get written answers to these seven.",
     ourTitle: isKo ? '저희 가격은 전부 공개되어 있습니다' : 'Our prices are fully public',
     ourBody: isKo
-      ? '비교 기준으로 쓰시라고 ZOE LUMOS의 가격표를 전부 공개합니다: 일회성 제작 $500~2,400, 월 관리 플랜 $49~499. 모든 프로젝트에 수정 2회 기본 포함, 도메인·코드 100% 사장님 소유, 월 플랜은 언제든 해지 가능합니다.'
-      : 'As your comparison baseline, ZOE LUMOS publishes its entire price list: one-time builds $500–2,400 and monthly care plans $49–499. Every project includes two revision rounds, 100% client ownership of domain and code, and cancel-anytime monthly plans.',
+      ? '비교 기준으로 쓰시라고 ZOE LUMOS의 가격표를 전부 공개합니다: 일회성 제작 $900~4,500, 월 관리 플랜 $59~599. 모든 프로젝트에 수정 2회 기본 포함, 도메인·코드 100% 사장님 소유, 월 플랜은 언제든 해지 가능합니다.'
+      : 'As your comparison baseline, ZOE LUMOS publishes its entire price list: one-time builds $900–4,500 and monthly care plans $59–599. Every project includes two revision rounds, 100% client ownership of domain and code, and cancel-anytime monthly plans.',
     ourLink: isKo ? '공개 가격표 보기' : 'See the full price list',
     estimatorLink: isKo ? '1분 견적 계산기' : '1-minute cost estimator',
     ctaTitle: isKo ? '지금 사이트가 제값을 하는지 궁금하세요?' : 'Wondering if your current site is pulling its weight?',

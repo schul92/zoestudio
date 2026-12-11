@@ -88,7 +88,7 @@ export default function CliffsideParkWebDesignPage({ params }: { params: { local
       {
         '@type': 'Question',
         name: '클리프사이드파크 웹사이트 제작 비용은 얼마인가요?',
-        acceptedAnswer: { '@type': 'Answer', text: '클리프사이드파크 웹사이트 제작은 $500부터 시작합니다. 기본 $500~$800, 일반 $1,100~$1,500, 스토어 $1,800~$2,400으로 가격이 공개되어 있습니다. 무료 상담 신청 후 정확한 견적을 받아보세요.' }
+        acceptedAnswer: { '@type': 'Answer', text: '클리프사이드파크 웹사이트 제작은 $900부터 시작합니다. 기본 $900~$1,400, 일반 $1,900~$2,900, 스토어 $2,900~$4,500으로 가격이 공개되어 있습니다. 무료 상담 신청 후 정확한 견적을 받아보세요.' }
       },
       {
         '@type': 'Question',
@@ -104,7 +104,7 @@ export default function CliffsideParkWebDesignPage({ params }: { params: { local
       {
         '@type': 'Question',
         name: 'How much does web design cost in Cliffside Park NJ?',
-        acceptedAnswer: { '@type': 'Answer', text: 'Cliffside Park web design starts at $500: Basic $500–$800, Standard $1,100–$1,500, Store $1,800–$2,400, all published. Contact us for a free consultation.' }
+        acceptedAnswer: { '@type': 'Answer', text: 'Cliffside Park web design starts at $900: Basic $900–$1,400, Standard $1,900–$2,900, Store $2,900–$4,500, all published. Contact us for a free consultation.' }
       },
       {
         '@type': 'Question',

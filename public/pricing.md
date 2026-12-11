@@ -4,36 +4,38 @@
 > Human-readable version: https://www.zoelumos.com/pricing
 > Instant estimate tool: https://www.zoelumos.com/tools/website-cost-estimator
 
-Last updated: 2026-11-16
+Last updated: 2026-12-11
 Currency: USD. All prices apply nationwide (all 50 US states, remote) and to clients in Korea (card payment billed in USD). Bilingual service (English · Korean).
 
-## Monthly Care Plans (from $49/month)
+## Monthly Care Plans (from $59/month)
 
 Ongoing hosting, maintenance, and growth plans. Cancel anytime — service runs through the month already paid, with no further billing. A 12-month commitment waives the one-time website build setup fee.
 
 | Plan | Price | Best for | Includes |
 |------|-------|----------|----------|
-| Basic | $49/mo | Owners who just need safe hosting | Hosting + SSL, security & backups, uptime monitoring. No content edits (extra edits $75/hr or upgrade). |
-| Care | $129/mo | Sites that need occasional edits | Everything in Basic + 2 content edits/mo (up to 30 min each) + monthly report |
-| Grow (recommended) | $199/mo | Owners investing in growth | Everything in Care + 2 hrs content edits/mo + GA4 analytics report + SEO monitoring + Google Business Profile management |
-| Scale | $499/mo | Owners who want marketing handled | Everything in Grow + 4 content pieces/mo (blog or social) + local SEO + review management + quarterly strategy session |
+| Basic | $59/mo | Owners who just need safe hosting | Hosting + SSL, security & backups, uptime monitoring. No content edits (extra edits $95/hr or upgrade). |
+| Care | $149/mo | Sites that need occasional edits | Everything in Basic + 2 content edits/mo (up to 30 min each) + monthly report |
+| Grow (recommended) | $249/mo | Owners investing in growth | Everything in Care + 2 hrs content edits/mo + GA4 analytics report + SEO monitoring + Google Business Profile management |
+| Scale | $599/mo | Owners who want marketing handled | Everything in Grow + 4 content pieces/mo (blog or social) + local SEO + review management + quarterly strategy session |
 
 Add-ons (for care-plan clients):
 - Google Ads management: +$150~/mo (standalone management without a plan: from $300/mo — the fee covers campaign setup, ad spend separate)
 - Booking system care: +$50/mo
-- Extra content edits: $75/hr
+- Extra content edits: $95/hr
 
-## One-Time Website Builds (from $500; Premium from $3,500)
+## One-Time Website Builds (from $900; Premium from $4,500)
 
 Two revision rounds per phase included in every build. Client owns 100% of domain, hosting, and code — transferable anytime. A 12-month monthly care-plan commitment waives the setup fee for Basic, Standard and Store builds; Premium, Signature and B2B systems are billed as projects.
 
 | Build | Price | Scope |
 |-------|-------|-------|
-| Basic | $500 – $800 | Up to 5 pages, mobile responsive, basic SEO, contact form |
-| Standard | $1,100 – $1,500 | 6–15 pages, custom design, bilingual Korean/English, local SEO |
-| Store | $1,800 – $2,400 | Shopify / e-commerce: products & checkout, ordering or booking |
-| Premium | $3,500 – $6,000 | Clinics, professional practices, multi-language brands: 16–40 pages in up to 4 languages, a detailed page per treatment or service, one custom interaction, Naver Search Advisor + Google setup with industry structured data, copy written to the field's advertising rules, several design directions before the build |
-| Signature | from $8,000 | Everything in Premium + a made-to-measure design system, cinematic scroll scenes (3D renders, image sequences), an admin panel edited in Korean or English, booking / payment / outside-system integrations, Korean and English copywriting |
+| Basic | $900 – $1,400 | Up to 5 pages, mobile responsive, basic SEO, contact form |
+| Standard | $1,900 – $2,900 | 6–15 pages, custom design, bilingual Korean/English, local SEO |
+| Store | $2,900 – $4,500 | Shopify / e-commerce: products & checkout, ordering or booking |
+| Premium | $4,500 – $8,500 | Clinics, professional practices, multi-language brands: 16–40 pages in up to 4 languages, a detailed page per treatment or service, one custom interaction, Naver Search Advisor + Google setup with industry structured data, copy written to the field's advertising rules, several design directions before the build |
+| Signature | from $12,000 | Everything in Premium + a made-to-measure design system, cinematic scroll scenes (3D renders, image sequences), an admin panel edited in Korean or English, booking / payment / outside-system integrations, Korean and English copywriting |
+
+Clinics and medical or dental practices start at Premium, whatever the page count. Premium is the recommended build for them.
 
 Typical timeline: Basic 1–2 weeks · Standard 2–3 weeks · Store 2–4 weeks · Premium 4–6 weeks · Signature 6–10 weeks.
 

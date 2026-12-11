@@ -27,7 +27,7 @@ export async function generateMetadata({
       ? '뉴저지 홈페이지 제작 · 웹사이트 제작 | 한인 업소 전문 조이루모스'
       : 'New Jersey Website Design | NJ Korean Business Web Development | ZOE LUMOS',
     description: locale === 'ko'
-      ? '뉴저지 홈페이지·웹사이트 제작 전문 조이루모스(포트리). 팰팍, 잉글우드클립스, 레오니아 등 버겐카운티 한인 업소 홈페이지 제작. 한·영 이중언어, 구글 SEO. 제작 $500부터, 관리 월 $49부터 가격 공개.'
+      ? '뉴저지 홈페이지·웹사이트 제작 전문 조이루모스(포트리). 팰팍, 잉글우드클립스, 레오니아 등 버겐카운티 한인 업소 홈페이지 제작. 한·영 이중언어, 구글 SEO. 제작 $900부터, 관리 월 $59부터 가격 공개.'
       : 'Professional New Jersey website design for Korean-American businesses. Fort Lee, Palisades Park, Edison web development. NJ SEO, Google ranking, e-commerce.',
     keywords: locale === 'ko'
       ? '뉴저지 웹사이트, 뉴저지 웹사이트 제작, 뉴저지 홈페이지, NJ 웹사이트, 뉴저지 한인 웹사이트, 포트리 웹사이트, 팰팍 웹사이트, 에디슨 웹사이트, 뉴저지 쇼핑몰, 뉴저지 SEO, 뉴저지 구글광고, 뉴저지 웹디자인, 뉴저지 웹개발, 뉴저지 광고대행, 뉴저지 소셜미디어, 뉴저지 인스타광고, 한인 광고대행'
@@ -162,7 +162,7 @@ export default function NJWebsiteKoreanPage({ params }: { params: { locale: stri
             '@type': 'Service',
             name: isKorean ? '비즈니스 웹사이트' : 'Business Website',
           },
-          price: '1000',
+          price: '900',
           priceCurrency: 'USD',
         },
         {
@@ -171,7 +171,7 @@ export default function NJWebsiteKoreanPage({ params }: { params: { locale: stri
             '@type': 'Service',
             name: isKorean ? '이커머스 쇼핑몰' : 'E-commerce Store',
           },
-          price: '3000',
+          price: '2900',
           priceCurrency: 'USD',
         },
       ],
@@ -190,8 +190,8 @@ export default function NJWebsiteKoreanPage({ params }: { params: { locale: stri
         acceptedAnswer: {
           '@type': 'Answer',
           text: isKorean
-            ? 'ZOE LUMOS(조이루모스)의 뉴저지 웹사이트 제작 비용은 프로젝트 유형에 따라 다릅니다. 2026년 7월 기준, 기본 웹사이트는 $500-$800 (5페이지 기준, 모바일 반응형 포함), 일반 비즈니스 웹사이트는 $1,100-$1,500, Shopify 이커머스 쇼핑몰은 $1,800-$2,400 (결제 시스템 연동 포함)입니다. 모든 가격에는 기본 SEO, SSL 인증서, 1년 호스팅이 포함됩니다. 포트리, 팰팍, 에디슨, 체리힐 등 뉴저지 전 지역 동일 가격이 적용되며, 방문 상담 시 추가 비용이 없습니다.'
-            : 'ZOE LUMOS website design pricing in New Jersey varies by project type. As of July 2026, basic websites cost $500-$800 (5 pages, mobile responsive), standard business websites $1,100-$1,500, and Shopify e-commerce stores $1,800-$2,400 (payment integration included). All prices include basic SEO, SSL certificate, and 1-year hosting. Same pricing applies across Fort Lee, Palisades Park, Edison, and Cherry Hill.',
+            ? 'ZOE LUMOS(조이루모스)의 뉴저지 웹사이트 제작 비용은 프로젝트 유형에 따라 다릅니다. 2026년 12월 기준, 기본 웹사이트는 $900-$1,400 (5페이지 기준, 모바일 반응형 포함), 일반 비즈니스 웹사이트는 $1,900-$2,900, Shopify 이커머스 쇼핑몰은 $2,900-$4,500 (결제 시스템 연동 포함)입니다. 모든 가격에는 기본 SEO, SSL 인증서, 1년 호스팅이 포함됩니다. 포트리, 팰팍, 에디슨, 체리힐 등 뉴저지 전 지역 동일 가격이 적용되며, 방문 상담 시 추가 비용이 없습니다.'
+            : 'ZOE LUMOS website design pricing in New Jersey varies by project type. As of December 2026, basic websites cost $900-$1,400 (5 pages, mobile responsive), standard business websites $1,900-$2,900, and Shopify e-commerce stores $2,900-$4,500 (payment integration included). All prices include basic SEO, SSL certificate, and 1-year hosting. Same pricing applies across Fort Lee, Palisades Park, Edison, and Cherry Hill.',
         },
       },
       {
@@ -271,13 +271,13 @@ export default function NJWebsiteKoreanPage({ params }: { params: { locale: stri
       icon: <Globe className="w-8 h-8" />,
       title: isKorean ? '비즈니스 웹사이트' : 'Business Website',
       desc: isKorean ? '전문적인 회사 소개 사이트' : 'Professional company website',
-      price: '$500~',
+      price: '$900~',
     },
     {
       icon: <Building2 className="w-8 h-8" />,
       title: isKorean ? '이커머스 쇼핑몰' : 'E-commerce Store',
       desc: isKorean ? 'Shopify 기반 온라인 스토어' : 'Shopify-based online store',
-      price: '$1,800~',
+      price: '$2,900~',
     },
     {
       icon: <Search className="w-8 h-8" />,

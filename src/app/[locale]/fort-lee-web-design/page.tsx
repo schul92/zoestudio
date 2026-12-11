@@ -26,7 +26,7 @@ export async function generateMetadata({
   if (locale === 'ko') {
     return {
       title: '포트리 홈페이지 제작 · 웹사이트 제작 | 한인 웹디자인 조이루모스',
-      description: '포트리(Fort Lee) 홈페이지·웹사이트 제작. 포트리에 있는 한인 웹디자인 스튜디오 조이루모스 — 한·영 이중언어, Shopify, 구글 SEO. 제작 $500부터, 관리 월 $49부터. 100% 한국어 상담.',
+      description: '포트리(Fort Lee) 홈페이지·웹사이트 제작. 포트리에 있는 한인 웹디자인 스튜디오 조이루모스 — 한·영 이중언어, Shopify, 구글 SEO. 제작 $900부터, 관리 월 $59부터. 100% 한국어 상담.',
       keywords: '포트리 웹사이트, 포트리 웹디자인, Fort Lee 웹사이트, 포트리 홈페이지 제작, 포트리 한인 비즈니스, 한인 마케팅 에이전시, 포트리 SEO, 포트리 구글 광고, 포트리 웹개발, 버겐카운티 웹사이트',
       openGraph: {
       images: [ogImage('포트리 웹사이트 제작 전문 - ZOE LUMOS')],
@@ -117,7 +117,7 @@ export default function FortLeeWebDesignPage({ params }: { params: { locale: str
         name: '포트리에서 웹사이트 제작 비용은 얼마인가요?',
         acceptedAnswer: {
           '@type': 'Answer',
-          text: '포트리 지역 웹사이트 제작은 $500부터 시작합니다. 기본 $500-$800, 일반 $1,100-$1,500, 이커머스 $1,800-$2,400. 포트리 현지 사무실에서 무료 상담 가능합니다.'
+          text: '포트리 지역 웹사이트 제작은 $900부터 시작합니다. 기본 $900-$1,400, 일반 $1,900-$2,900, 이커머스 $2,900-$4,500. 포트리 현지 사무실에서 무료 상담 가능합니다.'
         }
       },
       {
@@ -142,7 +142,7 @@ export default function FortLeeWebDesignPage({ params }: { params: { locale: str
         name: 'How much does web design cost in Fort Lee, NJ?',
         acceptedAnswer: {
           '@type': 'Answer',
-          text: 'Fort Lee web design starts at $500. Basic sites $500-$800, standard $1,100-$1,500, e-commerce $1,800-$2,400. Free consultation at our Fort Lee office.'
+          text: 'Fort Lee web design starts at $900. Basic sites $900-$1,400, standard $1,900-$2,900, e-commerce $2,900-$4,500. Free consultation at our Fort Lee office.'
         }
       },
       {

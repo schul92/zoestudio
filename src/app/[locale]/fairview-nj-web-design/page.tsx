@@ -87,7 +87,7 @@ export default function FairviewWebDesignPage({ params }: { params: { locale: st
       {
         '@type': 'Question',
         name: '페어뷰에서 웹사이트 제작 비용은 얼마인가요?',
-        acceptedAnswer: { '@type': 'Answer', text: '페어뷰 지역 웹사이트 제작은 $500부터 시작합니다. 기본 $500~$800, 일반 $1,100~$1,500, 이커머스(스토어) $1,800~$2,400. 무료 상담 가능합니다.' },
+        acceptedAnswer: { '@type': 'Answer', text: '페어뷰 지역 웹사이트 제작은 $900부터 시작합니다. 기본 $900~$1,400, 일반 $1,900~$2,900, 이커머스(스토어) $2,900~$4,500. 무료 상담 가능합니다.' },
       },
       {
         '@type': 'Question',
@@ -103,7 +103,7 @@ export default function FairviewWebDesignPage({ params }: { params: { locale: st
       {
         '@type': 'Question',
         name: 'How much does web design cost in Fairview, NJ?',
-        acceptedAnswer: { '@type': 'Answer', text: 'Fairview web design starts at $500. Basic $500–$800, Standard $1,100–$1,500, e-commerce (Store) $1,800–$2,400. Free consultation available.' },
+        acceptedAnswer: { '@type': 'Answer', text: 'Fairview web design starts at $900. Basic $900–$1,400, Standard $1,900–$2,900, e-commerce (Store) $2,900–$4,500. Free consultation available.' },
       },
       {
         '@type': 'Question',

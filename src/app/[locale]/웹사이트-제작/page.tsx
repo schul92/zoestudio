@@ -22,8 +22,8 @@ export async function generateMetadata({ params }: { params: { locale: string } 
       ? '미국 웹사이트 제작 | 미국 홈페이지 제작 전문 | 한인 웹디자인 에이전시 | ZOE LUMOS'
       : 'US Website Design for Korean Businesses | Professional Web Agency | ZOE LUMOS',
     description: locale === 'ko'
-      ? '미국 웹사이트 제작 전문 에이전시 ZOE LUMOS. 미국 한인 비즈니스를 위한 이중언어 홈페이지 제작, SEO 최적화, 구글 광고. NJ, NY, LA, 전국 서비스. $500부터. 무료 상담.'
-      : 'Professional US website design for Korean-American businesses. Bilingual websites, SEO, Google Ads. Serving NJ, NY, LA, and nationwide. From $500. Free consultation.',
+      ? '미국 웹사이트 제작 전문 에이전시 ZOE LUMOS. 미국 한인 비즈니스를 위한 이중언어 홈페이지 제작, SEO 최적화, 구글 광고. NJ, NY, LA, 전국 서비스. $900부터. 무료 상담.'
+      : 'Professional US website design for Korean-American businesses. Bilingual websites, SEO, Google Ads. Serving NJ, NY, LA, and nationwide. From $900. Free consultation.',
     keywords: locale === 'ko'
       ? '미국 웹사이트 제작, 미국 홈페이지 제작, 미국 웹사이트 만들기, 한인 웹사이트 제작, 미국 웹디자인, 한인 홈페이지, 뉴욕 웹사이트 제작, 뉴저지 웹사이트 제작, 엘에이 웹사이트 제작, 미국 웹사이트 제작 비용, 미국 홈페이지 제작 비용, 이중언어 웹사이트'
       : 'US website design, Korean American web design, bilingual website, Korean web agency, NY web design, NJ web design, LA web design, Korean business website, SEO website',
@@ -66,9 +66,9 @@ export default function WebsiteDesignPage({ params }: { params: { locale: string
       '@type': 'OfferCatalog',
       name: isKorean ? '웹사이트 제작 패키지' : 'Website Design Packages',
       itemListElement: [
-        { '@type': 'Offer', itemOffered: { '@type': 'Service', name: 'Basic Website' }, price: '500', priceCurrency: 'USD' },
-        { '@type': 'Offer', itemOffered: { '@type': 'Service', name: 'Standard Website' }, price: '1100', priceCurrency: 'USD' },
-        { '@type': 'Offer', itemOffered: { '@type': 'Service', name: 'Store / E-commerce Website' }, price: '1800', priceCurrency: 'USD' },
+        { '@type': 'Offer', itemOffered: { '@type': 'Service', name: 'Basic Website' }, price: '900', priceCurrency: 'USD' },
+        { '@type': 'Offer', itemOffered: { '@type': 'Service', name: 'Standard Website' }, price: '1900', priceCurrency: 'USD' },
+        { '@type': 'Offer', itemOffered: { '@type': 'Service', name: 'Store / E-commerce Website' }, price: '2900', priceCurrency: 'USD' },
       ],
     },
   }
@@ -83,8 +83,8 @@ export default function WebsiteDesignPage({ params }: { params: { locale: string
         acceptedAnswer: {
           '@type': 'Answer',
           text: isKorean
-            ? '조이루모스(ZOE LUMOS)의 웹사이트 제작 비용은 기본 웹사이트 $500–$800, 일반 웹사이트 $1,100–$1,500, 스토어(이커머스) $1,800–$2,400입니다. 월 관리 플랜을 12개월 약정하면 제작 셋업비가 면제됩니다.'
-            : 'Basic websites run $500-$800, standard websites $1,100-$1,500, and store/e-commerce builds $1,800-$2,400. A 12-month monthly care-plan commitment waives the build setup fee.',
+            ? '조이루모스(ZOE LUMOS)의 웹사이트 제작 비용은 기본 웹사이트 $900–$1,400, 일반 웹사이트 $1,900–$2,900, 스토어(이커머스) $2,900–$4,500입니다. 월 관리 플랜을 12개월 약정하면 제작 셋업비가 면제됩니다.'
+            : 'Basic websites run $900-$1,400, standard websites $1,900-$2,900, and store/e-commerce builds $2,900-$4,500. A 12-month monthly care-plan commitment waives the build setup fee.',
         },
       },
       {
@@ -123,8 +123,8 @@ export default function WebsiteDesignPage({ params }: { params: { locale: string
         acceptedAnswer: {
           '@type': 'Answer',
           text: isKorean
-            ? '웹사이트 제작 비용 문의는 무료 상담을 통해 정확한 견적을 받으실 수 있습니다. 기본 $500부터 시작하며, 비즈니스 규모와 필요한 기능에 따라 맞춤 견적을 제공합니다. 부담 없이 문의해주세요.'
-            : 'You can get an accurate quote through our free consultation. Starting at $500, we provide custom quotes based on your business size and required features. Feel free to reach out anytime.',
+            ? '웹사이트 제작 비용 문의는 무료 상담을 통해 정확한 견적을 받으실 수 있습니다. 기본 $900부터 시작하며, 비즈니스 규모와 필요한 기능에 따라 맞춤 견적을 제공합니다. 부담 없이 문의해주세요.'
+            : 'You can get an accurate quote through our free consultation. Starting at $900, we provide custom quotes based on your business size and required features. Feel free to reach out anytime.',
         },
       },
       {
@@ -133,8 +133,8 @@ export default function WebsiteDesignPage({ params }: { params: { locale: string
         acceptedAnswer: {
           '@type': 'Answer',
           text: isKorean
-            ? '조이루모스의 미국 웹사이트 제작 비용은 소규모 홈페이지 $500~800, 일반 비즈니스용 $1,100~1,500, 스토어(이커머스) $1,800~2,400입니다. 페이지 수, 기능, 이중언어 여부에 따라 달라지며, 무료 상담 후 정확한 견적을 안내드립니다.'
-            : 'ZOE LUMOS US website builds cost $500-800 for a small site, $1,100-1,500 for a standard business site, and $1,800-2,400 for a store/e-commerce build. The price depends on page count, features, and bilingual needs, with an exact quote after a free consultation.',
+            ? '조이루모스의 미국 웹사이트 제작 비용은 소규모 홈페이지 $900~1,400, 일반 비즈니스용 $1,900~2,900, 스토어(이커머스) $2,900~4,500입니다. 페이지 수, 기능, 이중언어 여부에 따라 달라지며, 무료 상담 후 정확한 견적을 안내드립니다.'
+            : 'ZOE LUMOS US website builds cost $900-1,400 for a small site, $1,900-2,900 for a standard business site, and $2,900-4,500 for a store/e-commerce build. The price depends on page count, features, and bilingual needs, with an exact quote after a free consultation.',
         },
       },
       {
@@ -163,7 +163,7 @@ export default function WebsiteDesignPage({ params }: { params: { locale: string
   const packages = [
     {
       name: isKorean ? '기본' : 'Basic',
-      price: '$500–800',
+      price: '$900–1,400',
       desc: isKorean ? '소규모 비즈니스용' : 'For small businesses',
       features: isKorean
         ? ['5페이지 이하', '반응형 디자인', '기본 SEO', '연락처 폼', '단계별 수정 2회']
@@ -171,7 +171,7 @@ export default function WebsiteDesignPage({ params }: { params: { locale: string
     },
     {
       name: isKorean ? '일반' : 'Standard',
-      price: '$1,100–1,500',
+      price: '$1,900–2,900',
       desc: isKorean ? '성장하는 비즈니스용' : 'For growing businesses',
       popular: true,
       features: isKorean
@@ -180,7 +180,7 @@ export default function WebsiteDesignPage({ params }: { params: { locale: string
     },
     {
       name: isKorean ? '스토어' : 'Store',
-      price: '$1,800–2,400',
+      price: '$2,900–4,500',
       desc: isKorean ? 'Shopify · 이커머스' : 'Shopify · e-commerce',
       features: isKorean
         ? ['상품 · 결제 연동', '주문 · 예약 기능', '커스텀 디자인', '이중언어 지원', '프리미엄 SEO', '단계별 수정 2회']
@@ -291,8 +291,8 @@ export default function WebsiteDesignPage({ params }: { params: { locale: string
             <h2 className="text-3xl font-bold text-center mb-4">{isKorean ? '미국 웹사이트 제작 비용 · 패키지' : 'US Website Design Pricing & Packages'}</h2>
             <p className="text-center text-gray-600 max-w-2xl mx-auto mb-10">
               {isKorean
-                ? '미국 웹사이트 제작 비용은 페이지 수와 기능에 따라 달라집니다. 기본 홈페이지 $500~800, 일반 비즈니스용 $1,100~1,500, 스토어(이커머스) $1,800~2,400입니다. 월 관리 플랜 12개월 약정 시 셋업비가 면제되며, 모든 견적은 무료 상담 후 확정됩니다.'
-                : 'US website design cost depends on page count and features. Basic sites run $500-800, standard business sites $1,100-1,500, and store/e-commerce builds $1,800-2,400. A 12-month care-plan commitment waives the setup fee, and every quote is finalized after a free consultation.'}
+                ? '미국 웹사이트 제작 비용은 페이지 수와 기능에 따라 달라집니다. 기본 홈페이지 $900~1,400, 일반 비즈니스용 $1,900~2,900, 스토어(이커머스) $2,900~4,500입니다. 월 관리 플랜 12개월 약정 시 셋업비가 면제되며, 모든 견적은 무료 상담 후 확정됩니다.'
+                : 'US website design cost depends on page count and features. Basic sites run $900-1,400, standard business sites $1,900-2,900, and store/e-commerce builds $2,900-4,500. A 12-month care-plan commitment waives the setup fee, and every quote is finalized after a free consultation.'}
             </p>
 
             <div className="grid md:grid-cols-3 gap-8">

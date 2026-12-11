@@ -8,9 +8,9 @@ import StartProjectForm from './StartProjectForm'
 // ─────────────────────────────────────────────────────────────────────────────
 // /pricing — the single published source of truth for prices.
 // Same numbers live in public/pricing.md and public/llms.txt: keep in sync.
-// Monthly: Basic $49 · Care $129 · Grow $199 (recommended) · Scale $499
-// One-time builds: Basic $500–800 · Standard $1,100–1,500 · Store $1,800–2,400
-// Premium builds: Premium $3,500–6,000 · Signature from $8,000
+// Monthly: Basic $59 · Care $149 · Grow $249 (recommended) · Scale $599
+// One-time builds: Basic $900–1,400 · Standard $1,900–2,900 · Store $2,900–4,500
+// Premium builds: Premium $4,500–8,500 · Signature from $12,000
 // Marketing: SEO from $500/mo · Google Ads standalone from $300/mo · KakaoTalk Channel $400 + $150/mo
 // B2B & 3PL systems (from): B2B site + RFQ $3,500 · WMS data + dashboard $20,000 · EDI receive $8,000 ·
 //   EDI two-way $19,000 · WMS file → API switch $6,000 · shipper portal quoted per scope
@@ -33,7 +33,7 @@ type Tier = {
 const MONTHLY_TIERS: Tier[] = [
   {
     name: 'Basic',
-    price: '$49',
+    price: '$59',
     tagline: { en: 'Hosting & protection only', ko: '호스팅·보안만' },
     forWho: { en: 'For owners who just need safe hosting', ko: '호스팅·보안만 필요한 분께' },
     includes: {
@@ -41,13 +41,13 @@ const MONTHLY_TIERS: Tier[] = [
       ko: ['호스팅 + SSL', '보안 · 백업', '모니터링'],
     },
     excludes: {
-      en: 'No content edits — $75/hr or upgrade',
-      ko: '콘텐츠 수정 없음 — $75/시간 또는 상위 플랜',
+      en: 'No content edits — $95/hr or upgrade',
+      ko: '콘텐츠 수정 없음 — $95/시간 또는 상위 플랜',
     },
   },
   {
     name: 'Care',
-    price: '$129',
+    price: '$149',
     tagline: { en: 'Maintenance + 2 edits a month', ko: '유지보수 + 월 2회 수정' },
     forWho: { en: 'For sites that need occasional edits', ko: '가끔 수정이 필요한 분께' },
     includes: {
@@ -57,7 +57,7 @@ const MONTHLY_TIERS: Tier[] = [
   },
   {
     name: 'Grow',
-    price: '$199',
+    price: '$249',
     tagline: { en: 'For sites that need to grow', ko: '성장이 필요한 사이트용' },
     forWho: { en: 'For owners investing in growth', ko: '검색 유입을 키우고 싶은 분께' },
     recommended: true,
@@ -80,7 +80,7 @@ const MONTHLY_TIERS: Tier[] = [
   },
   {
     name: 'Scale',
-    price: '$499',
+    price: '$599',
     tagline: { en: 'Content + local SEO engine', ko: '콘텐츠 + 로컬 SEO 엔진' },
     forWho: { en: 'For owners who want marketing handled', ko: '마케팅을 통째로 맡기실 분께' },
     includes: {
@@ -118,17 +118,17 @@ const COMPARE_ROWS: Array<{ label: { en: string; ko: string }; cells: [string, s
 const BUILD_TIERS = [
   {
     name: { en: 'Basic build', ko: '기본' },
-    price: '$500–800',
+    price: '$900–1,400',
     desc: { en: 'Up to 5 pages · responsive · basic SEO · contact form', ko: '5페이지 이하 · 반응형 · 기본 SEO · 문의 폼' },
   },
   {
     name: { en: 'Standard build', ko: '일반' },
-    price: '$1,100–1,500',
+    price: '$1,900–2,900',
     desc: { en: '6–15 pages · custom design · bilingual KO/EN · local SEO', ko: '6–15페이지 · 맞춤 디자인 · 한·영 이중언어 · 로컬 SEO' },
   },
   {
     name: { en: 'Store build', ko: '스토어' },
-    price: '$1,800–2,400',
+    price: '$2,900–4,500',
     desc: { en: 'Shopify / e-commerce · products & checkout · ordering or booking', ko: 'Shopify / 이커머스 · 상품·결제 · 주문·예약' },
   },
 ]
@@ -139,7 +139,7 @@ type L = { en: string; ko: string }
 const PREMIUM_TIERS: Array<{ name: L; price: string; forWho: L; timeline: L; includes: { en: string[]; ko: string[] } }> = [
   {
     name: { en: 'Premium', ko: '프리미엄' },
-    price: '$3,500–6,000',
+    price: '$4,500–8,500',
     forWho: { en: 'Clinics, professional practices, multi-language brands', ko: '병원·전문직 · 다국어 브랜드' },
     timeline: { en: 'Typically 4–6 weeks', ko: '보통 4–6주' },
     includes: {
@@ -163,7 +163,7 @@ const PREMIUM_TIERS: Array<{ name: L; price: string; forWho: L; timeline: L; inc
   },
   {
     name: { en: 'Signature', ko: '시그니처' },
-    price: '$8,000+',
+    price: '$12,000+',
     forWho: { en: 'Brands that want a site people remember', ko: '기억에 남는 사이트가 필요한 브랜드' },
     timeline: { en: 'Typically 6–10 weeks', ko: '보통 6–10주' },
     includes: {
@@ -257,8 +257,8 @@ const FAQS: Array<{ q: { en: string; ko: string }; a: { en: string; ko: string }
   {
     q: { en: 'Which plan should I choose?', ko: '어떤 플랜을 선택해야 하나요?' },
     a: {
-      en: 'Most small businesses are best served by Grow at $199/month, because it combines content edits, a GA4 report, SEO monitoring, and Google Business Profile management. Choose Basic ($49) if you only need safe hosting, Care ($129) if you need occasional edits, and Scale ($499) if you want content and local SEO fully handled for you.',
-      ko: '대부분의 소상공인에게는 월 $199 Grow 플랜이 가장 잘 맞습니다. 콘텐츠 수정, GA4 리포트, SEO 모니터링, 구글 비즈니스 프로필 관리가 모두 포함되기 때문입니다. 호스팅·보안만 필요하면 Basic($49), 가끔 수정이 필요하면 Care($129), 콘텐츠와 로컬 SEO까지 통째로 맡기시려면 Scale($499)을 선택하세요.',
+      en: 'Most small businesses are best served by Grow at $249/month, because it combines content edits, a GA4 report, SEO monitoring, and Google Business Profile management. Choose Basic ($59) if you only need safe hosting, Care ($149) if you need occasional edits, and Scale ($599) if you want content and local SEO fully handled for you.',
+      ko: '대부분의 소상공인에게는 월 $249 Grow 플랜이 가장 잘 맞습니다. 콘텐츠 수정, GA4 리포트, SEO 모니터링, 구글 비즈니스 프로필 관리가 모두 포함되기 때문입니다. 호스팅·보안만 필요하면 Basic($59), 가끔 수정이 필요하면 Care($149), 콘텐츠와 로컬 SEO까지 통째로 맡기시려면 Scale($599)을 선택하세요.',
     },
   },
   {
@@ -271,8 +271,8 @@ const FAQS: Array<{ q: { en: string; ko: string }; a: { en: string; ko: string }
   {
     q: { en: 'What are the conditions for the setup-fee waiver?', ko: '셋업비 면제 조건이 무엇인가요?' },
     a: {
-      en: 'The website build setup fee is waived when you commit to any monthly care plan for 12 months. In other words, instead of paying the one-time build cost ($500–$2,400 depending on scope) upfront, you start with a monthly plan and we build the site as part of the engagement. The waiver covers the Basic, Standard and Store builds; Premium, Signature and B2B systems are billed as projects.',
-      ko: '월 관리 플랜을 12개월 약정하면 웹사이트 제작 셋업비가 면제됩니다. 즉 일회성 제작비(범위에 따라 $500–$2,400)를 선불로 내는 대신, 월 플랜으로 시작하면 제작을 약정에 포함해 진행해 드립니다. 면제는 기본·일반·스토어 제작에 적용되며, 프리미엄·시그니처·B2B 시스템은 프로젝트 비용으로 따로 청구됩니다.',
+      en: 'The website build setup fee is waived when you commit to any monthly care plan for 12 months. In other words, instead of paying the one-time build cost ($900–$4,500 depending on scope) upfront, you start with a monthly plan and we build the site as part of the engagement. The waiver covers the Basic, Standard and Store builds; Premium, Signature and B2B systems are billed as projects.',
+      ko: '월 관리 플랜을 12개월 약정하면 웹사이트 제작 셋업비가 면제됩니다. 즉 일회성 제작비(범위에 따라 $900–$4,500)를 선불로 내는 대신, 월 플랜으로 시작하면 제작을 약정에 포함해 진행해 드립니다. 면제는 기본·일반·스토어 제작에 적용되며, 프리미엄·시그니처·B2B 시스템은 프로젝트 비용으로 따로 청구됩니다.',
     },
   },
   {
@@ -285,15 +285,15 @@ const FAQS: Array<{ q: { en: string; ko: string }; a: { en: string; ko: string }
   {
     q: { en: 'What does a one-time build include?', ko: '일회성 제작비에는 무엇이 포함되나요?' },
     a: {
-      en: 'A Basic build at $500–800 includes up to 5 responsive pages, basic SEO, and a contact form. Standard at $1,100–1,500 adds custom design, bilingual Korean/English, and local SEO for 6–15 pages. A Store build at $1,800–2,400 covers Shopify or e-commerce with products, checkout, and ordering or booking. Two revision rounds per phase are included in every build.',
-      ko: '기본 제작($500–800)에는 5페이지 이하 반응형 웹사이트, 기본 SEO, 문의 폼이 포함됩니다. 일반($1,100–1,500)은 6–15페이지에 맞춤 디자인, 한·영 이중언어, 로컬 SEO가 더해지고, 스토어($1,800–2,400)는 Shopify/이커머스 상품·결제·주문/예약까지 포함합니다. 모든 제작에는 단계별 수정 2회가 기본 포함됩니다.',
+      en: 'A Basic build at $900–1,400 includes up to 5 responsive pages, basic SEO, and a contact form. Standard at $1,900–2,900 adds custom design, bilingual Korean/English, and local SEO for 6–15 pages. A Store build at $2,900–4,500 covers Shopify or e-commerce with products, checkout, and ordering or booking. Two revision rounds per phase are included in every build.',
+      ko: '기본 제작($900–1,400)에는 5페이지 이하 반응형 웹사이트, 기본 SEO, 문의 폼이 포함됩니다. 일반($1,900–2,900)은 6–15페이지에 맞춤 디자인, 한·영 이중언어, 로컬 SEO가 더해지고, 스토어($2,900–4,500)는 Shopify/이커머스 상품·결제·주문/예약까지 포함합니다. 모든 제작에는 단계별 수정 2회가 기본 포함됩니다.',
     },
   },
   {
     q: { en: 'How are Premium and Signature different from a Standard build?', ko: '프리미엄·시그니처는 일반 제작과 무엇이 다른가요?' },
     a: {
-      en: 'Premium ($3,500–6,000) is for clinics, professional practices and brands that need more pages and languages: 16–40 pages in up to 4 languages, a detailed page for every treatment or service, one custom interaction, Naver and Google setup with industry structured data, and several design directions before the build. Signature (from $8,000) makes every page to measure on its own design system, adds cinematic scroll scenes, an admin panel your team edits in Korean or English, and booking, payment or outside-system integrations.',
-      ko: '프리미엄($3,500–6,000)은 페이지와 언어가 많은 병원·전문직·브랜드를 위한 제작입니다. 최대 4개 언어 16–40페이지, 진료·서비스별 상세 페이지, 맞춤 인터랙션 1개, 네이버·구글 등록과 업종 구조화 데이터, 제작 전 여러 방향의 시안이 포함됩니다. 시그니처($8,000부터)는 디자인 시스템부터 모든 페이지를 맞춤으로 만들고, 스크롤 시네마틱 장면, 한국어·영어로 직접 고치는 관리자 화면, 예약·결제·외부 시스템 연동까지 더합니다.',
+      en: 'Premium ($4,500–8,500) is for clinics, professional practices and brands that need more pages and languages: 16–40 pages in up to 4 languages, a detailed page for every treatment or service, one custom interaction, Naver and Google setup with industry structured data, and several design directions before the build. Clinics and medical or dental practices start at Premium, whatever the page count, and it is the build we recommend for them. Signature (from $12,000) makes every page to measure on its own design system, adds cinematic scroll scenes, an admin panel your team edits in Korean or English, and booking, payment or outside-system integrations.',
+      ko: '프리미엄($4,500–8,500)은 페이지와 언어가 많은 병원·전문직·브랜드를 위한 제작입니다. 최대 4개 언어 16–40페이지, 진료·서비스별 상세 페이지, 맞춤 인터랙션 1개, 네이버·구글 등록과 업종 구조화 데이터, 제작 전 여러 방향의 시안이 포함됩니다. 병원·의원·치과는 페이지 수와 관계없이 프리미엄부터 시작하며, 저희가 권해 드리는 제작도 프리미엄입니다. 시그니처($12,000부터)는 디자인 시스템부터 모든 페이지를 맞춤으로 만들고, 스크롤 시네마틱 장면, 한국어·영어로 직접 고치는 관리자 화면, 예약·결제·외부 시스템 연동까지 더합니다.',
     },
   },
   {
@@ -333,8 +333,8 @@ export default function PricingPage({ params }: { params: { locale: string } }) 
     recommended: isKo ? '★ 추천' : '★ Recommended',
     perMonth: isKo ? '/월' : '/mo',
     addons: isKo
-      ? '애드온: 구글 광고 운영 +$150~/월 (플랜 없이 단독 운영은 월 $300~, 셋업 무료) · 예약 시스템 관리 +$50/월 · 추가 수정 $75/시간'
-      : 'Add-ons: Google Ads management +$150~/mo (standalone without a plan from $300/mo, free setup) · booking system care +$50/mo · extra edits $75/hr',
+      ? '애드온: 구글 광고 운영 +$150~/월 (플랜 없이 단독 운영은 월 $300~, 셋업 무료) · 예약 시스템 관리 +$50/월 · 추가 수정 $95/시간'
+      : 'Add-ons: Google Ads management +$150~/mo (standalone without a plan from $300/mo, free setup) · booking system care +$50/mo · extra edits $95/hr',
     compareTitle: isKo ? '플랜 비교' : 'Compare plans',
     buildTitle: isKo ? '일회성 제작 비용' : 'One-time build pricing',
     buildSub: isKo
@@ -346,8 +346,8 @@ export default function PricingPage({ params }: { params: { locale: string } }) 
     estimatorLink: isKo ? '무료 견적 계산기' : 'Free cost estimator',
     premiumTitle: isKo ? '프리미엄 제작' : 'Premium builds',
     premiumSub: isKo
-      ? '페이지와 언어가 많은 병원·전문직, 그리고 디자인으로 기억되고 싶은 브랜드를 위한 제작입니다. 범위가 큰 만큼 시안과 인터랙션, 검수에 시간을 더 씁니다.'
-      : 'For clinics and practices with more pages and languages, and for brands that want to be remembered for their design. Bigger scope, more time on design directions, interaction and review.',
+      ? '페이지와 언어가 많은 병원·전문직, 그리고 디자인으로 기억되고 싶은 브랜드를 위한 제작입니다. 범위가 큰 만큼 시안과 인터랙션, 검수에 시간을 더 씁니다. 병원·의원·치과는 페이지 수와 관계없이 프리미엄부터 시작합니다.'
+      : 'For clinics and practices with more pages and languages, and for brands that want to be remembered for their design. Bigger scope, more time on design directions, interaction and review. Clinics and medical or dental practices start at Premium, whatever the page count.',
     premiumCta: isKo ? '상담하기' : 'Talk to us',
     growthTitle: isKo ? '마케팅 · 성장 서비스' : 'Marketing and growth',
     growthSub: isKo

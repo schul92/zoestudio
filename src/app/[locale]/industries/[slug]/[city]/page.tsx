@@ -142,15 +142,22 @@ export default function CrossoverPage({
     breadcrumb: breadcrumbs,
   }
 
+  // Clinic, medical and dental sites start at Premium whatever the page count (see /pricing).
+  const isMedical = ['clinic-websites', 'korean-medical-dental', 'dental-website-design', 'dermatology-med-spa-website-design'].includes(industry.slug.en)
+
   // City-specific FAQs that extend the industry base
   const cityFaqs = [
     {
       q: isKo
         ? `${city.name.ko}에서 ${industry.name.ko} 웹사이트 제작, 평균 비용은 얼마인가요?`
         : `What does a ${industry.name.en.toLowerCase()} website cost in ${city.name.en}?`,
-      a: isKo
-        ? `${city.name.ko} 지역 ${industry.name.ko} 홈페이지는 제작 $500–$800(기본), $1,100–$1,500(일반, 예약·주문 연동), $1,800–$2,400(쇼핑몰)입니다. 월 관리 플랜 $49–$499. 모든 가격은 가격 페이지에 공개되어 있습니다.`
-        : `${industry.name.en} websites in ${city.name.en} are $500–$800 (basic), $1,100–$1,500 (standard, with booking or ordering) or $1,800–$2,400 (store). Care plans run $49–$499/month. All prices are published on our pricing page.`,
+      a: isMedical
+        ? isKo
+          ? `${city.name.ko} 지역 병원·의원·치과 홈페이지는 페이지 수와 관계없이 프리미엄 제작($4,500–$8,500)부터 시작합니다. 월 관리 플랜 $59–$599. 모든 가격은 가격 페이지에 공개되어 있습니다.`
+          : `Clinic and medical or dental websites in ${city.name.en} start at our Premium build, $4,500–$8,500, whatever the page count. Care plans run $59–$599/month. All prices are published on our pricing page.`
+        : isKo
+        ? `${city.name.ko} 지역 ${industry.name.ko} 홈페이지는 제작 $900–$1,400(기본), $1,900–$2,900(일반, 예약·주문 연동), $2,900–$4,500(쇼핑몰)입니다. 월 관리 플랜 $59–$599. 모든 가격은 가격 페이지에 공개되어 있습니다.`
+        : `${industry.name.en} websites in ${city.name.en} are $900–$1,400 (basic), $1,900–$2,900 (standard, with booking or ordering) or $2,900–$4,500 (store). Care plans run $59–$599/month. All prices are published on our pricing page.`,
     },
     {
       q: isKo

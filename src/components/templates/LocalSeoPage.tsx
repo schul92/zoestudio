@@ -33,9 +33,9 @@ const INDUSTRY_LINKS: { slug: string; en: string; ko: string }[] = [
 ]
 
 const BUILDS = [
-  { name: { en: 'Basic', ko: '기본' }, price: '$500–800', note: { en: 'Up to ~5 pages', ko: '약 5페이지 이하' } },
-  { name: { en: 'Standard', ko: '일반' }, price: '$1,100–1,500', note: { en: 'Booking, ordering, bilingual', ko: '예약·주문·이중언어' } },
-  { name: { en: 'Store', ko: '쇼핑몰' }, price: '$1,800–2,400', note: { en: 'Shopify / e-commerce', ko: 'Shopify · 이커머스' } },
+  { name: { en: 'Basic', ko: '기본' }, price: '$900–1,400', note: { en: 'Up to ~5 pages', ko: '약 5페이지 이하' } },
+  { name: { en: 'Standard', ko: '일반' }, price: '$1,900–2,900', note: { en: 'Booking, ordering, bilingual', ko: '예약·주문·이중언어' } },
+  { name: { en: 'Store', ko: '쇼핑몰' }, price: '$2,900–4,500', note: { en: 'Shopify / e-commerce', ko: 'Shopify · 이커머스' } },
 ]
 const CARE = [
   { name: 'Basic', price: 49, note: { en: 'Hosting & protection', ko: '호스팅·보안' } },

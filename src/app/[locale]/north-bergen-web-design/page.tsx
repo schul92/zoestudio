@@ -83,7 +83,7 @@ export default function NorthBergenWebDesign({ params }: { params: { locale: str
           {
             '@type': 'Question',
             name: '노스버겐 웹사이트 제작 비용은 얼마인가요?',
-            acceptedAnswer: { '@type': 'Answer', text: '노스버겐 웹사이트 제작은 $500부터 시작합니다. 기본 $500–$800, 일반 $1,100–$1,500, 쇼핑몰 $1,800–$2,400이며 월 관리 플랜은 $49–$499입니다. 모든 가격은 가격 페이지에 공개되어 있습니다.' },
+            acceptedAnswer: { '@type': 'Answer', text: '노스버겐 웹사이트 제작은 $900부터 시작합니다. 기본 $900–$1,400, 일반 $1,900–$2,900, 쇼핑몰 $2,900–$4,500이며 월 관리 플랜은 $59–$599입니다. 모든 가격은 가격 페이지에 공개되어 있습니다.' },
           },
           {
             '@type': 'Question',
@@ -100,7 +100,7 @@ export default function NorthBergenWebDesign({ params }: { params: { locale: str
           {
             '@type': 'Question',
             name: 'How much does web design cost in North Bergen, NJ?',
-            acceptedAnswer: { '@type': 'Answer', text: 'Web design in North Bergen starts at $500: basic $500–$800, standard $1,100–$1,500, store $1,800–$2,400. Care plans run $49–$499/month. All prices are published on our pricing page.' },
+            acceptedAnswer: { '@type': 'Answer', text: 'Web design in North Bergen starts at $900: basic $900–$1,400, standard $1,900–$2,900, store $2,900–$4,500. Care plans run $59–$599/month. All prices are published on our pricing page.' },
           },
           {
             '@type': 'Question',

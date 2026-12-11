@@ -117,7 +117,7 @@ export default function PalisadesParkMarketingPage({ params }: { params: { local
         name: '팰리세이즈파크에서 웹사이트 제작 비용은 얼마인가요?',
         acceptedAnswer: {
           '@type': 'Answer',
-          text: '팰팍 지역 웹사이트 제작은 $500부터 시작합니다. 기본 $500-$800, 일반 $1,100-$1,500, 이커머스/쇼핑몰 $1,800-$2,400. 무료 상담 후 정확한 견적을 드립니다.'
+          text: '팰팍 지역 웹사이트 제작은 $900부터 시작합니다. 기본 $900-$1,400, 일반 $1,900-$2,900, 이커머스/쇼핑몰 $2,900-$4,500. 무료 상담 후 정확한 견적을 드립니다.'
         }
       },
       {
@@ -150,7 +150,7 @@ export default function PalisadesParkMarketingPage({ params }: { params: { local
         name: 'How much does website design cost in Palisades Park, NJ?',
         acceptedAnswer: {
           '@type': 'Answer',
-          text: 'Palisades Park website design starts at $500. Basic sites $500-$800, standard $1,100-$1,500, e-commerce $1,800-$2,400. Free consultation to get an exact quote.'
+          text: 'Palisades Park website design starts at $900. Basic sites $900-$1,400, standard $1,900-$2,900, e-commerce $2,900-$4,500. Free consultation to get an exact quote.'
         }
       },
       {

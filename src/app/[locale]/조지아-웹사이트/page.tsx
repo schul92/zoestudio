@@ -158,7 +158,7 @@ export default function GAWebsiteKoreanPage({ params }: { params: { locale: stri
             '@type': 'Service',
             name: isKorean ? '비즈니스 웹사이트' : 'Business Website',
           },
-          price: '1000',
+          price: '900',
           priceCurrency: 'USD',
         },
         {
@@ -167,7 +167,7 @@ export default function GAWebsiteKoreanPage({ params }: { params: { locale: stri
             '@type': 'Service',
             name: isKorean ? '이커머스 쇼핑몰' : 'E-commerce Store',
           },
-          price: '3000',
+          price: '2900',
           priceCurrency: 'USD',
         },
       ],
@@ -186,8 +186,8 @@ export default function GAWebsiteKoreanPage({ params }: { params: { locale: stri
         acceptedAnswer: {
           '@type': 'Answer',
           text: isKorean
-            ? 'ZOE LUMOS의 조지아 웹사이트 제작 비용은 기본 웹사이트 $500-$800, 일반 비즈니스 웹사이트 $1,100-$1,500, Shopify 이커머스 쇼핑몰 $1,800-$2,400입니다. 애틀랜타, 둘루스, 수와니, 존스크릭 등 조지아 전 지역 동일 가격이 적용됩니다. 화상 미팅 또는 카카오톡으로 무료 상담이 가능합니다.'
-            : 'ZOE LUMOS website design pricing in Georgia: basic websites $500-$800, standard business websites $1,100-$1,500, Shopify e-commerce stores $1,800-$2,400. Same pricing across Atlanta, Duluth, Suwanee, and Johns Creek. Free consultation via video call or KakaoTalk.',
+            ? 'ZOE LUMOS의 조지아 웹사이트 제작 비용은 기본 웹사이트 $900-$1,400, 일반 비즈니스 웹사이트 $1,900-$2,900, Shopify 이커머스 쇼핑몰 $2,900-$4,500입니다. 애틀랜타, 둘루스, 수와니, 존스크릭 등 조지아 전 지역 동일 가격이 적용됩니다. 화상 미팅 또는 카카오톡으로 무료 상담이 가능합니다.'
+            : 'ZOE LUMOS website design pricing in Georgia: basic websites $900-$1,400, standard business websites $1,900-$2,900, Shopify e-commerce stores $2,900-$4,500. Same pricing across Atlanta, Duluth, Suwanee, and Johns Creek. Free consultation via video call or KakaoTalk.',
         },
       },
       {
@@ -267,13 +267,13 @@ export default function GAWebsiteKoreanPage({ params }: { params: { locale: stri
       icon: <Globe className="w-8 h-8" />,
       title: isKorean ? '비즈니스 웹사이트' : 'Business Website',
       desc: isKorean ? '전문적인 회사 소개 사이트' : 'Professional company website',
-      price: '$500~',
+      price: '$900~',
     },
     {
       icon: <Building2 className="w-8 h-8" />,
       title: isKorean ? '이커머스 쇼핑몰' : 'E-commerce Store',
       desc: isKorean ? 'Shopify 기반 온라인 스토어' : 'Shopify-based online store',
-      price: '$1,800~',
+      price: '$2,900~',
     },
     {
       icon: <Search className="w-8 h-8" />,

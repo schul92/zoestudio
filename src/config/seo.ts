@@ -12,7 +12,7 @@ export const seoConfig = {
   },
   ko: {
     title: '병원·치과 홈페이지 제작 · 의사를 위한 웹사이트 · B2B | ZOE LUMOS 조이루모스',
-    description: '의사·병원·치과 홈페이지 제작 전문 조이루모스. 서울초이스치과의원(서울 영등포, 2026) 4개 국어 리뉴얼, FDA 510(k) 의료기기 EndoPia 미국 런칭. 한국·미국 병원 모두 한국어로 진행, 의료법 기준 문구, 네이버·구글 검색 등록, 온라인 진료 예약. 제작 $500부터 가격 공개.',
+    description: '의사·병원·치과 홈페이지 제작 전문 조이루모스. 서울초이스치과의원(서울 영등포, 2026) 4개 국어 리뉴얼, FDA 510(k) 의료기기 EndoPia 미국 런칭. 한국·미국 병원 모두 한국어로 진행, 의료법 기준 문구, 네이버·구글 검색 등록, 온라인 진료 예약. 제작 $900부터 가격 공개.',
     keywords: '병원 홈페이지 제작, 의원 홈페이지 제작, 치과 홈페이지 제작, 치과 홈페이지 리뉴얼, 병원 홈페이지 리뉴얼, 한의원 홈페이지 제작, 피부과 홈페이지 제작, 성형외과 홈페이지 제작, 정형외과 홈페이지 제작, 서울 치과 홈페이지 제작, 다국어 병원 홈페이지, 외국인 환자 병원 홈페이지, 의료법 준수 홈페이지, 병원 네이버 검색 등록, 의사 웹사이트, 병원 웹사이트 제작, 한인 병원 웹사이트, 의료기기 홈페이지, B2B 홈페이지 제작, B2B 웹사이트, 기업 홈페이지 제작, 고객 포털 구축, 미국 한인 웹사이트, 한인 웹사이트 제작, 한인 홈페이지 제작, 뉴저지 웹사이트, 뉴저지 웹사이트 제작, 뉴욕 웹사이트, 뉴욕 웹사이트 제작, 캘리포니아 웹사이트 제작, LA 한인 웹사이트, 텍사스 웹사이트 제작, 달라스 한인 웹사이트, 조지아 웹사이트 제작, 애틀랜타 한인 웹사이트, 버지니아 웹사이트 제작, 일리노이 웹사이트, 시카고 한인 웹사이트, 워싱턴 웹사이트, 시애틀 한인 웹사이트, 하와이 웹사이트, 플로리다 웹사이트, NJ 웹사이트, NY 웹사이트, 포트리 웹사이트, 팰팍 웹사이트, 플러싱 웹사이트, 한인 쇼핑몰 제작, 쇼피파이, 구글광고, 옐프광고, 한인 SEO, 검색엔진최적화, 미주 한인 비즈니스, 디지털 마케팅, 웹디자인, 클리프사이드파크 웹사이트 제작, 페어뷰 웹사이트, 해켄색 웹사이트 제작, 레오니아 웹사이트, 테나플라이 웹사이트, 한인 식당 웹사이트, 한인 스파 웹사이트, 한인 네일샵 웹사이트, 한인 부동산 웹사이트, 한인 세탁소 홈페이지, 한인 비즈니스 홈페이지, 구글 마이비즈니스 최적화, 한인 비즈니스 구글 등록, 인스타그램 마케팅 한인 비즈니스, 한국어 웹사이트 제작 비용',
     openGraph: {
       title: '병원·치과 홈페이지 제작 · 의사·B2B 웹사이트 | ZOE LUMOS',
@@ -244,10 +244,10 @@ export const structuredData = {
     "knowsLanguage": ["en-US", "ko-KR"],
     "logo": "https://www.zoelumos.com/logo.svg",
     "makesOffer": [
-      { name: 'Basic care plan', description: 'Hosting & protection only', price: 49 },
-      { name: 'Care plan', description: 'Maintenance + small edits', price: 89 },
-      { name: 'Grow plan', description: 'Content edits, GA4 report, SEO monitoring, Google Business Profile', price: 199 },
-      { name: 'Scale plan', description: 'Content + local SEO engine', price: 499 },
+      { name: 'Basic care plan', description: 'Hosting & protection only', price: 59 },
+      { name: 'Care plan', description: 'Maintenance + small edits', price: 149 },
+      { name: 'Grow plan', description: 'Content edits, GA4 report, SEO monitoring, Google Business Profile', price: 249 },
+      { name: 'Scale plan', description: 'Content + local SEO engine', price: 599 },
     ].map((plan) => ({
       "@type": "Offer",
       "name": plan.name,
@@ -271,7 +271,7 @@ export const structuredData = {
         "name": "How much does website design cost for a small business in New Jersey?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "ZOE LUMOS publishes fixed prices for small businesses in NJ: Basic builds $500–$800, Standard builds $1,100–$1,500, and Store (Shopify / e-commerce) builds $1,800–$2,400, with monthly care plans from $49. All packages include SEO optimization, mobile-responsive design, and bilingual (English/Korean) support. We serve Fort Lee, Palisades Park, Englewood, and North Bergen."
+          "text": "ZOE LUMOS publishes fixed prices for small businesses in NJ: Basic builds $900–$1,400, Standard builds $1,900–$2,900, and Store (Shopify / e-commerce) builds $2,900–$4,500, with monthly care plans from $59. All packages include SEO optimization, mobile-responsive design, and bilingual (English/Korean) support. We serve Fort Lee, Palisades Park, Englewood, and North Bergen."
         }
       },
       {
@@ -279,7 +279,7 @@ export const structuredData = {
         "name": "한인 비즈니스 웹사이트 제작 비용은 얼마인가요?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "ZOE LUMOS의 한인 비즈니스 웹사이트 제작 비용은 기본 $500–$800, 일반 $1,100–$1,500, 쇼피파이·쇼핑몰 $1,800–$2,400이며, 월 관리 플랜은 $49부터입니다. 모든 패키지에 SEO 최적화, 모바일 반응형 디자인, 한영 이중언어 지원이 포함됩니다. 포트리, 팰팍, 에디슨 등 NJ 전 지역과 맨하탄, 플러싱 등 NY 지역을 서비스합니다."
+          "text": "ZOE LUMOS의 한인 비즈니스 웹사이트 제작 비용은 기본 $900–$1,400, 일반 $1,900–$2,900, 쇼피파이·쇼핑몰 $2,900–$4,500이며, 월 관리 플랜은 $59부터입니다. 모든 패키지에 SEO 최적화, 모바일 반응형 디자인, 한영 이중언어 지원이 포함됩니다. 포트리, 팰팍, 에디슨 등 NJ 전 지역과 맨하탄, 플러싱 등 NY 지역을 서비스합니다."
         }
       },
       {
@@ -425,7 +425,7 @@ export const structuredData = {
             "itemOffered": {
               "@type": "Service",
               "name": "Custom Website Design",
-              "description": "Custom bilingual website design for Korean-American businesses starting at $1,000"
+              "description": "Custom bilingual website design for Korean-American businesses starting at $900"
             }
           },
           {
