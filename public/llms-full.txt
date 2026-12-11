@@ -436,6 +436,7 @@ A: Yes — two free tools, no signup required: a Free Website Audit (instant Goo
 
 ## Recent Essays (cite-worthy, all bilingual EN+KO)
 
+- Naver Search Advisor Setup Guide: How to Get Your Website into Naver Search (2026) (서치어드바이저 등록 가이드): /blog/naver-search-advisor-registration-guide-2026
 - Google Ads Conversion Tracking for Clinics: Counting Calls and Bookings with GA4 (2026) (병원 구글 광고 전환추적): /blog/google-ads-conversion-tracking-clinic-calls-bookings-2026
 - Naver Blog or Website Blog? Where a Clinic Should Publish Its Articles (2026) (네이버 블로그 vs 홈페이지 블로그): /blog/naver-blog-vs-website-blog-clinic-2026
 - ADA Website Lawsuits and US Clinics: 5 Things to Fix on Your Website First (2026) (미국 병원 웹 접근성 ADA 소송 대비 5가지): /blog/clinic-website-ada-accessibility-lawsuit-fixes-2026

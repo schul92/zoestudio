@@ -39,6 +39,7 @@ export const PILLARS = {
     pillarSlug: 'naver-marketing-glossary-2026', // Naver cluster, hub doubles as the service page
     posts: [
       'naver-marketing-glossary-2026',
+      'naver-search-advisor-registration-guide-2026',
       'naver-blog-vs-website-blog-clinic-2026',
       'naver-place-ranking-clinic-medical-law-2026',
       'naver-ads-conversion-tracking-naver-analytics-2026',
@@ -232,6 +233,7 @@ export const POST_TO_PILLAR: Record<string, PillarKey> = {
   'naver-seo-from-usa-korean-business': 'naver-marketing',
   'naver-marketing-glossary-2026': 'naver-marketing',
   'naver-blog-vs-website-blog-clinic-2026': 'naver-marketing',
+  'naver-search-advisor-registration-guide-2026': 'naver-marketing',
   'naver-place-ranking-clinic-medical-law-2026': 'naver-marketing',
   'medical-ad-pre-review-blog-instagram-naver-ads-2026': 'clinic-marketing',
   'korean-american-dental-clinic-website-checklist-2026': 'clinic-marketing',

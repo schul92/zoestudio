@@ -43,6 +43,333 @@ export interface BlogPost {
 }
 
 const allBlogPosts: BlogPost[] = [
+  // 2026-12-11 — Naver Search Advisor registration guide. searchadvisor.naver.com blocks automated fetches, so facts were cross-checked today across three independent guides (hompynara.kr, seocheck.co.kr, aubcompany.com): per-host registration, HTML file / meta tag verification and failure causes, 요청 > 사이트맵 제출 / RSS 제출 / 웹 페이지 수집, 검증 > robots.txt, Yeti, 50,000 URL / 10MB sitemap limit, daily crawl-request cap (no number published). Seoul Choice Dental facts reused from site posts.
+  {
+    slug: "naver-search-advisor-registration-guide-2026",
+    date: "2026-12-11",
+    updatedDate: "2026-12-11",
+    readTime: 8,
+    category: {
+      "en": "Naver Marketing",
+      "ko": "네이버 마케팅"
+    },
+    title: {
+      "en": "Naver Search Advisor Setup Guide: How to Get Your Website into Naver Search (2026)",
+      "ko": "서치어드바이저 등록 가이드: 홈페이지를 네이버 검색에 올리는 순서 (2026)"
+    },
+    metaDescription: {
+      "en": "Step-by-step Naver Search Advisor setup for business websites: picking the right address, ownership verification, sitemap and RSS, robots.txt and Yeti.",
+      "ko": "홈페이지를 네이버 검색에 올리는 서치어드바이저 등록 순서. 주소 고르기, 소유확인, 사이트맵 · RSS 제출, robots.txt와 네이버 검색로봇 Yeti, 자주 막히는 곳까지 정리했습니다."
+    },
+    author: "Steve Song",
+    image: "/blog/naver-search-advisor-registration-guide-2026.png",
+    faq: [
+      {
+        "q": {
+          "en": "Does registering in Search Advisor put my website at the top of Naver?",
+          "ko": "서치어드바이저에 등록하면 네이버 상위에 나오나요?"
+        },
+        "a": {
+          "en": "No. Registration helps Naver find and collect your pages. Where a page ranks is decided separately, by the content and by Naver's own search systems. Pressing the submit buttons again does not change the ranking.",
+          "ko": "아닙니다. 등록은 네이버가 홈페이지를 찾아와 페이지를 모아 가도록 돕는 일입니다. 몇 번째에 나오는지는 글 내용과 네이버 검색 시스템이 따로 정합니다. 제출 버튼을 여러 번 눌러도 순위는 바뀌지 않습니다."
+        }
+      },
+      {
+        "q": {
+          "en": "Ownership verification keeps failing. What should I check?",
+          "ko": "소유확인이 계속 실패합니다. 무엇을 봐야 하나요?"
+        },
+        "a": {
+          "en": "Check four things: that the verification file opens directly in a browser, that the meta tag sits inside the main page's head, that the main page does not jump to another address with a script or meta refresh, and that a firewall or security service is not blocking Naver's robot.",
+          "ko": "네 가지를 보세요. 확인용 파일이 브라우저에서 바로 열리는지, 메타태그가 첫 페이지의 head 안에 들어갔는지, 첫 페이지가 스크립트나 메타 리프레시로 다른 주소로 넘어가지 않는지, 방화벽이나 보안 서비스가 네이버 로봇을 막고 있지 않은지입니다."
+        }
+      },
+      {
+        "q": {
+          "en": "Do I register both www and non-www addresses?",
+          "ko": "www가 붙은 주소와 안 붙은 주소를 둘 다 등록해야 하나요?"
+        },
+        "a": {
+          "en": "Search Advisor treats each host as a separate site. Pick one main address, send the others to it with a 301 redirect, and register only the main one. Use that same address in your sitemap.",
+          "ko": "서치어드바이저는 호스트(주소 앞부분)마다 다른 사이트로 봅니다. 대표 주소 하나를 정하고 나머지는 301 리디렉션(영구 이동)으로 대표 주소에 연결한 뒤, 대표 주소만 등록하세요. 사이트맵에도 같은 주소를 씁니다."
+        }
+      }
+    ],
+    sections: {
+      "ko": [
+        {
+          "type": "intro",
+          "content": "홈페이지를 새로 만들었는데 네이버에서 병원 이름을 쳐도 홈페이지가 안 나온다는 말을 자주 듣습니다. 네이버 블로그와 플레이스는 네이버 안에 있지만, 병원 홈페이지는 네이버 밖에 있습니다. 그래서 네이버에 \"여기 홈페이지가 있다\"고 알려 줘야 합니다. 그 일을 하는 무료 도구가 네이버 서치어드바이저입니다. 이 글은 등록 순서를 처음부터 끝까지, 기술 용어를 풀어서 정리했습니다."
+        },
+        {
+          "type": "h2",
+          "content": "서치어드바이저는 무엇인가"
+        },
+        {
+          "type": "p",
+          "content": "서치어드바이저는 홈페이지 주인이 네이버 검색과 소통하는 관리 화면입니다. 구글의 서치 콘솔과 같은 역할을 합니다. 여기서 홈페이지 주인임을 확인하고, 페이지 목록을 내고, 네이버 검색로봇이 잘 들어오는지 봅니다. 네이버 검색로봇의 이름은 Yeti(예티)입니다. 이 로봇이 홈페이지를 돌아다니며 페이지를 모아 가야 네이버 검색 결과에 나올 수 있습니다."
+        },
+        {
+          "type": "p",
+          "content": "먼저 기대치를 맞춰 두겠습니다. 등록은 네이버가 홈페이지를 찾아오게 하는 일입니다. 몇 번째에 나오는지는 따로 정해집니다. 등록 화면을 아무리 다시 눌러도 순위는 오르지 않습니다. 대신 등록을 안 하면 좋은 글을 써도 네이버가 늦게 알거나 아예 모를 수 있습니다."
+        },
+        {
+          "type": "h2",
+          "content": "1단계: 등록할 주소를 하나로 정하기"
+        },
+        {
+          "type": "p",
+          "content": "가장 많이 놓치는 부분입니다. 서치어드바이저는 주소의 앞부분(호스트)마다 다른 사이트로 봅니다. 예를 들어 www.myclinic.com과 myclinic.com, blog.myclinic.com은 서로 다른 사이트입니다. 구글처럼 한 번에 묶어 주지 않습니다."
+        },
+        {
+          "type": "ul",
+          "content": "",
+          "items": [
+            "대표 주소를 하나 고릅니다. 보통 https로 시작하는 주소입니다.",
+            "나머지 주소는 301 리디렉션으로 대표 주소에 연결합니다. 301 리디렉션은 \"이 주소는 저쪽으로 영구 이사했다\"고 검색엔진에 알리는 설정입니다.",
+            "서치어드바이저에는 대표 주소만 등록합니다. 주소창에 쳤을 때 최종적으로 도착하는 주소가 대표 주소입니다.",
+            "/shop처럼 주소 뒤쪽 경로만 따로 등록할 수는 없습니다. 도메인 단위로 등록합니다."
+          ]
+        },
+        {
+          "type": "h2",
+          "content": "2단계: 사이트 등록과 소유확인"
+        },
+        {
+          "type": "p",
+          "content": "네이버 아이디로 서치어드바이저에 로그인하고 웹마스터 도구로 들어가 대표 주소를 넣습니다. 그러면 네이버가 \"정말 이 홈페이지 주인이 맞는지\" 확인을 요청합니다. 이것을 소유확인이라고 합니다. 방법은 두 가지입니다."
+        },
+        {
+          "type": "ul",
+          "content": "",
+          "items": [
+            "HTML 파일 업로드: 네이버가 주는 작은 파일을 홈페이지 서버의 가장 위 폴더(루트)에 올립니다. 파일 이름과 내용은 바꾸면 안 됩니다.",
+            "HTML 태그: naver-site-verification이라는 한 줄짜리 메타태그를 첫 페이지의 head 영역에 넣습니다. head는 화면에는 안 보이고 검색엔진이 읽는 홈페이지 맨 윗부분입니다. 아임웹, 카페24, 워드프레스 같은 빌더는 대부분 SEO 설정 메뉴에 붙여 넣는 칸이 있습니다."
+          ]
+        },
+        {
+          "type": "p",
+          "content": "넣은 뒤 서치어드바이저로 돌아가 소유확인 버튼을 누르면 끝납니다. 실패할 때는 대개 이유가 정해져 있습니다. 첫 페이지가 스크립트나 메타 리프레시로 다른 주소로 넘어가는 경우, 메타태그가 프레임 안에 들어간 경우, 방화벽이나 보안 서비스가 네이버 로봇을 막는 경우입니다. 그리고 확인이 끝난 뒤에도 파일이나 태그는 지우지 마세요. 홈페이지를 수정하거나 다시 올리다가 이것이 지워지는 일이 생각보다 흔합니다."
+        },
+        {
+          "type": "h2",
+          "content": "3단계: 사이트맵과 RSS 제출"
+        },
+        {
+          "type": "p",
+          "content": "사이트맵은 홈페이지에 있는 페이지 주소를 모두 적어 둔 목록 파일입니다. 보통 sitemap.xml이라는 이름입니다. 메뉴는 요청 > 사이트맵 제출입니다. 사이트맵 하나에는 주소 5만 개까지, 파일 크기 10MB 이하로 넣을 수 있습니다. 병원 홈페이지라면 이 한도를 넘는 경우는 거의 없습니다."
+        },
+        {
+          "type": "p",
+          "content": "주의할 점은 주소 형태입니다. 사이트맵 안의 주소는 https부터 전부 적은 완전한 주소여야 하고, 1단계에서 정한 대표 주소와 똑같아야 합니다. 대표 주소는 www가 붙어 있는데 사이트맵에는 안 붙은 주소가 적혀 있으면 처리되지 않습니다."
+        },
+        {
+          "type": "p",
+          "content": "RSS는 새 글 목록 파일입니다. 메뉴는 요청 > RSS 제출입니다. 블로그, 공지사항, 칼럼처럼 글이 계속 늘어나는 홈페이지라면 사이트맵과 함께 내 두세요. 새 글을 네이버가 더 빨리 알아챌 수 있습니다. RSS에는 글이 최소 하나 있어야 합니다."
+        },
+        {
+          "type": "h2",
+          "content": "4단계: robots.txt에서 Yeti가 막혀 있지 않은지 확인"
+        },
+        {
+          "type": "p",
+          "content": "robots.txt는 홈페이지 맨 위 폴더에 있는 짧은 안내문 파일입니다. 검색로봇에게 \"여기는 들어와도 되고, 여기는 안 된다\"고 알려 줍니다. 개발 중에 로봇을 전부 막아 두었다가 오픈할 때 그대로 두는 실수가 종종 있습니다. Disallow: / 라는 줄이 Yeti나 모든 로봇(*)에 걸려 있으면 네이버 검색에 나올 수 없습니다."
+        },
+        {
+          "type": "ul",
+          "content": "",
+          "items": [
+            "검증 > robots.txt 메뉴에서 지금 파일 내용과 Yeti 허용 여부를 확인합니다.",
+            "로봇을 막을 일이 있으면 IP 차단이 아니라 robots.txt로 막습니다. 네이버도 이렇게 안내합니다.",
+            "디자인 파일(CSS, JS)까지 막으면 로봇이 페이지를 제대로 못 읽을 수 있으니 열어 둡니다.",
+            "robots.txt를 고쳤다면 같은 화면에서 수집 요청을 눌러 네이버에 알립니다."
+          ]
+        },
+        {
+          "type": "h2",
+          "content": "5단계: 중요한 페이지는 수집 요청"
+        },
+        {
+          "type": "p",
+          "content": "요청 > 웹 페이지 수집 메뉴에서 페이지 주소를 하나씩 넣어 \"이 페이지를 먼저 봐 달라\"고 요청할 수 있습니다. 하루에 넣을 수 있는 수가 정해져 있으니 진료 안내, 오시는 길, 새로 쓴 칼럼처럼 중요한 페이지부터 넣으세요. 같은 주소를 여러 번 넣는다고 빨라지지는 않습니다."
+        },
+        {
+          "type": "p",
+          "content": "반영 시간은 홈페이지마다 다릅니다. 새로 만든 도메인은 로봇이 처음 찾아오기까지 며칠에서 몇 주가 걸릴 수 있습니다. 반영됐는지는 네이버 검색창에 site:대표주소 를 쳐서 확인합니다."
+        },
+        {
+          "type": "h2",
+          "content": "등록 후 한 달 동안 볼 것"
+        },
+        {
+          "type": "ul",
+          "content": "",
+          "items": [
+            "리포트 메뉴에서 페이지가 얼마나 모였는지, 검색에 얼마나 보이고 클릭됐는지 봅니다.",
+            "홈페이지를 고치거나 리뉴얼한 뒤에는 소유확인 파일 · 태그와 robots.txt가 그대로인지 다시 봅니다.",
+            "주소가 바뀐 페이지가 있으면 옛 주소에서 새 주소로 301 리디렉션을 걸고, 사이트맵을 다시 냅니다.",
+            "구글 서치 콘솔에도 같은 사이트맵을 냅니다. 한인 고객과 외국인 고객은 구글로도 찾기 때문입니다."
+          ]
+        },
+        {
+          "type": "tip",
+          "content": "병원 홈페이지라면 하나 더 기억하세요. 검색에 잘 나오게 되면 그 페이지 문구도 의료광고입니다. 의료법 56조에 따라 치료 후기, 전후 사진, 가격을 미끼로 한 문구, \"최고\" 같은 표현은 쓰면 안 됩니다. 등록 전에 문구를 한 번 점검해 두면 노출이 늘어난 뒤에 고칠 일이 줄어듭니다."
+        },
+        {
+          "type": "h2",
+          "content": "정리"
+        },
+        {
+          "type": "p",
+          "content": "순서는 간단합니다. 대표 주소 하나 정하기, 소유확인, 사이트맵과 RSS 제출, robots.txt 확인, 중요한 페이지 수집 요청. 한 번 해 두면 끝나는 일이지만, 리뉴얼이나 수정 때 설정이 지워지기 쉬우니 그때마다 다시 확인하세요."
+        },
+        {
+          "type": "p",
+          "content": "조이루모스는 2026년 11월 서울초이스치과의원 홈페이지를 리뉴얼하면서 한국어 · 영어 · 일본어 · 중국어 132개 주소가 담긴 사이트맵을 네이버 서치어드바이저와 구글 서치 콘솔에 함께 등록했습니다."
+        },
+        {
+          "type": "cta",
+          "content": "우리 홈페이지가 네이버에 제대로 등록되어 있는지 모르겠다면 주소만 알려 주세요. 소유확인, 사이트맵, robots.txt 상태를 확인해서 무엇이 빠졌는지 알려 드립니다."
+        }
+      ],
+      "en": [
+        {
+          "type": "intro",
+          "content": "A common complaint after a new website goes live: \"I search our clinic's name on Naver and the website doesn't show up.\" A Naver blog and Naver Place live inside Naver, but your website lives outside it, so you have to tell Naver it exists. The free tool for that is Naver Search Advisor. This guide walks through the setup from start to finish in plain language."
+        },
+        {
+          "type": "h2",
+          "content": "What Search Advisor is"
+        },
+        {
+          "type": "p",
+          "content": "Search Advisor is the dashboard where a site owner deals with Naver search. It does the same job as Google Search Console. You prove you own the site, submit a list of your pages, and check that Naver's crawler can get in. That crawler is called Yeti. Yeti has to visit and collect your pages before they can appear in Naver results."
+        },
+        {
+          "type": "p",
+          "content": "First, a reality check. Registration gets Naver to find your site. Where your pages rank is decided separately, and pressing the submit buttons again will not lift a ranking. Skip registration, though, and Naver may find even good articles late or never."
+        },
+        {
+          "type": "h2",
+          "content": "Step 1: Pick one address to register"
+        },
+        {
+          "type": "p",
+          "content": "This is the step people miss most. Search Advisor treats each host, the front part of the address, as its own site. www.myclinic.com, myclinic.com and blog.myclinic.com are three different sites. Unlike Google, Naver does not group them for you."
+        },
+        {
+          "type": "ul",
+          "content": "",
+          "items": [
+            "Choose one main address, usually the https version.",
+            "Send the other versions to it with a 301 redirect, a setting that tells search engines a page has moved permanently.",
+            "Register only the main address in Search Advisor: the one you finally land on after typing your domain.",
+            "You can't register a sub-path such as /shop on its own. Registration works per domain."
+          ]
+        },
+        {
+          "type": "h2",
+          "content": "Step 2: Add the site and verify ownership"
+        },
+        {
+          "type": "p",
+          "content": "Sign in to Search Advisor with a Naver ID, open the webmaster tools and enter your main address. Naver then asks you to prove you own the site. There are two ways."
+        },
+        {
+          "type": "ul",
+          "content": "",
+          "items": [
+            "HTML file upload: upload the small file Naver gives you to the top folder (root) of your web server. Do not rename it or change its contents.",
+            "HTML tag: paste a one-line naver-site-verification meta tag into the head of your home page. The head is the top part of a page that visitors don't see but search engines read. Most site builders, such as WordPress, Imweb or Cafe24, have a box for it in their SEO settings."
+          ]
+        },
+        {
+          "type": "p",
+          "content": "Then go back to Search Advisor and press the verify button. When verification fails, the cause is usually one of these: the home page jumps to another address through a script or meta refresh, the tag sits inside a frame, or a firewall or security service blocks Naver's robot. Keep the file or tag in place after verification. Site edits and redeploys delete them more often than you'd expect."
+        },
+        {
+          "type": "h2",
+          "content": "Step 3: Submit a sitemap and RSS"
+        },
+        {
+          "type": "p",
+          "content": "A sitemap is a file listing every page address on your site, usually named sitemap.xml. Submit it under Request > Submit sitemap. One sitemap can hold up to 50,000 URLs and must be under 10MB, which a clinic website will almost never exceed."
+        },
+        {
+          "type": "p",
+          "content": "Watch the address format. Every URL in the sitemap must be a full address starting with https and must match the main address from step 1 exactly. If your main address has www and the sitemap lists addresses without it, they won't be processed."
+        },
+        {
+          "type": "p",
+          "content": "RSS is a feed of your newest posts. Submit it under Request > Submit RSS. If your site keeps adding articles, such as a blog, news or columns, submit RSS alongside the sitemap so Naver notices new posts sooner. The feed needs at least one post."
+        },
+        {
+          "type": "h2",
+          "content": "Step 4: Make sure robots.txt doesn't block Yeti"
+        },
+        {
+          "type": "p",
+          "content": "robots.txt is a short text file in your site's top folder that tells crawlers where they may and may not go. A common mistake is blocking all robots during development and forgetting to undo it at launch. If a Disallow: / line applies to Yeti or to all robots (*), your site cannot appear in Naver search."
+        },
+        {
+          "type": "ul",
+          "content": "",
+          "items": [
+            "Use Verify > robots.txt to see your current file and whether Yeti is allowed.",
+            "If you need to block robots, do it in robots.txt, not by IP address. Naver gives the same advice.",
+            "Leave your CSS and JavaScript files open so the robot can read the page properly.",
+            "After editing robots.txt, press the crawl request button on the same screen to let Naver know."
+          ]
+        },
+        {
+          "type": "h2",
+          "content": "Step 5: Request crawls for key pages"
+        },
+        {
+          "type": "p",
+          "content": "Under Request > Web page collection you can enter page addresses one at a time and ask Naver to look at them first. There is a daily cap, so start with the pages that matter: treatments, directions, a new column. Submitting the same address repeatedly does not speed things up."
+        },
+        {
+          "type": "p",
+          "content": "Timing varies by site. On a new domain, the first visit from the robot can take anywhere from a few days to a few weeks. To check, type site:your-main-address into Naver search."
+        },
+        {
+          "type": "h2",
+          "content": "What to watch in the first month"
+        },
+        {
+          "type": "ul",
+          "content": "",
+          "items": [
+            "In the reports, check how many pages have been collected and how often they are shown and clicked in search.",
+            "After any edit or redesign, confirm the verification file or tag and robots.txt are still intact.",
+            "If page addresses change, add 301 redirects from old to new and resubmit the sitemap.",
+            "Submit the same sitemap to Google Search Console too, since Korean-American and international patients also search on Google."
+          ]
+        },
+        {
+          "type": "tip",
+          "content": "One more point for clinics in Korea: once your pages show up in search, their wording counts as medical advertising. Under Article 56 of the Medical Service Act, patient reviews, before-and-after photos, prices used as bait and words like \"best\" are not allowed. Review the copy before you register, so you aren't rewriting it after traffic arrives."
+        },
+        {
+          "type": "h2",
+          "content": "Summary"
+        },
+        {
+          "type": "p",
+          "content": "The order is simple: pick one main address, verify ownership, submit the sitemap and RSS, check robots.txt, and request crawls for key pages. You do it once, but redesigns and edits can quietly undo the settings, so check again each time."
+        },
+        {
+          "type": "p",
+          "content": "When Zoe Lumos relaunched the Seoul Choice Dental website in November 2026, a sitemap with all 132 Korean, English, Japanese and Chinese URLs was registered in both Naver Search Advisor and Google Search Console."
+        },
+        {
+          "type": "cta",
+          "content": "Not sure your website is properly registered with Naver? Send us the address. We'll check ownership verification, the sitemap and robots.txt and tell you what's missing."
+        }
+      ]
+    }
+  },
   // 2026-12-10 — Google Ads conversion tracking for clinics (calls, bookings, GA4). Sources read today: Google Ads Help 6100664 (4 call conversion types, min call length, mobile clicks only), 2382961 (forwarding number countries: US listed, KR not), 10632359 (GA4 key events import, auto-tagging, secondary by default), adspolicy 16701855 (health in personalized advertising). GA/HIPAA wording reused from clinic-website-hipaa-contact-form-2026.
   {
     slug: "google-ads-conversion-tracking-clinic-calls-bookings-2026",

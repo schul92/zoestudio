@@ -15,7 +15,7 @@ Audience: doctors and clinics in Korea and the US, Korean B2B / apparel brands s
 - [x] 2026-12-08 clinic-website-ada-accessibility-lawsuit-fixes-2026 — 미국 병원 웹 접근성(ADA) 소송: 홈페이지에서 먼저 고칠 5가지
 - [x] 2026-12-09 naver-blog-vs-website-blog-clinic-2026 — 네이버 블로그 vs 홈페이지 블로그: 병원은 어디에 글을 써야 하나
 - [x] 2026-12-10 google-ads-conversion-tracking-clinic-calls-bookings-2026 — 구글 광고 전환추적: 병원 전화 · 예약 클릭을 성과로 잡는 법 (GA4)
-- [ ] 서치어드바이저 등록 가이드: 홈페이지를 네이버 검색에 올리는 순서
+- [x] 2026-12-11 naver-search-advisor-registration-guide-2026 — 서치어드바이저 등록 가이드: 홈페이지를 네이버 검색에 올리는 순서
 - [ ] 병원 홈페이지 속도: 모바일 3초가 예약에 미치는 영향과 점검법
 - [ ] 미국 한인 병원 홈페이지에 한국어 페이지가 필요한 이유와 hreflang
 - [ ] 의료기기 회사 미국 홈페이지: FDA 510(k) 표기와 신뢰를 주는 구성
