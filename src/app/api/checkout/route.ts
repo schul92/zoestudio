@@ -140,24 +140,40 @@ export async function POST(req: Request) {
     anchor = monthEnd(0)
     if (anchor - nowSec < 49 * 3600) anchor = monthEnd(1)
   }
+  // zl_first_at (unix seconds) = sign up now, pay later: Checkout saves the card or bank account, nothing is charged
+  // today, and the first full charge runs at that moment, then renews as usual (on the last day with zl_anchor_day).
+  // Checkout wants trial_end at least 48 hours out, so a client who pays closer to the date than that (or after it)
+  // is charged the full amount at once and renews from the next anchor instead.
+  const firstAt = price.recurring ? Number(price.metadata.zl_first_at ?? 0) : 0
+  const deferred = firstAt - nowSec >= 49 * 3600
+  const late = firstAt > 0 && !deferred
+  if (deferred) anchor = firstAt
   const anchored = price.recurring && anchor > nowSec
   const amount = fmtUSD(unit)
   const anchorDate = new Date(anchor * 1000)
   const anchorEn = anchorDate.toLocaleDateString('en-US', { month: 'short', day: 'numeric', timeZone: 'America/Chicago' })
   const anchorDay = anchorDate.toLocaleDateString('en-US', { day: 'numeric', timeZone: 'America/Chicago' })
   const monthDays = anchorDate.getUTCDate()
-  const firstUnit = lastDay ? Math.max(100, Math.round((unit * (anchor - nowSec)) / (monthDays * 86400) / 100) * 100) : unit
+  const prorate = lastDay && !late
+  const firstUnit = prorate ? Math.max(100, Math.round((unit * (anchor - nowSec)) / (monthDays * 86400) / 100) * 100) : unit
   const first = fmtUSD(firstUnit)
-  const firstLabel = lastDay ? `First period, until ${anchorEn} (by the day)` : `First month (until ${anchorEn})`
+  const firstLabel = prorate ? `First period, until ${anchorEn} (by the day)` : `First month (until ${anchorEn})`
   const anchorKo = anchorDate.toLocaleDateString('ko-KR', { month: 'long', day: 'numeric', timeZone: 'America/Chicago' })
-  const anchorMessage = lastDay
+  const every = lastDay ? { ko: '매월 말일', en: 'on the last day of every month' } : { ko: `매월 ${anchorDay}일`, en: 'every month' }
+  const anchorMessage = deferred
+    ? `오늘은 결제되지 않습니다. ${anchorKo}에 첫 결제 ${amount}, 이후 ${every.ko} ${amount} 자동 결제. · Nothing is charged today. The first ${amount} is charged on ${anchorEn}, then ${amount} ${every.en}.`
+    : late
+      ? `오늘 첫 달 ${amount} 결제 (${anchorKo}까지), 이후 ${every.ko} ${amount} 자동 결제. · Today: ${amount} for the first month, through ${anchorEn}. Then ${amount} ${every.en}.`
+      : prorate
     ? `오늘 ${first} (${anchorKo}까지 날짜만큼), 이후 매월 말일 ${amount} 자동 결제 (첫 자동 결제 ${anchorKo}). · Today: ${first} for the days through ${anchorEn}. Then ${amount} on the last day of every month, starting ${anchorEn}.`
     : `오늘 첫 달 ${amount} 결제, 이후 매월 ${anchorDay}일 ${amount} 자동 결제 (첫 자동 결제 ${anchorEn}). · Today: ${amount} for the first month. Then ${amount} every month starting ${anchorEn}.`
 
   const session = price.recurring
     ? await s.checkout.sessions.create({
         ...common,
-        ...(anchored
+        ...(anchored && deferred
+          ? { custom_text: { submit: { message: anchorMessage } } }
+          : anchored
           ? {
               line_items: [
                 ...common.line_items,

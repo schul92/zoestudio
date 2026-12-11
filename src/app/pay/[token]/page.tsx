@@ -76,6 +76,36 @@ function InvalidLink() {
 // ── Success / processing (return_url ?done=<session_id>) ─────────────
 // `processing` is the ACH path: checkout is complete but the bank transfer
 // settles over a few days — saying "완료" there would be a lie.
+function Scheduled({ name, ko, en }: { name: string; ko: string; en: string }) {
+  return (
+    <Shell>
+      <div className="rounded-2xl border border-hairline bg-paper p-8 text-center">
+        <div className="mx-auto flex h-14 w-14 items-center justify-center rounded-full bg-gold/15 text-2xl text-gold">
+          ✓
+        </div>
+        <h1 className="mt-5 font-display text-2xl text-ink">
+          결제 수단이 등록되었습니다
+          <span className="mt-1 block text-base font-normal text-ash">Payment method saved</span>
+        </h1>
+        <p className="mt-4 text-sm leading-relaxed text-graphite">
+          {name}님, 감사합니다. 오늘은 결제되지 않았고, {ko ? `${ko}에` : '예정된 날짜에'} 첫 결제가 자동으로 진행됩니다. 결제되면 영수증을 이메일로 보내드립니다.
+          <br />
+          <span className="text-ash">
+            Thank you — nothing was charged today. The first charge runs {en ? `on ${en}` : 'on the scheduled date'}, and the receipt will be emailed to you.
+          </span>
+        </p>
+        <p className="mt-6 text-xs text-mute">
+          문의: <a href={`mailto:${MAIL}`} className="text-gold underline underline-offset-2">{MAIL}</a>
+          {' · '}
+          <a href={KAKAO_URL} target="_blank" rel="noopener noreferrer" className="text-gold underline underline-offset-2">
+            KakaoTalk
+          </a>
+        </p>
+      </div>
+    </Shell>
+  )
+}
+
 function Success({ name, processing }: { name: string; processing: boolean }) {
   return (
     <Shell>
@@ -195,6 +225,9 @@ export default async function PayPage({
   let bankLabel = ''
   let cardLabel = ''
   let feeLabel = ''
+  // A link that charges later (zl_first_at): the date of the first charge.
+  let firstKo = ''
+  let firstEn = ''
 
   try {
     const s = stripe()
@@ -235,6 +268,13 @@ export default async function PayPage({
       periodKo = '월 정기 결제 · 매월 말일'
       periodEn = 'Monthly, on the last day of each month'
     }
+    // zl_first_at: nothing is charged at checkout; the first charge runs on that date (see /api/checkout).
+    const firstAt = Number(price.metadata?.zl_first_at ?? 0)
+    if (period !== 'once' && firstAt * 1000 > Date.now() + 49 * 3600e3) {
+      const d = new Date(firstAt * 1000)
+      firstKo = d.toLocaleDateString('ko-KR', { month: 'long', day: 'numeric', timeZone: 'America/New_York' })
+      firstEn = d.toLocaleDateString('en-US', { month: 'long', day: 'numeric', timeZone: 'America/New_York' })
+    }
 
     services = parseServices(typeof price.metadata?.zl_services === 'string' ? price.metadata.zl_services : null)
     kr = price.metadata?.zl_region === 'kr'
@@ -259,6 +299,8 @@ export default async function PayPage({
       if (session.status === 'complete' && sessionCustomer === payload.customerId) {
         // Cards settle instantly (payment_status 'paid'); ACH returns 'unpaid'
         // while the debit is in flight.
+        // A pay-later link completes with nothing charged: the card or account is saved for the first charge.
+        if (session.payment_status === 'no_payment_required') return <Scheduled name={name} ko={firstKo} en={firstEn} />
         return <Success name={name} processing={session.payment_status !== 'paid'} />
       }
     } catch {
@@ -276,6 +318,13 @@ export default async function PayPage({
             {periodKo} / {periodEn}
           </p>
           <h1 className="mt-2 font-display text-3xl leading-tight text-ink sm:text-4xl">{name}</h1>
+          {firstKo && (
+            <p className="mt-3 text-sm leading-relaxed text-graphite">
+              오늘은 결제되지 않습니다. 결제 수단만 등록해 두시면 {firstKo}에 첫 결제가 자동으로 진행됩니다.
+              <br />
+              <span className="text-ash">Nothing is charged today. Your payment method is saved and the first charge runs on {firstEn}.</span>
+            </p>
+          )}
           {/* With a card price, the two options below carry the amounts. */}
           {!bankLabel && (
             <div className="mt-4 flex items-baseline gap-2">
