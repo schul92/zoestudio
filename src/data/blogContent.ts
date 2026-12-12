@@ -43,6 +43,309 @@ export interface BlogPost {
 }
 
 const allBlogPosts: BlogPost[] = [
+  // 2026-12-12 — Clinic website mobile speed. Sources read today: web.dev/articles/vitals (LCP 2.5s, INP 200ms, CLS 0.1, 75th percentile, mobile/desktop segmented), developers.google.com/speed/docs/insights/v5/about (CrUX field data over 28 days, Lighthouse lab score 90+/50-89/<50), developers.google.com/search/docs/appearance/core-web-vitals (ranking wording), blog.google "The need for mobile speed" Sept 2016 (53% of visits likely abandoned over 3s; Google Analytics sample, March 2016).
+  {
+    slug: "clinic-website-mobile-speed-core-web-vitals-2026",
+    date: "2026-12-12",
+    updatedDate: "2026-12-12",
+    readTime: 8,
+    category: {
+      "en": "Industry Guide",
+      "ko": "업종별 가이드"
+    },
+    title: {
+      "en": "Clinic Website Speed: What the First 3 Seconds on Mobile Mean for Bookings, and How to Check Yours (2026)",
+      "ko": "병원 홈페이지 속도: 모바일 3초가 예약에 미치는 영향과 점검법 (2026)"
+    },
+    metaDescription: {
+      "en": "Why mobile speed matters for clinic websites, what Google's Core Web Vitals (LCP, INP, CLS) measure, and a 10-minute PageSpeed Insights check you can run today.",
+      "ko": "병원 홈페이지가 휴대폰에서 느리면 환자는 다른 병원으로 갑니다. 구글 코어 웹 바이탈(LCP · INP · CLS) 기준과 PageSpeed Insights로 10분 만에 점검하는 법을 정리했습니다."
+    },
+    author: "Steve Song",
+    image: "/blog/clinic-website-mobile-speed-core-web-vitals-2026.png",
+    faq: [
+      {
+        "q": {
+          "en": "What PageSpeed Insights score should a clinic website aim for?",
+          "ko": "PageSpeed Insights 점수는 몇 점이면 되나요?"
+        },
+        "a": {
+          "en": "Google calls a score of 90 or above good, 50 to 89 needs improvement, and below 50 poor. The score is a lab test, though. The real-user section at the top, which shows whether your Core Web Vitals pass, matters more.",
+          "ko": "구글 기준으로 90점 이상은 좋음, 50~89점은 개선 필요, 50점 미만은 나쁨입니다. 다만 이 점수는 시험 환경에서 잰 값입니다. 화면 위쪽의 실제 사용자 데이터에서 코어 웹 바이탈이 통과인지가 더 중요합니다."
+        }
+      },
+      {
+        "q": {
+          "en": "Does a faster website rank higher on Google?",
+          "ko": "홈페이지가 빨라지면 구글 순위가 올라가나요?"
+        },
+        "a": {
+          "en": "Google says good Core Web Vitals, along with other page experience aspects, align with what its core ranking systems seek to reward. It does not promise a ranking jump. Content and relevance still come first. Speed mainly keeps the patients who already found you.",
+          "ko": "구글은 좋은 코어 웹 바이탈이 다른 페이지 경험 요소와 함께 핵심 순위 시스템이 보상하려는 방향과 맞는다고 말합니다. 순위가 바로 오른다고 약속하지는 않습니다. 내용과 관련성이 먼저입니다. 속도는 이미 찾아온 환자를 놓치지 않게 해 줍니다."
+        }
+      },
+      {
+        "q": {
+          "en": "Why does my site feel fast on my office computer but slow for patients?",
+          "ko": "병원 컴퓨터에서는 빠른데 왜 환자들은 느리다고 하나요?"
+        },
+        "a": {
+          "en": "Office computers are powerful and on fast Wi-Fi, and the site is often already cached. Patients open it for the first time on a phone over cellular data. Test on a phone with Wi-Fi off, and check the Mobile tab in PageSpeed Insights.",
+          "ko": "병원 컴퓨터는 성능이 좋고 와이파이도 빠르며, 이미 열어 본 페이지가 저장돼 있는 경우가 많습니다. 환자는 휴대폰 데이터로 처음 들어옵니다. 와이파이를 끄고 휴대폰으로 열어 보고, PageSpeed Insights의 모바일 탭을 확인하세요."
+        }
+      }
+    ],
+    sections: {
+      "ko": [
+        {
+          "type": "intro",
+          "content": "환자는 대부분 휴대폰으로 병원을 찾습니다. 검색 결과에서 병원 홈페이지를 눌렀는데 하얀 화면만 보이면, 뒤로 가기를 누르고 다음 병원을 봅니다. 전화번호 하나, 진료 시간 하나를 보려고 들어온 사람은 오래 기다려 주지 않습니다. 이 글은 홈페이지 속도가 왜 예약과 이어지는지, 구글은 속도를 어떤 기준으로 보는지, 그리고 원장님이나 실장님이 직접 10분 만에 점검하는 방법을 정리했습니다."
+        },
+        {
+          "type": "h2",
+          "content": "\"3초\"라는 숫자는 어디서 나왔나"
+        },
+        {
+          "type": "p",
+          "content": "구글은 2016년 9월 자료에서, 모바일 페이지가 열리는 데 3초보다 오래 걸리면 방문의 53%가 중간에 이탈할 가능성이 높다고 발표했습니다. 2016년 3월, 데이터 공유에 동의한 모바일 사이트들의 구글 애널리틱스 기록을 모아 분석한 결과입니다."
+        },
+        {
+          "type": "p",
+          "content": "오래된 자료이고, 병원만 따로 본 숫자도 아닙니다. 그래서 정확한 수치보다는 방향으로 받아들이시면 됩니다. 휴대폰 화면은 몇 초 안에 떠야 하고, 그 몇 초를 넘기면 사람이 빠져나간다는 점입니다. 지금은 휴대폰과 통신이 빨라졌지만, 사람들의 기다림도 그만큼 짧아졌습니다."
+        },
+        {
+          "type": "p",
+          "content": "병원 홈페이지는 특히 손해가 큽니다. 환자가 홈페이지에 들어오는 이유는 대개 분명합니다. 위치, 진료 시간, 전화, 예약입니다. 이 정보가 늦게 뜨면 환자는 지도 앱이나 다른 병원으로 갑니다. 광고비를 내고 데려온 방문자라면 그 비용도 같이 사라집니다."
+        },
+        {
+          "type": "h2",
+          "content": "구글이 보는 속도: 코어 웹 바이탈"
+        },
+        {
+          "type": "p",
+          "content": "구글은 홈페이지 사용 경험을 세 가지 숫자로 봅니다. 이것을 코어 웹 바이탈(Core Web Vitals)이라고 부릅니다. 어려운 이름이지만 뜻은 간단합니다."
+        },
+        {
+          "type": "ul",
+          "content": "",
+          "items": [
+            "LCP(가장 큰 화면 요소가 뜨는 시간): 첫 화면의 큰 사진이나 큰 제목이 보이기까지 걸리는 시간입니다. 2.5초 안이면 좋음입니다.",
+            "INP(누른 뒤 반응하는 시간): 메뉴나 예약 버튼을 눌렀을 때 화면이 반응하기까지의 시간입니다. 200밀리초(0.2초) 이하면 좋음입니다.",
+            "CLS(화면이 밀리는 정도): 읽는 도중 사진이나 배너가 늦게 들어와 글자와 버튼이 밀려나는 정도입니다. 0.1 이하면 좋음입니다."
+          ]
+        },
+        {
+          "type": "p",
+          "content": "구글은 이 숫자를 모바일과 데스크톱으로 나눠서, 방문의 75%가 기준을 넘는지로 판단합니다. 몇몇 빠른 방문만이 아니라 대부분의 방문이 빨라야 통과라는 뜻입니다. 세 가지를 모두 넘어야 통과입니다."
+        },
+        {
+          "type": "p",
+          "content": "검색 순위와의 관계도 짚어 두겠습니다. 구글은 좋은 코어 웹 바이탈이 다른 페이지 경험 요소와 함께 핵심 순위 시스템이 보상하려는 방향과 맞는다고 설명합니다. 속도만 고친다고 순위가 바로 오른다는 약속은 아닙니다. 속도는 이미 찾아온 환자를 붙잡는 일에 더 가깝습니다."
+        },
+        {
+          "type": "h2",
+          "content": "10분 점검법: PageSpeed Insights"
+        },
+        {
+          "type": "p",
+          "content": "PageSpeed Insights는 구글이 무료로 제공하는 속도 점검 도구입니다. 가입 없이 바로 쓸 수 있습니다."
+        },
+        {
+          "type": "ul",
+          "content": "",
+          "items": [
+            "1. pagespeed.web.dev에 들어가 병원 홈페이지 주소를 넣고 분석을 누릅니다.",
+            "2. 결과에서 \"모바일\" 탭을 먼저 봅니다. 환자 대부분이 휴대폰으로 들어오기 때문입니다.",
+            "3. 위쪽 칸은 실제 사용자 데이터입니다. 크롬 사용자들이 지난 28일 동안 실제로 겪은 속도를 모은 값이고, 코어 웹 바이탈 통과 여부가 여기에 나옵니다. 방문자가 적은 홈페이지는 이 칸이 비어 있을 수 있습니다.",
+            "4. 아래쪽 점수는 시험 환경에서 한 번 잰 값입니다. 90점 이상은 좋음, 50~89점은 개선 필요, 50점 미만은 나쁨입니다.",
+            "5. 첫 페이지만 보지 말고 진료 안내, 오시는 길, 예약 페이지도 하나씩 넣어 봅니다."
+          ]
+        },
+        {
+          "type": "p",
+          "content": "도구와 함께 직접 확인도 해 보세요. 와이파이를 끄고 휴대폰 데이터로 홈페이지를 처음 여는 것처럼 열어 봅니다. 전화번호와 예약 버튼이 보이기까지 몇 초가 걸리는지 세어 보면 환자가 겪는 상황이 그대로 보입니다."
+        },
+        {
+          "type": "h2",
+          "content": "병원 홈페이지가 느려지는 흔한 이유"
+        },
+        {
+          "type": "ul",
+          "content": "",
+          "items": [
+            "너무 큰 사진: 원내 사진, 의료진 사진을 카메라 원본 그대로 올린 경우가 많습니다. 사진 한 장이 페이지 전체보다 무거워집니다.",
+            "첫 화면의 슬라이드와 영상: 첫 화면에서 여러 장의 사진이 돌아가거나 영상이 자동 재생되면, 가장 중요한 첫 화면이 늦게 뜹니다.",
+            "쌓여 있는 외부 프로그램: 채팅 상담창, 여러 광고 추적 코드, 예전에 쓰다 만 기능이 계속 함께 불러와집니다.",
+            "늦게 들어오는 팝업과 배너: 공지 팝업이나 이벤트 배너가 늦게 끼어들면 화면이 밀립니다. CLS 점수가 나빠지고 엉뚱한 곳을 누르게 됩니다.",
+            "느린 서버: 저렴한 공유 호스팅이나 한국과 미국 사이의 먼 서버는 첫 응답부터 늦습니다."
+          ]
+        },
+        {
+          "type": "h2",
+          "content": "고치는 순서"
+        },
+        {
+          "type": "p",
+          "content": "모든 것을 한 번에 바꿀 필요는 없습니다. 효과가 큰 것부터 차례로 하면 됩니다."
+        },
+        {
+          "type": "ul",
+          "content": "",
+          "items": [
+            "사진부터 줄입니다. 화면에 맞는 크기로 줄이고, WebP 같은 가벼운 이미지 형식으로 바꿉니다. 첫 화면 아래 사진은 스크롤할 때 불러오게 합니다.",
+            "첫 화면을 단순하게 만듭니다. 병원 이름, 진료 과목, 전화, 예약 버튼이 먼저 뜨게 하고 슬라이드와 자동 재생 영상은 빼거나 아래로 내립니다.",
+            "안 쓰는 코드를 정리합니다. 지금 쓰지 않는 추적 코드와 기능은 지우고, 채팅창이나 예약 위젯은 첫 화면이 뜬 다음에 불러오게 합니다.",
+            "사진과 배너 자리를 미리 잡아 둡니다. 크기를 미리 정해 두면 늦게 들어와도 글자가 밀리지 않습니다.",
+            "고친 뒤 다시 잽니다. 실제 사용자 데이터는 28일치를 모으기 때문에 바뀐 결과가 다 반영되려면 몇 주가 걸립니다."
+          ]
+        },
+        {
+          "type": "tip",
+          "content": "첫 화면 슬라이드를 정리할 때 한 가지 주의하세요. 한국 병원이라면 의료법 제56조에 따라 첫 화면 문구와 사진도 의료광고에 해당할 수 있습니다. 치료 전후 사진, 환자 후기, 가격으로 유인하는 문구, \"최고\" 같은 표현은 빼고, 병원 정보와 진료 안내로 채우는 것이 속도와 법 모두에 안전합니다."
+        },
+        {
+          "type": "h2",
+          "content": "정리"
+        },
+        {
+          "type": "p",
+          "content": "속도 점검은 어렵지 않습니다. PageSpeed Insights 모바일 탭에서 코어 웹 바이탈 통과 여부를 보고, 휴대폰 데이터로 직접 열어 보고, 사진과 첫 화면부터 가볍게 만드세요. 리뉴얼이나 새 기능을 넣은 뒤에는 다시 한 번 재 보는 습관을 들이면 좋습니다."
+        },
+        {
+          "type": "p",
+          "content": "Zoe Lumos는 미국과 한국의 병원 · 치과 홈페이지를 만들고 관리하는 웹 에이전시입니다. 홈페이지 속도도 그 일의 한 부분으로 함께 봅니다."
+        },
+        {
+          "type": "cta",
+          "content": "우리 병원 홈페이지가 휴대폰에서 얼마나 빠른지 궁금하신가요? 주소를 보내 주시면 PageSpeed Insights 모바일 결과를 함께 보고, 먼저 고칠 부분을 알려드립니다."
+        }
+      ],
+      "en": [
+        {
+          "type": "intro",
+          "content": "Most patients look for a clinic on their phone. If they tap your website in the search results and see a blank white screen, they hit back and look at the next clinic. Someone who only wants your phone number or hours won't wait long. This post covers why website speed is tied to bookings, how Google measures speed, and a 10-minute check you or your office manager can run yourselves."
+        },
+        {
+          "type": "h2",
+          "content": "Where the \"3 seconds\" figure comes from"
+        },
+        {
+          "type": "p",
+          "content": "In September 2016, Google reported that 53% of visits are likely to be abandoned if a mobile page takes longer than 3 seconds to load. The figure came from aggregated Google Analytics data from mobile sites that opted into sharing benchmark data, collected in March 2016."
+        },
+        {
+          "type": "p",
+          "content": "The data is old, and it wasn't about clinics specifically. Read it as a direction rather than an exact number: a phone screen has a few seconds to show something, and people leave once those seconds are up. Phones and networks are faster now, but patience has shrunk along with them."
+        },
+        {
+          "type": "p",
+          "content": "Clinics lose more than most. Patients usually come to a clinic website for something specific: location, hours, a phone number, booking. If that information is slow to appear, they switch to a map app or another clinic. If you paid for that click with ads, the money goes with them."
+        },
+        {
+          "type": "h2",
+          "content": "How Google measures speed: Core Web Vitals"
+        },
+        {
+          "type": "p",
+          "content": "Google looks at page experience through three numbers called Core Web Vitals. The names sound technical, but each one is simple."
+        },
+        {
+          "type": "ul",
+          "content": "",
+          "items": [
+            "LCP (Largest Contentful Paint): how long until the biggest element on the first screen, usually a large photo or heading, appears. Within 2.5 seconds is good.",
+            "INP (Interaction to Next Paint): how long the page takes to respond when someone taps a menu or the booking button. 200 milliseconds or less is good.",
+            "CLS (Cumulative Layout Shift): how much the text and buttons jump around when photos or banners load late. 0.1 or less is good."
+          ]
+        },
+        {
+          "type": "p",
+          "content": "Google measures these at the 75th percentile of page loads, separately for mobile and desktop. A handful of fast visits isn't enough; most visits need to meet the target. A page passes only when all three metrics do."
+        },
+        {
+          "type": "p",
+          "content": "On rankings: Google says good Core Web Vitals, along with other page experience aspects, align with what its core ranking systems seek to reward. That isn't a promise that fixing speed alone will move you up. Speed does more to keep the patients who already found you."
+        },
+        {
+          "type": "h2",
+          "content": "The 10-minute check: PageSpeed Insights"
+        },
+        {
+          "type": "p",
+          "content": "PageSpeed Insights is Google's free speed tool. No sign-up is needed."
+        },
+        {
+          "type": "ul",
+          "content": "",
+          "items": [
+            "1. Go to pagespeed.web.dev, enter your clinic's website address and click Analyze.",
+            "2. Look at the Mobile tab first, since most patients arrive on a phone.",
+            "3. The top section is real-user data: the speed Chrome users actually experienced over the previous 28 days. This is where you see whether Core Web Vitals pass. Low-traffic sites may not have enough data for this section.",
+            "4. The score below it comes from a single lab test. 90 or above is good, 50 to 89 needs improvement, and below 50 is poor.",
+            "5. Don't stop at the homepage. Test your treatment, directions and booking pages too."
+          ]
+        },
+        {
+          "type": "p",
+          "content": "Then check it yourself. Turn off Wi-Fi and open your website on cellular data as if for the first time. Count how many seconds it takes before the phone number and booking button appear. That is what patients see."
+        },
+        {
+          "type": "h2",
+          "content": "Common reasons clinic websites are slow"
+        },
+        {
+          "type": "ul",
+          "content": "",
+          "items": [
+            "Oversized photos: office and doctor photos are often uploaded straight from the camera. One photo can outweigh the rest of the page.",
+            "Sliders and video on the first screen: rotating images or autoplay video delay the most important screen.",
+            "Piled-up third-party tools: chat widgets, several ad tracking tags and features nobody uses anymore all keep loading.",
+            "Late pop-ups and banners: a notice pop-up or promo banner that appears late pushes the page around, hurts CLS and makes people tap the wrong thing.",
+            "A slow server: cheap shared hosting, or a server far from your patients, makes the very first response slow."
+          ]
+        },
+        {
+          "type": "h2",
+          "content": "What to fix first"
+        },
+        {
+          "type": "p",
+          "content": "You don't have to change everything at once. Start with what makes the biggest difference."
+        },
+        {
+          "type": "ul",
+          "content": "",
+          "items": [
+            "Shrink the photos. Resize them to fit the screen and switch to a lighter format such as WebP. Load photos below the first screen only as people scroll.",
+            "Simplify the first screen. Let the clinic name, specialties, phone and booking button appear first. Remove sliders and autoplay video or move them lower.",
+            "Clean out unused code. Delete tracking tags and features you no longer use, and load chat or booking widgets after the first screen appears.",
+            "Reserve space for photos and banners. Set their sizes in advance so text doesn't jump when they arrive.",
+            "Measure again after the fixes. Real-user data covers 28 days, so it takes a few weeks for the change to show fully."
+          ]
+        },
+        {
+          "type": "tip",
+          "content": "One caution when you rework the first screen. For clinics in Korea, Article 56 of the Medical Service Act can treat first-screen copy and images as medical advertising. Leave out before-and-after photos, patient reviews, prices used as bait and words like \"best.\" Filling the space with clinic information and treatment details keeps you both fast and compliant."
+        },
+        {
+          "type": "h2",
+          "content": "Summary"
+        },
+        {
+          "type": "p",
+          "content": "A speed check is simple. See whether Core Web Vitals pass on the Mobile tab of PageSpeed Insights, open the site yourself on cellular data, and lighten the photos and first screen first. After a redesign or a new feature, measure again."
+        },
+        {
+          "type": "p",
+          "content": "Zoe Lumos is a web agency that builds and maintains websites for clinics and dental practices in the US and Korea, and site speed is part of that work."
+        },
+        {
+          "type": "cta",
+          "content": "Curious how fast your clinic website is on a phone? Send us the address. We'll go through the PageSpeed Insights mobile results with you and tell you what to fix first."
+        }
+      ]
+    }
+  },
   // 2026-12-11 — Naver Search Advisor registration guide. searchadvisor.naver.com blocks automated fetches, so facts were cross-checked today across three independent guides (hompynara.kr, seocheck.co.kr, aubcompany.com): per-host registration, HTML file / meta tag verification and failure causes, 요청 > 사이트맵 제출 / RSS 제출 / 웹 페이지 수집, 검증 > robots.txt, Yeti, 50,000 URL / 10MB sitemap limit, daily crawl-request cap (no number published). Seoul Choice Dental facts reused from site posts.
   {
     slug: "naver-search-advisor-registration-guide-2026",
