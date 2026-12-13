@@ -43,6 +43,341 @@ export interface BlogPost {
 }
 
 const allBlogPosts: BlogPost[] = [
+  // 2026-12-13 — Korean pages for US clinics + hreflang. Sources read today: usafacts.org Korean language explainer (about 1.2M people 5+ spoke Korean at home in 2025; 51.3% said they spoke English very well; Census ACS, page updated Dec 8, 2026), developers.google.com/search/docs/specialty/international/localized-versions (hreflang methods, return links, x-default, ISO 639-1 + optional ISO 3166-1 region), developers.google.com/search/docs/specialty/international/managing-multi-regional-sites (separate URLs per language, no auto-redirects, no IP-based content, Google detects language from visible content).
+  {
+    slug: "korean-language-page-us-clinic-website-hreflang-2026",
+    date: "2026-12-13",
+    updatedDate: "2026-12-13",
+    readTime: 8,
+    category: {
+      "en": "Industry Guide",
+      "ko": "업종별 가이드"
+    },
+    title: {
+      "en": "Why Korean-American Clinics Need a Real Korean Website, and How hreflang Gets It Found (2026)",
+      "ko": "미국 한인 병원 홈페이지에 한국어 페이지가 필요한 이유와 hreflang 설정법 (2026)"
+    },
+    metaDescription: {
+      "en": "About half of US Korean speakers say they speak English less than very well. How a clinic should build Korean pages and set hreflang so Google shows them.",
+      "ko": "미국에서 한국어를 쓰는 사람 중 약 절반은 영어가 아주 편하지 않다고 답합니다. 한인 병원 홈페이지의 한국어 페이지 구성과 hreflang 설정을 쉽게 정리했습니다."
+    },
+    author: "Steve Song",
+    image: "/blog/korean-language-page-us-clinic-website-hreflang-2026.png",
+    faq: [
+      {
+        "q": {
+          "en": "Can't I just add a Google Translate button instead of building Korean pages?",
+          "ko": "한국어 페이지를 따로 만들지 않고 번역 버튼만 달면 안 되나요?"
+        },
+        "a": {
+          "en": "A translate button changes the text only in the visitor's browser. Google does not see a separate Korean page, so it cannot show one in Korean search results. Machine translation of medical terms and treatment notes can also read awkwardly or wrongly. Separate Korean pages with their own URLs fix both problems.",
+          "ko": "번역 버튼은 방문자의 화면에서만 글자를 바꿔 줍니다. 구글 입장에서는 한국어 페이지가 따로 없으니 한국어 검색 결과에 보여 줄 수가 없습니다. 진료 용어나 주의사항이 어색하게, 또는 틀리게 번역될 수도 있습니다. 주소가 따로 있는 한국어 페이지를 만들면 두 문제가 같이 해결됩니다."
+        }
+      },
+      {
+        "q": {
+          "en": "Should the hreflang code be ko or ko-US?",
+          "ko": "hreflang 코드는 ko로 쓰나요, ko-US로 쓰나요?"
+        },
+        "a": {
+          "en": "Both are valid. Google accepts a language code (ISO 639-1, like ko) with an optional region code (ISO 3166-1, like US). If you only have one Korean version, ko is enough. Use ko-US when you also have a separate Korean version aimed at another country.",
+          "ko": "둘 다 맞는 형식입니다. 구글은 언어 코드(ko)만 쓰거나, 뒤에 지역 코드(US)를 붙이는 방식을 모두 받습니다. 한국어 버전이 하나뿐이라면 ko로 충분합니다. 다른 나라를 위한 한국어 버전이 따로 있을 때 ko-US처럼 지역을 붙이면 됩니다."
+        }
+      },
+      {
+        "q": {
+          "en": "Should the site switch to Korean automatically for Korean visitors?",
+          "ko": "한국 사람이 들어오면 자동으로 한국어로 바뀌게 하면 좋지 않나요?"
+        },
+        "a": {
+          "en": "Google advises against it. Automatic redirects by language or location can keep both people and Googlebot from seeing every version. Put a clear EN / 한국어 link at the top of every page and let the patient choose.",
+          "ko": "구글은 이 방식을 권하지 않습니다. 언어나 위치를 보고 자동으로 넘기면 사람도, 구글 검색 로봇도 모든 버전을 보지 못할 수 있습니다. 모든 페이지 위쪽에 EN / 한국어 버튼을 잘 보이게 두고 환자가 고르게 하는 것이 맞습니다."
+        }
+      }
+    ],
+    sections: {
+      "ko": [
+        {
+          "type": "intro",
+          "content": "포트리, 플러싱, LA, 애틀랜타의 한인 병원 홈페이지를 열어 보면 영어 페이지만 있거나, 한국어는 첫 화면 한 장에 인사말만 있는 경우가 많습니다. 원장님과 직원은 한국어로 상담하는데, 정작 환자가 집에서 처음 보는 홈페이지는 영어뿐인 셈입니다. 이 글은 한인 병원에 제대로 된 한국어 페이지가 왜 필요한지, 그리고 구글이 그 한국어 페이지를 한국어로 검색하는 환자에게 보여 주게 하는 설정인 hreflang을 쉽게 설명합니다."
+        },
+        {
+          "type": "h2",
+          "content": "숫자로 보는 한국어 환자"
+        },
+        {
+          "type": "p",
+          "content": "미국 인구조사국(Census) 자료를 정리한 USAFacts에 따르면, 2025년 미국에서 집에서 한국어를 쓰는 5세 이상 인구는 약 120만 명입니다. 그중 영어를 \"아주 잘한다\"고 답한 사람은 51.3%였습니다. 바꿔 말하면 나머지 절반 가까이는 영어가 아주 편하지는 않다는 뜻입니다."
+        },
+        {
+          "type": "p",
+          "content": "병원에서는 이 차이가 더 크게 느껴집니다. 일상 영어는 괜찮은 분도 증상, 보험, 시술 후 주의사항 같은 내용은 한국어로 읽고 싶어 합니다. 부모님 병원을 대신 찾아 드리는 자녀들도 한국어 페이지 링크를 그대로 부모님께 보내 드릴 수 있으면 편합니다."
+        },
+        {
+          "type": "h2",
+          "content": "한국어 페이지가 있으면 달라지는 것"
+        },
+        {
+          "type": "ul",
+          "content": "",
+          "items": [
+            "검색에 잡힙니다: 환자가 \"포트리 치과\", \"플러싱 내과\"처럼 한국어로 검색할 때, 한국어로 쓰인 페이지가 있어야 구글이 보여 줄 수 있습니다.",
+            "전화 전에 궁금증이 풀립니다: 진료 과목, 진료 시간, 주차, 받는 보험, 한국어 상담 가능 여부를 한국어로 미리 읽으면 전화가 짧아지고 예약이 쉬워집니다.",
+            "신뢰가 생깁니다: 한국어 안내가 꼼꼼한 병원은 \"말이 통하는 병원\"이라는 인상을 줍니다. 한국어로 상담한다고 써 놓고 홈페이지가 영어뿐이면 그 장점이 잘 전달되지 않습니다.",
+            "가족이 공유하기 쉽습니다: 카카오톡으로 링크 하나만 보내면 부모님이 바로 읽을 수 있습니다."
+          ]
+        },
+        {
+          "type": "h2",
+          "content": "번역 버튼으로는 부족한 이유"
+        },
+        {
+          "type": "p",
+          "content": "가장 흔한 방법은 홈페이지 구석에 자동 번역 버튼을 다는 것입니다. 이 방법에는 두 가지 문제가 있습니다."
+        },
+        {
+          "type": "p",
+          "content": "첫째, 구글이 한국어 페이지를 볼 수 없습니다. 번역 버튼은 방문자 화면에서만 글자를 바꿉니다. 구글은 페이지에 실제로 보이는 글을 읽고 그 페이지가 어떤 언어인지 판단합니다. 한국어 글이 담긴 별도의 페이지가 없으면, 한국어로 검색하는 환자에게 보여 줄 페이지도 없습니다."
+        },
+        {
+          "type": "p",
+          "content": "둘째, 의료 내용은 기계 번역이 위험합니다. 시술 전후 주의사항이나 약 복용 안내가 어색하게 번역되면 환자가 오해할 수 있습니다. 한국어 페이지는 한국어를 잘 아는 사람이 직접 쓰거나, 번역 후 원장님이나 실장님이 꼭 한 번 읽고 고쳐야 합니다."
+        },
+        {
+          "type": "p",
+          "content": "구글도 언어별로 주소(URL)를 따로 두라고 권합니다. 쿠키나 브라우저 설정을 보고 같은 주소에서 글자만 바꾸는 방식보다, 예를 들어 영어는 /services, 한국어는 /ko/services처럼 주소를 나누는 방식입니다."
+        },
+        {
+          "type": "h2",
+          "content": "hreflang이 하는 일"
+        },
+        {
+          "type": "p",
+          "content": "hreflang은 \"이 페이지의 다른 언어 버전은 여기 있습니다\"라고 구글에 알려 주는 짧은 표시입니다. 환자 눈에는 보이지 않고, 홈페이지 코드 안에 들어갑니다. 이 표시가 있으면 구글이 영어로 검색한 사람에게는 영어 페이지를, 한국어로 검색한 사람에게는 한국어 페이지를 보여 주기 쉬워집니다."
+        },
+        {
+          "type": "p",
+          "content": "구글 공식 문서에 나온 규칙 중 병원 홈페이지에 꼭 필요한 것만 추리면 다음과 같습니다."
+        },
+        {
+          "type": "ul",
+          "content": "",
+          "items": [
+            "서로 가리켜야 합니다: 영어 페이지는 한국어 페이지를, 한국어 페이지는 영어 페이지를 표시해야 합니다. 자기 자신도 함께 적습니다. 한쪽만 가리키면 구글은 그 표시를 무시합니다.",
+            "언어 코드는 정해진 형식을 씁니다: 한국어는 ko, 영어는 en입니다. 필요하면 뒤에 지역을 붙여 ko-US처럼 쓸 수 있습니다. 지역 코드만 단독으로 쓸 수는 없습니다.",
+            "x-default를 정합니다: 환자의 언어가 어느 쪽에도 맞지 않을 때 보여 줄 기본 페이지입니다. 미국 병원이라면 보통 영어 페이지를 기본으로 둡니다.",
+            "넣는 방법은 세 가지입니다: 페이지 머리 부분(head)에 넣는 방법, 서버 응답(HTTP 헤더)에 넣는 방법, 사이트맵에 넣는 방법입니다. 구글은 세 가지를 똑같이 취급하므로 하나만 골라 정확히 하면 됩니다."
+          ]
+        },
+        {
+          "type": "tip",
+          "content": "hreflang은 페이지마다 짝을 맞춰야 합니다. 영어 \"임플란트\" 페이지에는 한국어 \"임플란트\" 페이지가 짝이어야 합니다. 한국어 쪽이 첫 화면 하나뿐이라면, 모든 영어 페이지가 한국어 첫 화면을 가리키게 하지 말고 실제로 한국어로 옮긴 페이지끼리만 연결하세요."
+        },
+        {
+          "type": "h2",
+          "content": "자동으로 한국어로 넘기지 마세요"
+        },
+        {
+          "type": "p",
+          "content": "\"한국 사람이 들어오면 알아서 한국어로 바뀌게 해 주세요\"라는 요청을 자주 받습니다. 구글은 이 방식을 권하지 않습니다. 언어나 위치를 보고 자동으로 다른 버전으로 보내면, 사람도 구글 검색 로봇도 모든 버전을 보지 못할 수 있기 때문입니다. 구글은 IP 주소로 위치를 짐작하는 방법도 정확하지 않다고 설명합니다."
+        },
+        {
+          "type": "p",
+          "content": "대신 모든 페이지 위쪽에 \"EN / 한국어\" 버튼을 잘 보이게 두세요. 버튼을 누르면 같은 내용의 다른 언어 페이지로 바로 가야 합니다. 한국어 첫 화면으로 돌아가 버리면 환자는 다시 찾아 헤매게 됩니다."
+        },
+        {
+          "type": "h2",
+          "content": "한국어 페이지에 꼭 들어갈 내용"
+        },
+        {
+          "type": "ul",
+          "content": "",
+          "items": [
+            "진료 과목과 진료 내용 설명 (영어 페이지와 같은 깊이로)",
+            "진료 시간, 주소, 주차 안내, 대중교통",
+            "받는 보험 종류와 첫 방문 때 가져올 서류",
+            "한국어로 상담 가능한 요일이나 담당 직원",
+            "한국어로 쓸 수 있는 예약 양식 또는 전화 · 카카오톡 연결",
+            "시술 전후 주의사항, 개인정보 안내 같은 중요한 공지"
+          ]
+        },
+        {
+          "type": "p",
+          "content": "페이지 제목(title)과 검색 결과에 나오는 설명 문구(메타 설명)도 한국어로 따로 써야 합니다. 화면 글만 한국어이고 제목은 영어로 남아 있으면 검색 결과에서 한국어 페이지로 보이지 않습니다. 구글 비즈니스 프로필에 홈페이지 주소를 넣을 때도 영어 첫 화면을 넣고, 한국어 버튼으로 쉽게 넘어갈 수 있게 해 두면 됩니다."
+        },
+        {
+          "type": "h2",
+          "content": "광고 문구는 한국어에서도 똑같이 조심"
+        },
+        {
+          "type": "p",
+          "content": "한국어로 쓰다 보면 한국 병원 광고에서 흔히 보던 표현이 자연스럽게 나옵니다. \"최고\", \"1위\", 환자 후기, 전후 사진, 가격 할인 같은 표현입니다. 한국 의료법 제56조는 이런 의료광고를 제한합니다. 미국 병원이라도 한국어를 읽는 환자를 대상으로 한 글이라면 같은 기준으로 쓰는 편이 안전하고, 병원의 품위도 지켜집니다. 사실만 차분하게 적으세요."
+        },
+        {
+          "type": "h2",
+          "content": "다 만들었는지 확인하는 법"
+        },
+        {
+          "type": "ul",
+          "content": "",
+          "items": [
+            "휴대폰으로 영어 페이지를 열고 \"한국어\" 버튼을 눌러, 같은 내용의 한국어 페이지로 가는지 봅니다.",
+            "한국어 페이지 주소가 영어 페이지와 다른지 봅니다 (예: /ko/로 시작).",
+            "구글 서치 콘솔(Google Search Console)에서 한국어 페이지 주소를 검사해, 구글이 색인(검색 목록에 등록)했는지 확인합니다.",
+            "몇 주 뒤 구글에서 병원 이름과 진료 과목을 한국어로 검색해 한국어 페이지가 뜨는지 봅니다."
+          ]
+        },
+        {
+          "type": "p",
+          "content": "Zoe Lumos가 만든 조지아 둘루스의 TopSkin Clinic 홈페이지는 영어, 한국어, 베트남어 세 언어로 운영됩니다. 언어마다 주소를 따로 두고 hreflang으로 서로 연결한 구조입니다."
+        },
+        {
+          "type": "cta",
+          "content": "우리 병원 홈페이지의 한국어 페이지와 hreflang 설정이 제대로 되어 있는지 궁금하시면 연락 주세요. 현재 상태를 보고 무엇부터 고치면 되는지 정리해 드립니다."
+        }
+      ],
+      "en": [
+        {
+          "type": "intro",
+          "content": "Open the websites of Korean-American clinics in Fort Lee, Flushing, LA or Atlanta and you often find English pages only, or a single Korean welcome page. The doctor and staff consult in Korean, yet the first thing a patient sees at home is all English. This post explains why a clinic serving Korean speakers needs real Korean pages, and how hreflang, a setting most patients never see, helps Google show those pages to people searching in Korean."
+        },
+        {
+          "type": "h2",
+          "content": "The Korean-speaking patient, by the numbers"
+        },
+        {
+          "type": "p",
+          "content": "According to USAFacts, which compiles US Census Bureau data, about 1.2 million people age 5 and older spoke Korean at home in the US in 2025. Of those, 51.3% said they spoke English very well. Put the other way, close to half are not fully comfortable in English."
+        },
+        {
+          "type": "p",
+          "content": "A clinic feels that gap even more. Someone who handles everyday English may still want to read about symptoms, insurance and aftercare in Korean. Adult children booking for their parents also like being able to send a Korean link straight to Mom or Dad."
+        },
+        {
+          "type": "h2",
+          "content": "What Korean pages change"
+        },
+        {
+          "type": "ul",
+          "content": "",
+          "items": [
+            "Search visibility: when a patient searches in Korean for a dentist or internist in their town, Google can only show a page that is actually written in Korean.",
+            "Fewer questions on the phone: services, hours, parking, accepted insurance and Korean-speaking staff, read ahead of time, make calls shorter and booking easier.",
+            "Trust: careful Korean information signals a clinic where patients will be understood. Saying you consult in Korean on an English-only site undersells it.",
+            "Easy sharing: one KakaoTalk link and a parent can read everything."
+          ]
+        },
+        {
+          "type": "h2",
+          "content": "Why a translate button is not enough"
+        },
+        {
+          "type": "p",
+          "content": "The usual shortcut is an automatic translate widget in a corner of the site. It has two problems."
+        },
+        {
+          "type": "p",
+          "content": "First, Google never sees a Korean page. The widget changes text only on the visitor's screen. Google determines a page's language from its visible content, so with no separate page of Korean text, there is nothing to show patients who search in Korean."
+        },
+        {
+          "type": "p",
+          "content": "Second, machine translation is risky for medical content. Pre- and post-treatment instructions or medication notes that come out awkward can mislead a patient. Korean pages should be written by someone fluent, or at least reviewed by the doctor or office manager after translation."
+        },
+        {
+          "type": "p",
+          "content": "Google also recommends separate URLs for each language, rather than swapping text at the same address based on cookies or browser settings. For example, /services in English and /ko/services in Korean."
+        },
+        {
+          "type": "h2",
+          "content": "What hreflang does"
+        },
+        {
+          "type": "p",
+          "content": "hreflang is a short annotation that tells Google, \"the other-language version of this page is here.\" Patients do not see it; it lives in the site's code. With it, Google can more easily show the English page to people searching in English and the Korean page to people searching in Korean."
+        },
+        {
+          "type": "p",
+          "content": "From Google's documentation, these are the rules that matter for a clinic site."
+        },
+        {
+          "type": "ul",
+          "content": "",
+          "items": [
+            "Pages must point to each other: the English page lists the Korean one, the Korean page lists the English one, and each lists itself. If two pages don't both point to each other, Google ignores the tags.",
+            "Use standard codes: ko for Korean, en for English, optionally followed by a region, as in ko-US. A region code cannot be used on its own.",
+            "Set an x-default: the fallback page when the visitor's language matches neither version. For a US clinic this is usually the English page.",
+            "Pick one method: in the page head, in the HTTP header, or in the sitemap. Google treats all three the same, so do one of them correctly."
+          ]
+        },
+        {
+          "type": "tip",
+          "content": "Pair hreflang page by page. The English implant page should pair with the Korean implant page. If your Korean section is only a home page, do not point every English page at it. Link only pages that have actually been translated."
+        },
+        {
+          "type": "h2",
+          "content": "Don't auto-switch visitors to Korean"
+        },
+        {
+          "type": "p",
+          "content": "Clinics often ask for the site to flip to Korean automatically for Korean visitors. Google advises against it: redirecting by language or location can stop both people and Googlebot from seeing every version. Google also notes that guessing location from an IP address is generally not reliable."
+        },
+        {
+          "type": "p",
+          "content": "Instead, put a visible \"EN / 한국어\" switch at the top of every page, and make it go to the same content in the other language. Dropping the patient on the Korean home page makes them search all over again."
+        },
+        {
+          "type": "h2",
+          "content": "What the Korean pages should include"
+        },
+        {
+          "type": "ul",
+          "content": "",
+          "items": [
+            "Services and treatment explanations, at the same depth as the English pages",
+            "Hours, address, parking and transit",
+            "Accepted insurance and what to bring to a first visit",
+            "Which days or which staff can consult in Korean",
+            "A booking form that works in Korean, or a phone or KakaoTalk link",
+            "Important notices such as aftercare instructions and privacy information"
+          ]
+        },
+        {
+          "type": "p",
+          "content": "Write a Korean page title and meta description too. If the body is Korean but the title is still English, the page will not look Korean in search results. On your Google Business Profile, list the English home page and make the Korean switch easy to find."
+        },
+        {
+          "type": "h2",
+          "content": "Ad wording needs the same care in Korean"
+        },
+        {
+          "type": "p",
+          "content": "Writing in Korean, it is easy to slip into phrases common in clinic ads in Korea: \"best\", \"No. 1\", patient reviews, before-and-after photos, discount prices. Article 56 of Korea's Medical Service Act restricts that kind of medical advertising. Even for a US clinic, holding Korean-language pages to the same standard is the safer and more dignified choice. Stick to calm, factual information."
+        },
+        {
+          "type": "h2",
+          "content": "How to check your work"
+        },
+        {
+          "type": "ul",
+          "content": "",
+          "items": [
+            "On a phone, open an English page and tap \"한국어\". You should land on the same content in Korean.",
+            "Confirm the Korean page has its own URL, for example starting with /ko/.",
+            "Inspect the Korean URL in Google Search Console to see whether Google has indexed it.",
+            "A few weeks later, search Google in Korean for your clinic name and specialty and see whether the Korean page appears."
+          ]
+        },
+        {
+          "type": "p",
+          "content": "The TopSkin Clinic site in Duluth, Georgia, built by Zoe Lumos, runs in English, Korean and Vietnamese, with a separate URL for each language connected by hreflang."
+        },
+        {
+          "type": "cta",
+          "content": "Want to know whether your clinic's Korean pages and hreflang are set up correctly? Get in touch. We'll look at what you have now and tell you what to fix first."
+        }
+      ]
+    }
+  },
   // 2026-12-12 — Clinic website mobile speed. Sources read today: web.dev/articles/vitals (LCP 2.5s, INP 200ms, CLS 0.1, 75th percentile, mobile/desktop segmented), developers.google.com/speed/docs/insights/v5/about (CrUX field data over 28 days, Lighthouse lab score 90+/50-89/<50), developers.google.com/search/docs/appearance/core-web-vitals (ranking wording), blog.google "The need for mobile speed" Sept 2016 (53% of visits likely abandoned over 3s; Google Analytics sample, March 2016).
   {
     slug: "clinic-website-mobile-speed-core-web-vitals-2026",

@@ -28,6 +28,7 @@ export const PILLARS = {
       'clinic-website-ada-accessibility-lawsuit-fixes-2026',
       'google-ads-conversion-tracking-clinic-calls-bookings-2026',
       'clinic-website-mobile-speed-core-web-vitals-2026',
+      'korean-language-page-us-clinic-website-hreflang-2026',
       'korean-dental-practice-website-guide',
       'korean-medical-clinic-online-booking-system-guide',
       'korean-medspa-aesthetic-clinic-website',
@@ -285,6 +286,7 @@ export const POST_TO_PILLAR: Record<string, PillarKey> = {
   'clinic-website-ada-accessibility-lawsuit-fixes-2026': 'clinic-marketing',
   'google-ads-conversion-tracking-clinic-calls-bookings-2026': 'clinic-marketing',
   'clinic-website-mobile-speed-core-web-vitals-2026': 'clinic-marketing',
+  'korean-language-page-us-clinic-website-hreflang-2026': 'clinic-marketing',
   'google-ads-korean-business': 'kakaotalk-marketing',
   'google-ads-vs-meta-ads-korean-business-2026': 'kakaotalk-marketing',
 
