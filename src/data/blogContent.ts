@@ -43,6 +43,299 @@ export interface BlogPost {
 }
 
 const allBlogPosts: BlogPost[] = [
+  // 2026-12-14 — Medical device company US website + FDA 510(k) wording. Sources read today: fda.gov Premarket Notification 510(k) page (substantial equivalence, clearance order before marketing, use FDA-assigned 510(k) number when listing), fda.gov Classify Your Medical Device (Class I-III, non-exempt I/II need 510(k), Class III PMA, about 572 or 74% of Class I exempt), fda.gov 510(k) Clearances page (database at accessdata.fda.gov pmn.cfm, notify FDA at least 90 days before marketing), fda.gov registration Important Reminders (no registration certificates; database entry does not denote approval, clearance or authorization), fda.gov U.S. Agents page (foreign establishments must identify one U.S. agent), 21 CFR 807.97 via law.cornell.edu (510(k) does not denote official approval; implying approval is misbranding), Goodwin Law 2022 analysis (FDA findings: sites calling cleared devices 'FDA approved', 'FDA Approvals' headings, certificates with disclaimers still misleading).
+  {
+    slug: "medical-device-company-us-website-fda-510k-2026",
+    date: "2026-12-14",
+    updatedDate: "2026-12-14",
+    readTime: 8,
+    category: {
+      "en": "B2B & Wholesale",
+      "ko": "B2B & 도매"
+    },
+    title: {
+      "en": "US Website for a Medical Device Company: How to Show FDA 510(k) Status Correctly and Build Trust (2026)",
+      "ko": "의료기기 회사 미국 홈페이지: FDA 510(k) 표기법과 신뢰를 주는 구성 (2026)"
+    },
+    metaDescription: {
+      "en": "A 510(k) device is FDA cleared, not FDA approved. How a Korean medical device company should show 510(k) numbers, classes and US agent details on its US site.",
+      "ko": "510(k)를 받은 의료기기는 'FDA 승인'이 아니라 'FDA cleared'입니다. 한국 의료기기 회사가 미국 홈페이지에 510(k) 번호, 등급, US Agent를 바르게 표시하는 법."
+    },
+    author: "Steve Song",
+    image: "/blog/medical-device-company-us-website-fda-510k-2026.png",
+    faq: [
+      {
+        "q": {
+          "en": "Can we write 'FDA approved' on our website if we have a 510(k)?",
+          "ko": "510(k)를 받았으면 홈페이지에 'FDA approved'라고 써도 되나요?"
+        },
+        "a": {
+          "en": "No. Under 21 CFR 807.97, a 510(k) and the finding of substantial equivalence do not mean official FDA approval, and any claim that gives that impression is treated as misbranding. Write 'FDA 510(k) cleared' with the K number instead.",
+          "ko": "안 됩니다. 미국 규정 21 CFR 807.97은 510(k)와 '실질적 동등성' 판정이 FDA의 공식 승인을 뜻하지 않으며, 승인처럼 보이게 하는 표현은 부당 표시(misbranding)로 본다고 적고 있습니다. 'FDA 510(k) cleared'와 K 번호를 함께 쓰세요."
+        }
+      },
+      {
+        "q": {
+          "en": "Our device is Class I and exempt from 510(k). What do we show?",
+          "ko": "저희 제품은 Class I이고 510(k) 면제입니다. 무엇을 표시하나요?"
+        },
+        "a": {
+          "en": "Say plainly that the device is Class I and 510(k) exempt. Don't invent a clearance or a K number. FDA says about 74% of Class I devices are exempt, so buyers who know the rules will not see this as a weakness.",
+          "ko": "'Class I, 510(k) 면제(exempt)'라고 사실대로 쓰면 됩니다. 없는 K 번호나 허가를 만들어 쓰면 안 됩니다. FDA 자료에 따르면 Class I 의료기기의 약 74%가 510(k) 면제이므로, 규정을 아는 바이어에게는 약점이 아닙니다."
+        }
+      },
+      {
+        "q": {
+          "en": "Can we post our FDA registration certificate on the site?",
+          "ko": "FDA 등록증을 홈페이지에 올려도 되나요?"
+        },
+        "a": {
+          "en": "FDA says it does not issue registration certificates to medical device facilities, and a registration entry does not mean approval or clearance. A 'certificate' made by a consultant can look like an approval, so leave it off and link to the FDA database instead.",
+          "ko": "FDA는 의료기기 시설에 등록증을 발급하지 않는다고 안내하고, 등록되었다는 사실이 승인이나 허가를 뜻하지도 않는다고 밝힙니다. 대행사가 만든 '등록증'은 승인처럼 보일 수 있으니 올리지 말고, FDA 데이터베이스 링크를 대신 거세요."
+        }
+      }
+    ],
+    sections: {
+      "ko": [
+        {
+          "type": "intro",
+          "content": "한국 의료기기 회사가 미국 병원, 유통사, 바이어를 만나면 가장 먼저 받는 질문은 거의 같습니다. 'FDA는 받았나요?' 이 질문에 홈페이지가 정확히 답하지 못하면 좋은 제품도 신뢰를 잃습니다. 반대로 'FDA 승인'이라고 잘못 쓰면 미국 규정 위반이 됩니다. 이 글은 FDA 510(k)가 무엇인지 쉽게 설명하고, 미국용 홈페이지에 그 내용을 어떻게 보여 줘야 바이어가 믿고 연락하는지 정리합니다."
+        },
+        {
+          "type": "h2",
+          "content": "510(k)는 무엇인가요"
+        },
+        {
+          "type": "p",
+          "content": "510(k)는 미국에서 의료기기를 팔기 전에 FDA에 내는 서류입니다. 우리 제품이 이미 미국에서 합법적으로 팔리고 있는 기존 제품과 '실질적으로 동등하다(substantially equivalent)'는 것을 보여 주는 절차입니다. 두 제품이 완전히 똑같을 필요는 없습니다. 사용 목적이 같고, 기술적 특징이 같거나 달라도 안전성과 효과에 새로운 문제가 없으면 됩니다."
+        },
+        {
+          "type": "p",
+          "content": "FDA가 동등하다고 판단하면 제품을 '허가(clear)'하는 통지를 보냅니다. 이 통지를 받기 전에는 미국에서 판매를 시작할 수 없습니다. 통지에는 K로 시작하는 510(k) 번호가 붙습니다. 이 번호가 홈페이지에서 가장 중요한 정보입니다."
+        },
+        {
+          "type": "h2",
+          "content": "등급에 따라 필요한 절차가 다릅니다"
+        },
+        {
+          "type": "ul",
+          "content": "",
+          "items": [
+            "Class I: 위험이 가장 낮은 등급입니다. FDA에 따르면 Class I 의료기기 중 약 572종, 74% 정도가 510(k) 면제입니다.",
+            "Class II: 면제 대상이 아니면 510(k)가 필요합니다. 많은 한국 수출 제품이 여기에 들어갑니다.",
+            "Class III: 위험이 가장 높은 등급입니다. 보통 510(k)가 아니라 PMA라는 더 엄격한 '승인(approval)' 절차를 거칩니다."
+          ]
+        },
+        {
+          "type": "p",
+          "content": "그래서 '승인(approved)'이라는 말은 주로 PMA를 거친 Class III 제품에 쓰입니다. 510(k) 제품은 '허가(cleared)'입니다. 한국어로는 둘 다 비슷하게 들리지만, 미국 바이어와 FDA는 이 차이를 분명히 구분합니다."
+        },
+        {
+          "type": "h2",
+          "content": "'FDA 승인'이라고 쓰면 안 되는 이유"
+        },
+        {
+          "type": "p",
+          "content": "미국 규정 21 CFR 807.97은 510(k)를 내고 동등성 판정을 받았다는 사실이 FDA의 공식 승인을 뜻하지 않는다고 적고 있습니다. 그리고 승인받은 것처럼 보이게 하는 표현은 오해를 부르는 표시이며 부당 표시(misbranding)에 해당한다고 정합니다. 미국 법률 회사 Goodwin의 분석을 보면, FDA가 실제로 문제 삼은 사례 중에는 허가 제품을 'FDA approved'라고 쓴 홈페이지, 허가 목록을 'FDA Approvals'라는 제목 아래 올린 홈페이지가 있었습니다."
+        },
+        {
+          "type": "p",
+          "content": "회사 등록도 마찬가지입니다. 의료기기 시설을 FDA에 등록하는 것은 허가나 승인이 아닙니다. FDA는 등록 데이터베이스에 올라간 것이 그 시설이나 제품의 승인, 허가를 뜻하지 않는다고 안내합니다. 또 FDA는 의료기기 시설에 등록증을 발급하지 않습니다. 대행사가 만들어 준 '등록증' 이미지를 인증서처럼 올리는 것은 피하세요. Goodwin 분석에 따르면 '승인이 아님'이라는 안내 문구를 붙여도 FDA는 이런 이미지를 오해 소지가 있다고 본 경우가 많았습니다."
+        },
+        {
+          "type": "tip",
+          "content": "한국어 자료를 영어로 옮길 때 '식약처 허가', 'FDA 인증' 같은 말이 그대로 'FDA approved'나 'FDA certified'로 번역되는 일이 많습니다. 영문 홈페이지, 카탈로그, 전시회 자료에서 approved, certified라는 단어를 한 번 검색해 보세요."
+        },
+        {
+          "type": "h2",
+          "content": "바르게 쓰는 표현"
+        },
+        {
+          "type": "ul",
+          "content": "",
+          "items": [
+            "510(k) 제품: 'FDA 510(k) cleared (K123456)'처럼 K 번호를 함께 씁니다.",
+            "510(k) 면제 제품: 'Class I, 510(k) exempt'처럼 등급과 면제 사실을 씁니다.",
+            "회사 등록: 'FDA-registered establishment'라고 쓰고, 승인처럼 들리는 말은 붙이지 않습니다.",
+            "제품 설명: 510(k)에 적힌 사용 목적(indications for use) 범위 안에서 설명합니다. 허가받은 범위보다 넓은 효과를 말하면 바이어가 오히려 의심합니다."
+          ]
+        },
+        {
+          "type": "h2",
+          "content": "신뢰를 주는 홈페이지 구성"
+        },
+        {
+          "type": "p",
+          "content": "미국 바이어는 홈페이지에서 몇 분 안에 '이 회사와 거래해도 되는가'를 판단합니다. 화려한 디자인보다 확인 가능한 정보가 더 중요합니다. 의료기기 회사라면 아래 페이지를 기본으로 갖추면 좋습니다."
+        },
+        {
+          "type": "ul",
+          "content": "",
+          "items": [
+            "규제 현황(Regulatory) 페이지: 제품별로 이름, 모델, 등급, 510(k) 번호 또는 면제 여부를 표로 정리합니다. 각 K 번호에는 FDA 510(k) 데이터베이스(accessdata.fda.gov) 검색 결과 링크를 겁니다. 바이어가 직접 확인할 수 있으면 의심할 이유가 없어집니다.",
+            "제품 페이지: 사용 목적, 사양, 사용설명서(IFU) PDF, 규제 현황을 한 페이지에 둡니다. 제품 이름과 모델명은 FDA 기록과 똑같이 적습니다.",
+            "회사 소개: 한국 본사 주소, 제조 시설, 미국 법인 또는 미국 대리인(US Agent) 정보를 적습니다. FDA는 미국으로 의료기기를 수출하는 해외 제조 시설이 US Agent를 한 곳 지정하도록 정하고 있습니다.",
+            "문의 · 견적(RFQ) 양식: 병원, 유통사, 연구기관 중 어디인지, 관심 제품, 예상 수량을 묻는 짧은 양식을 둡니다. 영업 담당자의 이름과 직통 이메일을 함께 두면 답장이 빨라집니다.",
+            "자료실: 카탈로그, 사용설명서, 품질 관련 문서를 내려받을 수 있게 합니다. 문서마다 날짜와 버전을 적어 두세요."
+          ]
+        },
+        {
+          "type": "h2",
+          "content": "한국어 홈페이지와 영문 홈페이지를 맞추세요"
+        },
+        {
+          "type": "p",
+          "content": "한국 의료기기 회사는 한국어 홈페이지를 먼저 만들고 영어 페이지를 나중에 번역하는 경우가 많습니다. 이때 제품 이름, 모델 번호, 사용 목적이 두 언어에서 다르게 적히는 일이 생깁니다. 미국 바이어가 번역기로 한국어 페이지를 읽어 보고 다른 내용을 발견하면 신뢰가 떨어집니다. 규제 관련 정보는 한 곳에서 관리하고 두 언어 페이지가 같은 내용을 쓰도록 하세요."
+        },
+        {
+          "type": "p",
+          "content": "검색 측면에서는 영어 페이지와 한국어 페이지 주소를 따로 두고 hreflang으로 연결하는 것이 좋습니다. hreflang은 '이 페이지의 다른 언어 버전은 여기 있다'고 구글에 알려 주는 짧은 코드입니다. 이렇게 하면 미국 바이어가 영어로 검색할 때 영어 페이지가 나옵니다."
+        },
+        {
+          "type": "h2",
+          "content": "공개 전 점검 목록"
+        },
+        {
+          "type": "ul",
+          "content": "",
+          "items": [
+            "홈페이지, PDF, 이미지 안 글자까지 'approved', 'certified', 'FDA 인증'이 남아 있지 않은지 확인합니다.",
+            "모든 K 번호를 FDA 데이터베이스에서 직접 검색해, 회사 이름과 제품 이름이 맞는지 확인합니다.",
+            "510(k) 결과를 아직 기다리는 제품은 판매 중인 것처럼 보이지 않게 합니다. FDA 통지를 받기 전에는 미국에서 판매할 수 없습니다.",
+            "'최고', '1위' 같은 비교 표현이나 근거 없는 효과 문구를 뺍니다.",
+            "US Agent와 미국 연락처가 최신인지 확인합니다."
+          ]
+        },
+        {
+          "type": "p",
+          "content": "Zoe Lumos는 미국 시장에 들어오는 한국 B2B 기업의 영문 홈페이지를 만들고, 제품 · 규제 정보를 영어와 한국어로 정리하는 일을 하고 있습니다."
+        },
+        {
+          "type": "cta",
+          "content": "미국용 홈페이지의 FDA 표기와 제품 페이지 구성이 맞게 되어 있는지 궁금하시면 연락 주세요. 지금 홈페이지를 보고 고칠 표현과 필요한 페이지를 정리해 드립니다."
+        }
+      ],
+      "en": [
+        {
+          "type": "intro",
+          "content": "When a Korean medical device company meets US hospitals, distributors or buyers, the first question is almost always the same: 'Do you have FDA?' If the website can't answer that clearly, a good product loses trust. If it answers 'FDA approved' when the device was cleared, that breaks US rules. This post explains what an FDA 510(k) is in plain terms and how to present it on a US website so buyers trust you enough to reach out."
+        },
+        {
+          "type": "h2",
+          "content": "What a 510(k) is"
+        },
+        {
+          "type": "p",
+          "content": "A 510(k) is a premarket submission to the FDA. It shows that your device is 'substantially equivalent' to a device already legally sold in the US. The two don't need to be identical. They need the same intended use and either the same technology, or different technology that raises no new questions about safety or effectiveness."
+        },
+        {
+          "type": "p",
+          "content": "If the FDA agrees, it issues an order that clears the device for sale. You can't start selling in the US before you receive that order. The clearance carries a 510(k) number starting with K, and that number is the most important piece of information on your site."
+        },
+        {
+          "type": "h2",
+          "content": "Device class decides the path"
+        },
+        {
+          "type": "ul",
+          "content": "",
+          "items": [
+            "Class I: the lowest risk. FDA says about 572 Class I device types, roughly 74%, are exempt from 510(k).",
+            "Class II: needs a 510(k) unless exempt. Many Korean export products fall here.",
+            "Class III: the highest risk. These usually go through premarket approval (PMA), a stricter process, instead of a 510(k)."
+          ]
+        },
+        {
+          "type": "p",
+          "content": "So 'approved' generally belongs to Class III devices that went through PMA. A 510(k) device is 'cleared'. In Korean the two words can sound alike, but US buyers and the FDA treat them as different things."
+        },
+        {
+          "type": "h2",
+          "content": "Why 'FDA approved' is a problem"
+        },
+        {
+          "type": "p",
+          "content": "21 CFR 807.97 states that submitting a 510(k) and receiving a substantial equivalence finding does not mean official FDA approval. Any statement that creates that impression is misleading and counts as misbranding. An analysis by the law firm Goodwin found that FDA citations under this rule included websites calling cleared devices 'FDA approved' and sites listing clearances under an 'FDA Approvals' heading."
+        },
+        {
+          "type": "p",
+          "content": "Registration works the same way. Registering a device facility with the FDA is neither clearance nor approval, and FDA says a database entry does not mean the facility or its devices are approved, cleared or authorized. FDA also does not issue registration certificates to device facilities, so don't post a consultant's 'certificate' as if it were one. According to the Goodwin analysis, FDA often found such images misleading even when they carried a 'not an approval' disclaimer."
+        },
+        {
+          "type": "tip",
+          "content": "When Korean materials are translated, phrases like '식약처 허가' or 'FDA 인증' often turn into 'FDA approved' or 'FDA certified'. Search your English site, catalogs and trade show files for 'approved' and 'certified'."
+        },
+        {
+          "type": "h2",
+          "content": "Wording that works"
+        },
+        {
+          "type": "ul",
+          "content": "",
+          "items": [
+            "510(k) device: 'FDA 510(k) cleared (K123456)', always with the K number.",
+            "Exempt device: 'Class I, 510(k) exempt', stating the class and the exemption.",
+            "Company registration: 'FDA-registered establishment', with nothing that sounds like approval.",
+            "Product descriptions: stay within the indications for use in your 510(k). Claims broader than the clearance make buyers more suspicious, not less."
+          ]
+        },
+        {
+          "type": "h2",
+          "content": "A site structure that builds trust"
+        },
+        {
+          "type": "p",
+          "content": "US buyers decide within minutes whether a company is safe to work with. Information they can verify matters more than design. A medical device company should have these pages as a baseline."
+        },
+        {
+          "type": "ul",
+          "content": "",
+          "items": [
+            "Regulatory page: a table of each product's name, model, class, and 510(k) number or exemption. Link every K number to its entry in the FDA 510(k) database (accessdata.fda.gov). When buyers can check it themselves, they have no reason to doubt it.",
+            "Product pages: intended use, specifications, the instructions for use (IFU) as a PDF, and regulatory status on one page. Match product and model names to the FDA record exactly.",
+            "About page: the Korean headquarters address, manufacturing site, and your US entity or US Agent. FDA requires foreign device establishments exporting to the US to identify one US Agent.",
+            "Inquiry and RFQ form: a short form asking whether the buyer is a hospital, distributor or research group, which product interests them and the expected volume. A named sales contact with a direct email speeds up replies.",
+            "Downloads: catalogs, IFUs and quality documents, each marked with a date and version."
+          ]
+        },
+        {
+          "type": "h2",
+          "content": "Keep the Korean and English sites in sync"
+        },
+        {
+          "type": "p",
+          "content": "Many Korean device companies build the Korean site first and translate it later. Product names, model numbers and intended use can drift apart between the two. If a US buyer runs your Korean page through a translator and finds different details, trust drops. Manage regulatory information in one place and have both language versions use the same facts."
+        },
+        {
+          "type": "p",
+          "content": "For search, give English and Korean pages separate URLs and connect them with hreflang, a short code that tells Google where the other language version of a page lives. That way US buyers searching in English land on the English page."
+        },
+        {
+          "type": "h2",
+          "content": "Pre-launch checklist"
+        },
+        {
+          "type": "ul",
+          "content": "",
+          "items": [
+            "Check the site, PDFs and text inside images for 'approved', 'certified' or 'FDA 인증'.",
+            "Look up every K number in the FDA database and confirm the company and product names match.",
+            "Don't make products still awaiting a 510(k) decision look like they're for sale. You can't sell in the US before the FDA order.",
+            "Remove comparative claims like 'best' or '#1' and any effect claims you can't back up.",
+            "Confirm your US Agent and US contact details are current."
+          ]
+        },
+        {
+          "type": "p",
+          "content": "Zoe Lumos builds English websites for Korean B2B companies entering the US market and organizes product and regulatory information in English and Korean."
+        },
+        {
+          "type": "cta",
+          "content": "Want to know whether your US site's FDA wording and product pages are set up correctly? Get in touch. We'll review your current site and list the wording to fix and the pages you need."
+        }
+      ]
+    }
+  },
   // 2026-12-13 — Korean pages for US clinics + hreflang. Sources read today: usafacts.org Korean language explainer (about 1.2M people 5+ spoke Korean at home in 2025; 51.3% said they spoke English very well; Census ACS, page updated Dec 8, 2026), developers.google.com/search/docs/specialty/international/localized-versions (hreflang methods, return links, x-default, ISO 639-1 + optional ISO 3166-1 region), developers.google.com/search/docs/specialty/international/managing-multi-regional-sites (separate URLs per language, no auto-redirects, no IP-based content, Google detects language from visible content).
   {
     slug: "korean-language-page-us-clinic-website-hreflang-2026",

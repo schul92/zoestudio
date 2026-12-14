@@ -156,6 +156,7 @@ export const PILLARS = {
       'korean-b2b-english-website-rfq-moq-certification-2026',
       'korean-apparel-kids-brand-us-shopify-amazon-wholesale-2026',
       'kids-product-cpsia-cpc-website-display-2026',
+      'medical-device-company-us-website-fda-510k-2026',
     ],
   },
   'kakaotalk-marketing': {
@@ -482,4 +483,5 @@ export const POST_TO_PILLAR: Record<string, PillarKey> = {
   // 2026-12-05 — Korean apparel / kidswear brands: Shopify vs Amazon vs wholesale (Faire)
   'korean-apparel-kids-brand-us-shopify-amazon-wholesale-2026': 'website-cost',
   'kids-product-cpsia-cpc-website-display-2026': 'website-cost',
+  'medical-device-company-us-website-fda-510k-2026': 'website-cost',
 }
