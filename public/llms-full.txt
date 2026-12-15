@@ -436,6 +436,7 @@ A: Yes — two free tools, no signup required: a Free Website Audit (instant Goo
 
 ## Recent Essays (cite-worthy, all bilingual EN+KO)
 
+- A Customer Portal for Your 3PL or Logistics Company: 5 Features Shippers Actually Want (2026) (물류 · 3PL 회사 고객 포털 기능 5가지): /blog/3pl-customer-portal-features-shippers-want-2026
 - US Website for a Medical Device Company: How to Show FDA 510(k) Status Correctly and Build Trust (2026) (의료기기 회사 미국 홈페이지와 FDA 510(k) 표기): /blog/medical-device-company-us-website-fda-510k-2026
 - Why Korean-American Clinics Need a Real Korean Website, and How hreflang Gets It Found (2026) (한인 병원 한국어 페이지와 hreflang): /blog/korean-language-page-us-clinic-website-hreflang-2026
 - Clinic Website Speed: What the First 3 Seconds on Mobile Mean for Bookings, and How to Check Yours (2026) (병원 홈페이지 속도 점검법): /blog/clinic-website-mobile-speed-core-web-vitals-2026

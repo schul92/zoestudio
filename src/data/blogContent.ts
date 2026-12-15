@@ -43,6 +43,294 @@ export interface BlogPost {
 }
 
 const allBlogPosts: BlogPost[] = [
+  // 2026-12-15 — 3PL customer portal: five features shippers want. Sources read today: Inside Logistics (Oct 10, 2025) and FleetOwner (Oct 15, 2025) coverage of the 2026 Annual Third-Party Logistics Study (NTT DATA, Penn State, Penske): 90% of shippers say tech capabilities are a key factor when selecting a 3PL; 61% of 3PLs cite end-to-end visibility; shippers "increasingly expect high levels of visibility and data-driven insights."
+  {
+    slug: "3pl-customer-portal-features-shippers-want-2026",
+    date: "2026-12-15",
+    updatedDate: "2026-12-15",
+    readTime: 8,
+    category: { en: "B2B & Logistics", ko: "B2B · 물류" },
+    title: {
+      en: "A Customer Portal for Your 3PL or Logistics Company: 5 Features Shippers Actually Want (2026)",
+      ko: "물류 · 3PL 회사 고객 포털: 화주가 원하는 기능 5가지 (2026)",
+    },
+    metaDescription: {
+      en: "90% of shippers weigh tech when picking a 3PL. The five portal features that cut status calls: live inventory, order tracking, inbound ASN, clear billing, reports.",
+      ko: "화주의 90%가 3PL을 고를 때 기술 역량을 봅니다. 문의 전화를 줄이는 고객 포털 기능 5가지: 실시간 재고, 주문 추적, 입고 예정 등록, 청구 내역, 리포트.",
+    },
+    author: "Steve Song",
+    image: "/blog/3pl-customer-portal-features-shippers-want-2026.png",
+    faq: [
+      {
+        q: {
+          en: "Do small 3PLs really need a customer portal?",
+          ko: "작은 3PL 회사도 고객 포털이 꼭 필요한가요?",
+        },
+        a: {
+          en: "In the 2026 Annual Third-Party Logistics Study, 90% of shippers said technology capabilities are a key factor when they choose a 3PL. A simple portal with inventory, order status and invoices already answers most of the questions your team now handles by phone and email.",
+          ko: "2026 Annual Third-Party Logistics Study에서 화주의 90%가 3PL을 고를 때 기술 역량을 중요한 기준으로 본다고 답했습니다. 재고, 주문 상태, 청구서만 보여 주는 단순한 포털로도 지금 전화와 이메일로 받는 질문의 상당 부분을 줄일 수 있습니다.",
+        },
+      },
+      {
+        q: {
+          en: "Should we buy portal software or build our own?",
+          ko: "포털을 기성 소프트웨어로 쓸까요, 직접 만들까요?",
+        },
+        a: {
+          en: "If your warehouse management system (WMS) already includes a client portal, start there. Build a custom portal when the built-in one cannot show what your clients ask about, cannot be branded, or cannot be read in Korean by your Korean-speaking clients.",
+          ko: "지금 쓰는 창고관리시스템(WMS)에 고객 포털 기능이 있다면 그것부터 쓰세요. 화주가 자주 묻는 정보를 보여 주지 못하거나, 회사 브랜드를 넣을 수 없거나, 한국어 화주가 읽기 어렵다면 그때 맞춤 포털을 만드는 것이 맞습니다.",
+        },
+      },
+      {
+        q: {
+          en: "Does the portal have to be bilingual?",
+          ko: "포털이 꼭 한국어와 영어 둘 다 돼야 하나요?",
+        },
+        a: {
+          en: "If many of your shippers are Korean brands or Korean-American sellers, a Korean view helps the owner check things without asking a staff member to translate. Keep SKU codes, tracking numbers and carrier names the same in both languages.",
+          ko: "화주 중 한국 브랜드나 한인 셀러가 많다면 한국어 화면이 있으면 사장님이 직원에게 번역을 부탁하지 않고 직접 확인할 수 있습니다. SKU 코드, 송장번호, 운송사 이름은 두 언어에서 똑같이 두세요.",
+        },
+      },
+    ],
+    sections: {
+      ko: [
+        {
+          type: "intro",
+          content: "물류 회사나 3PL(제3자 물류, 화주 대신 보관·포장·배송을 맡는 창고 회사)을 운영하면 하루에 같은 질문을 여러 번 받습니다. '우리 재고 몇 개 남았어요?', '어제 주문 나갔어요?', '컨테이너 들어왔어요?' 직원이 시스템을 열어 확인하고 답장을 쓰는 동안 다른 일은 멈춥니다. 고객 포털은 화주가 이 답을 직접 볼 수 있게 해 주는 웹 화면입니다. 이 글은 화주가 포털에서 실제로 찾는 기능 다섯 가지를 정리합니다.",
+        },
+        { type: "h2", content: "화주는 왜 포털을 볼까요" },
+        {
+          type: "p",
+          content: "NTT DATA, 펜실베이니아 주립대(Penn State), Penske Logistics가 함께 내는 2026 Annual Third-Party Logistics Study에서 화주의 90%가 3PL을 고를 때 기술 역량을 중요한 기준으로 본다고 답했습니다. 같은 조사에서 3PL 회사의 61%가 화주들의 '처음부터 끝까지 보이는 가시성(end-to-end visibility)' 요구를 주요 과제로 꼽았습니다. 보고서는 화주가 높은 수준의 가시성과 데이터 기반 정보를 점점 더 기대한다고 적고 있습니다.",
+        },
+        {
+          type: "p",
+          content: "쉽게 말해, 화주는 물건이 지금 어디에 몇 개 있는지 언제든 보고 싶어 합니다. 창고 작업을 아무리 잘해도 그 결과가 화주 눈에 보이지 않으면 '연락이 잘 안 되는 회사'로 기억됩니다. 포털은 창고 안의 일을 화주에게 보여 주는 창문입니다.",
+        },
+        { type: "h2", content: "1. 실시간 재고 화면" },
+        {
+          type: "p",
+          content: "가장 먼저 필요한 기능입니다. 화주가 SKU(상품 코드)별로 지금 재고를 볼 수 있어야 합니다. 숫자 하나만 보여 주면 부족합니다. 화주가 실제로 알고 싶은 것은 '팔 수 있는 수량'입니다.",
+        },
+        {
+          type: "ul",
+          content: "",
+          items: [
+            "총 재고와 출고 가능 수량을 나눠서 보여 주세요. 이미 주문이 잡힌 수량, 파손이나 검수 대기 수량은 따로 표시합니다.",
+            "유통기한이나 로트 번호가 있는 상품(식품, 화장품)은 로트별 수량과 날짜를 함께 보여 주세요.",
+            "재고가 정해 둔 수준 아래로 내려가면 화주에게 이메일 알림이 가게 하면 좋습니다.",
+            "엑셀이나 CSV로 내려받는 버튼을 꼭 넣으세요. 화주 회계 담당자가 가장 많이 쓰는 기능입니다.",
+          ],
+        },
+        { type: "h2", content: "2. 주문 상태와 송장번호 추적" },
+        {
+          type: "p",
+          content: "두 번째로 많이 오는 질문은 주문 상태입니다. 주문마다 '접수, 피킹(물건 꺼내기), 포장, 출고' 같은 단계를 보여 주고, 출고되면 운송사와 송장번호를 바로 띄워 주세요. 송장번호를 누르면 운송사 추적 페이지로 넘어가게 하면 화주가 고객 문의에 바로 답할 수 있습니다.",
+        },
+        {
+          type: "p",
+          content: "주문 번호, 화주 쪽 주문 번호, 받는 사람 이름 중 무엇으로든 검색이 되어야 합니다. 화주는 자기 쇼핑몰의 주문 번호를 기억하지, 창고의 내부 번호를 기억하지 않습니다. Shopify나 아마존 같은 판매 채널과 연동되어 주문이 자동으로 들어오는 경우라면, 연동에서 실패한 주문을 화주가 볼 수 있게 표시하는 것도 중요합니다. 실패한 주문이 조용히 묻히면 배송 지연 책임이 창고로 돌아옵니다.",
+        },
+        { type: "h2", content: "3. 입고 예정 등록 (ASN)" },
+        {
+          type: "p",
+          content: "ASN(Advance Shipping Notice)은 '이런 물건이 언제 몇 박스 들어갑니다'라고 창고에 미리 알리는 문서입니다. 지금은 많은 3PL이 이것을 이메일 첨부 엑셀로 받습니다. 파일 양식이 화주마다 달라서 직원이 다시 입력해야 하고, 그 과정에서 실수가 생깁니다.",
+        },
+        {
+          type: "p",
+          content: "포털에서 화주가 직접 입고 예정을 등록하게 하세요. SKU, 수량, 박스 수, 도착 예정일, 컨테이너나 트럭 정보를 정해진 칸에 넣게 하면 창고는 미리 공간과 인력을 준비할 수 있습니다. 입고가 끝나면 예정 수량과 실제 수량을 나란히 보여 주세요. 차이가 있으면 화주가 그 자리에서 확인할 수 있어서 나중에 다툼이 줄어듭니다.",
+        },
+        {
+          type: "tip",
+          content: "한국에서 컨테이너로 물건을 들여오는 화주가 많다면 입고 화면에 컨테이너 번호 칸을 따로 두세요. 통관이 늦어질 때 화주와 창고가 같은 번호로 이야기할 수 있습니다.",
+        },
+        { type: "h2", content: "4. 이해하기 쉬운 청구 내역" },
+        {
+          type: "p",
+          content: "3PL 청구서는 항목이 많습니다. 보관료, 입고 작업비, 피킹 수수료, 포장재, 배송비, 반품 처리비가 한 장에 섞여 있습니다. 화주가 청구서를 이해하지 못하면 질문이 오고, 결제가 늦어집니다.",
+        },
+        {
+          type: "ul",
+          content: "",
+          items: [
+            "청구서를 항목별로 나눠 보여 주고, 각 항목이 어떤 주문이나 입고 건에서 나왔는지 클릭해서 볼 수 있게 하세요.",
+            "지난 청구서를 모두 PDF로 내려받을 수 있게 하세요.",
+            "계약서에 적힌 요금표를 포털에서도 볼 수 있으면 '이 금액이 왜 나왔나요'라는 질문이 줄어듭니다.",
+            "온라인 결제 링크를 붙이면 수금이 빨라집니다. 카드 수수료를 누가 낼지는 계약에서 먼저 정하세요.",
+          ],
+        },
+        { type: "h2", content: "5. 화주가 직접 뽑는 리포트" },
+        {
+          type: "p",
+          content: "화주가 매달 요청하는 리포트가 있습니다. 월별 출고 건수, 재고 회전, 반품 건수와 사유, 주문 접수부터 출고까지 걸린 시간 같은 것들입니다. 이것을 직원이 매번 만들어 보내지 말고, 포털에서 기간을 정해 직접 뽑을 수 있게 하세요.",
+        },
+        {
+          type: "p",
+          content: "출고 시간 같은 숫자는 창고 입장에서 부담스러울 수 있습니다. 하지만 화주는 어차피 자기 고객 불만으로 그 숫자를 느끼고 있습니다. 정확한 숫자를 먼저 보여 주는 회사가 분기별 미팅에서 더 편하게 이야기할 수 있습니다.",
+        },
+        { type: "h2", content: "큰 화주는 화면보다 연동을 묻습니다" },
+        {
+          type: "p",
+          content: "작은 브랜드는 포털 화면만 있어도 충분합니다. 하지만 규모가 큰 화주나 대형 유통사와 거래하는 화주는 자기 시스템과 창고 시스템이 직접 데이터를 주고받기를 원합니다. 이때 쓰는 방식이 EDI와 API입니다.",
+        },
+        {
+          type: "ul",
+          content: "",
+          items: [
+            "EDI(전자 문서 교환): 정해진 표준 양식으로 주문과 출고 정보를 주고받는 오래된 방식입니다. 창고 쪽에서는 출고 지시(940), 출고 결과(945), 재고 현황(846) 같은 문서 번호를 자주 듣게 됩니다.",
+            "API: 화주의 프로그램이 창고 시스템에 직접 '재고 알려 줘', '이 주문 출고해 줘'라고 요청하는 방식입니다. Shopify 같은 쇼핑몰 연동도 대부분 API로 돌아갑니다.",
+          ],
+        },
+        {
+          type: "p",
+          content: "처음부터 둘 다 갖출 필요는 없습니다. 다만 영업 자료와 홈페이지에 '어떤 연동이 가능한지'를 정확히 적어 두세요. 화주의 IT 담당자는 계약 전에 이 부분을 꼭 확인합니다. 답을 바로 못 하면 다른 3PL로 넘어갑니다. 포털 화면과 연동이 같은 데이터를 쓰도록 만들어야 화면과 연동 결과가 서로 다른 숫자를 보여 주는 일이 생기지 않습니다.",
+        },
+        { type: "h2", content: "포털을 만들 때 놓치기 쉬운 것" },
+        {
+          type: "ul",
+          content: "",
+          items: [
+            "권한 나누기: 화주 회사 안에서도 대표, 물류 담당, 회계 담당이 보는 화면이 달라야 합니다. 사용자별로 볼 수 있는 메뉴를 정하세요.",
+            "데이터 분리: 한 화주가 다른 화주의 재고나 주문을 절대 볼 수 없게 해야 합니다. 출시 전에 반드시 따로 점검하세요.",
+            "모바일 화면: 사장님들은 이동 중에 휴대폰으로 재고를 확인합니다. 표가 휴대폰에서도 읽히는지 확인하세요.",
+            "한국어 화면: 한국 브랜드 화주가 많다면 메뉴와 상태 이름을 한국어로도 보여 주세요. SKU와 송장번호는 그대로 둡니다.",
+            "WMS 연동: 포털 숫자는 창고관리시스템(WMS)에서 자동으로 와야 합니다. 직원이 손으로 옮기는 포털은 금방 틀린 숫자를 보여 줍니다.",
+          ],
+        },
+        { type: "h2", content: "어디서부터 시작할까요" },
+        {
+          type: "p",
+          content: "지금 쓰는 WMS에 고객 포털 기능이 들어 있다면 먼저 그것을 켜고 화주 두세 곳에 써 보게 하세요. 화주가 자주 묻는 질문을 한 달 동안 적어 두면, 기성 포털이 답하지 못하는 부분이 보입니다. 그 부분만 맞춤 화면으로 만들어도 충분한 경우가 많습니다. 회사 홈페이지에는 '고객 로그인' 버튼을 눈에 띄게 두세요. 새 화주가 회사를 비교할 때 포털이 있다는 사실 자체가 신뢰 신호가 됩니다.",
+        },
+        {
+          type: "p",
+          content: "조이루모스(Zoe Lumos)는 미국의 한인 B2B 회사를 위해 한국어와 영어 홈페이지, 고객용 웹 화면을 만듭니다.",
+        },
+        {
+          type: "cta",
+          content: "화주용 포털이나 회사 홈페이지를 점검해 보고 싶으신가요? 지금 화주들이 가장 많이 묻는 질문 목록만 있으면, 어떤 화면부터 만들지 같이 정리해 드립니다.",
+        },
+      ],
+      en: [
+        {
+          type: "intro",
+          content: "If you run a logistics company or a 3PL (a third-party logistics warehouse that stores, packs and ships for other brands), you hear the same questions all day. How many units do we have left? Did yesterday's orders ship? Has our container arrived? Every time a staff member opens the system to check and writes a reply, other work stops. A customer portal is a web screen where shippers can see those answers themselves. This post covers the five features shippers actually look for in one.",
+        },
+        { type: "h2", content: "Why shippers care about a portal" },
+        {
+          type: "p",
+          content: "In the 2026 Annual Third-Party Logistics Study, published by NTT DATA, Penn State and Penske Logistics, 90% of shippers said technology capabilities are a key factor when they select a 3PL. In the same study, 61% of 3PLs named shippers' demand for end-to-end visibility as a major driver. The report says shippers increasingly expect high levels of visibility and data-driven insights.",
+        },
+        {
+          type: "p",
+          content: "Put simply, shippers want to see where their goods are and how many they have, at any hour. A warehouse can do excellent work, but if the client cannot see it, the client remembers a company that is hard to reach. The portal is the window into your warehouse.",
+        },
+        { type: "h2", content: "1. Live inventory" },
+        {
+          type: "p",
+          content: "This comes first. Shippers need to see current stock by SKU. A single number is not enough. What they really want to know is how much they can sell.",
+        },
+        {
+          type: "ul",
+          content: "",
+          items: [
+            "Show on-hand and available quantities separately. List units already allocated to orders, damaged, or waiting for inspection on their own lines.",
+            "For products with expiration dates or lot numbers (food, cosmetics), show quantity and date by lot.",
+            "Send the shipper an email alert when stock drops below a level they set.",
+            "Add an Excel or CSV export button. The shipper's bookkeeper will use it more than anyone.",
+          ],
+        },
+        { type: "h2", content: "2. Order status and tracking numbers" },
+        {
+          type: "p",
+          content: "Order status is the second most common question. Show each order's stage, such as received, picking, packed and shipped, and once it ships, show the carrier and tracking number right away. Link the tracking number to the carrier's tracking page so the shipper can answer their own customers on the spot.",
+        },
+        {
+          type: "p",
+          content: "Search should work by your order number, the shipper's order number or the recipient's name. Shippers remember their store's order numbers, not your internal ones. If orders arrive automatically from channels like Shopify or Amazon, show the shipper any orders that failed to import. When a failed order sits quietly in a queue, the late delivery gets blamed on the warehouse.",
+        },
+        { type: "h2", content: "3. Inbound shipment notices (ASN)" },
+        {
+          type: "p",
+          content: "An ASN (Advance Shipping Notice) tells the warehouse ahead of time what is coming, how many cartons, and when. Many 3PLs still receive this as an Excel file attached to an email. Every shipper uses a different layout, staff re-type the data, and mistakes creep in.",
+        },
+        {
+          type: "p",
+          content: "Let shippers enter inbound shipments in the portal. Fixed fields for SKU, quantity, carton count, expected date and container or truck details let the warehouse plan space and labor in advance. After receiving, show expected and actual quantities side by side. When there is a difference, the shipper sees it right away, and there are fewer disputes later.",
+        },
+        {
+          type: "tip",
+          content: "If many of your shippers import containers from Korea, give the inbound screen its own container number field. When customs runs late, the shipper and the warehouse can talk about the same number.",
+        },
+        { type: "h2", content: "4. Billing that makes sense" },
+        {
+          type: "p",
+          content: "3PL invoices have a lot of lines: storage, receiving labor, pick fees, packaging, postage, returns processing. When shippers cannot follow an invoice, they ask questions and pay later.",
+        },
+        {
+          type: "ul",
+          content: "",
+          items: [
+            "Break invoices into line items, and let shippers click through to the order or receipt behind each one.",
+            "Make every past invoice downloadable as a PDF.",
+            "Show the contracted rate card in the portal. It heads off most 'why is this amount here' questions.",
+            "Add an online payment link to speed up collection. Settle in the contract who pays the card processing fee.",
+          ],
+        },
+        { type: "h2", content: "5. Reports shippers can pull themselves" },
+        {
+          type: "p",
+          content: "Shippers ask for the same reports every month: shipments per month, inventory turns, returns and reasons, and time from order to ship. Instead of having staff build them each time, let shippers choose a date range and pull them from the portal.",
+        },
+        {
+          type: "p",
+          content: "Numbers like ship time can feel uncomfortable to share. But shippers already feel those numbers through their own customers' complaints. The company that shows accurate figures first tends to have easier quarterly reviews.",
+        },
+        { type: "h2", content: "Larger shippers ask about integration, not screens" },
+        {
+          type: "p",
+          content: "For a small brand, the portal screens are enough. Larger shippers, and shippers who sell to big retailers, want their own systems to exchange data with your warehouse system directly. That happens through EDI or an API.",
+        },
+        {
+          type: "ul",
+          content: "",
+          items: [
+            "EDI (Electronic Data Interchange): an older method that sends orders and shipment data in fixed standard formats. In warehousing you will hear document numbers like the warehouse shipping order (940), warehouse shipping advice (945) and inventory advice (846).",
+            "API: the shipper's software asks your system directly, for example 'what is my stock' or 'ship this order.' Most store connections, such as Shopify, run on APIs.",
+          ],
+        },
+        {
+          type: "p",
+          content: "You do not need both on day one. But state clearly on your website and sales materials which integrations you support. The shipper's IT person will check before signing, and if you cannot answer, they move on to another 3PL. Make sure the portal and the integrations read from the same data, so the screen and the feed never show different numbers.",
+        },
+        { type: "h2", content: "Easy things to miss" },
+        {
+          type: "ul",
+          content: "",
+          items: [
+            "Roles: inside one shipper, the owner, the logistics lead and the bookkeeper need different views. Set which menus each user can see.",
+            "Data separation: one shipper must never see another shipper's inventory or orders. Test this on its own before launch.",
+            "Mobile: owners check stock on their phones between meetings. Make sure tables are readable on a phone.",
+            "Korean view: if many shippers are Korean brands, offer menus and status names in Korean too. Keep SKUs and tracking numbers unchanged.",
+            "WMS connection: portal numbers should come straight from your warehouse management system (WMS). A portal that staff update by hand soon shows wrong numbers.",
+          ],
+        },
+        { type: "h2", content: "Where to start" },
+        {
+          type: "p",
+          content: "If your current WMS includes a client portal, turn it on and have two or three shippers try it. Write down the questions shippers keep asking for a month, and you will see where the built-in portal falls short. Often a custom screen for just those gaps is enough. On your company website, put a visible Client Login button. When a new shipper compares 3PLs, the fact that you have a portal is itself a trust signal.",
+        },
+        {
+          type: "p",
+          content: "Zoe Lumos builds Korean and English websites and client-facing web tools for Korean-American B2B companies in the US.",
+        },
+        {
+          type: "cta",
+          content: "Want a second look at your shipper portal or company website? Bring a list of the questions your shippers ask most, and we will help you decide which screens to build first.",
+        },
+      ],
+    },
+  },
   // 2026-12-14 — Medical device company US website + FDA 510(k) wording. Sources read today: fda.gov Premarket Notification 510(k) page (substantial equivalence, clearance order before marketing, use FDA-assigned 510(k) number when listing), fda.gov Classify Your Medical Device (Class I-III, non-exempt I/II need 510(k), Class III PMA, about 572 or 74% of Class I exempt), fda.gov 510(k) Clearances page (database at accessdata.fda.gov pmn.cfm, notify FDA at least 90 days before marketing), fda.gov registration Important Reminders (no registration certificates; database entry does not denote approval, clearance or authorization), fda.gov U.S. Agents page (foreign establishments must identify one U.S. agent), 21 CFR 807.97 via law.cornell.edu (510(k) does not denote official approval; implying approval is misbranding), Goodwin Law 2022 analysis (FDA findings: sites calling cleared devices 'FDA approved', 'FDA Approvals' headings, certificates with disclaimers still misleading).
   {
     slug: "medical-device-company-us-website-fda-510k-2026",

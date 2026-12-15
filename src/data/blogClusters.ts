@@ -157,6 +157,7 @@ export const PILLARS = {
       'korean-apparel-kids-brand-us-shopify-amazon-wholesale-2026',
       'kids-product-cpsia-cpc-website-display-2026',
       'medical-device-company-us-website-fda-510k-2026',
+      '3pl-customer-portal-features-shippers-want-2026',
     ],
   },
   'kakaotalk-marketing': {
@@ -473,6 +474,7 @@ export const POST_TO_PILLAR: Record<string, PillarKey> = {
   'b2b-trade-show-wholesale-website-leads-las-vegas-2026': 'website-cost',
   // 2026-10-04 — B2B wholesale/import distributor credit-application + reorder portal (Memphis, TN)
   'korean-wholesale-distributor-credit-application-reorder-portal-memphis-2026': 'website-cost',
+  '3pl-customer-portal-features-shippers-want-2026': 'website-cost',
   // 2026-10-07 — custom mobile order-entry app for wholesale/trading field sales reps (Phoenix, AZ)
   'b2b-wholesale-sales-rep-order-app-phoenix-2026': 'website-cost',
   // 2026-10-16 — B2B email deliverability / domain trust (SPF, DKIM, DMARC) for Korean-American
