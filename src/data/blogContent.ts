@@ -43,6 +43,270 @@ export interface BlogPost {
 }
 
 const allBlogPosts: BlogPost[] = [
+  // 2026-12-16 — Clinic Instagram post types under Korea's Medical Service Act. Sources read today: Medical Times (2025-02-03, ID=1162255) on the Ministry's Dec 2024 「의료광고 사례 및 체크리스트」, simple visit reviews vs. treatment testimonials, sponsorship wording, info vs. ad posts; Medical Times (2026-01-26, ID=1167001) on paid-review events and Article 27(3) patient inducement; Newsis (2025-04-15) on clinic SNS under pre-review and health-center judgment; Cheongchul law firm (2025-04-10) on Article 56(2)2 and Enforcement Decree 23(1)2. Article 57 facts reused from medical-ad-pre-review-blog-instagram-naver-ads-2026.
+  {
+    slug: "clinic-instagram-medical-ad-law-safe-post-types-2026",
+    date: "2026-12-16",
+    updatedDate: "2026-12-16",
+    readTime: 8,
+    category: { en: "Industry Guide", ko: "업종별 가이드" },
+    title: {
+      en: "Running a Clinic Instagram in Korea: Post Types That Stay Within the Medical Ad Law (2026)",
+      ko: "병원 인스타그램 운영: 의료법에 걸리지 않는 게시물 유형 (2026)",
+    },
+    metaDescription: {
+      en: "Which clinic Instagram posts are safe under Korea's Medical Service Act: hours and notices, health info, reviewed ads, and what to avoid (reviews, paid posts, bait).",
+      ko: "병원 인스타그램에 올려도 되는 글과 피해야 할 글을 의료법 56조 · 57조 기준으로 나눴습니다. 진료 안내, 건강 정보, 심의 후 홍보 글, 후기 · 협찬 · 이벤트 주의점.",
+    },
+    author: "Steve Song",
+    image: "/blog/clinic-instagram-medical-ad-law-safe-post-types-2026.png",
+    faq: [
+      {
+        q: {
+          en: "Can we repost a patient's Instagram story that praises our clinic?",
+          ko: "환자가 올린 칭찬 스토리를 병원 계정에 다시 올려도 되나요?",
+        },
+        a: {
+          en: "It is safest not to. Korean legal commentary says that when a clinic picks out positive treatment experiences and shows them where anyone can see them without logging in, such as a blog or social media, it can be treated as a prohibited treatment-testimonial ad under Article 56(2)2. Reposting a patient's post puts it on your account in exactly that way.",
+          ko: "올리지 않는 편이 안전합니다. 법률 해설에 따르면 병원이 긍정적인 치료 경험담을 골라 로그인 없이 누구나 볼 수 있는 블로그나 SNS에 올리면 의료법 56조 2항 2호가 금지하는 치료경험담 광고로 볼 수 있습니다. 환자 게시물을 다시 올리는 것도 결국 병원 계정에 후기를 골라 올리는 일이 됩니다.",
+        },
+      },
+      {
+        q: {
+          en: "Is it fine if an influencer posts about us and labels it as sponsored?",
+          ko: "인플루언서가 '협찬'이라고 표시하고 올리면 괜찮은가요?",
+        },
+        a: {
+          en: "Not automatically. Commentary on the Ministry's checklist notes that when a post carries sponsorship or cost-support wording and the clinic asked for a positive review, it can count as a treatment-testimonial ad. Whether the clinic paid for an ad is not what decides it.",
+          ko: "그렇지 않습니다. 보건복지부 체크리스트를 해설한 기사에 따르면 협찬이나 비용 지원 문구가 있고 병원이 긍정적인 후기를 부탁한 정황이 있으면 치료경험담 광고로 볼 수 있습니다. 광고비를 냈는지는 판단 기준이 아닙니다.",
+        },
+      },
+      {
+        q: {
+          en: "Do posts about our opening hours need pre-review?",
+          ko: "진료시간 안내 게시물도 심의를 받아야 하나요?",
+        },
+        a: {
+          en: "No. Under Article 57(3), an ad made only of the clinic's name, address, phone number, website, departments, staff names, gender and license type, founding year, and opening days and hours is exempt from pre-review. Once you add wording that urges patients to come, that exemption no longer applies.",
+          ko: "아닙니다. 의료법 57조 3항에 따라 병원 이름, 주소, 전화번호, 홈페이지 주소, 진료과목, 의료인의 이름 · 성별 · 면허 종류, 개설 연도, 진료일과 진료시간만 담은 광고는 심의를 받지 않아도 됩니다. 여기에 내원을 권하는 말이 붙으면 면제가 아닙니다.",
+        },
+      },
+    ],
+    sections: {
+      ko: [
+        {
+          type: "intro",
+          content: "\"인스타그램은 매일 올려야 한다는데, 뭘 올려야 법에 안 걸리나요?\" 원장님과 실장님들이 자주 묻는 질문입니다. 인스타그램은 사진 한 장, 짧은 문구 하나로 빠르게 올리는 곳이라 실수도 빨리 생깁니다. 이 글은 의료법 56조(금지되는 의료광고)와 57조(사전심의), 보건복지부 해석을 다룬 법률 자료를 바탕으로 병원 인스타그램 게시물을 네 가지로 나눴습니다. 한국에서 진료하는 병원 기준이며, 법률 자문은 아닙니다.",
+        },
+        { type: "h2", content: "먼저 알아 둘 두 가지 규칙" },
+        {
+          type: "p",
+          content: "첫째, 의료법 56조는 어떤 매체에서든 쓰면 안 되는 의료광고 내용을 정합니다. 환자의 치료 경험담처럼 치료 효과를 잘못 믿게 할 수 있는 광고(2항 2호), 다른 병원과 비교하는 광고, 사실을 부풀린 광고가 여기에 들어갑니다. 둘째, 의료법 57조는 광고를 올리기 전에 협회 심의기구의 승인을 받아야 하는 매체를 정합니다. 하루 평균 이용자가 10만 명 이상인 인터넷 매체가 대상인데, 이 기준은 우리 계정이 아니라 인스타그램이라는 플랫폼 전체에 적용됩니다. 그래서 팔로워가 적은 병원 계정도 원칙적으로 심의 대상입니다.",
+        },
+        {
+          type: "p",
+          content: "심의 대상인지는 계정 전체가 아니라 게시물 하나하나로 판단합니다. 같은 계정에 올리는 글이라도 진료시간 안내와 시술 홍보는 다르게 봅니다. 보건복지부는 2024년 12월 「의료광고 사례 및 체크리스트」 개정판을 내놓았으니, 애매한 게시물은 이 자료와 관할 보건소에 확인하는 것이 좋습니다. 같은 성격의 글도 보건소마다 판단이 다를 수 있다는 보도도 있습니다.",
+        },
+        { type: "h2", content: "유형 1. 심의 없이 올릴 수 있는 병원 정보" },
+        {
+          type: "p",
+          content: "의료법 57조 3항은 아래 내용만으로 된 광고는 심의를 받지 않아도 된다고 정합니다. 인스타그램에서는 휴진 안내, 진료시간 변경, 새 의료진 합류 소식 같은 게시물이 여기에 해당할 수 있습니다.",
+        },
+        {
+          type: "ul",
+          content: "",
+          items: [
+            "병원 이름, 주소, 전화번호, 홈페이지 주소",
+            "병원이 운영하는 진료과목",
+            "소속 의료인의 이름, 성별, 면허 종류",
+            "개설 연도, 진료일과 진료시간",
+          ],
+        },
+        {
+          type: "p",
+          content: "주의할 점은 '만으로'라는 부분입니다. 휴진 안내 끝에 \"이번 기회에 검진 받으세요\" 같은 한 줄이 붙으면 내원을 권하는 광고가 되어 면제에서 벗어납니다. 안내 게시물은 안내만 담으세요.",
+        },
+        { type: "h2", content: "유형 2. 건강 정보 게시물" },
+        {
+          type: "p",
+          content: "질환 설명, 양치 방법, 자외선 차단제 바르는 순서 같은 건강 정보는 인스타그램에서 반응이 좋은 게시물입니다. 법률 자료에 따르면 일반 건강 상식이나 의학 정보를 정보 공유 목적으로 올리는 글은 일률적으로 의료광고로 보기 어렵습니다. 다만 같은 정보라도 특정 병원이나 의료인에게 환자를 끌어오려는 목적이 보이면 광고가 될 수 있습니다.",
+        },
+        {
+          type: "ul",
+          content: "",
+          items: [
+            "카드뉴스 마지막 장에 \"지금 예약하세요\", \"우리 병원만의 방법\" 같은 문구를 넣지 않습니다.",
+            "정보 게시물에 특정 시술 이름과 가격을 함께 넣지 않습니다.",
+            "출처가 있는 내용만 쓰고, 효과를 단정하는 표현(\"완치\", \"부작용 없음\")은 빼세요.",
+            "해시태그에도 같은 기준을 적용합니다. 해시태그도 게시물 문구의 일부입니다.",
+          ],
+        },
+        { type: "h2", content: "유형 3. 심의를 받은 뒤 올리는 홍보 게시물" },
+        {
+          type: "p",
+          content: "새 장비 도입, 진료 프로그램 소개, 의료진의 진료 분야를 알리는 게시물처럼 우리 병원을 권하는 글은 의료광고입니다. 인스타그램은 심의 대상 매체이므로 이런 글은 의원 · 병원이라면 대한의사협회, 치과라면 대한치과의사협회, 한의원이라면 대한한의사협회의 심의위원회 승인을 받고 올립니다. 승인받은 시안과 실제 게시물이 같아야 하고, 심의필 번호를 함께 표시합니다.",
+        },
+        {
+          type: "tip",
+          content: "홍보 게시물은 한 달 치를 모아 한 번에 심의를 신청하면 일정 관리가 쉽습니다. 승인 날짜와 심의필 번호를 표 하나에 정리해 두세요. 승인은 3년간 유효합니다.",
+        },
+        { type: "h2", content: "유형 4. 올리면 안 되는 게시물" },
+        {
+          type: "p",
+          content: "아래는 심의 여부와 관계없이 문제가 되기 쉬운 게시물입니다. 인스타그램에서 특히 자주 보이는 형태입니다.",
+        },
+        {
+          type: "ul",
+          content: "",
+          items: [
+            "환자 후기 게시와 리그램: 환자가 대가 없이 스스로 쓴 단순 방문 후기는 의료광고로 보지 않습니다. 하지만 병원이 좋은 치료 경험담을 골라 누구나 볼 수 있는 SNS에 올리면 56조 2항 2호 위반으로 볼 수 있습니다. 환자 게시물을 병원 계정에 다시 올리는 것도 같은 위험이 있습니다.",
+            "치료 전후 사진: 효과를 잘못 믿게 하거나 부풀릴 수 있어 문제가 되는 경우가 많습니다. 빼는 편이 안전합니다.",
+            "체험단 · 인플루언서 협찬: 협찬이나 비용 지원 문구가 있고 병원이 좋은 후기를 부탁했다면 치료경험담 광고로 볼 수 있습니다. 광고비를 냈는지는 기준이 아닙니다.",
+            "후기 이벤트: 선물, 포인트, 할인을 주고 후기를 쓰게 하면 위법으로 보는 해석이 있습니다. 병원이 후기 내용이나 사진을 정해 주면 위험이 더 커집니다.",
+            "가격 미끼와 할인 이벤트: 의료법 27조 3항은 본인부담금 면제나 할인, 금품 제공으로 환자를 끌어들이는 것을 막습니다. \"이번 달만 반값\" 같은 게시물은 피하세요.",
+            "\"최고\", \"1위\", \"유일\" 같은 표현과 다른 병원과의 비교. \"전문\"은 해당 과목 전문의만 쓸 수 있습니다.",
+          ],
+        },
+        { type: "h2", content: "올리기 전 3단계 점검" },
+        {
+          type: "ul",
+          content: "",
+          items: [
+            "1. 병원 정보만 있나요? 그렇다면 바로 올려도 됩니다.",
+            "2. 건강 정보인가요? 병원을 권하는 말, 시술 가격, 예약 유도 문구가 없는지 확인하고 올립니다.",
+            "3. 우리 병원을 알리는 글인가요? 유형 4의 내용을 빼고 심의를 받은 뒤 심의필 번호와 함께 올립니다.",
+          ],
+        },
+        {
+          type: "p",
+          content: "이 점검은 인스타그램 게시물뿐 아니라 스토리, 릴스 자막, 프로필 소개 문구, 하이라이트 커버에도 똑같이 적용하세요. 프로필 링크로 연결되는 홈페이지도 심의 대상은 아니지만 56조 금지 규정은 그대로 지켜야 합니다. 어떤 매체와 글이 심의 대상인지는 이 블로그의 '의료광고 사전심의' 글에 더 자세히 정리했습니다.",
+        },
+        { type: "h2", content: "이미 올린 게시물은 어떻게 하나요" },
+        {
+          type: "p",
+          content: "새 게시물만 조심해서는 부족합니다. 몇 년 전에 올린 게시물도 계정에 남아 있는 한 누구나 볼 수 있습니다. 시간을 정해 예전 게시물을 처음부터 훑어보세요. 환자 후기를 옮겨 온 게시물, 전후 사진, 할인 이벤트 게시물, 심의필 번호 없이 올린 홍보 게시물이 있다면 보관 처리하거나 지우는 것이 좋습니다. 스토리 하이라이트에 묶어 둔 예전 이벤트도 같이 확인하세요. 하이라이트는 프로필 바로 아래에 보여서 방문자가 가장 먼저 봅니다.",
+        },
+        {
+          type: "tip",
+          content: "게시물을 올리는 사람이 직원이나 대행사라면 위 3단계를 한 장짜리 표로 만들어 공유하세요. 애매한 게시물은 올리지 말고 심의위원회나 보건소에 먼저 물어보는 것이 가장 확실합니다.",
+        },
+        {
+          type: "p",
+          content: "조이루모스는 뉴저지 포트리의 웹 · 검색 스튜디오로, 병원 홈페이지와 SNS 문구를 한국어와 영어로 작성하고 의료법 56조 기준으로 점검합니다.",
+        },
+        {
+          type: "cta",
+          content: "올리려는 인스타그램 게시물이나 프로필 문구가 괜찮은지 헷갈리시면 보내 주세요. 56조 금지 표현과 심의가 필요한 부분을 표시해 돌려 드립니다.",
+        },
+      ],
+      en: [
+        {
+          type: "intro",
+          content: "\"Everyone says we should post on Instagram every day. What can we post without breaking the law?\" Clinic owners and managers in Korea ask us this a lot. Instagram is built for quick posts, one photo and a short caption, so mistakes happen quickly too. This post sorts clinic Instagram posts into four types, based on Article 56 (prohibited medical ads) and Article 57 (pre-review) of Korea's Medical Service Act and legal commentary on the Ministry of Health and Welfare's interpretations. It applies to clinics practicing in Korea and is not legal advice.",
+        },
+        { type: "h2", content: "Two rules to know first" },
+        {
+          type: "p",
+          content: "First, Article 56 lists ad content that is banned in any medium. That includes ads that could mislead people about treatment results, such as patient treatment testimonials (paragraph 2, item 2), ads comparing your clinic with others, and ads that exaggerate facts. Second, Article 57 lists the media where an ad must be approved by an association review committee before it runs. Internet media averaging 100,000 or more daily users are covered, and that test is applied to the platform as a whole, not to your account. So even a clinic account with few followers is, in principle, subject to pre-review.",
+        },
+        {
+          type: "p",
+          content: "Whether pre-review applies is judged post by post, not account by account. An opening-hours notice and a treatment promotion on the same account are treated differently. The Ministry released a revised edition of its medical ad cases and checklist in December 2024, so check unclear posts against it and with your local public health center. Reports also note that health centers do not always judge the same kind of post the same way.",
+        },
+        { type: "h2", content: "Type 1. Clinic information you can post without review" },
+        {
+          type: "p",
+          content: "Article 57(3) says an ad made only of the items below does not need pre-review. On Instagram, posts like holiday closures, changed hours or a new doctor joining can fall here.",
+        },
+        {
+          type: "ul",
+          content: "",
+          items: [
+            "Clinic name, address, phone number and website",
+            "Departments the clinic operates",
+            "Names, gender and license type of its medical staff",
+            "Year founded, and opening days and hours",
+          ],
+        },
+        {
+          type: "p",
+          content: "The key word is \"only.\" If a closure notice ends with a line like \"Use this chance to book a checkup,\" it becomes an ad urging patients to come, and the exemption no longer applies. Keep notices to the notice.",
+        },
+        { type: "h2", content: "Type 2. Health information posts" },
+        {
+          type: "p",
+          content: "Explanations of conditions, how to brush properly, or the order for applying sunscreen tend to do well on Instagram. Legal commentary says general health knowledge shared for information is hard to treat across the board as a medical ad. But the same information can become an ad if it is clearly aimed at bringing patients to a particular clinic or doctor.",
+        },
+        {
+          type: "ul",
+          content: "",
+          items: [
+            "Do not end a carousel with \"Book now\" or \"Our clinic's own method.\"",
+            "Do not put a specific treatment name and its price inside an information post.",
+            "Use only content with a source, and drop absolute claims like \"complete cure\" or \"no side effects.\"",
+            "Apply the same standard to hashtags. They are part of the post's text.",
+          ],
+        },
+        { type: "h2", content: "Type 3. Promotional posts, after review" },
+        {
+          type: "p",
+          content: "Posts that recommend your clinic, such as introducing new equipment, a treatment program or a doctor's areas of practice, are medical ads. Instagram is a covered medium, so these go to the review committee first: the Korean Medical Association for clinics and hospitals, the Korean Dental Association for dental clinics, and the Association of Korean Medicine for Korean medicine clinics. The published post must match the approved draft and show the approval number.",
+        },
+        {
+          type: "tip",
+          content: "Batch a month of promotional posts into one review application to keep the schedule manageable. Keep approval dates and numbers in one sheet. An approval is valid for three years.",
+        },
+        { type: "h2", content: "Type 4. Posts to keep off your feed" },
+        {
+          type: "p",
+          content: "These are the posts most likely to cause trouble, whether or not they went through review. They are also some of the most common on clinic Instagram accounts.",
+        },
+        {
+          type: "ul",
+          content: "",
+          items: [
+            "Posting or reposting patient reviews: a simple visit review a patient writes on their own, with nothing in return, is not treated as a medical ad. But when a clinic picks out positive treatment experiences and shows them on social media anyone can see, it can violate Article 56(2)2. Reposting a patient's post to the clinic account carries the same risk.",
+            "Before-and-after photos: they often cause problems because they can mislead or exaggerate results. Leave them out.",
+            "Sponsored reviewers and influencers: if a post carries sponsorship or cost-support wording and the clinic asked for a positive review, it can count as a testimonial ad. Whether the clinic paid for an ad is not the test.",
+            "Review events: one reading of the Ministry's interpretation is that giving gifts, points or discounts for reviews is unlawful. The risk grows if the clinic dictates what the review says or which photos it uses.",
+            "Price bait and discount events: Article 27(3) bars drawing in patients by waiving or discounting their copay or giving money or goods. Avoid posts like \"Half price this month only.\"",
+            "Words like \"best,\" \"No. 1\" or \"only,\" and comparisons with other clinics. \"Specialist\" (jeonmun) is for board-certified specialists in that field only.",
+          ],
+        },
+        { type: "h2", content: "A three-step check before posting" },
+        {
+          type: "ul",
+          content: "",
+          items: [
+            "1. Is it clinic information only? Then you can post it.",
+            "2. Is it health information? Check there is no wording recommending the clinic, no treatment prices and no booking push, then post.",
+            "3. Does it promote your clinic? Remove anything from Type 4, get it reviewed, and post it with the approval number.",
+          ],
+        },
+        {
+          type: "p",
+          content: "Apply this check to stories, Reels captions, the profile bio and highlight covers as well as feed posts. The website your profile links to is not a pre-review medium, but Article 56's bans still apply to it. Our earlier post on medical ad pre-review covers which media and posts need review in more detail.",
+        },
+        { type: "h2", content: "What about posts already on your account?" },
+        {
+          type: "p",
+          content: "Being careful with new posts is not enough. Anything still on the account, even from years ago, is visible to everyone. Set aside time to scroll back through old posts. If you find reposted patient reviews, before-and-after photos, discount events, or promotional posts without an approval number, archive or delete them. Check story highlights too, especially old events saved there. Highlights sit right under the profile, so visitors see them first.",
+        },
+        {
+          type: "tip",
+          content: "If staff or an agency post for you, turn the three steps into a one-page sheet and share it. For anything unclear, ask the review committee or your health center before posting rather than after.",
+        },
+        {
+          type: "p",
+          content: "Zoe Lumos is a web and search studio in Fort Lee, New Jersey that writes clinic website and social media copy in Korean and English and checks it against Article 56.",
+        },
+        {
+          type: "cta",
+          content: "Not sure about an Instagram post or profile line you are about to publish? Send it over. We will mark any Article 56 issues and the parts that need pre-review, and send it back.",
+        },
+      ],
+    },
+  },
   // 2026-12-15 — 3PL customer portal: five features shippers want. Sources read today: Inside Logistics (Oct 10, 2025) and FleetOwner (Oct 15, 2025) coverage of the 2026 Annual Third-Party Logistics Study (NTT DATA, Penn State, Penske): 90% of shippers say tech capabilities are a key factor when selecting a 3PL; 61% of 3PLs cite end-to-end visibility; shippers "increasingly expect high levels of visibility and data-driven insights."
   {
     slug: "3pl-customer-portal-features-shippers-want-2026",

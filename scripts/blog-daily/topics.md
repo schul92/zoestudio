@@ -20,7 +20,7 @@ Audience: doctors and clinics in Korea and the US, Korean B2B / apparel brands s
 - [x] 2026-12-13 korean-language-page-us-clinic-website-hreflang-2026 — 미국 한인 병원 홈페이지에 한국어 페이지가 필요한 이유와 hreflang
 - [x] 2026-12-14 medical-device-company-us-website-fda-510k-2026 — 의료기기 회사 미국 홈페이지: FDA 510(k) 표기와 신뢰를 주는 구성
 - [x] 2026-12-15 3pl-customer-portal-features-shippers-want-2026 — 미국 물류 · 3PL 회사 고객 포털: 화주가 원하는 기능 5가지
-- [ ] 병원 인스타그램 운영: 의료법에 걸리지 않는 게시물 유형
+- [x] 2026-12-16 clinic-instagram-medical-ad-law-safe-post-types-2026 — 병원 인스타그램 운영: 의료법에 걸리지 않는 게시물 유형
 - [ ] 홈페이지 리뉴얼 때 검색 순위를 잃지 않는 법: 301 리디렉션 체크리스트
 - [ ] 병원 구조화 데이터(Dentist · MedicalClinic 스키마) 쉽게 이해하기
 - [ ] 네이버 톡톡 · 카카오톡 채널 · 전화: 병원 상담 버튼은 무엇을 달아야 하나
