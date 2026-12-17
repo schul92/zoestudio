@@ -43,6 +43,240 @@ export interface BlogPost {
 }
 
 const allBlogPosts: BlogPost[] = [
+  // 2026-12-17 — 301 redirect checklist for a website redesign. Sources read today: Google Search Central "Site moves with URL changes" (permanent 301/308, keep redirects at least 1 year, URL mapping incl. images, don't send many old URLs to the home page (soft 404), 404/410 for removed pages, update internal links, canonical, hreflang, robots.txt/noindex, new sitemap, Change of Address only for domain/subdomain moves, a few weeks or more for medium sites, chains: redirect to final destination, ideally fewer than 3 hops) and "Redirects and Google Search" (302/303/307 temporary keep old URL; server-side most reliable; 301 does not lose PageRank). TopSkin domain-move fact reused from med-spa-website-case-study-duluth-ga. Naver Search Advisor page could not be fetched, so no Naver-specific redirect claims.
+  {
+    slug: "website-redesign-301-redirect-checklist-keep-rankings-2026",
+    date: "2026-12-17",
+    updatedDate: "2026-12-17",
+    readTime: 8,
+    category: { en: "SEO", ko: "SEO" },
+    title: {
+      en: "Redesigning Your Website Without Losing Google Rankings: A 301 Redirect Checklist (2026)",
+      ko: "홈페이지 리뉴얼 때 검색 순위를 잃지 않는 법: 301 리디렉션 체크리스트 (2026)",
+    },
+    metaDescription: {
+      en: "A plain-language 301 redirect checklist for a website redesign: map old URLs, avoid home-page redirects, update links and sitemaps, and check Search Console after launch.",
+      ko: "홈페이지 리뉴얼 후 검색 순위가 떨어지는 가장 흔한 이유는 바뀐 주소입니다. 301 리디렉션, 주소 대응표, 사이트맵, 서치 콘솔 점검까지 순서대로 정리했습니다.",
+    },
+    author: "Steve Song",
+    image: "/blog/website-redesign-301-redirect-checklist-keep-rankings-2026.png",
+    faq: [
+      {
+        q: {
+          en: "How long do we need to keep the old redirects running?",
+          ko: "옛 주소 리디렉션은 얼마나 유지해야 하나요?",
+        },
+        a: {
+          en: "Google's site-move guide says to keep redirects as long as possible, generally at least one year, and for users' sake consider keeping them indefinitely. Old links in emails, printed materials and other websites keep sending people to the old addresses for years.",
+          ko: "구글 사이트 이전 안내는 가능한 한 오래, 보통 최소 1년은 유지하라고 하고, 방문자를 생각하면 계속 유지하는 것도 고려하라고 합니다. 예전 이메일, 인쇄물, 다른 사이트에 남은 옛 링크는 몇 년 동안 계속 들어옵니다.",
+        },
+      },
+      {
+        q: {
+          en: "Can we just send every old page to the new home page?",
+          ko: "옛 페이지를 전부 새 홈페이지 첫 화면으로 보내면 안 되나요?",
+        },
+        a: {
+          en: "No. Google advises against redirecting many old URLs to one unrelated page such as the home page, because it may be treated as a soft 404, meaning the old page is treated as gone. Send each old page to the new page with the same content. If a page was removed for good, let it return 404 or 410.",
+          ko: "안 됩니다. 구글은 여러 옛 주소를 홈페이지처럼 관련 없는 한 페이지로 보내지 말라고 안내합니다. 이렇게 하면 '소프트 404', 즉 사실상 없어진 페이지로 처리될 수 있습니다. 옛 페이지는 내용이 같은 새 페이지로 보내고, 완전히 없앤 페이지는 404나 410으로 두세요.",
+        },
+      },
+      {
+        q: {
+          en: "Do we need the Change of Address tool in Google Search Console?",
+          ko: "구글 서치 콘솔의 '주소 변경 도구'를 써야 하나요?",
+        },
+        a: {
+          en: "Only if the domain or subdomain changes. Google says it is not needed for an HTTP to HTTPS move, a switch between www and non-www, or moving pages to new paths on the same domain. Most redesigns keep the same domain, so redirects and a new sitemap are what matter.",
+          ko: "도메인이나 서브도메인이 바뀔 때만 씁니다. 구글은 http에서 https로 바꾸거나, www 유무를 바꾸거나, 같은 도메인 안에서 페이지 주소만 바꾸는 경우에는 필요 없다고 안내합니다. 대부분의 리뉴얼은 도메인을 그대로 쓰므로 리디렉션과 새 사이트맵이 핵심입니다.",
+        },
+      },
+    ],
+    sections: {
+      ko: [
+        {
+          type: "intro",
+          content: "홈페이지를 새로 만들고 나서 \"예전에는 구글에서 잘 나왔는데 리뉴얼 후에 안 보여요\"라는 말을 자주 듣습니다. 디자인이 나빠서가 아니라 대부분 페이지 주소(URL)가 바뀌었기 때문입니다. 구글은 페이지를 주소 단위로 기억합니다. 주소가 바뀌었는데 옛 주소에서 새 주소로 안내해 주지 않으면, 구글은 예전 페이지가 사라졌다고 판단합니다. 이 글은 구글 검색 센터의 '사이트 이전' 공식 안내를 바탕으로, 리뉴얼 전후에 꼭 챙길 것을 순서대로 정리했습니다.",
+        },
+        { type: "h2", content: "301 리디렉션이 무엇인가요" },
+        {
+          type: "p",
+          content: "리디렉션은 옛 주소로 들어온 사람과 검색엔진을 새 주소로 자동으로 보내 주는 설정입니다. 이사 갈 때 우체국에 주소 이전 신고를 하는 것과 비슷합니다. 그중 301은 '영구 이전'이라는 뜻의 신호입니다. 구글은 301이나 308 같은 영구 리디렉션을 보면 검색 결과에 새 주소를 보여 줍니다. 반대로 302, 307 같은 임시 리디렉션은 옛 주소를 검색 결과에 남겨 둡니다. 리뉴얼처럼 다시 돌아갈 일이 없는 경우에는 301을 씁니다.",
+        },
+        {
+          type: "p",
+          content: "구글 안내에 따르면 301 같은 영구 리디렉션은 페이지가 쌓아 온 평가(PageRank)를 잃게 하지 않습니다. 그래서 리디렉션을 제대로 걸면 옛 페이지가 받던 평가가 새 페이지로 넘어갑니다. 또 리디렉션은 서버에서 거는 방식이 가장 확실하고, 자바스크립트나 메타 태그로 거는 방식은 서버 설정이 불가능할 때 쓰는 차선책입니다.",
+        },
+        { type: "h2", content: "리뉴얼 전: 주소 대응표 만들기" },
+        {
+          type: "p",
+          content: "가장 중요한 작업은 옛 주소와 새 주소를 한 줄씩 짝지은 표를 만드는 것입니다. 엑셀이나 구글 시트 하나면 충분합니다. 왼쪽 칸에 옛 주소, 오른쪽 칸에 그 내용이 옮겨 갈 새 주소를 씁니다. 구글은 옛 주소 목록을 아래 자료에서 모으라고 안내합니다.",
+        },
+        {
+          type: "ul",
+          content: "",
+          items: [
+            "기존 사이트맵: 사이트의 페이지 목록을 담은 파일로, 보통 주소 끝에 /sitemap.xml을 붙이면 볼 수 있습니다.",
+            "구글 서치 콘솔: 구글이 우리 사이트를 어떻게 보는지 알려 주는 무료 도구입니다. 실적 보고서와 링크 보고서에서 사람들이 실제로 들어오는 페이지를 확인합니다.",
+            "GA4: 구글 애널리틱스 4, 방문자 통계 도구입니다. 방문이 많은 페이지부터 표에 넣으세요.",
+            "이미지, PDF 같은 파일 주소: 진료 안내 PDF, 메뉴판 이미지처럼 검색에 노출되는 파일도 함께 옮깁니다.",
+          ],
+        },
+        {
+          type: "tip",
+          content: "새 주소를 정할 때 옛 주소를 그대로 쓸 수 있다면 가장 안전합니다. 바꿀 필요가 없는 주소는 바꾸지 마세요. 리디렉션할 페이지 수가 줄어들수록 실수도 줄어듭니다.",
+        },
+        { type: "h2", content: "하지 말아야 할 세 가지" },
+        {
+          type: "ul",
+          content: "",
+          items: [
+            "모든 옛 주소를 홈페이지 첫 화면으로 보내기: 구글은 많은 옛 주소를 관련 없는 한 페이지로 보내지 말라고 합니다. 이렇게 하면 '소프트 404'로 처리될 수 있습니다. 겉으로는 페이지가 열리지만 구글은 사실상 없는 페이지로 본다는 뜻입니다.",
+            "리디렉션을 여러 번 이어 붙이기: A에서 B로, B에서 C로 가는 식의 연결을 '리디렉션 체인'이라고 합니다. 구글은 처음부터 최종 주소로 바로 보내라고 하며, 어쩔 수 없더라도 3단계를 넘지 않는 것이 좋다고 안내합니다. 예전 리뉴얼 때 걸어 둔 리디렉션이 있다면 이번에 함께 정리하세요.",
+            "임시 리디렉션(302)으로 걸어 두기: 일부 홈페이지 빌더는 기본값이 302인 경우가 있습니다. 설정 화면에서 '영구(301)'인지 꼭 확인하세요.",
+          ],
+        },
+        {
+          type: "p",
+          content: "내용이 겹치던 페이지 여러 개를 새 사이트에서 한 페이지로 합치는 것은 괜찮습니다. 예를 들어 비슷한 안내 페이지 세 개를 하나로 합쳤다면 세 주소 모두 그 새 페이지로 보내면 됩니다. 완전히 없앤 페이지는 억지로 보내지 말고 404(페이지 없음)나 410(영구 삭제)으로 두는 것이 구글 안내입니다.",
+        },
+        { type: "h2", content: "오픈 당일: 함께 바꿔야 할 것들" },
+        {
+          type: "ul",
+          content: "",
+          items: [
+            "사이트 안의 링크: 메뉴, 본문, 버튼이 옛 주소를 가리키고 있으면 새 주소로 바꿉니다. 리디렉션이 있어도 내부 링크는 새 주소로 바로 연결되는 것이 좋습니다.",
+            "canonical 태그: 여러 주소 중 '이 페이지의 대표 주소'를 검색엔진에 알려 주는 표시입니다. 새 페이지마다 자기 자신의 새 주소를 가리키는지 확인합니다.",
+            "hreflang: 한국어 · 영어처럼 언어별 페이지가 있을 때 서로를 연결해 주는 표시입니다. 이중 언어 사이트라면 hreflang에 적힌 주소도 모두 새 주소로 바꿔야 합니다.",
+            "robots.txt와 noindex: 개발 중에 검색 노출을 막아 둔 설정이 오픈 후에도 남아 있는 경우가 생각보다 많습니다. 오픈 직후 꼭 지웠는지 확인하세요.",
+            "새 사이트맵 제출: 새 주소로 된 사이트맵을 만들어 구글 서치 콘솔에 제출합니다. 네이버에 등록된 사이트라면 네이버 서치어드바이저에도 새 사이트맵을 제출하세요.",
+            "외부 링크: 구글 비즈니스 프로필, 네이버 플레이스, SNS 프로필, 업체 디렉토리에 걸린 홈페이지 주소도 새 주소로 고칩니다.",
+          ],
+        },
+        { type: "h2", content: "도메인까지 바뀐다면" },
+        {
+          type: "p",
+          content: "도메인(예: 옛이름.com에서 새이름.com으로)까지 바꾸는 경우에는 구글 서치 콘솔의 '주소 변경 도구'를 함께 씁니다. 옛 도메인과 새 도메인을 모두 서치 콘솔에 소유 확인해 둬야 쓸 수 있습니다. 같은 도메인에서 페이지 주소만 바뀌거나 http에서 https로, www가 붙은 주소에서 안 붙은 주소로 바꾸는 경우에는 이 도구가 필요 없습니다. 구글은 또 한 번에 하나만 바꾸라고 권합니다. 도메인 변경과 디자인 리뉴얼을 같은 날 하면 문제가 생겼을 때 원인을 찾기 어렵습니다.",
+        },
+        { type: "h2", content: "오픈 후: 몇 주는 지켜보기" },
+        {
+          type: "p",
+          content: "구글은 중간 규모 사이트의 경우 새 주소가 검색 결과에 자리 잡기까지 몇 주 이상 걸릴 수 있고, 그동안 순위가 출렁이는 것은 정상이라고 안내합니다. 이 기간에는 아래를 확인하세요.",
+        },
+        {
+          type: "ul",
+          content: "",
+          items: [
+            "대응표에서 방문이 많던 주소 20개 정도를 직접 브라우저에 넣어 보고, 맞는 새 페이지로 가는지 확인합니다.",
+            "서치 콘솔의 'URL 검사' 기능으로 주요 페이지가 제대로 읽히는지 봅니다.",
+            "서치 콘솔 페이지 색인 보고서에서 '찾을 수 없음(404)'이 갑자기 늘었는지 봅니다. 늘었다면 빠진 리디렉션이 있다는 신호입니다.",
+            "옛 사이트맵에 대해 '리디렉션' 경고가 뜨는 것은 정상입니다. 구글도 무시해도 된다고 안내합니다.",
+            "리디렉션은 최소 1년, 가능하면 계속 유지합니다. 호스팅을 옮기면서 리디렉션 설정이 함께 사라지지 않도록 주의하세요.",
+          ],
+        },
+        { type: "h2", content: "업체에 리뉴얼을 맡긴다면 물어볼 것" },
+        {
+          type: "p",
+          content: "견적서에 '리디렉션 작업'이 들어 있는지, 주소 대응표를 오픈 전에 받아 볼 수 있는지, 오픈 후 몇 주 동안 서치 콘솔을 점검해 주는지 물어보세요. 서치 콘솔과 GA4 계정이 업체 명의가 아닌 사장님 명의인지도 이때 함께 확인하면 좋습니다. Zoe Lumos가 미국 조지아 둘루스의 TopSkin Clinic 홈페이지를 리뉴얼할 때도 도메인을 옮기면서 기존 주소가 모두 계속 작동하도록 연결했습니다.",
+        },
+        {
+          type: "cta",
+          content: "리뉴얼을 앞두고 있다면 지금 사이트의 주소 목록과 방문이 많은 페이지부터 정리해 보세요. 대응표를 혼자 만들기 어렵다면 문의해 주세요. 현재 사이트를 보고 옮겨야 할 주소를 함께 정리해 드립니다.",
+        },
+      ],
+      en: [
+        {
+          type: "intro",
+          content: "After a new website launches, we often hear: \"We used to show up on Google, and since the redesign we don't.\" The design is rarely the cause. Usually the page addresses (URLs) changed. Google remembers pages by their address. If an address changes and nothing points the old one to the new one, Google concludes the old page is gone. This checklist is based on Google Search Central's official site-move guidance and walks through what to do before, during and after a redesign.",
+        },
+        { type: "h2", content: "What a 301 redirect is" },
+        {
+          type: "p",
+          content: "A redirect automatically sends people and search engines from an old address to a new one, a bit like filing a change of address with the post office. A 301 is the signal for a permanent move. When Google sees a permanent redirect such as 301 or 308, it shows the new URL in search results. Temporary redirects such as 302 and 307 keep the old URL in results. For a redesign you won't roll back, use 301.",
+        },
+        {
+          type: "p",
+          content: "Google says 301 and other permanent redirects don't cause a loss in PageRank, so a correct redirect passes what the old page earned on to the new one. Server-side redirects are the most reliable. JavaScript or meta refresh redirects are fallbacks for when you can't change the server.",
+        },
+        { type: "h2", content: "Before launch: build a URL map" },
+        {
+          type: "p",
+          content: "The most important task is a table that pairs each old URL with its new URL. A spreadsheet is enough: old address on the left, the new address its content moves to on the right. Google suggests collecting old URLs from these places.",
+        },
+        {
+          type: "ul",
+          content: "",
+          items: [
+            "Your current sitemap: the file listing your pages, usually at /sitemap.xml.",
+            "Google Search Console: Google's free tool that shows how it sees your site. Use the Performance and Links reports to find pages people actually land on.",
+            "GA4: Google Analytics 4, your visitor statistics. Put your most-visited pages in the table first.",
+            "Images, PDFs and other files: brochures, menus or forms that appear in search should move too.",
+          ],
+        },
+        {
+          type: "tip",
+          content: "If you can keep an old URL unchanged on the new site, do. Don't change addresses that don't need changing. Fewer redirects means fewer chances for mistakes.",
+        },
+        { type: "h2", content: "Three things to avoid" },
+        {
+          type: "ul",
+          content: "",
+          items: [
+            "Sending every old URL to the home page: Google advises against redirecting many old URLs to one unrelated page. It may be treated as a soft 404, meaning the page loads but Google treats it as gone.",
+            "Chaining redirects: A to B, then B to C is a redirect chain. Google recommends redirecting straight to the final destination and, if you must chain, keeping it to no more than three hops. Clean up redirects left over from an earlier redesign at the same time.",
+            "Leaving temporary (302) redirects in place: some site builders default to 302. Check the setting says permanent (301).",
+          ],
+        },
+        {
+          type: "p",
+          content: "Merging several overlapping pages into one new page is fine. If three similar pages became one, redirect all three to it. For pages you removed for good, Google's guidance is to return a 404 (not found) or 410 (gone) rather than forcing a redirect.",
+        },
+        { type: "h2", content: "Launch day: what else to update" },
+        {
+          type: "ul",
+          content: "",
+          items: [
+            "Internal links: menus, body text and buttons that still point to old URLs should link to the new ones directly, even though the redirects exist.",
+            "Canonical tags: the tag that tells search engines which address is the main one for a page. Each new page should point to its own new URL.",
+            "hreflang: the tags that connect language versions of a page, such as Korean and English. On a bilingual site, update every hreflang URL to the new addresses.",
+            "robots.txt and noindex: settings that blocked search engines during development are often left on after launch. Remove them right away.",
+            "A new sitemap: create a sitemap of the new URLs and submit it in Google Search Console. If the site is registered with Naver, submit the new sitemap in Naver Search Advisor too.",
+            "External listings: update the website address on your Google Business Profile, Naver Place, social profiles and directories.",
+          ],
+        },
+        { type: "h2", content: "If the domain changes too" },
+        {
+          type: "p",
+          content: "If you are also moving to a new domain (for example oldname.com to newname.com), use the Change of Address tool in Google Search Console. Both the old and new domains need to be verified there. Google says the tool isn't needed for moving pages within the same domain, an HTTP to HTTPS move, or switching between www and non-www. Google also recommends changing one thing at a time. If you switch domains and redesign on the same day, it is harder to find the cause when something goes wrong.",
+        },
+        { type: "h2", content: "After launch: watch for a few weeks" },
+        {
+          type: "p",
+          content: "Google says that for a medium-sized site it can take a few weeks or more for the new URLs to show in results, and that ranking fluctuations during that time are normal. Meanwhile, check the following.",
+        },
+        {
+          type: "ul",
+          content: "",
+          items: [
+            "Type about 20 of your highest-traffic old URLs into a browser and confirm each lands on the right new page.",
+            "Use the URL Inspection tool in Search Console on your key pages.",
+            "Watch the Page indexing report for a sudden rise in Not found (404) errors. That usually means a missing redirect.",
+            "Redirect warnings on the old sitemap are normal. Google says you can ignore them.",
+            "Keep redirects for at least a year, ideally permanently. If you change hosting later, make sure the redirect rules move with the site.",
+          ],
+        },
+        { type: "h2", content: "If an agency is doing your redesign" },
+        {
+          type: "p",
+          content: "Ask whether redirect work is in the quote, whether you will see the URL map before launch, and whether they will monitor Search Console for a few weeks afterward. It is also a good moment to confirm that the Search Console and GA4 accounts are in your name, not the agency's. When Zoe Lumos rebuilt the TopSkin Clinic website in Duluth, Georgia, the domain move was set up so every old URL kept working.",
+        },
+        {
+          type: "cta",
+          content: "If a redesign is coming up, start by listing your current URLs and your most-visited pages. If building the map feels like too much, get in touch and we will review your current site and sort out which addresses need to move.",
+        },
+      ],
+    },
+  },
   // 2026-12-16 — Clinic Instagram post types under Korea's Medical Service Act. Sources read today: Medical Times (2025-02-03, ID=1162255) on the Ministry's Dec 2024 「의료광고 사례 및 체크리스트」, simple visit reviews vs. treatment testimonials, sponsorship wording, info vs. ad posts; Medical Times (2026-01-26, ID=1167001) on paid-review events and Article 27(3) patient inducement; Newsis (2025-04-15) on clinic SNS under pre-review and health-center judgment; Cheongchul law firm (2025-04-10) on Article 56(2)2 and Enforcement Decree 23(1)2. Article 57 facts reused from medical-ad-pre-review-blog-instagram-naver-ads-2026.
   {
     slug: "clinic-instagram-medical-ad-law-safe-post-types-2026",

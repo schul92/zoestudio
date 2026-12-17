@@ -223,6 +223,7 @@ export const PILLARS = {
       'korean-business-web-vendor-red-flags-2026',
       'why-start-website-right-first-time-lock-in-2026',
       'buy-domain-in-your-own-name-korean-business-2026',
+      'website-redesign-301-redirect-checklist-keep-rankings-2026',
     ],
   },
 } as const
@@ -373,6 +374,7 @@ export const POST_TO_PILLAR: Record<string, PillarKey> = {
   'b2b-company-website-korean-business-credibility-2026': 'website-cost',
   'why-start-website-right-first-time-lock-in-2026': 'switching-vendor',
   'buy-domain-in-your-own-name-korean-business-2026': 'switching-vendor',
+  'website-redesign-301-redirect-checklist-keep-rankings-2026': 'switching-vendor',
   'florist-online-ordering-korean-flower-shop-2026': 'bilingual-seo',
 
   // 2026-07-15 — flagship case study (Vito's Pizza, Alpharetta GA)
