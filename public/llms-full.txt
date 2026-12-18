@@ -436,6 +436,7 @@ A: Yes — two free tools, no signup required: a Free Website Audit (instant Goo
 
 ## Recent Essays (cite-worthy, all bilingual EN+KO)
 
+- Structured Data for Clinic Websites, Explained Simply: Dentist and MedicalClinic Schema (2026) (병원 구조화 데이터 쉽게 이해하기): /blog/clinic-structured-data-dentist-medicalclinic-schema-2026
 - Redesigning Your Website Without Losing Google Rankings: A 301 Redirect Checklist (2026) (홈페이지 리뉴얼 301 리디렉션 체크리스트): /blog/website-redesign-301-redirect-checklist-keep-rankings-2026
 - Running a Clinic Instagram in Korea: Post Types That Stay Within the Medical Ad Law (2026) (병원 인스타그램 의료법 게시물 유형): /blog/clinic-instagram-medical-ad-law-safe-post-types-2026
 - A Customer Portal for Your 3PL or Logistics Company: 5 Features Shippers Actually Want (2026) (물류 · 3PL 회사 고객 포털 기능 5가지): /blog/3pl-customer-portal-features-shippers-want-2026

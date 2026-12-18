@@ -22,7 +22,7 @@ Audience: doctors and clinics in Korea and the US, Korean B2B / apparel brands s
 - [x] 2026-12-15 3pl-customer-portal-features-shippers-want-2026 — 미국 물류 · 3PL 회사 고객 포털: 화주가 원하는 기능 5가지
 - [x] 2026-12-16 clinic-instagram-medical-ad-law-safe-post-types-2026 — 병원 인스타그램 운영: 의료법에 걸리지 않는 게시물 유형
 - [x] 2026-12-17 website-redesign-301-redirect-checklist-keep-rankings-2026 — 홈페이지 리뉴얼 때 검색 순위를 잃지 않는 법: 301 리디렉션 체크리스트
-- [ ] 병원 구조화 데이터(Dentist · MedicalClinic 스키마) 쉽게 이해하기
+- [x] 2026-12-18 clinic-structured-data-dentist-medicalclinic-schema-2026 — 병원 구조화 데이터(Dentist · MedicalClinic 스키마) 쉽게 이해하기
 - [ ] 네이버 톡톡 · 카카오톡 채널 · 전화: 병원 상담 버튼은 무엇을 달아야 하나
 - [ ] 한국 본사 · 미국 지사 홈페이지: 한 사이트로 갈까 두 사이트로 갈까
 - [ ] 병원 마케팅 대행사 계약 전에 확인할 것: 계정 소유권 · 리포트 · 해지 조건

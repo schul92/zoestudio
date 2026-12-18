@@ -43,6 +43,254 @@ export interface BlogPost {
 }
 
 const allBlogPosts: BlogPost[] = [
+  // 2026-12-18 — Clinic structured data (Dentist / MedicalClinic). Sources read today: Google Search Central "Local business (LocalBusiness) structured data" (required name + address; recommended telephone, url, geo, openingHoursSpecification, department; use the most specific LocalBusiness subtype; several types allowed as an array; validFrom/validThrough for seasonal hours; closed all day = 00:00–00:00; no guarantee of display), "General structured data guidelines" (JSON-LD recommended; don't mark up content not visible to readers; must be a true representation of page content; no guarantee even if Rich Results Test passes), "Review snippet" guidelines (if the entity controls reviews about itself, its LocalBusiness/Organization pages are ineligible for star review feature, incl. embedded Google/Facebook review widgets), intro page (Rich Results Test, URL Inspection, Rich result status reports). schema.org Dentist and MedicalClinic pages (hierarchy under LocalBusiness/MedicalBusiness/MedicalOrganization; MedicalClinic availableService, medicalSpecialty). Article 56/57(3) facts reused from clinic-instagram-medical-ad-law-safe-post-types-2026.
+  {
+    slug: "clinic-structured-data-dentist-medicalclinic-schema-2026",
+    date: "2026-12-18",
+    updatedDate: "2026-12-18",
+    readTime: 8,
+    category: { en: "SEO", ko: "SEO" },
+    title: {
+      en: "Structured Data for Clinic Websites, Explained Simply: Dentist and MedicalClinic Schema (2026)",
+      ko: "병원 구조화 데이터 쉽게 이해하기: Dentist · MedicalClinic 스키마 (2026)",
+    },
+    metaDescription: {
+      en: "What structured data is, when to use Dentist or MedicalClinic schema, which fields Google requires, why reviews stay out, and how to test it after launch.",
+      ko: "병원 홈페이지 구조화 데이터를 원장님 눈높이로 정리했습니다. Dentist · MedicalClinic 고르는 법, 구글 필수 항목, 후기 · 별점을 넣으면 안 되는 이유, 확인 방법까지.",
+    },
+    author: "Steve Song",
+    image: "/blog/clinic-structured-data-dentist-medicalclinic-schema-2026.png",
+    faq: [
+      {
+        q: {
+          en: "Will structured data raise our clinic in Google rankings?",
+          ko: "구조화 데이터를 넣으면 검색 순위가 올라가나요?",
+        },
+        a: {
+          en: "Do not count on it. Google says it does not guarantee that structured data will show up in search results, even when the markup passes the Rich Results Test. What it does is state your clinic's name, address, phone number and hours in a format Google reads directly, so the details it shows are less likely to be wrong.",
+          ko: "순위를 올리는 수단으로 기대하지 않는 편이 맞습니다. 구글은 코드를 올바르게 넣고 리치 결과 테스트를 통과해도 검색 결과에 표시된다고 보장하지 않는다고 밝힙니다. 구조화 데이터의 역할은 병원 이름, 주소, 전화번호, 진료 시간을 구글이 바로 읽는 형식으로 알려 주는 것입니다. 그래서 구글이 잘못된 정보를 보여 줄 가능성이 줄어듭니다.",
+        },
+      },
+      {
+        q: {
+          en: "Can we put our Google review star rating into the website's structured data?",
+          ko: "구글 리뷰 별점을 홈페이지 구조화 데이터에 넣어도 되나요?",
+        },
+        a: {
+          en: "No. Google's review snippet guidelines say that when a business controls the reviews about itself, its pages using LocalBusiness or Organization markup are not eligible for review stars. That includes reviews shown through an embedded Google or Facebook review widget. For clinics advertising in Korea, Article 56 of the Medical Service Act also bans treatment testimonials.",
+          ko: "넣지 마세요. 구글 리뷰 스니펫 지침은 업체가 자기 후기를 직접 관리하는 경우 LocalBusiness나 Organization 구조화 데이터를 쓴 페이지는 별점 표시 대상이 아니라고 밝힙니다. 구글이나 페이스북 리뷰 위젯을 홈페이지에 붙인 경우도 포함됩니다. 한국에서 광고하는 병원이라면 의료법 56조가 치료경험담 광고도 금지합니다.",
+        },
+      },
+      {
+        q: {
+          en: "Our hours changed. What do we need to update?",
+          ko: "진료 시간이 바뀌면 무엇을 고쳐야 하나요?",
+        },
+        a: {
+          en: "Three places at once: the hours shown on the website, the hours in the structured data code, and your Google Business Profile (plus Naver Place if you use it). Google's guidelines say structured data must match what visitors see on the page, so the code and the screen should never disagree.",
+          ko: "세 곳을 함께 고치세요. 홈페이지 화면의 진료 시간, 구조화 데이터 코드의 진료 시간, 구글 비즈니스 프로필입니다. 네이버 플레이스를 쓴다면 그곳도 같이 바꿉니다. 구글 지침은 구조화 데이터가 방문자가 보는 화면 내용과 같아야 한다고 정하고 있어서, 코드와 화면이 서로 다르면 안 됩니다.",
+        },
+      },
+    ],
+    sections: {
+      ko: [
+        {
+          type: "intro",
+          content: "구글에서 병원 이름을 검색하면 주소, 전화번호, 진료 시간이 한눈에 정리되어 나올 때가 있습니다. 구글은 업체 정보를 여러 곳에서 모으는데, 그중 하나가 홈페이지에 넣는 구조화 데이터입니다. 이 글은 개발자가 아닌 원장님이 구조화 데이터가 무엇인지, 병원 홈페이지에 무엇을 넣고 무엇을 빼야 하는지 판단할 수 있도록 정리했습니다.",
+        },
+        { type: "h2", content: "구조화 데이터란 무엇인가요" },
+        {
+          type: "p",
+          content: "홈페이지 글은 사람이 읽기 좋게 쓰여 있습니다. 사람은 페이지 아래쪽 숫자를 보고 전화번호라는 것을 바로 압니다. 검색엔진은 그 숫자가 전화번호인지, 팩스 번호인지, 사업자 번호인지 추측해야 합니다.",
+        },
+        {
+          type: "p",
+          content: "구조화 데이터는 같은 정보를 검색엔진이 읽는 정해진 형식으로 한 번 더 적어 둔 코드입니다. '이 병원의 이름은 무엇, 주소는 무엇, 전화번호는 무엇'처럼 항목마다 이름표를 붙여 둡니다. 방문자 화면에는 보이지 않고 페이지 코드 안에 들어갑니다.",
+        },
+        {
+          type: "p",
+          content: "항목 이름은 schema.org라는 공용 사전을 따릅니다. 구글, 빙 같은 검색엔진이 함께 쓰는 단어장이라고 생각하시면 됩니다. 작성 방식은 몇 가지가 있는데, 구글은 JSON-LD를 권장합니다. JSON-LD는 페이지 안에 따로 넣는 짧은 코드 묶음이라 홈페이지 디자인을 건드리지 않고 넣고 고칠 수 있습니다.",
+        },
+        { type: "h2", content: "Dentist와 MedicalClinic, 어느 쪽을 고르나요" },
+        {
+          type: "p",
+          content: "schema.org에는 업종별 유형이 있습니다. 치과용 Dentist, 의원과 클리닉용 MedicalClinic이 대표적입니다. 두 유형 모두 지역 업체를 뜻하는 LocalBusiness와 의료 기관을 뜻하는 MedicalOrganization 아래에 있습니다. 구글은 해당하는 유형 중 가장 구체적인 것을 쓰라고 안내합니다. 그냥 LocalBusiness라고 적는 것보다 Dentist라고 적는 편이 병원의 성격을 더 정확히 알려 줍니다.",
+        },
+        {
+          type: "ul",
+          content: "",
+          items: [
+            "치과: Dentist",
+            "피부과, 내과, 한의원 등 일반 의원: MedicalClinic",
+            "성격이 둘 이상인 곳: 구글은 유형을 목록으로 여러 개 적는 방식을 허용합니다.",
+            "진료과: MedicalClinic에는 medicalSpecialty(진료 분야)와 availableService(제공하는 진료) 항목이 있어 따로 적을 수 있습니다.",
+          ],
+        },
+        { type: "h2", content: "꼭 넣을 것, 넣으면 좋은 것" },
+        {
+          type: "p",
+          content: "구글의 로컬 비즈니스 구조화 데이터 문서는 필수 항목을 두 가지로 정합니다. 병원 이름(name)과 주소(address)입니다. 이 두 가지가 없으면 리치 결과(검색 결과에 정보가 더 풍부하게 나오는 표시) 대상이 되지 않습니다. 그 밖에 구글이 권장하는 항목 중 병원에 맞는 것은 다음과 같습니다.",
+        },
+        {
+          type: "ul",
+          content: "",
+          items: [
+            "telephone: 대표 전화번호",
+            "url: 홈페이지 주소",
+            "geo: 병원 위치의 위도와 경도",
+            "openingHoursSpecification: 요일별 진료 시작 시간과 마감 시간",
+            "department: 한 건물 안에 진료 시간이 다른 부서가 있을 때 부서별 정보",
+          ],
+        },
+        {
+          type: "p",
+          content: "진료 시간은 요일마다 적습니다. 구글 문서에 따르면 하루 종일 휴진인 날은 시작과 마감을 모두 00:00으로 적습니다. 연말이나 명절처럼 특정 기간에만 바뀌는 시간은 validFrom(시작일)과 validThrough(종료일)를 붙여 따로 적을 수 있습니다. 이 두 항목이 없으면 1년 내내 같은 시간으로 봅니다.",
+        },
+        { type: "h2", content: "화면, 코드, 프로필이 같아야 합니다" },
+        {
+          type: "p",
+          content: "구글 지침에서 가장 중요한 원칙은 구조화 데이터가 페이지 내용을 그대로 반영해야 한다는 것입니다. 방문자가 볼 수 없는 내용은 코드에 넣지 말라고 분명히 적혀 있습니다. 예를 들어 화면에는 토요일 휴진이라고 써 두고 코드에는 토요일 진료로 남아 있으면 지침에 맞지 않습니다.",
+        },
+        {
+          type: "p",
+          content: "그래서 진료 시간이나 전화번호가 바뀌면 홈페이지 화면, 구조화 데이터, 구글 비즈니스 프로필을 같은 날 함께 고치는 것이 좋습니다. 네이버 플레이스를 운영한다면 그곳도 같이 맞춰 두세요. 병원 이름, 주소, 전화번호는 모든 곳에서 한 글자까지 같게 쓰는 것이 기본입니다.",
+        },
+        { type: "h2", content: "넣으면 안 되는 것: 후기와 별점" },
+        {
+          type: "p",
+          content: "구조화 데이터에는 aggregateRating(평균 별점)과 review(후기) 항목도 있습니다. 병원은 이 항목을 쓰지 않는 것이 맞습니다. 구글 리뷰 스니펫 지침에 따르면 업체가 자기 후기를 직접 관리하는 경우, LocalBusiness나 Organization 구조화 데이터를 쓴 페이지는 별점 표시 대상이 아닙니다. 홈페이지에 구글 리뷰 위젯을 붙여 후기를 보여 주는 경우도 여기에 포함됩니다.",
+        },
+        {
+          type: "p",
+          content: "한국에서 광고하는 병원이라면 법도 같은 방향입니다. 의료법 56조는 치료경험담 광고를 금지하고, 홈페이지도 이 조항이 적용되는 곳입니다. 병원 이름이나 설명 항목에 '최고', '1위' 같은 표현을 넣는 것도 피하세요. '전문'이라는 말은 전문의 자격이 있는 경우에만 쓸 수 있습니다. 코드라서 사람이 안 본다고 생각하기 쉽지만, 검색엔진이 읽어서 검색 결과에 보여 줄 수 있는 내용입니다.",
+        },
+        {
+          type: "tip",
+          content: "의료법 57조 3항은 병원 이름, 주소, 전화번호, 홈페이지 주소, 진료과목, 의료인의 이름 · 성별 · 면허 종류, 개설 연도, 진료일과 진료시간만 담은 광고는 심의를 받지 않아도 된다고 정합니다. 구조화 데이터에 넣을 기본 정보도 대부분 이 범위 안에 있습니다. 이 목록을 기준으로 삼으면 무엇을 넣을지 고르기 쉽습니다.",
+        },
+        { type: "h2", content: "넣은 뒤 확인하는 방법" },
+        {
+          type: "ul",
+          content: "",
+          items: [
+            "리치 결과 테스트(Rich Results Test): 구글이 제공하는 무료 도구입니다. 페이지 주소를 넣으면 구조화 데이터를 제대로 읽는지, 빠진 필수 항목이 있는지 알려 줍니다.",
+            "구글 서치 콘솔 URL 검사: 서치 콘솔은 구글에 사이트를 등록하고 검색 상태를 보는 무료 도구입니다. URL 검사로 구글이 실제로 페이지를 어떻게 보는지 확인합니다.",
+            "서치 콘솔 리치 결과 보고서: 오픈 후 몇 주 동안 오류가 생긴 페이지가 없는지 살펴봅니다.",
+          ],
+        },
+        {
+          type: "p",
+          content: "테스트를 통과했다고 검색 결과에 바로 표시되는 것은 아닙니다. 구글은 올바르게 넣은 구조화 데이터도 표시를 보장하지 않는다고 밝힙니다. 그래도 정확한 정보를 검색엔진이 읽는 형식으로 알려 두는 일은 한 번 해 두면 오래 쓰는 기본 작업입니다.",
+        },
+        {
+          type: "p",
+          content: "조이루모스는 뉴저지 포트리의 웹 · 검색 스튜디오로, 병원 홈페이지를 만들 때 Dentist · MedicalClinic 구조화 데이터와 hreflang(언어별 페이지를 검색엔진에 알려 주는 설정)을 함께 넣고 점검합니다.",
+        },
+        {
+          type: "cta",
+          content: "우리 병원 홈페이지에 구조화 데이터가 들어가 있는지, 화면 정보와 맞는지 궁금하시면 홈페이지 주소를 보내 주세요. 빠진 항목과 고칠 부분을 정리해 드립니다.",
+        },
+      ],
+      en: [
+        {
+          type: "intro",
+          content: "Search for a clinic by name on Google and you will often see its address, phone number and hours laid out in one place. Google gathers business details from several sources, and one of them is the structured data on your website. This post explains, for clinic owners who are not developers, what structured data is and what should and should not go into it.",
+        },
+        { type: "h2", content: "What is structured data?" },
+        {
+          type: "p",
+          content: "Website text is written for people. A person sees a number at the bottom of the page and knows it is the phone number. A search engine has to guess whether that number is a phone, a fax or a tax ID.",
+        },
+        {
+          type: "p",
+          content: "Structured data repeats the same information in a fixed format that search engines read. Each item gets a label: this is the clinic's name, this is the address, this is the phone number. Visitors do not see it. It sits in the page code.",
+        },
+        {
+          type: "p",
+          content: "The labels come from schema.org, a shared vocabulary used by search engines such as Google and Bing. There are a few ways to write it, and Google recommends JSON-LD. JSON-LD is a short block of code placed inside the page, so it can be added or edited without touching the design.",
+        },
+        { type: "h2", content: "Dentist or MedicalClinic: which one?" },
+        {
+          type: "p",
+          content: "schema.org has types for different kinds of business. Dentist is the one for dental practices, and MedicalClinic covers clinics and medical offices. Both sit under LocalBusiness (a local business) and MedicalOrganization (a healthcare organization). Google asks you to use the most specific type that fits. Saying Dentist tells Google more than a generic LocalBusiness does.",
+        },
+        {
+          type: "ul",
+          content: "",
+          items: [
+            "Dental practice: Dentist",
+            "Dermatology, internal medicine, Korean medicine and other clinics: MedicalClinic",
+            "A practice that fits more than one type: Google accepts several types listed together.",
+            "Specialties: MedicalClinic has medicalSpecialty and availableService properties, so you can state these separately.",
+          ],
+        },
+        { type: "h2", content: "What to include" },
+        {
+          type: "p",
+          content: "Google's local business structured data documentation lists two required properties: the clinic's name and address. Without them the page is not eligible for rich results (the richer listings some pages get in search). Of Google's recommended properties, these fit a clinic:",
+        },
+        {
+          type: "ul",
+          content: "",
+          items: [
+            "telephone: main phone number",
+            "url: website address",
+            "geo: latitude and longitude of the clinic",
+            "openingHoursSpecification: opening and closing time for each day",
+            "department: details for a department in the same building that keeps different hours",
+          ],
+        },
+        {
+          type: "p",
+          content: "Hours are listed day by day. According to Google, a day the clinic is closed all day uses 00:00 for both opening and closing. Hours that change for a set period, such as the holidays, can be added with validFrom and validThrough dates. Without those two properties, hours are treated as valid all year.",
+        },
+        { type: "h2", content: "The page, the code and your profile must match" },
+        {
+          type: "p",
+          content: "The core rule in Google's guidelines is that structured data must be a true representation of the page. Google says plainly not to mark up content that visitors cannot see. If the page says you are closed on Saturdays while the code still lists Saturday hours, that breaks the guidelines.",
+        },
+        {
+          type: "p",
+          content: "So when your hours or phone number change, update the website, the structured data and your Google Business Profile on the same day. If you have a Naver Place listing, update it too. Your name, address and phone number should match character for character everywhere.",
+        },
+        { type: "h2", content: "What to leave out: reviews and ratings" },
+        {
+          type: "p",
+          content: "Structured data also has aggregateRating and review properties. Clinics should not use them. Google's review snippet guidelines say that when a business controls the reviews about itself, its pages using LocalBusiness or Organization markup are not eligible for review stars. That includes reviews shown through an embedded Google review widget.",
+        },
+        {
+          type: "p",
+          content: "For clinics advertising in Korea, the law points the same way. Article 56 of the Medical Service Act bans treatment testimonials in ads, and it applies to websites. Keep words like 'best' or 'No. 1' out of the name and description fields, and use 'specialist' only where the doctor holds that license. Code is easy to think of as hidden, but search engines read it and may show it in results.",
+        },
+        {
+          type: "tip",
+          content: "Under Article 57(3), an ad made only of the clinic's name, address, phone number, website, departments, staff names, gender and license type, founding year, and opening days and hours is exempt from pre-review. Most of the basic facts that belong in structured data fall within that list, which makes it a useful guide for what to include.",
+        },
+        { type: "h2", content: "How to check it after launch" },
+        {
+          type: "ul",
+          content: "",
+          items: [
+            "Rich Results Test: a free Google tool. Enter a page address and it shows whether Google can read the structured data and whether any required property is missing.",
+            "URL Inspection in Google Search Console: Search Console is Google's free tool for registering a site and watching its search status. URL Inspection shows how Google actually sees the page.",
+            "Rich result reports in Search Console: check them for a few weeks after launch for pages with errors.",
+          ],
+        },
+        {
+          type: "p",
+          content: "Passing the test does not mean the details will appear in search right away. Google says it does not guarantee display, even for correct markup. Still, stating accurate facts in a format search engines read is basic work that keeps paying off once it is done.",
+        },
+        {
+          type: "p",
+          content: "Zoe Lumos is a web and search studio in Fort Lee, New Jersey that adds and checks Dentist and MedicalClinic structured data, along with hreflang (the setting that tells search engines which language each page is in), when it builds clinic websites.",
+        },
+        {
+          type: "cta",
+          content: "Want to know whether your clinic website has structured data and whether it matches what the page shows? Send us the address. We will list what is missing and what to fix.",
+        },
+      ],
+    },
+  },
   // 2026-12-17 — 301 redirect checklist for a website redesign. Sources read today: Google Search Central "Site moves with URL changes" (permanent 301/308, keep redirects at least 1 year, URL mapping incl. images, don't send many old URLs to the home page (soft 404), 404/410 for removed pages, update internal links, canonical, hreflang, robots.txt/noindex, new sitemap, Change of Address only for domain/subdomain moves, a few weeks or more for medium sites, chains: redirect to final destination, ideally fewer than 3 hops) and "Redirects and Google Search" (302/303/307 temporary keep old URL; server-side most reliable; 301 does not lose PageRank). TopSkin domain-move fact reused from med-spa-website-case-study-duluth-ga. Naver Search Advisor page could not be fetched, so no Naver-specific redirect claims.
   {
     slug: "website-redesign-301-redirect-checklist-keep-rankings-2026",
