@@ -43,6 +43,252 @@ export interface BlogPost {
 }
 
 const allBlogPosts: BlogPost[] = [
+  // 2026-12-19 — Clinic consultation buttons (Naver TalkTalk / KakaoTalk Channel / phone). Sources read today: Kakao Business guide "채팅" (kakaobusiness.gitbook.io/main/channel/run/chat) and SMB guide step2/chat1: 1:1 chat set in 채널 관리자센터 > 1:1 채팅, needs 관리자 추가인증 (KakaoTalk or SMS); chat days/hours per weekday in KST; 채팅불가능 안내 메시지 sent outside hours (include days/hours if custom); 채팅 안내 메시지 auto-sent once to non-friends, ad content in it may draw a fine; chat is started by the KakaoTalk user; multiple admins can reply; chat history kept 3 years. Naver TalkTalk 파트너센터 app listing (App Store): manage 상담 시간 and profile settings. Site facts reused: naver-marketing-glossary-2026 (톡톡 = Naver chat, set in Smartplace), naver-ads-conversion-tracking-naver-analytics-2026 (Naver Booking/TalkTalk happen inside Naver, not tracked by site script; measure button clicks separately).
+  {
+    slug: "clinic-consultation-button-naver-talktalk-kakao-channel-phone-2026",
+    date: "2026-12-19",
+    updatedDate: "2026-12-19",
+    readTime: 7,
+    category: { en: "Industry Guide", ko: "업종별 가이드" },
+    title: {
+      en: "Naver TalkTalk, KakaoTalk Channel or Phone: Which Consultation Buttons Should a Clinic Website Have? (2026)",
+      ko: "네이버 톡톡 · 카카오톡 채널 · 전화: 병원 상담 버튼은 무엇을 달아야 하나 (2026)",
+    },
+    metaDescription: {
+      en: "How a clinic should choose between phone, KakaoTalk Channel chat and Naver TalkTalk buttons, set chat hours and away messages, and measure which button patients use.",
+      ko: "병원 홈페이지 상담 버튼, 전화 · 카카오톡 채널 · 네이버 톡톡 중 무엇을 달까요? 버튼 개수, 상담 시간과 부재 안내 설정, 클릭 측정, 의료법상 주의점까지 정리했습니다.",
+    },
+    author: "Steve Song",
+    image: "/blog/clinic-consultation-button-naver-talktalk-kakao-channel-phone-2026.png",
+    faq: [
+      {
+        q: {
+          en: "Should we add all three buttons: phone, KakaoTalk and TalkTalk?",
+          ko: "전화, 카카오톡, 톡톡 버튼을 모두 달아도 되나요?",
+        },
+        a: {
+          en: "Only if someone actually answers each one. A chat button that goes unanswered for a day hurts more than a missing button. Most clinics do well with phone plus one chat channel, chosen by where their patients already are. Add the second chat channel only when the staff can cover it.",
+          ko: "각 창구에 실제로 답할 사람이 있을 때만 그렇게 하세요. 하루 동안 답이 없는 채팅 버튼은 버튼이 없는 것보다 나쁩니다. 대부분의 병원은 전화와 채팅 창구 하나로 충분합니다. 채팅 창구는 환자들이 이미 쓰는 쪽으로 고르고, 직원이 감당할 수 있을 때 두 번째를 더합니다.",
+        },
+      },
+      {
+        q: {
+          en: "What happens when a patient sends a KakaoTalk message after hours?",
+          ko: "진료 시간이 끝난 뒤 카카오톡으로 문의가 오면 어떻게 되나요?",
+        },
+        a: {
+          en: "In the KakaoTalk Channel admin center you set the days and hours chat is available, in Korean time. Outside those hours Kakao sends an away message. If you write your own, Kakao's guide says to include your chat days and hours, so the patient knows when to expect a reply.",
+          ko: "카카오톡 채널 관리자센터에서 채팅 가능 요일과 시간을 한국 시간 기준으로 정할 수 있습니다. 그 시간 밖에 문의가 오면 채팅불가능 안내 메시지가 자동으로 나갑니다. 문구를 직접 쓴다면 카카오 가이드대로 채팅 가능 요일과 시간을 꼭 넣으세요. 환자가 언제 답을 받을지 알 수 있습니다.",
+        },
+      },
+      {
+        q: {
+          en: "Can our website analytics see TalkTalk conversations?",
+          ko: "홈페이지 분석 도구로 톡톡 상담 건수를 볼 수 있나요?",
+        },
+        a: {
+          en: "No. TalkTalk and Naver Booking happen inside Naver, so your website's script cannot see them. You can count clicks on the buttons on your own site as GA4 events, and check the conversations themselves in Naver's own tools.",
+          ko: "볼 수 없습니다. 톡톡과 네이버 예약은 네이버 안에서 일어나기 때문에 홈페이지 스크립트가 잡지 못합니다. 홈페이지에 있는 버튼의 클릭 수는 GA4 이벤트로 셀 수 있고, 실제 상담 내용과 건수는 네이버 쪽 관리 도구에서 확인합니다.",
+        },
+      },
+    ],
+    sections: {
+      ko: [
+        {
+          type: "intro",
+          content: "병원 홈페이지를 만들 때 원장님들이 자주 묻는 질문이 있습니다. 상담 버튼을 무엇으로 달아야 하느냐는 것입니다. 전화, 카카오톡 채널, 네이버 톡톡 중 하나만 달자니 아쉽고, 다 달자니 화면이 복잡해집니다. 이 글은 버튼을 고르는 기준, 각 창구의 설정, 그리고 어느 버튼이 실제로 쓰이는지 확인하는 방법을 정리했습니다.",
+        },
+        { type: "h2", content: "먼저 정할 것: 누가, 언제 답하나요" },
+        {
+          type: "p",
+          content: "버튼 종류보다 먼저 정할 것이 있습니다. 문의가 들어왔을 때 누가 답하느냐입니다. 환자에게 상담 버튼은 약속입니다. 누르면 답이 온다는 약속입니다. 전화는 안 받으면 환자가 바로 압니다. 채팅은 다릅니다. 메시지를 보내 놓고 몇 시간째 답이 없으면 환자는 다른 병원을 찾습니다.",
+        },
+        {
+          type: "p",
+          content: "그래서 기준은 단순합니다. 데스크 직원이 진료 시간 안에 확인할 수 있는 창구만 다세요. 버튼이 많다고 문의가 늘지는 않습니다. 확인하지 않는 창구가 하나라도 있으면 그쪽으로 온 환자를 놓칩니다.",
+        },
+        { type: "h2", content: "전화 버튼: 기본으로 둡니다" },
+        {
+          type: "p",
+          content: "전화는 거의 모든 병원에 필요합니다. 통증이 있거나 오늘 당장 진료가 필요한 환자는 채팅보다 전화를 먼저 겁니다. 나이가 있는 환자분들도 전화를 편하게 여깁니다.",
+        },
+        {
+          type: "ul",
+          content: "",
+          items: [
+            "휴대폰에서 누르면 바로 전화가 걸리게 만듭니다. 번호를 글자로만 적어 두면 환자가 번호를 외워서 다시 눌러야 합니다.",
+            "홈페이지, 네이버 플레이스, 구글 비즈니스 프로필의 번호를 똑같이 맞춥니다. 번호가 곳곳에서 다르면 환자도 검색엔진도 헷갈립니다.",
+            "점심시간과 휴진일을 버튼 근처에 적어 둡니다. 전화를 안 받는 시간을 미리 알려 주면 헛걸음이 줄어듭니다.",
+          ],
+        },
+        { type: "h2", content: "카카오톡 채널: 사진을 주고받는 상담에 편합니다" },
+        {
+          type: "p",
+          content: "카카오톡 채널은 병원이 운영하는 공식 카카오톡 계정입니다. 1:1 채팅을 켜 두면 환자가 평소 쓰는 카카오톡으로 바로 문의할 수 있습니다. 카카오 비즈니스 가이드에 따르면 1:1 채팅은 카카오톡 사용자가 먼저 시작하는 방식이고, 관리자 여러 명이 함께 답할 수 있습니다. 데스크 직원 두세 명이 나눠 맡기 좋습니다.",
+        },
+        {
+          type: "p",
+          content: "설정은 카카오톡 채널 관리자센터의 1:1 채팅 메뉴에서 합니다. 개인정보 보호 때문에 이 메뉴에 들어가려면 관리자 추가인증(카카오톡 또는 문자 인증)이 필요합니다. 병원에서 꼭 챙길 설정은 세 가지입니다.",
+        },
+        {
+          type: "ul",
+          content: "",
+          items: [
+            "채팅 가능 요일과 시간: 요일별로 정할 수 있고, 한국 시간 기준입니다. 실제 데스크 근무 시간과 맞추세요.",
+            "채팅불가능 안내 메시지: 정한 시간 밖에 문의가 오면 자동으로 나갑니다. 문구를 직접 쓴다면 카카오 가이드대로 채팅 가능 요일과 시간을 넣으세요.",
+            "채팅 안내 메시지: 채널을 추가하지 않은 사람이 처음 들어오면 한 번 자동으로 나갑니다. 카카오 가이드는 이 메시지에 광고성 내용을 넣으면 과태료 대상이 될 수 있다고 안내합니다. 인사와 상담 시간 안내 정도로 짧게 두세요.",
+          ],
+        },
+        { type: "h2", content: "네이버 톡톡: 네이버에서 병원을 찾는 환자에게 맞습니다" },
+        {
+          type: "p",
+          content: "네이버 톡톡은 네이버 안에서 손님과 채팅하는 기능입니다. 카카오톡 채널과 비슷한 역할을 합니다. 스마트플레이스(네이버 플레이스 정보를 고치는 사장님용 관리 도구)에서 예약과 함께 톡톡을 연결해 두면, 네이버 지도나 검색에서 병원을 본 환자가 그 자리에서 문의할 수 있습니다.",
+        },
+        {
+          type: "p",
+          content: "한국 환자 대부분이 네이버에서 병원을 찾는다면 톡톡을 우선하는 편이 자연스럽습니다. 환자가 앱을 바꾸지 않고 바로 묻기 때문입니다. 답변은 네이버 톡톡 파트너센터에서 하고, 휴대폰 앱도 있습니다. 앱 소개에 따르면 상담 시간과 프로필 정보도 앱에서 관리할 수 있습니다.",
+        },
+        { type: "h2", content: "우리 병원은 무엇을 달까요" },
+        {
+          type: "ul",
+          content: "",
+          items: [
+            "한국 병원, 환자가 주로 네이버에서 유입: 전화 + 네이버 톡톡. 카카오톡 채널은 소식 알림이나 재방문 환자용으로 둡니다.",
+            "한국 병원, 환자가 사진이나 서류를 자주 보내는 진료(예: 치과 상담): 전화 + 카카오톡 채널. 톡톡은 직원 여유가 있을 때 더합니다.",
+            "미국 한인 병원: 전화가 우선이고, 한국어 상담 창구로 카카오톡 채널을 더하는 경우가 많습니다. 네이버 톡톡은 한국에서 오는 환자가 많을 때 고려합니다.",
+            "직원이 한 명뿐인 작은 의원: 전화 하나와 채팅 하나. 그 이상은 답이 늦어지기 쉽습니다.",
+          ],
+        },
+        {
+          type: "p",
+          content: "화면 배치도 단순하게 하세요. 휴대폰 화면 아래에 고정된 버튼 줄 하나면 충분합니다. 버튼 이름은 전화하기, 카카오톡 상담처럼 누르면 무엇이 열리는지 알 수 있게 씁니다. 페이지마다 큰 배너로 버튼을 반복할 필요는 없습니다.",
+        },
+        { type: "h2", content: "어느 버튼이 쓰이는지 확인하는 법" },
+        {
+          type: "p",
+          content: "버튼을 단 뒤에는 실제 사용을 확인하세요. 홈페이지 안의 버튼 클릭은 GA4(구글 애널리틱스 4, 무료 방문 분석 도구)에서 이벤트로 셀 수 있습니다. 이벤트는 특정 행동이 일어날 때마다 기록되는 항목입니다. 전화 버튼, 카카오톡 버튼, 톡톡 버튼에 각각 이름을 붙여 두면 어떤 창구가 많이 쓰이는지 한눈에 보입니다.",
+        },
+        {
+          type: "p",
+          content: "단, 네이버 플레이스에서 바로 누른 톡톡이나 예약은 네이버 안에서 일어나서 홈페이지 스크립트로 잡히지 않습니다. 그 숫자는 스마트플레이스와 톡톡 파트너센터에서 따로 봅니다. 두 숫자를 한 달에 한 번 나란히 놓고 보면, 쓰이지 않는 버튼을 정리하고 바쁜 창구에 사람을 더 둘지 판단할 수 있습니다.",
+        },
+        { type: "h2", content: "채팅 상담에서도 의료법은 그대로입니다" },
+        {
+          type: "p",
+          content: "1:1 채팅 답변은 환자 한 명과 나누는 상담입니다. 하지만 채널 소식, 자동 안내 메시지, 홈페이지 버튼 옆 문구처럼 여러 사람이 보는 글은 광고로 볼 수 있습니다. 의료법 56조는 치료경험담, 시술 전후 사진, 가격을 미끼로 쓰는 광고, 최고 같은 표현을 막고 있습니다.",
+        },
+        {
+          type: "tip",
+          content: "버튼 옆 문구는 사실만 적으세요. 상담 가능 시간, 답변 예상 시간, 응급 시 전화하라는 안내면 충분합니다. 후기나 할인 문구를 버튼에 붙이지 마세요.",
+        },
+        {
+          type: "p",
+          content: "Zoe Lumos는 병원 홈페이지를 만들 때 상담 버튼 배치와 GA4 클릭 측정을 함께 설정합니다.",
+        },
+        {
+          type: "cta",
+          content: "우리 병원 홈페이지에 어떤 상담 버튼이 맞는지 궁금하시면 편하게 문의해 주세요. 지금 버튼 구성과 측정 상태를 함께 확인해 드립니다.",
+        },
+      ],
+      en: [
+        {
+          type: "intro",
+          content: "When we build clinic websites, owners often ask the same question: which consultation buttons should go on the site? Phone, KakaoTalk Channel or Naver TalkTalk. One feels like too few, all three feel cluttered. This post covers how to choose, how to set up each channel, and how to see which button patients actually use.",
+        },
+        { type: "h2", content: "Decide first: who answers, and when" },
+        {
+          type: "p",
+          content: "Before picking button types, decide who answers when a message comes in. To a patient, a consultation button is a promise that pressing it gets a reply. An unanswered phone call is obvious right away. Chat is different. If a message sits for hours with no reply, the patient moves on to another clinic.",
+        },
+        {
+          type: "p",
+          content: "So the rule is simple. Add only the channels your front desk can check during office hours. More buttons do not bring more inquiries. Any channel nobody checks loses the patients who chose it.",
+        },
+        { type: "h2", content: "Phone: keep it as the default" },
+        {
+          type: "p",
+          content: "Almost every clinic needs a phone button. Patients in pain or who need to be seen today call before they chat. Older patients are often more comfortable on the phone too.",
+        },
+        {
+          type: "ul",
+          content: "",
+          items: [
+            "Make the number tap-to-call on mobile. A number shown only as text forces the patient to memorize and redial it.",
+            "Use the same number on the website, Naver Place and Google Business Profile. Different numbers confuse both patients and search engines.",
+            "Show lunch hours and closed days near the button, so patients know when calls won't be answered.",
+          ],
+        },
+        { type: "h2", content: "KakaoTalk Channel: good for consultations with photos" },
+        {
+          type: "p",
+          content: "A KakaoTalk Channel is the clinic's official KakaoTalk account. With 1:1 chat turned on, patients can message you from the KakaoTalk app they already use. According to Kakao Business's guide, 1:1 chat is started by the KakaoTalk user, and several admins can reply. That makes it easy for two or three front-desk staff to share.",
+        },
+        {
+          type: "p",
+          content: "You set it up in the 1:1 chat menu of the KakaoTalk Channel admin center. To protect personal data, that menu requires additional admin verification by KakaoTalk or text message. Three settings matter most for a clinic.",
+        },
+        {
+          type: "ul",
+          content: "",
+          items: [
+            "Chat days and hours: set per weekday, in Korean time. Match them to your actual front-desk hours.",
+            "Away message: sent automatically when someone writes outside chat hours. If you write your own, Kakao's guide says to include your chat days and hours.",
+            "Welcome message: sent once, automatically, to people who have not added the channel on their first visit. Kakao's guide warns that advertising content in it may lead to a fine. Keep it to a greeting and your chat hours.",
+          ],
+        },
+        { type: "h2", content: "Naver TalkTalk: for patients who find you on Naver" },
+        {
+          type: "p",
+          content: "Naver TalkTalk is Naver's built-in chat, similar in role to a KakaoTalk Channel. When you connect TalkTalk along with booking in Smartplace (the owner's tool for editing your Naver Place listing), patients who find the clinic on Naver Map or search can ask a question on the spot.",
+        },
+        {
+          type: "p",
+          content: "If most of your Korean patients find you through Naver, TalkTalk is the natural first chat channel, because patients don't have to switch apps. Replies go through the Naver TalkTalk Partner Center, which also has a mobile app. Its app listing says you can manage consultation hours and profile details there.",
+        },
+        { type: "h2", content: "So which buttons should your clinic use?" },
+        {
+          type: "ul",
+          content: "",
+          items: [
+            "Clinic in Korea, patients mostly arrive via Naver: phone + Naver TalkTalk. Keep the KakaoTalk Channel for news and returning patients.",
+            "Clinic in Korea where patients often send photos or documents (dental consultations, for example): phone + KakaoTalk Channel. Add TalkTalk when staff have room.",
+            "Korean-American clinic in the US: phone first, often with a KakaoTalk Channel as the Korean-language chat option. Consider TalkTalk only if many patients come from Korea.",
+            "Small clinic with one front-desk person: one phone button and one chat button. More than that and replies slow down.",
+          ],
+        },
+        {
+          type: "p",
+          content: "Keep the layout simple too. One fixed row of buttons at the bottom of the mobile screen is enough. Label each button so patients know what opens, such as Call or KakaoTalk Chat. There is no need to repeat big button banners on every page.",
+        },
+        { type: "h2", content: "How to see which button gets used" },
+        {
+          type: "p",
+          content: "After launch, check real usage. Clicks on buttons on your own site can be counted as events in GA4 (Google Analytics 4, a free visitor analytics tool). An event is a record created each time a specific action happens. Give the phone, KakaoTalk and TalkTalk buttons their own event names and you can see at a glance which channel patients prefer.",
+        },
+        {
+          type: "p",
+          content: "TalkTalk messages or bookings started directly from Naver Place happen inside Naver, so your website's script cannot see them. Check those numbers in Smartplace and the TalkTalk Partner Center. Put both sets of numbers side by side once a month, and you can remove buttons nobody uses or add staff to a busy channel.",
+        },
+        { type: "h2", content: "Medical advertising law still applies to chat" },
+        {
+          type: "p",
+          content: "A 1:1 chat reply is a consultation with one patient. But channel posts, automatic welcome messages and the text next to your website buttons are seen by many people and can count as advertising. For clinics in Korea, Article 56 of the Medical Service Act bans treatment testimonials, before-and-after photos, prices used as bait, and claims such as best.",
+        },
+        {
+          type: "tip",
+          content: "Keep the text next to your buttons factual: chat hours, expected reply time, and a note to call in an emergency. Don't attach reviews or discount offers to the buttons.",
+        },
+        {
+          type: "p",
+          content: "When Zoe Lumos builds a clinic website, we set up the consultation buttons and GA4 click tracking together.",
+        },
+        {
+          type: "cta",
+          content: "Not sure which consultation buttons fit your clinic? Get in touch and we'll review your current buttons and tracking with you.",
+        },
+      ],
+    },
+  },
   // 2026-12-18 — Clinic structured data (Dentist / MedicalClinic). Sources read today: Google Search Central "Local business (LocalBusiness) structured data" (required name + address; recommended telephone, url, geo, openingHoursSpecification, department; use the most specific LocalBusiness subtype; several types allowed as an array; validFrom/validThrough for seasonal hours; closed all day = 00:00–00:00; no guarantee of display), "General structured data guidelines" (JSON-LD recommended; don't mark up content not visible to readers; must be a true representation of page content; no guarantee even if Rich Results Test passes), "Review snippet" guidelines (if the entity controls reviews about itself, its LocalBusiness/Organization pages are ineligible for star review feature, incl. embedded Google/Facebook review widgets), intro page (Rich Results Test, URL Inspection, Rich result status reports). schema.org Dentist and MedicalClinic pages (hierarchy under LocalBusiness/MedicalBusiness/MedicalOrganization; MedicalClinic availableService, medicalSpecialty). Article 56/57(3) facts reused from clinic-instagram-medical-ad-law-safe-post-types-2026.
   {
     slug: "clinic-structured-data-dentist-medicalclinic-schema-2026",

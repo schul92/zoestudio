@@ -437,6 +437,7 @@ A: Yes — two free tools, no signup required: a Free Website Audit (instant Goo
 
 ## Recent Essays (cite-worthy, all bilingual EN+KO)
 
+- Naver TalkTalk, KakaoTalk Channel or Phone: Which Consultation Buttons Should a Clinic Website Have? (2026) (병원 상담 버튼 고르는 법): /blog/clinic-consultation-button-naver-talktalk-kakao-channel-phone-2026
 - Structured Data for Clinic Websites, Explained Simply: Dentist and MedicalClinic Schema (2026) (병원 구조화 데이터 쉽게 이해하기): /blog/clinic-structured-data-dentist-medicalclinic-schema-2026
 - Redesigning Your Website Without Losing Google Rankings: A 301 Redirect Checklist (2026) (홈페이지 리뉴얼 301 리디렉션 체크리스트): /blog/website-redesign-301-redirect-checklist-keep-rankings-2026
 - Running a Clinic Instagram in Korea: Post Types That Stay Within the Medical Ad Law (2026) (병원 인스타그램 의료법 게시물 유형): /blog/clinic-instagram-medical-ad-law-safe-post-types-2026
