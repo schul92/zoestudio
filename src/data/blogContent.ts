@@ -43,6 +43,274 @@ export interface BlogPost {
 }
 
 const allBlogPosts: BlogPost[] = [
+  // 2026-12-20 — Korea HQ + US branch: one site or two. Sources read today: Google Search Central "Managing multi-regional and multilingual sites" (URL structure table: ccTLD clear geotargeting / expensive / one country; subdomain easy setup / different servers / users can't tell if "de" is language or country; subdirectory easy / low maintenance / harder separation; URL parameters not recommended; avoid automatic redirects; Googlebot usually crawls from the US without Accept-Language; don't use IP analysis to adapt content; translated pages are not duplicates; add links to other language versions) and "Tell Google about localized versions of your page" (hreflang: list self and all others, return links or ignored, fully qualified URLs, alternates can be on different domains, ISO 639-1 language + optional ISO 3166-1 region, no country code alone, x-default for selectors, HTML/HTTP header/sitemap equivalent). Naver Search Advisor sitemap fact reused from website-redesign-301-redirect-checklist-keep-rankings-2026.
+  {
+    slug: "korea-hq-us-branch-website-one-site-or-two-2026",
+    date: "2026-12-20",
+    updatedDate: "2026-12-20",
+    readTime: 8,
+    category: { en: "SEO", ko: "SEO" },
+    title: {
+      en: "Korean Headquarters, U.S. Branch: Should You Run One Website or Two? (2026)",
+      ko: "한국 본사 · 미국 지사 홈페이지: 한 사이트로 갈까, 두 사이트로 갈까 (2026)",
+    },
+    metaDescription: {
+      en: "One domain with /ko/ and /en/ folders, a subdomain, or a separate .com for the U.S. branch? Google's guidance on structure, hreflang and redirects, in plain terms.",
+      ko: "한국 본사와 미국 지사, 홈페이지를 하나로 합칠지 따로 만들지 고민이라면. 하위 폴더 · 서브도메인 · 국가 도메인 장단점과 hreflang, 자동 이동 주의점을 정리했습니다.",
+    },
+    author: "Steve Song",
+    image: "/blog/korea-hq-us-branch-website-one-site-or-two-2026.png",
+    faq: [
+      {
+        q: {
+          en: "Will Google see our Korean and English pages as duplicate content?",
+          ko: "한국어 페이지와 영어 페이지가 내용이 같으면 구글이 중복 콘텐츠로 보나요?",
+        },
+        a: {
+          en: "No, as long as the main content is actually translated. Google says localized versions are only treated as duplicates when the main content stays untranslated. Connect the versions with hreflang so Google shows each reader the right language.",
+          ko: "본문이 실제로 번역되어 있다면 중복으로 보지 않습니다. 구글은 본문이 번역되지 않은 채 남아 있을 때만 중복으로 본다고 안내합니다. 두 언어 페이지를 hreflang으로 연결해 두면 구글이 사람마다 맞는 언어 페이지를 보여 줍니다.",
+        },
+      },
+      {
+        q: {
+          en: "Should the site send U.S. visitors to the English page automatically?",
+          ko: "미국에서 접속하면 영어 페이지로 자동으로 보내도 되나요?",
+        },
+        a: {
+          en: "Google advises against it. Automatic redirects based on IP address or browser language can stop people and search engines from seeing every version. Googlebot usually crawls from the U.S., so it may never see your Korean pages. Show a clear language switch link on every page instead.",
+          ko: "구글은 권하지 않습니다. 접속 위치(IP)나 브라우저 언어를 보고 자동으로 보내면 사람과 검색엔진이 다른 언어 페이지를 못 보게 될 수 있습니다. 구글 검색 로봇은 주로 미국에서 접속하기 때문에 한국어 페이지를 아예 못 볼 수도 있습니다. 대신 모든 페이지에 언어 전환 링크를 눈에 띄게 두세요.",
+        },
+      },
+      {
+        q: {
+          en: "If we keep two separate domains, can they still be linked for Google?",
+          ko: "도메인을 두 개로 따로 쓰면 구글에서 서로 연결할 수 없나요?",
+        },
+        a: {
+          en: "They can. Google says hreflang alternate URLs do not need to be on the same domain. Each page must list itself and its counterpart with full URLs, and both pages must point to each other, or Google ignores the tags.",
+          ko: "연결할 수 있습니다. 구글은 hreflang으로 연결하는 페이지가 같은 도메인에 있을 필요는 없다고 안내합니다. 다만 각 페이지가 자기 자신과 상대 페이지를 전체 주소로 적고, 두 페이지가 서로를 가리켜야 합니다. 한쪽만 가리키면 구글은 그 표시를 무시합니다.",
+        },
+      },
+    ],
+    sections: {
+      ko: [
+        {
+          type: "intro",
+          content: "한국에 본사가 있고 미국에 지사나 법인을 세운 회사라면 한 번은 이 질문을 하게 됩니다. \"홈페이지를 하나로 합쳐서 한국어 · 영어로 나눌까, 아니면 미국용 사이트를 따로 만들까?\" 정답은 회사마다 다릅니다. 다만 구글은 여러 나라, 여러 언어로 운영하는 사이트에 대해 공식 안내를 내놓고 있습니다. 이 글은 그 안내를 바탕으로, 기술을 잘 모르는 대표님도 결정할 수 있도록 선택지와 기준을 정리했습니다.",
+        },
+        { type: "h2", content: "먼저 정할 것: 언어로 나누나, 나라로 나누나" },
+        {
+          type: "p",
+          content: "두 가지는 비슷해 보여도 다릅니다. 언어로 나눈다는 것은 같은 회사, 같은 제품을 한국어와 영어로 보여 준다는 뜻입니다. 나라로 나눈다는 것은 한국 고객과 미국 고객에게 파는 제품, 가격, 연락처, 회사 정보가 서로 다르다는 뜻입니다. 미국 지사가 한국 본사의 제품을 그대로 소개한다면 언어 문제에 가깝습니다. 미국 법인이 다른 제품군을 팔고 따로 영업팀을 둔다면 나라 문제에 가깝습니다. 이 구분이 아래 모든 결정의 출발점입니다.",
+        },
+        { type: "h2", content: "주소 구조 세 가지와 구글이 말하는 장단점" },
+        {
+          type: "p",
+          content: "구글 검색 센터는 여러 지역 · 여러 언어 사이트의 주소 구조를 아래처럼 비교합니다. 예시는 회사 이름을 'example'로 가정했습니다.",
+        },
+        {
+          type: "ul",
+          content: "",
+          items: [
+            "국가 도메인 (example.co.kr / example.com 두 개): 나라마다 도메인을 따로 쓰는 방식입니다. 구글은 어느 나라 대상인지 가장 분명하고 사이트를 깔끔하게 나눌 수 있다고 봅니다. 대신 비용이 더 들고, 관리할 것이 많고, 한 도메인이 한 나라만 대상으로 할 수 있다고 안내합니다.",
+            "서브도메인 (kr.example.com / us.example.com): 하나의 도메인 앞에 이름을 붙여 나누는 방식입니다. 설정이 쉽고 서버를 따로 둘 수 있습니다. 다만 방문자가 주소만 보고 그것이 언어인지 나라인지 알기 어렵다는 단점이 있습니다.",
+            "하위 폴더 (example.com/ko/ / example.com/en/): 한 사이트 안에서 폴더로 나누는 방식입니다. 설정이 쉽고 관리 부담이 가장 적습니다. 대신 서버가 하나이고, 나중에 두 사이트를 완전히 따로 떼어 내기가 더 어렵습니다.",
+          ],
+        },
+        {
+          type: "p",
+          content: "주소 끝에 ?lang=en처럼 붙여 언어를 바꾸는 방식도 있지만, 구글은 이 방식은 권하지 않는다고 분명히 적고 있습니다.",
+        },
+        { type: "h2", content: "한 사이트(하위 폴더)가 맞는 경우" },
+        {
+          type: "ul",
+          content: "",
+          items: [
+            "한국과 미국에서 같은 제품, 같은 서비스를 소개한다.",
+            "홈페이지를 관리할 사람이 한 팀, 또는 한 명이다.",
+            "새 소식이나 제품 정보를 올릴 때 두 언어를 함께 올릴 수 있다.",
+            "브랜드 이름과 도메인을 하나로 알리고 싶다.",
+          ],
+        },
+        {
+          type: "p",
+          content: "이런 회사라면 example.com/ko/와 example.com/en/처럼 하나의 도메인 안에서 나누는 방식이 가장 관리하기 쉽습니다. 수정할 곳이 한 군데이고, 디자인과 메뉴를 한 번에 바꿀 수 있습니다. 미국 지사 주소와 전화번호는 영어 페이지의 연락처와 회사 소개에 따로 적어 두면 됩니다.",
+        },
+        { type: "h2", content: "두 사이트가 맞는 경우" },
+        {
+          type: "ul",
+          content: "",
+          items: [
+            "미국 법인이 파는 제품, 가격, 인증, 배송 조건이 한국과 다르다.",
+            "미국 지사에 홈페이지를 따로 관리할 담당자나 대행사가 있다.",
+            "한국 사이트는 이미 오래 운영된 국가 도메인(.co.kr 등)을 쓰고 있고, 미국용으로 .com을 새로 쓰려 한다.",
+            "법적으로 회사가 분리되어 있어 이용약관, 개인정보 처리방침, 회사 정보 표시를 따로 해야 한다.",
+          ],
+        },
+        {
+          type: "p",
+          content: "이 경우에는 두 사이트로 나누는 것이 오히려 깔끔합니다. 다만 사이트가 두 개면 관리할 것도 두 배가 됩니다. 도메인 갱신, 호스팅, 보안 업데이트, 구글 서치 콘솔(구글이 우리 사이트를 어떻게 보는지 알려 주는 무료 도구) 계정까지 모두 따로 챙겨야 합니다. 누가 어느 사이트를 책임지는지 미리 정해 두세요.",
+        },
+        { type: "h2", content: "어느 쪽을 고르든 지켜야 할 것" },
+        {
+          type: "p",
+          content: "첫째, hreflang을 답니다. hreflang은 \"이 페이지의 한국어판은 여기, 영어판은 여기\"라고 검색엔진에 알려 주는 표시입니다. 구글 안내의 핵심 규칙은 다음과 같습니다.",
+        },
+        {
+          type: "ul",
+          content: "",
+          items: [
+            "각 페이지는 자기 자신과 다른 언어판을 모두 적어야 합니다.",
+            "두 페이지가 서로를 가리켜야 합니다. 한쪽만 가리키면 구글은 무시합니다.",
+            "주소는 https://부터 시작하는 전체 주소로 적습니다.",
+            "언어 코드는 ko, en처럼 쓰고, 나라까지 정하려면 en-US, ko-KR처럼 붙입니다. 나라 코드만 단독으로 쓸 수는 없습니다.",
+            "언어 선택 화면처럼 어느 언어에도 해당하지 않는 페이지는 x-default로 표시합니다.",
+            "도메인이 달라도 연결할 수 있습니다. 두 사이트로 나눠도 hreflang은 그대로 씁니다.",
+          ],
+        },
+        {
+          type: "p",
+          content: "둘째, 접속 위치로 자동으로 보내지 않습니다. 미국에서 들어오면 영어 페이지로, 한국에서 들어오면 한국어 페이지로 자동 이동시키는 설정은 편해 보이지만, 구글은 피하라고 안내합니다. 사람과 검색엔진이 다른 언어판을 볼 수 없게 되기 때문입니다.",
+        },
+        {
+          type: "tip",
+          content: "구글 검색 로봇은 대부분 미국에서 접속합니다. 접속 위치(IP)에 따라 내용을 바꾸는 사이트라면 구글은 미국용 화면만 보고 한국어 페이지는 찾지 못할 수 있습니다. 구글은 IP로 내용을 바꾸지 말라고 안내합니다.",
+        },
+        {
+          type: "p",
+          content: "셋째, 모든 페이지에 언어 전환 링크를 둡니다. 구글은 다른 언어판으로 가는 링크를 각 페이지에 두어 방문자가 직접 고르게 하라고 권합니다. 화면 위쪽에 'KO / EN'처럼 작게 두면 충분합니다. 넷째, 번역은 제대로 합니다. 구글은 본문이 실제로 번역되어 있으면 중복 콘텐츠로 보지 않습니다. 메뉴만 영어로 바꾸고 본문은 한국어로 둔 페이지는 이 기준에 맞지 않습니다.",
+        },
+        { type: "h2", content: "결정 전에 답해 볼 질문" },
+        {
+          type: "ul",
+          content: "",
+          items: [
+            "미국 고객에게 보여 줄 제품과 정보가 한국과 같은가, 다른가?",
+            "홈페이지를 고치고 글을 올릴 사람이 한국에 있나, 미국에 있나, 양쪽에 있나?",
+            "지금 쓰는 도메인이 이미 검색에서 잘 나오고 있나? 바꾼다면 301 리디렉션(옛 주소에서 새 주소로 영구 이동시키는 설정) 계획이 있나?",
+            "한국 고객을 위해 네이버 서치어드바이저에도 사이트를 등록할 것인가? 등록한다면 사이트맵을 어느 사이트 기준으로 낼지 정했나?",
+            "도메인, 호스팅, 서치 콘솔 계정이 회사 명의로 되어 있나?",
+          ],
+        },
+        {
+          type: "p",
+          content: "대부분의 중소기업은 관리할 사람이 많지 않기 때문에 하나의 도메인에 하위 폴더로 나누는 쪽이 부담이 적습니다. 미국 법인이 사업 내용까지 다를 때 두 사이트를 고려하면 됩니다. Zoe Lumos는 미국에 있는 한인 비즈니스와 한국 기업의 한국어 · 영어 홈페이지를 만들고, hreflang과 언어 전환 구조를 함께 설정합니다.",
+        },
+        {
+          type: "cta",
+          content: "본사와 지사 홈페이지 구조를 정하지 못했다면, 지금 쓰는 도메인과 미국 지사의 사업 내용을 알려 주세요. 한 사이트와 두 사이트 중 어떤 구조가 관리하기 쉬운지 함께 정리해 드립니다.",
+        },
+      ],
+      en: [
+        {
+          type: "intro",
+          content: "Any company with headquarters in Korea and a branch or subsidiary in the U.S. eventually asks: \"Do we keep one website split into Korean and English, or build a separate site for the U.S.?\" The right answer depends on the company. Google does publish official guidance for sites that serve several countries and languages, and this post uses it to lay out the options and the questions that decide them, in terms a non-technical owner can work with.",
+        },
+        { type: "h2", content: "First decide: are you splitting by language or by country?" },
+        {
+          type: "p",
+          content: "They sound alike but they are different. Splitting by language means showing the same company and the same products in Korean and in English. Splitting by country means Korean and U.S. customers see different products, prices, contacts or company details. If the U.S. branch presents the headquarters' products as they are, it is mostly a language question. If the U.S. entity sells a different line with its own sales team, it is a country question. Every decision below starts here.",
+        },
+        { type: "h2", content: "Three URL structures and what Google says about each" },
+        {
+          type: "p",
+          content: "Google Search Central compares URL structures for multi-regional and multilingual sites roughly as follows. The examples assume the company is called \"example.\"",
+        },
+        {
+          type: "ul",
+          content: "",
+          items: [
+            "Country domains (example.co.kr and example.com): a separate domain per country. Google says this gives the clearest geotargeting and easy separation of sites. The downsides it lists are cost, more infrastructure, and that each domain can only target a single country.",
+            "Subdomains (kr.example.com and us.example.com): one domain with a prefix for each version. Easy to set up and allows different server locations. The downside is that visitors can't tell from the address whether the prefix means a language or a country.",
+            "Subdirectories (example.com/ko/ and example.com/en/): folders inside one site. Easy to set up and the lowest maintenance. The trade-off is a single server location and that separating the sites later is harder.",
+          ],
+        },
+        {
+          type: "p",
+          content: "There is also the option of switching language with a URL parameter such as ?lang=en, which Google explicitly marks as not recommended.",
+        },
+        { type: "h2", content: "When one site (subdirectories) fits" },
+        {
+          type: "ul",
+          content: "",
+          items: [
+            "Korea and the U.S. present the same products and services.",
+            "One team, or one person, maintains the website.",
+            "News and product updates can go up in both languages at the same time.",
+            "You want to build one brand name and one domain.",
+          ],
+        },
+        {
+          type: "p",
+          content: "For this kind of company, splitting one domain into example.com/ko/ and example.com/en/ is the easiest to run. There is one place to edit, and the design and menus change in one pass. Put the U.S. branch address and phone number on the English contact and about pages.",
+        },
+        { type: "h2", content: "When two sites fit" },
+        {
+          type: "ul",
+          content: "",
+          items: [
+            "The U.S. entity sells different products, prices, certifications or shipping terms than Korea.",
+            "The U.S. branch has its own person or agency to run a website.",
+            "The Korean site already runs on a long-established country domain (such as .co.kr) and you plan a new .com for the U.S.",
+            "The companies are legally separate and need their own terms of use, privacy policy and company disclosures.",
+          ],
+        },
+        {
+          type: "p",
+          content: "In these cases two sites are often cleaner. Two sites also mean twice the upkeep: domain renewals, hosting, security updates and separate Google Search Console accounts (Google's free tool that shows how it sees your site). Decide up front who is responsible for which site.",
+        },
+        { type: "h2", content: "What to get right either way" },
+        {
+          type: "p",
+          content: "First, add hreflang. hreflang is the tag that tells search engines \"the Korean version of this page is here, the English version is there.\" The core rules in Google's guidance are these.",
+        },
+        {
+          type: "ul",
+          content: "",
+          items: [
+            "Each page lists itself and every other language version.",
+            "Both pages must point to each other. If only one does, Google ignores the tags.",
+            "Use full URLs starting with https://.",
+            "Language codes look like ko or en, with an optional region such as en-US or ko-KR. A country code can't be used on its own.",
+            "A page that matches no language, such as a language picker, is marked x-default.",
+            "Versions can live on different domains. If you run two sites, you still use hreflang between them.",
+          ],
+        },
+        {
+          type: "p",
+          content: "Second, don't redirect by location. Sending U.S. visitors to English and Korean visitors to Korean automatically looks convenient, but Google advises against it because people and search engines may never see the other versions.",
+        },
+        {
+          type: "tip",
+          content: "Googlebot usually crawls from the U.S. If your site changes content based on IP address, Google may only ever see the U.S. version and miss your Korean pages. Google's guidance is not to adapt content by IP.",
+        },
+        {
+          type: "p",
+          content: "Third, put a language switch on every page. Google recommends linking each page to its other language versions so visitors can choose. A small \"KO / EN\" at the top is enough. Fourth, translate properly. Google does not treat pages as duplicates when the main content is actually translated. A page with English menus and Korean body text doesn't meet that bar.",
+        },
+        { type: "h2", content: "Questions to answer before you decide" },
+        {
+          type: "ul",
+          content: "",
+          items: [
+            "Are the products and information for U.S. customers the same as in Korea, or different?",
+            "Who will edit the site and publish updates: someone in Korea, in the U.S., or both?",
+            "Does your current domain already rank well? If you change it, is there a 301 redirect plan (permanently pointing old addresses to new ones)?",
+            "Will you register the site with Naver Search Advisor for Korean customers? If so, which site's sitemap will you submit?",
+            "Are the domain, hosting and Search Console accounts in the company's name?",
+          ],
+        },
+        {
+          type: "p",
+          content: "Most small and mid-sized companies have few people to maintain a website, so one domain split into subdirectories is the lighter load. Consider two sites when the U.S. entity runs a genuinely different business. Zoe Lumos builds Korean and English websites for Korean-American businesses and Korean companies, and sets up hreflang and the language switch as part of the build.",
+        },
+        {
+          type: "cta",
+          content: "If you haven't settled on a structure for your headquarters and branch sites, tell us your current domain and what the U.S. branch does. We will help you work out whether one site or two will be easier to run.",
+        },
+      ],
+    },
+  },
   // 2026-12-19 — Clinic consultation buttons (Naver TalkTalk / KakaoTalk Channel / phone). Sources read today: Kakao Business guide "채팅" (kakaobusiness.gitbook.io/main/channel/run/chat) and SMB guide step2/chat1: 1:1 chat set in 채널 관리자센터 > 1:1 채팅, needs 관리자 추가인증 (KakaoTalk or SMS); chat days/hours per weekday in KST; 채팅불가능 안내 메시지 sent outside hours (include days/hours if custom); 채팅 안내 메시지 auto-sent once to non-friends, ad content in it may draw a fine; chat is started by the KakaoTalk user; multiple admins can reply; chat history kept 3 years. Naver TalkTalk 파트너센터 app listing (App Store): manage 상담 시간 and profile settings. Site facts reused: naver-marketing-glossary-2026 (톡톡 = Naver chat, set in Smartplace), naver-ads-conversion-tracking-naver-analytics-2026 (Naver Booking/TalkTalk happen inside Naver, not tracked by site script; measure button clicks separately).
   {
     slug: "clinic-consultation-button-naver-talktalk-kakao-channel-phone-2026",

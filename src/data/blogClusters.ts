@@ -67,6 +67,7 @@ export const PILLARS = {
       'tj-flowers-shopify-revamp-case-study',
       'website-no-traffic-not-showing-google-2026',
       'florist-online-ordering-korean-flower-shop-2026',
+      'korea-hq-us-branch-website-one-site-or-two-2026',
     ],
   },
   'restaurant-marketing': {
@@ -236,6 +237,7 @@ export type PillarKey = keyof typeof PILLARS
 export const POST_TO_PILLAR: Record<string, PillarKey> = {
   // bilingual-seo
   'bilingual-seo-technical-guide-hreflang': 'bilingual-seo',
+  'korea-hq-us-branch-website-one-site-or-two-2026': 'bilingual-seo',
   'bilingual-seo-new-york-korean-business': 'bilingual-seo',
   'naver-vs-google-korean-business-usa': 'naver-marketing',
   'clinic-consultation-button-naver-talktalk-kakao-channel-phone-2026': 'clinic-marketing',
