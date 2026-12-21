@@ -43,6 +43,266 @@ export interface BlogPost {
 }
 
 const allBlogPosts: BlogPost[] = [
+  // 2026-12-21 — Clinic marketing agency contract checklist. Sources read today: Google Ads Help "About access levels" (answer/9978556: Email-only, Billing, Read-only, Standard, Admin; only Admin can give access, change access levels, cancel invitations); Google Analytics Help (answer/9305788, 9305587: roles Administrator, Editor, Marketer, Analyst, Viewer; Administrator manages users; Editor can't manage users; last Administrator can't delete self); Google Business Profile Help (answer/3403100: one primary owner, owners vs managers, managers can't add/remove users or remove profile, 7-day limit for new owners/managers, primary owner must transfer before leaving). Medical-ad liability: lawyer columns (LawTalk, brunch) on agency-placed ads — clinic founder is the one investigated; 의료법 91조 양벌규정 at issue. 56조/57조 facts reused from medical-ad-pre-review-blog-instagram-naver-ads-2026.
+  {
+    slug: "clinic-marketing-agency-contract-account-ownership-reports-exit-2026",
+    date: "2026-12-21",
+    updatedDate: "2026-12-21",
+    readTime: 8,
+    category: { en: "Industry Guide", ko: "업종별 가이드" },
+    title: {
+      en: "Before You Sign a Clinic Marketing Agency Contract: Account Ownership, Reports and Exit Terms (2026)",
+      ko: "병원 마케팅 대행사 계약 전에 확인할 것: 계정 소유권 · 리포트 · 해지 조건 (2026)",
+    },
+    metaDescription: {
+      en: "Who owns the Google Ads, GA4 and Business Profile accounts, what a monthly report should include, and what you get back when the contract ends. A clinic checklist.",
+      ko: "병원 마케팅 대행사와 계약하기 전에 구글 광고 · GA4 · 구글 비즈니스 프로필 · 네이버 계정을 누구 이름으로 둘지, 리포트와 해지 조건은 어떻게 적을지 정리했습니다.",
+    },
+    author: "Steve Song",
+    image: "/blog/clinic-marketing-agency-contract-account-ownership-reports-exit-2026.png",
+    faq: [
+      {
+        q: {
+          en: "What access level should a marketing agency get in our Google Ads account?",
+          ko: "대행사에게 구글 광고 계정 권한을 어느 단계로 줘야 하나요?",
+        },
+        a: {
+          en: "Google Ads has five access levels: Email-only, Billing, Read-only, Standard and Admin. Standard lets someone edit campaigns. Only Admin can give access to other people and change access levels, so keep at least one Admin seat in the clinic's own name.",
+          ko: "구글 광고 권한은 이메일 전용, 결제, 읽기 전용, 일반(Standard), 관리자(Admin) 다섯 단계입니다. 일반 권한으로도 캠페인을 고칠 수 있습니다. 다른 사람에게 권한을 주고 바꾸는 일은 관리자만 할 수 있으니, 관리자 자리 하나는 반드시 병원 명의로 두세요.",
+        },
+      },
+      {
+        q: {
+          en: "Can an agency remove us from our own Google Business Profile?",
+          ko: "대행사가 우리 병원 구글 비즈니스 프로필에서 병원을 빼 버릴 수도 있나요?",
+        },
+        a: {
+          en: "If the agency is an owner, yes. Google says only owners can remove other owners and managers, and managers cannot add or remove users. Keep the clinic as the primary owner and give the agency manager access.",
+          ko: "대행사가 소유자 권한을 갖고 있다면 가능합니다. 구글은 소유자만 다른 소유자와 관리자를 삭제할 수 있고, 관리자는 사용자를 추가하거나 삭제할 수 없다고 안내합니다. 병원이 기본 소유자를 맡고, 대행사에는 관리자 권한만 주세요.",
+        },
+      },
+      {
+        q: {
+          en: "If the agency writes a blog post that breaks the medical ad law, is the clinic responsible?",
+          ko: "대행사가 쓴 블로그 글이 의료법에 걸리면 병원도 책임이 있나요?",
+        },
+        a: {
+          en: "In practice the clinic is usually the one investigated. Lawyers who handle these cases write that when ads run through an agency, the clinic founder still faces the police inquiry and the health center's sanctions. Approve every post before it goes up.",
+          ko: "실무에서는 병원이 조사를 받는 경우가 대부분입니다. 관련 사건을 맡은 변호사들은 대행사를 통해 광고를 냈더라도 경찰 조사와 보건소 처분을 받는 사람은 병원 개설자라고 설명합니다. 올라가기 전에 모든 글을 원장님이 확인하세요.",
+        },
+      },
+    ],
+    sections: {
+      ko: [
+        {
+          type: "intro",
+          content: "마케팅 대행사와 계약할 때 원장님들은 보통 월 비용과 해 주는 일 목록을 먼저 봅니다. 그런데 문제는 대개 계약이 끝날 때 생깁니다. 광고 계정에 들어갈 수 없거나, 지난 2년치 데이터를 받을 수 없거나, 블로그 글과 사진을 쓸 수 없게 되는 경우입니다. 이 글은 대행사 계약서에 서명하기 전에 확인할 세 가지, 계정 소유권, 리포트, 해지 조건을 쉬운 말로 정리했습니다. 한국 병원과 미국 한인 병원 모두에 해당하는 내용이며, 법률 자문은 아닙니다.",
+        },
+        { type: "h2", content: "가장 먼저: 계정은 누구 이름으로 되어 있나" },
+        {
+          type: "p",
+          content: "병원 마케팅에는 계정이 여러 개 필요합니다. 처음 세팅을 대행사가 해 주다 보니 대행사 직원의 이메일이나 대행사 명의로 만들어지는 일이 흔합니다. 이렇게 되면 계약이 끝났을 때 병원이 자기 계정을 돌려받아야 하는 처지가 됩니다. 원칙은 간단합니다. 계정은 병원 명의로 만들고, 대행사는 그 계정에 초대해서 일하게 합니다. 아래 목록을 보고 지금 계정이 누구 이름인지 확인해 보세요.",
+        },
+        {
+          type: "ul",
+          content: "",
+          items: [
+            "도메인과 호스팅: 홈페이지 주소(도메인)를 사고 매년 갱신하는 계정입니다. 병원 이름과 병원 이메일로 등록되어 있어야 합니다.",
+            "GA4(구글 애널리틱스 4): 홈페이지 방문자와 예약 클릭을 재는 도구입니다. 병원 계정에 관리자 역할이 있어야 합니다.",
+            "구글 광고 계정: 광고비가 나가는 계정입니다. 결제 카드와 관리자 권한이 병원 쪽에 있어야 합니다.",
+            "구글 비즈니스 프로필: 구글 지도에 뜨는 병원 정보입니다. 미국 병원이라면 특히 중요합니다.",
+            "네이버 스마트플레이스 · 네이버 검색광고 · 네이버 블로그: 네이버 플레이스(네이버 지도에 뜨는 병원 정보)와 광고, 블로그가 병원 대표 네이버 아이디로 되어 있는지 확인하세요.",
+            "인스타그램과 메타 비즈니스 계정: 비밀번호를 대행사만 알고 있다면 병원이 바로 바꿀 수 있는지 확인하세요.",
+          ],
+        },
+        {
+          type: "tip",
+          content: "대행사에 비밀번호를 알려 주는 방식은 피하세요. 대부분의 도구에는 사람을 초대하고 권한을 나눠 주는 기능이 있습니다. 초대 방식이면 계약이 끝날 때 대행사 권한만 지우면 됩니다.",
+        },
+        { type: "h2", content: "구글 도구의 권한 단계, 쉽게 정리" },
+        {
+          type: "p",
+          content: "권한을 줄 때 어느 단계까지 줄지가 중요합니다. 구글 공식 도움말에 나온 내용을 정리했습니다.",
+        },
+        {
+          type: "ul",
+          content: "",
+          items: [
+            "구글 광고: 이메일 전용, 결제, 읽기 전용, 일반, 관리자 다섯 단계가 있습니다. 일반 권한으로 캠페인 수정은 할 수 있고, 다른 사람에게 권한을 주거나 권한을 바꾸는 일은 관리자만 할 수 있습니다. 대행사에는 보통 일반 권한이면 충분합니다.",
+            "GA4: 관리자, 편집자, 마케터, 분석가, 뷰어 다섯 가지 역할이 있습니다. 관리자는 사용자를 추가하고 삭제할 수 있고, 편집자는 설정은 바꿀 수 있지만 사용자 관리는 못 합니다. 마지막 남은 관리자는 자기 자신을 지울 수 없으니, 병원 쪽 관리자를 꼭 한 명 두세요.",
+            "구글 비즈니스 프로필: 기본 소유자는 한 명뿐이고, 그 밖에 소유자와 관리자가 있습니다. 관리자는 정보 수정은 거의 다 할 수 있지만 사용자를 추가 · 삭제하거나 프로필을 지울 수는 없습니다. 다른 소유자와 관리자를 지울 수 있는 사람은 소유자뿐입니다.",
+          ],
+        },
+        {
+          type: "p",
+          content: "구글 비즈니스 프로필에는 알아 둘 규칙이 하나 더 있습니다. 새로 소유자나 관리자가 된 사람은 처음 7일 동안 다른 사용자를 지우거나 기본 소유권을 넘길 수 없습니다. 계약을 바꾸는 시기라면 이 7일을 감안해 일정을 잡으세요. 기본 소유자가 빠지려면 먼저 다른 소유자나 관리자에게 기본 소유권을 넘겨야 합니다.",
+        },
+        { type: "h2", content: "리포트: 계약서에 적어 둘 것" },
+        {
+          type: "p",
+          content: "\"매달 리포트 드립니다\"라는 말만으로는 부족합니다. 리포트가 대행사가 만든 요약본뿐이라면 숫자를 확인할 방법이 없습니다. 계약서에 아래 내용을 적어 두세요.",
+        },
+        {
+          type: "ul",
+          content: "",
+          items: [
+            "보고 주기와 날짜: 매월 몇 일까지 받는지 적습니다.",
+            "원본 데이터 열람: 원장님이 GA4와 광고 계정에 직접 들어가 같은 숫자를 볼 수 있어야 합니다.",
+            "광고비와 대행 수수료 구분: 실제 구글 · 네이버에 낸 광고비와 대행사 수수료를 따로 적게 합니다. 광고 계정 결제가 병원 카드라면 이 부분이 자연스럽게 투명해집니다.",
+            "성과의 정의: '전환'이 무엇인지 미리 정합니다. 예를 들어 전화 버튼 클릭, 예약 완료, 상담 문의 접수처럼 병원에 실제로 의미 있는 행동이어야 합니다.",
+            "한 일 목록: 이번 달에 올린 글, 바꾼 광고, 고친 페이지를 주소와 함께 적게 합니다.",
+          ],
+        },
+        { type: "h2", content: "의료광고 책임은 병원에 남습니다" },
+        {
+          type: "p",
+          content: "대행사가 블로그 글이나 광고 문구를 대신 써 주더라도 그 글은 병원 이름으로 나갑니다. 의료법 56조는 치료 후기, 과장 표현 같은 의료광고를 금지하고, 57조는 일정 규모 이상 매체의 의료광고에 사전심의(광고를 내기 전에 심의기구의 승인을 받는 절차)를 요구합니다. 관련 사건을 맡은 변호사들은 대행사를 통해 광고를 냈더라도 경찰 조사와 보건소 처분을 받는 쪽은 주로 병원 개설자라고 설명합니다. 이때 의료법 91조 양벌규정(직원이나 대리인의 위반에 대해 사업주도 함께 처벌하는 규정)과 원장님이 충분히 관리 · 감독했는지가 쟁점이 됩니다.",
+        },
+        {
+          type: "p",
+          content: "그래서 계약서에는 게시 전에 원장님이 확인하는 절차, 사전심의가 필요한 광고는 심의필 번호를 받은 뒤에 내보낸다는 조항, 후기나 전후 사진을 쓰지 않는다는 조항을 넣는 것이 좋습니다. 확인한 기록을 메일이나 메신저로 남겨 두면 나중에 관리 · 감독을 했다는 근거가 됩니다.",
+        },
+        { type: "h2", content: "해지 조건: 끝날 때를 먼저 정하세요" },
+        {
+          type: "ul",
+          content: "",
+          items: [
+            "최소 계약 기간과 해지 통보 기간: 몇 개월 계약인지, 해지하려면 며칠 전에 알려야 하는지 적습니다.",
+            "위약금: 중간에 해지하면 얼마를 내는지, 이미 낸 비용은 어떻게 정산하는지 적습니다.",
+            "넘겨받을 것: 모든 계정의 관리자 권한, 광고 문구와 이미지 원본, 블로그 글과 사진, 홈페이지 파일을 넘겨받는다고 적습니다.",
+            "저작권: 대행사가 만든 글과 디자인을 계약이 끝난 뒤에도 병원이 계속 쓸 수 있는지 확인합니다.",
+            "권한 삭제: 해지 후 대행사 권한을 언제까지 지우는지, 대행사가 병원 데이터를 어떻게 처리하는지 적습니다.",
+          ],
+        },
+        { type: "h2", content: "서명 전 10분 체크리스트" },
+        {
+          type: "ul",
+          content: "",
+          items: [
+            "도메인, GA4, 구글 광고, 구글 비즈니스 프로필, 네이버 계정의 명의를 하나씩 확인했다.",
+            "각 계정에 병원 쪽 관리자(또는 소유자)가 한 명 이상 있다.",
+            "대행사는 비밀번호 공유가 아니라 초대로 들어와 있다.",
+            "광고비 결제 카드가 병원 명의다.",
+            "리포트 날짜, 원본 데이터 열람, 전환의 정의가 계약서에 있다.",
+            "게시 전 확인 절차와 사전심의 조항이 있다.",
+            "해지 통보 기간, 위약금, 넘겨받을 자료 목록이 있다.",
+          ],
+        },
+        {
+          type: "p",
+          content: "이미 계약 중인데 계정이 대행사 명의로 되어 있다면, 계약을 끝내기 전에 먼저 병원 쪽 관리자를 추가해 달라고 요청하세요. 끝난 뒤에 요청하면 훨씬 어렵습니다. Zoe Lumos는 홈페이지를 만들 때 처음부터 도메인을 고객 명의로 등록합니다.",
+        },
+        {
+          type: "cta",
+          content: "지금 쓰는 계정이 누구 명의인지 헷갈린다면 계정 목록을 보내 주세요. 어떤 권한부터 병원 쪽으로 옮겨야 하는지 순서를 함께 정리해 드립니다.",
+        },
+      ],
+      en: [
+        {
+          type: "intro",
+          content: "When clinic owners sign with a marketing agency, they usually look at the monthly fee and the list of services first. The trouble tends to show up when the contract ends: the clinic can't get into its ad account, can't get two years of data back, or can't keep using the blog posts and photos. This post covers three things to check before you sign: account ownership, reporting and exit terms. It applies to clinics in Korea and Korean-American clinics in the U.S. It is not legal advice.",
+        },
+        { type: "h2", content: "First: whose name are the accounts in?" },
+        {
+          type: "p",
+          content: "Clinic marketing runs on several accounts. Because the agency often does the initial setup, those accounts end up under an agency employee's email or the agency's name. Then, when the contract ends, the clinic has to ask for its own accounts back. The rule is simple: create the accounts in the clinic's name and invite the agency in. Use the list below to check who owns what today.",
+        },
+        {
+          type: "ul",
+          content: "",
+          items: [
+            "Domain and hosting: the account that buys and renews your web address. It should be registered to the clinic with a clinic email.",
+            "GA4 (Google Analytics 4): the tool that measures visitors and booking clicks. The clinic should hold the Administrator role.",
+            "Google Ads: the account your ad budget runs through. The payment card and Admin access should sit with the clinic.",
+            "Google Business Profile: your clinic's listing on Google Maps, especially important for U.S. clinics.",
+            "Naver Smart Place, Naver Search Ads and Naver Blog: check that your Naver Place listing (the clinic's entry on Naver Maps), ads and blog are under the clinic owner's Naver ID.",
+            "Instagram and the Meta business account: if only the agency knows the password, confirm the clinic can change it right away.",
+          ],
+        },
+        {
+          type: "tip",
+          content: "Avoid handing the agency your passwords. Most tools let you invite people and assign a permission level. With invitations, ending the relationship just means removing the agency's access.",
+        },
+        { type: "h2", content: "Google's permission levels, in plain terms" },
+        {
+          type: "p",
+          content: "How much access you give matters. Here is what Google's own help pages say.",
+        },
+        {
+          type: "ul",
+          content: "",
+          items: [
+            "Google Ads: five access levels, Email-only, Billing, Read-only, Standard and Admin. Standard can edit campaigns. Only Admin can give access to others or change access levels. Standard is usually enough for an agency.",
+            "GA4: five roles, Administrator, Editor, Marketer, Analyst and Viewer. Administrators can add and delete users. Editors can change settings but cannot manage users. The last remaining Administrator cannot delete themselves, so make sure one Administrator is on the clinic's side.",
+            "Google Business Profile: there is one primary owner, plus other owners and managers. Managers can edit almost everything but cannot add or remove users or delete the profile. Only owners can remove other owners and managers.",
+          ],
+        },
+        {
+          type: "p",
+          content: "Google Business Profile has one more rule worth knowing. For the first 7 days after someone becomes an owner or manager, they cannot remove other users or transfer primary ownership. If you are switching agencies, plan around those 7 days. A primary owner who wants to leave must first transfer primary ownership to another owner or manager.",
+        },
+        { type: "h2", content: "Reports: what to put in the contract" },
+        {
+          type: "p",
+          content: "\"We'll send a monthly report\" is not enough on its own. If all you get is a summary the agency made, you have no way to check the numbers. Write these into the contract.",
+        },
+        {
+          type: "ul",
+          content: "",
+          items: [
+            "Schedule: the day of the month the report arrives.",
+            "Access to source data: you should be able to log into GA4 and the ad accounts yourself and see the same numbers.",
+            "Ad spend separated from fees: list what was actually paid to Google or Naver separately from the agency fee. If the ad account bills the clinic's card, this becomes transparent by default.",
+            "What counts as a result: agree on what a 'conversion' is up front, such as a call button click, a completed booking or a submitted inquiry, something that actually matters to the clinic.",
+            "Work log: posts published, ads changed and pages edited that month, with links.",
+          ],
+        },
+        { type: "h2", content: "Medical ad liability stays with the clinic" },
+        {
+          type: "p",
+          content: "Even when an agency writes the blog posts and ad copy, they go out under the clinic's name. In Korea, Article 56 of the Medical Service Act bans certain medical ads such as patient reviews and exaggerated claims, and Article 57 requires pre-review (approval from a review body before an ad runs) for ads on larger media. Lawyers who handle these cases write that even when ads were placed through an agency, it is mostly the clinic founder who faces the police inquiry and the health center's sanctions. What gets argued is Article 91, the joint-liability clause that can hold a business owner responsible for an employee's or agent's violation, and whether the owner supervised with due care.",
+        },
+        {
+          type: "p",
+          content: "So the contract should include an approval step before anything is posted, a clause that ads requiring pre-review only run after they receive an approval number, and a clause ruling out patient reviews and before-and-after photos. Keeping your approvals in email or chat gives you a record that you did supervise.",
+        },
+        { type: "h2", content: "Exit terms: decide how it ends before it starts" },
+        {
+          type: "ul",
+          content: "",
+          items: [
+            "Minimum term and notice period: how many months, and how many days' notice you must give to cancel.",
+            "Early termination fees: what you owe if you leave early, and how prepaid fees are settled.",
+            "What you get back: admin access to every account, original ad copy and images, blog posts and photos, and website files.",
+            "Copyright: confirm the clinic may keep using the content and designs the agency produced after the contract ends.",
+            "Access removal: when the agency's access will be removed, and how it will handle the clinic's data.",
+          ],
+        },
+        { type: "h2", content: "A 10-minute checklist before you sign" },
+        {
+          type: "ul",
+          content: "",
+          items: [
+            "I checked whose name the domain, GA4, Google Ads, Google Business Profile and Naver accounts are in.",
+            "Each account has at least one Administrator or owner on the clinic's side.",
+            "The agency joined by invitation, not with a shared password.",
+            "The ad payment card is in the clinic's name.",
+            "The contract states the report date, my access to source data and what counts as a conversion.",
+            "There is a pre-posting approval step and a pre-review clause.",
+            "There is a notice period, a termination fee and a list of materials to hand over.",
+          ],
+        },
+        {
+          type: "p",
+          content: "If you are already under contract and the accounts are in the agency's name, ask them to add a clinic-side admin before you end the relationship. It gets much harder after. When Zoe Lumos builds a website, the domain is registered in the client's name from day one.",
+        },
+        {
+          type: "cta",
+          content: "If you aren't sure whose name your accounts are in, send us the list. We will help you decide which access to move to the clinic first, and in what order.",
+        },
+      ],
+    },
+  },
   // 2026-12-20 — Korea HQ + US branch: one site or two. Sources read today: Google Search Central "Managing multi-regional and multilingual sites" (URL structure table: ccTLD clear geotargeting / expensive / one country; subdomain easy setup / different servers / users can't tell if "de" is language or country; subdirectory easy / low maintenance / harder separation; URL parameters not recommended; avoid automatic redirects; Googlebot usually crawls from the US without Accept-Language; don't use IP analysis to adapt content; translated pages are not duplicates; add links to other language versions) and "Tell Google about localized versions of your page" (hreflang: list self and all others, return links or ignored, fully qualified URLs, alternates can be on different domains, ISO 639-1 language + optional ISO 3166-1 region, no country code alone, x-default for selectors, HTML/HTTP header/sitemap equivalent). Naver Search Advisor sitemap fact reused from website-redesign-301-redirect-checklist-keep-rankings-2026.
   {
     slug: "korea-hq-us-branch-website-one-site-or-two-2026",
