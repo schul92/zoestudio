@@ -43,6 +43,222 @@ export interface BlogPost {
 }
 
 const allBlogPosts: BlogPost[] = [
+  // 2026-12-22 — How to read a monthly marketing report. Sources read today: Search Console Help answer/7042828 (impressions, clicks, CTR = clicks ÷ impressions, average position, 1 = top) and answer/96568 (data normally available in 2-3 days); GA4 Help answer/13965727 (important events now called "key events"; "conversion" now refers to ad campaign measurement) and answer/13128484 (up to 30 key events on standard properties, up to 24 hours to show in reports); Google Ads Help answer/6320 (impression = each time ad is shown), answer/31799 (invalid clicks filtered, not charged), answer/6365 (conversion definition), answer/13278730 (CPA = total cost ÷ actions). Naver booking/TalkTalk not tracked by website script, check Smartplace statistics (fact already on site).
+  {
+    slug: "monthly-marketing-report-impressions-clicks-conversions-2026",
+    date: "2026-12-22",
+    updatedDate: "2026-12-22",
+    readTime: 8,
+    category: { en: "Industry Guide", ko: "업종별 가이드" },
+    title: {
+      en: "How to Read a Monthly Marketing Report: Impressions, Clicks and Conversions, the 3 Numbers a Clinic Owner Should Check (2026)",
+      ko: "월간 마케팅 리포트 읽는 법: 노출 · 클릭 · 전환, 원장님이 볼 숫자 3개 (2026)",
+    },
+    metaDescription: {
+      en: "What impressions, clicks and conversions mean in Search Console, GA4 and Google Ads, how they connect, and the questions to ask your agency each month.",
+      ko: "마케팅 리포트가 길고 어렵다면 노출 · 클릭 · 전환 세 숫자만 보세요. 서치 콘솔, GA4, 구글 광고에서 각 숫자의 뜻과 대행사에 물어볼 질문을 정리했습니다.",
+    },
+    author: "Steve Song",
+    image: "/blog/monthly-marketing-report-impressions-clicks-conversions-2026.png",
+    faq: [
+      {
+        q: {
+          en: "What is the difference between a conversion and a key event in GA4?",
+          ko: "GA4에서 전환과 주요 이벤트는 무엇이 다른가요?",
+        },
+        a: {
+          en: "Google now calls the important actions on your website, such as a call button tap or a booking form sent, \"key events\" in GA4. The word \"conversion\" now refers to actions used to measure and optimize ad campaigns. For a monthly report, both mean the actions that matter to the clinic.",
+          ko: "구글은 홈페이지에서 일어나는 중요한 행동(전화 버튼 클릭, 예약 신청서 제출 등)을 GA4에서 '주요 이벤트'라고 부릅니다. '전환'은 이제 광고 성과를 재고 입찰을 조정할 때 쓰는 행동을 뜻합니다. 월간 리포트를 읽을 때는 둘 다 병원에 의미 있는 행동이라고 이해하시면 됩니다.",
+        },
+      },
+      {
+        q: {
+          en: "Why are this month's numbers different in the report and in Search Console?",
+          ko: "리포트 숫자와 서치 콘솔에서 직접 본 숫자가 다른 이유는 무엇인가요?",
+        },
+        a: {
+          en: "Often the date range or the data delay is different. Google says Search Console data is normally available in 2 to 3 days, so a report pulled on the 1st can miss the last days of the month. Ask which dates the report covers.",
+          ko: "기간 설정이나 데이터 지연 때문인 경우가 많습니다. 구글은 서치 콘솔 데이터가 보통 2~3일 뒤에 들어온다고 안내합니다. 1일에 뽑은 리포트에는 지난달 마지막 며칠이 빠져 있을 수 있으니, 리포트가 어느 날짜까지인지 물어보세요.",
+        },
+      },
+      {
+        q: {
+          en: "Do Naver bookings and TalkTalk chats appear in GA4?",
+          ko: "네이버 예약과 톡톡 문의도 GA4에 잡히나요?",
+        },
+        a: {
+          en: "Not directly. They happen on Naver's own pages, so your website's tracking script cannot see them. Check them in Smartplace statistics, and track clicks on the booking and chat buttons on your own website separately.",
+          ko: "직접 잡히지는 않습니다. 네이버 안에서 일어나는 행동이라 홈페이지 측정 스크립트가 볼 수 없습니다. 스마트플레이스 통계에서 따로 확인하고, 홈페이지 안의 예약 · 톡톡 버튼 클릭은 별도로 측정하세요.",
+        },
+      },
+    ],
+    sections: {
+      ko: [
+        {
+          type: "intro",
+          content: "매달 대행사에서 리포트가 옵니다. 표와 그래프가 열 장 넘게 들어 있는데, 바쁜 진료 사이에 다 읽기는 어렵습니다. 그래서 \"잘 되고 있습니다\"라는 한 줄만 보고 넘기게 됩니다. 이 글은 리포트에서 원장님이 꼭 볼 숫자 세 개, 노출 · 클릭 · 전환을 쉬운 말로 설명합니다. 세 숫자가 어떻게 이어지는지 알면, 리포트가 짧아도 병원 마케팅이 어디서 막혀 있는지 보입니다.",
+        },
+        { type: "h2", content: "세 숫자는 한 줄로 이어집니다" },
+        {
+          type: "p",
+          content: "환자가 병원을 찾는 과정은 대개 이렇습니다. 검색 결과나 지도에서 병원 이름을 봅니다(노출). 그중 일부가 눌러서 홈페이지나 플레이스에 들어옵니다(클릭). 들어온 사람 중 일부가 전화하거나 예약합니다(전환). 노출이 클릭의 재료가 되고, 클릭이 전환의 재료가 됩니다. 그래서 어느 한 숫자만 보면 판단이 틀어지기 쉽습니다.",
+        },
+        {
+          type: "ul",
+          content: "",
+          items: [
+            "노출은 많은데 클릭이 적다면: 검색 결과에 보이는 제목과 설명문이 눌러 보고 싶게 쓰여 있지 않을 수 있습니다.",
+            "클릭은 많은데 전환이 적다면: 홈페이지에 들어온 뒤 전화번호나 예약 버튼을 찾기 어렵거나, 원하는 정보가 없을 수 있습니다.",
+            "노출 자체가 적다면: 병원이 검색되는 키워드가 적거나, 구글 · 네이버에 페이지가 잘 등록되지 않았을 수 있습니다.",
+          ],
+        },
+        { type: "h2", content: "숫자 1. 노출: 몇 번 보였나" },
+        {
+          type: "p",
+          content: "노출은 병원 링크나 광고가 검색 결과에 몇 번 보였는지를 뜻합니다. 구글 서치 콘솔(구글 검색에서 우리 홈페이지가 어떻게 보이는지 알려 주는 무료 도구)은 노출을 \"누군가 구글에서 사이트 링크를 본 횟수\"라고 설명합니다. 링크가 검색 결과 화면에 있으면, 환자가 스크롤을 내려 실제로 보지 않았어도 노출로 셉니다. 구글 광고에서도 광고가 한 번 보일 때마다 노출 1회입니다.",
+        },
+        {
+          type: "p",
+          content: "그래서 노출은 \"이만큼의 사람이 우리 병원을 알았다\"는 뜻이 아닙니다. 기회가 몇 번 있었는지를 보여 주는 숫자입니다. 노출만 크게 강조하는 리포트라면, 그 노출이 어떤 키워드에서 나왔는지 함께 물어보세요. \"강남 치과\"처럼 환자가 실제로 찾는 단어에서 나온 노출과, 병원과 상관없는 단어에서 나온 노출은 가치가 다릅니다.",
+        },
+        { type: "h2", content: "숫자 2. 클릭: 몇 명이 들어왔나" },
+        {
+          type: "p",
+          content: "클릭은 검색 결과나 광고를 눌러 병원 홈페이지로 들어온 횟수입니다. 클릭을 노출로 나눈 값을 클릭률(CTR)이라고 합니다. 예를 들어 노출이 1,000번이고 클릭이 30번이면 클릭률은 3%입니다. 서치 콘솔에는 평균 게재순위(검색 결과에서 몇 번째쯤 보였는지, 1이 맨 위)도 함께 나옵니다. 순위가 같은데 클릭률이 떨어졌다면 제목과 설명문을 손볼 때라는 신호입니다.",
+        },
+        {
+          type: "p",
+          content: "광고 클릭에는 비용이 붙습니다. 구글은 잘못된 클릭(실수나 자동 프로그램 클릭 등)은 걸러서 요금을 받지 않는다고 안내합니다. 리포트에 광고 클릭 수가 있다면, 그 옆에 쓴 광고비가 함께 적혀 있는지 확인하세요.",
+        },
+        { type: "h2", content: "숫자 3. 전환: 몇 명이 연락했나" },
+        {
+          type: "p",
+          content: "전환은 병원에 실제로 의미 있는 행동입니다. 전화 버튼 클릭, 예약 신청서 제출, 상담 문의 접수 같은 것들입니다. GA4(구글 애널리틱스 4, 홈페이지 방문자를 재는 도구)에서는 이런 행동을 '주요 이벤트'라고 부릅니다. 예전에는 GA4에서도 '전환'이라고 불렀는데, 구글이 이름을 바꿨고 '전환'은 이제 광고 성과를 재는 데 쓰는 말이 됐습니다. 리포트에 두 단어가 섞여 있어도 같은 종류의 숫자라고 보시면 됩니다.",
+        },
+        {
+          type: "p",
+          content: "전환에서 가장 중요한 것은 무엇을 전환으로 세는지입니다. 페이지를 오래 본 것이나 메뉴를 누른 것까지 전환으로 세면 숫자는 커지지만, 병원 예약과는 거리가 멉니다. 전환이 무엇인지 리포트 첫 장에 적어 달라고 요청하세요. 그리고 광고비를 전환 수로 나눈 값, 즉 전환 1건당 비용(CPA)을 함께 보면 광고비가 제대로 쓰이는지 알 수 있습니다.",
+        },
+        {
+          type: "tip",
+          content: "네이버 예약과 네이버 톡톡 문의는 네이버 안에서 일어나기 때문에 GA4에 잡히지 않습니다. 네이버 스마트플레이스(네이버 지도에 뜨는 병원 정보를 관리하는 곳)의 통계 메뉴에서 따로 확인해야 합니다. 리포트에 구글 숫자만 있다면 네이버 숫자도 함께 넣어 달라고 하세요.",
+        },
+        { type: "h2", content: "리포트를 볼 때 흔히 하는 오해" },
+        {
+          type: "ul",
+          content: "",
+          items: [
+            "지난달하고만 비교하기: 병원은 계절과 연휴의 영향을 받습니다. 가능하면 작년 같은 달과도 비교하세요.",
+            "1일에 받은 리포트를 최종으로 보기: 구글은 서치 콘솔 데이터가 보통 2~3일 뒤에 들어온다고 안내합니다. GA4의 주요 이벤트도 표준 보고서에 나오기까지 최대 24시간이 걸릴 수 있습니다. 월말 며칠이 빠져 있을 수 있습니다.",
+            "글 개수를 성과로 보기: 블로그 글을 몇 개 올렸는지는 한 일이지 결과가 아닙니다. 그 글로 노출과 클릭이 늘었는지를 보세요.",
+            "전환을 꾸며서 늘리기: 후기 이벤트나 전후 사진으로 문의를 늘리는 방식은 의료법 56조에 걸릴 수 있습니다. 숫자가 늘어도 병원에 부담이 남는 방식은 피하세요.",
+          ],
+        },
+        { type: "h2", content: "매달 대행사에 물어볼 질문 다섯 개" },
+        {
+          type: "ul",
+          content: "",
+          items: [
+            "이번 달 노출 · 클릭 · 전환이 작년 같은 달보다 늘었나요, 줄었나요?",
+            "전환은 정확히 어떤 행동을 셌나요?",
+            "광고비는 얼마였고, 전환 1건당 비용은 얼마였나요?",
+            "노출이 가장 많이 나온 검색어 다섯 개는 무엇인가요?",
+            "숫자가 떨어진 곳이 있다면, 다음 달에 무엇을 바꿀 건가요?",
+          ],
+        },
+        {
+          type: "p",
+          content: "이 다섯 가지에 바로 답하는 대행사라면 리포트가 짧아도 괜찮습니다. 반대로 그래프는 많은데 이 질문에 답이 없다면 리포트 형식을 바꿔 달라고 요청하세요. 원장님이 GA4와 서치 콘솔에 직접 들어가 같은 숫자를 볼 수 있으면 더 좋습니다. Zoe Lumos는 한국 병원과 미국 한인 병원의 홈페이지와 검색 마케팅을 돕고 있습니다.",
+        },
+        {
+          type: "cta",
+          content: "지금 받는 리포트에서 무엇을 봐야 할지 모르겠다면 한 달치 리포트를 보내 주세요. 노출 · 클릭 · 전환 세 숫자로 다시 읽어 드리고, 어디서 막혀 있는지 함께 정리해 드립니다.",
+        },
+      ],
+      en: [
+        {
+          type: "intro",
+          content: "Every month your agency sends a report. It has more than ten pages of tables and charts, and between patients there is no time to read them all. So you skim the line that says \"things are going well\" and move on. This post explains the three numbers a clinic owner should check in any report: impressions, clicks and conversions. Once you see how they connect, even a short report tells you where your marketing is stuck.",
+        },
+        { type: "h2", content: "The three numbers form one line" },
+        {
+          type: "p",
+          content: "A patient usually finds a clinic like this. They see the clinic's name in search results or on a map (an impression). Some of them tap through to the website or the listing (a click). Some of those people call or book (a conversion). Impressions feed clicks, and clicks feed conversions. Looking at only one of them makes it easy to draw the wrong conclusion.",
+        },
+        {
+          type: "ul",
+          content: "",
+          items: [
+            "Many impressions, few clicks: the title and description shown in search results may not give people a reason to tap.",
+            "Many clicks, few conversions: once people land on the site, the phone number or booking button may be hard to find, or the information they wanted is missing.",
+            "Few impressions: the clinic may show up for too few search terms, or its pages may not be well indexed on Google and Naver.",
+          ],
+        },
+        { type: "h2", content: "Number 1. Impressions: how often you were seen" },
+        {
+          type: "p",
+          content: "Impressions count how often your link or ad appeared in search results. Google Search Console, a free tool that shows how your website appears in Google Search, defines impressions as how often someone saw a link to your site on Google. If the link is on the results page, it counts even when the person never scrolled down to it. In Google Ads, each time your ad is shown counts as one impression.",
+        },
+        {
+          type: "p",
+          content: "So impressions do not mean that many people now know your clinic. They show how many chances you had. If a report leans heavily on impressions, ask which search terms they came from. Impressions from a term patients actually use, like \"dentist Fort Lee\", are worth more than impressions from terms that have nothing to do with your clinic.",
+        },
+        { type: "h2", content: "Number 2. Clicks: how many people came in" },
+        {
+          type: "p",
+          content: "Clicks count how often people tapped a search result or ad and landed on your website. Clicks divided by impressions is the click-through rate (CTR). With 1,000 impressions and 30 clicks, the CTR is 3%. Search Console also shows average position, a rough ranking where 1 is the top of the results. If your position holds steady but your CTR drops, it is time to rework the title and description.",
+        },
+        {
+          type: "p",
+          content: "Ad clicks cost money. Google says it filters out invalid clicks, such as accidental or automated ones, and does not charge for them. If the report lists ad clicks, check that the ad spend sits right next to them.",
+        },
+        { type: "h2", content: "Number 3. Conversions: how many people reached out" },
+        {
+          type: "p",
+          content: "A conversion is an action that actually matters to the clinic: a tap on the call button, a booking form sent, a consultation request. GA4 (Google Analytics 4, the tool that measures website visitors) calls these actions \"key events\". GA4 used to call them conversions too. Google renamed them, and \"conversion\" now refers to actions used to measure ad campaigns. If a report mixes the two words, treat them as the same kind of number.",
+        },
+        {
+          type: "p",
+          content: "What matters most is what gets counted. If long page views or menu taps count as conversions, the number grows, but it has little to do with bookings. Ask for the definition of a conversion on the first page of the report. Then divide ad spend by conversions to get the cost per conversion (CPA). That tells you whether the ad budget is working.",
+        },
+        {
+          type: "tip",
+          content: "Naver bookings and Naver TalkTalk chats happen inside Naver, so GA4 cannot see them. Check them in the statistics menu of Naver Smartplace, where clinics manage the listing that appears on Naver Map. If your report only has Google numbers, ask for the Naver numbers too.",
+        },
+        { type: "h2", content: "Common mistakes when reading a report" },
+        {
+          type: "ul",
+          content: "",
+          items: [
+            "Comparing only with last month: clinics are affected by seasons and holidays. Compare with the same month last year when you can.",
+            "Treating a report pulled on the 1st as final: Google says Search Console data is normally available in 2 to 3 days, and GA4 key events can take up to 24 hours to show in standard reports. The last days of the month may be missing.",
+            "Counting posts as results: the number of blog posts published is work done, not an outcome. Look at whether those posts brought more impressions and clicks.",
+            "Inflating conversions: review events and before-and-after photos can break Article 56 of Korea's Medical Service Act. Avoid tactics that raise the numbers but leave the clinic exposed.",
+          ],
+        },
+        { type: "h2", content: "Five questions to ask your agency every month" },
+        {
+          type: "ul",
+          content: "",
+          items: [
+            "Did impressions, clicks and conversions go up or down compared with the same month last year?",
+            "Exactly which actions were counted as conversions?",
+            "How much was spent on ads, and what was the cost per conversion?",
+            "Which five search terms brought the most impressions?",
+            "Where numbers dropped, what will change next month?",
+          ],
+        },
+        {
+          type: "p",
+          content: "If your agency answers these five right away, a short report is fine. If the report has plenty of charts but none of these answers, ask for a different format. It is even better if you can log in to GA4 and Search Console yourself and see the same numbers. Zoe Lumos works on websites and search marketing for clinics in Korea and Korean-American clinics in the U.S.",
+        },
+        {
+          type: "cta",
+          content: "Not sure what to look at in the report you get now? Send us one month's report. We will read it again through impressions, clicks and conversions and show you where things are getting stuck.",
+        },
+      ],
+    },
+  },
   // 2026-12-21 — Clinic marketing agency contract checklist. Sources read today: Google Ads Help "About access levels" (answer/9978556: Email-only, Billing, Read-only, Standard, Admin; only Admin can give access, change access levels, cancel invitations); Google Analytics Help (answer/9305788, 9305587: roles Administrator, Editor, Marketer, Analyst, Viewer; Administrator manages users; Editor can't manage users; last Administrator can't delete self); Google Business Profile Help (answer/3403100: one primary owner, owners vs managers, managers can't add/remove users or remove profile, 7-day limit for new owners/managers, primary owner must transfer before leaving). Medical-ad liability: lawyer columns (LawTalk, brunch) on agency-placed ads — clinic founder is the one investigated; 의료법 91조 양벌규정 at issue. 56조/57조 facts reused from medical-ad-pre-review-blog-instagram-naver-ads-2026.
   {
     slug: "clinic-marketing-agency-contract-account-ownership-reports-exit-2026",
