@@ -409,7 +409,6 @@ export default function ContactWrapper({
                   background: 'var(--paper)',
                   border: '1px solid var(--line)',
                   color: 'var(--ink)',
-                  backdropFilter: 'blur(8px)',
                 }}
               >
                 <span aria-hidden style={{ color: 'var(--link)' }}>✉</span>

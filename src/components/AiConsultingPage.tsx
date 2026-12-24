@@ -1,7 +1,7 @@
 import Link from 'next/link'
 import HeaderWrapper from '@/components/layout/HeaderWrapper'
 import Footer from '@/components/layout/Footer'
-import AiOrbit from '@/components/ui/AiOrbit'
+import AiJobDemo from '@/components/sections/AiJobDemo'
 import { aiConsulting, AI_CONSULTING_PATH } from '@/data/aiConsulting'
 import { SITE_URL } from '@/lib/siteUrl'
 
@@ -44,8 +44,7 @@ export default function AiConsultingPage({ locale }: { locale: 'en' | 'ko' }) {
               </div>
             </div>
             <div className="lg:col-span-6">
-              <AiOrbit labels={t.labels} core={t.core} />
-              <p aria-hidden className="text-center text-[12px] text-ash">{t.drag}</p>
+              <AiJobDemo labels={t.labels} core={t.core} jobs={t.jobs} t={t.demo} />
             </div>
           </div>
         </section>

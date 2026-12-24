@@ -7,6 +7,7 @@ import { seoConfig, structuredData } from '@/config/seo'
 import { ServiceProvider } from '@/context/ServiceContext'
 import GoogleAnalytics from '@/components/GoogleAnalytics'
 import AnalyticsWrapper from '@/components/AnalyticsWrapper'
+import MotionLayer from '@/components/ui/motion/MotionLayer'
 import AfterInteraction from '@/components/AfterInteraction'
 import { SITE_URL } from '@/lib/siteUrl'
 import { analyticsBoot } from '@/lib/analyticsBoot'
@@ -215,6 +216,7 @@ export default function RootLayout({
       </head>
       <body className={`kn ${GeistSans.variable} font-sans text-ink antialiased`} style={{ position: 'relative' }}>
         <div className="zl-stars" aria-hidden="true"><i /></div>
+        <MotionLayer />
         <AfterInteraction>
           {process.env.NEXT_PUBLIC_GA_MEASUREMENT_ID && (
             <GoogleAnalytics GA_MEASUREMENT_ID={process.env.NEXT_PUBLIC_GA_MEASUREMENT_ID} />

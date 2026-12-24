@@ -342,6 +342,9 @@ html[data-rv] [data-reveal], html[data-rv] [data-reveal-group] > * {
 html[data-rv] [data-reveal]:not([data-in]), html[data-rv] [data-reveal-group] > :not([data-in]),
 html[data-rv] .reveal:not([data-in]), html[data-rv] .mask-rise:not([data-in]) { animation-play-state: paused; }
 html[data-rv] [data-reveal][data-in="now"], html[data-rv] [data-reveal-group] > [data-in="now"] { animation: none; }
+/* Cards stand up out of the page: they start tipped back and further away, and settle flat. */
+@keyframes zl-rv3 { from { opacity: 0; transform: perspective(1100px) translate3d(0, 56px, -130px) rotateX(-20deg); } }
+html[data-rv] [data-reveal-group] > :not([data-in="now"]) { animation-name: zl-rv3; animation-duration: .95s; transform-origin: 50% 100%; }
 
 /* Fraunces optical-axis play on italic hover */
 /* Fraunces-era hover axis play. The site is Geist now (no SOFT/WONK axes); the letter-spacing change only
@@ -439,7 +442,9 @@ input, textarea, select, button {
 
 /* ── Keynote components ─────────────────────────────── */
 .kn-card { background: #fff; border-radius: 18px; border: 1px solid rgba(0,0,0,.06); }
-.kn-frost { background: rgba(251,251,253,.8); backdrop-filter: saturate(180%) blur(20px); -webkit-backdrop-filter: saturate(180%) blur(20px); }
+/* No backdrop blur here: a fixed bar that blurs the page re-filters it on every scrolled frame, and it was the largest
+   single cause of dropped frames on the home page (measured 2026-12-24: 3.2 s of lost frame time with it, 1.2 s without). */
+.kn-frost { background: rgba(251,251,253,.96); }
 
 /* Lumos hero: a pinned dark stage; a photoreal pre-rendered image sequence is scrubbed into .lh-seq by scroll. */
 .lh-story { position: relative; height: 300vh; background: #050506; }
@@ -523,16 +528,16 @@ input, textarea, select, button {
 .lh-btn:focus-visible, .lh-link:focus-visible { outline: 2px solid #F5F5F7; outline-offset: 3px; }
 .lh-cap {
   position: absolute; left: 50%; top: clamp(78px, 10vh, 112px); width: min(760px, 92vw); text-align: center;
-  opacity: 0; transform: translate3d(-50%, 12px, 0); filter: blur(3px); pointer-events: none;
-  transition: opacity .16s var(--ease-out), transform .2s var(--ease-out), filter .16s var(--ease-out);
+  opacity: 0; transform: translate3d(-50%, 12px, 0); pointer-events: none;
+  transition: opacity .16s var(--ease-out), transform .2s var(--ease-out);
 }
 /* Captions share one spot and move with the scroll: going down, the old line lifts out (.lh-past) as the new one
-   rises in from below; going up, the reverse. The crossfade overlaps briefly; a 3px blur on the moving pair hides
-   the double exposure, and the incoming line starts 40ms after the outgoing one so it never trails a fast scroll. */
+   rises in from below; going up, the reverse. The incoming line starts 40ms after the outgoing one, so the overlap is
+   brief and it never trails a fast scroll. */
 .lh-cap.lh-past { transform: translate3d(-50%, -10px, 0); }
 .lh-cap.lh-on {
-  opacity: 1; transform: translate3d(-50%, 0, 0); filter: blur(0);
-  transition: opacity .3s var(--ease-out) .04s, transform .45s var(--ease-out) .04s, filter .3s var(--ease-out) .04s;
+  opacity: 1; transform: translate3d(-50%, 0, 0);
+  transition: opacity .3s var(--ease-out) .04s, transform .45s var(--ease-out) .04s;
 }
 .lh-cap small { display: block; margin-bottom: 10px; font-size: 12px; font-weight: 600; letter-spacing: var(--ovl-track); text-transform: uppercase; color: #2997FF; }
 .lh-cap b { display: inline; font-size: clamp(20px, 2.2vw, 30px); letter-spacing: -.035em; line-height: 1.15; margin-right: .25em; }
@@ -549,10 +554,10 @@ input, textarea, select, button {
 .lh-pill-btn { display: inline-flex; align-items: center; min-height: 44px; padding: 0 20px; font-size: 15px; box-shadow: 0 10px 30px -10px rgba(0,113,227,.6); }
 /* Below lg the sticky KakaoTalk / Call / Free quote bar already carries the CTA. */
 @media (max-width: 1023px) { .lh-pill { display: none; } }
-@media (prefers-reduced-motion: reduce) { .lh-cap, .lh-pill { transition: none; filter: none; } }
+@media (prefers-reduced-motion: reduce) { .lh-cap, .lh-pill { transition: none; } }
 
 /* Nav over the dark hero */
-html[data-nav-tone="dark"] .kn-header:not(.kn-header-open) { background: rgba(10,11,14,.72); border-color: rgba(255,255,255,.08); }
+html[data-nav-tone="dark"] .kn-header:not(.kn-header-open) { background: rgba(4,5,6,.96); border-color: rgba(255,255,255,.08); }
 html[data-nav-tone="dark"] .kn-header:not(.kn-header-open) .text-ink { color: #F5F5F7; }
 html[data-nav-tone="dark"] .kn-header:not(.kn-header-open) .text-graphite,
 html[data-nav-tone="dark"] .kn-header:not(.kn-header-open) .text-ash { color: #A1A1A6; }
@@ -580,7 +585,7 @@ html[data-nav-tone="dark"] .kn-header:not(.kn-header-open) button .bg-ink { back
 .space ::-webkit-scrollbar-thumb { background: rgba(255,255,255,.14); }
 .space ::-webkit-scrollbar-thumb:hover { background: rgba(255,255,255,.26); }
 .space .kn-card { background: #0A0A0C; border-color: rgba(255,255,255,.08); }
-.space .kn-frost { background: rgba(0,0,0,.72); }
+.space .kn-frost { background: #000; }
 .space .btn-ink, .space .btn-primary { background: #F5F5F7; color: #0B0B0D; }
 .space .btn-ink:hover, .space .btn-primary:hover { background: #fff; }
 .space .btn-outline { color: #F5F5F7; border-color: rgba(255,255,255,.28); }
@@ -593,7 +598,7 @@ html[data-nav-tone="dark"] .kn-header:not(.kn-header-open) button .bg-ink { back
 .space .bg-ink.text-ivory, .space .bg-ink .text-ivory { color: #F5F5F7; }
 /* Light pills that were ink-on-light (nav "Free audit", etc.) */
 .space .kn-header .bg-ink.bg-ink.bg-ink { background: #F5F5F7; color: #0B0B0D; }
-.space .kn-header { background: rgba(0,0,0,.72); border-color: rgba(255,255,255,.08); }
+.space .kn-header { background: #000; border-color: rgba(255,255,255,.08); }
 /* Form fields on dark */
 .space input:not([type="checkbox"]):not([type="radio"]):not([type="range"]):not(.keep-light *):not(.zl-field),
 .space textarea:not(.keep-light *):not(.zl-field), .space select:not(.keep-light *) {
@@ -618,11 +623,11 @@ html[data-nav-tone="dark"] .kn-header:not(.kn-header-open) button .bg-ink { back
 .space .bg-bone { background-color: rgba(10,10,12,.55); }
 
 /* Starfield: three tiled layers of tiny dots, fixed behind everything. Pure CSS, no JS. */
-/* Own compositing layer from the start: WebKit otherwise builds it on the first scroll, a dropped frame. */
-.zl-stars { position: fixed; inset: 0; z-index: -1; pointer-events: none; background: #000; overflow: hidden; will-change: transform; }
-.zl-stars::before, .zl-stars::after, .zl-stars > i {
-  content: ''; position: absolute; inset: -50%; background-repeat: repeat;
-}
+/* Own compositing layer from the start: WebKit otherwise builds it on the first scroll, a dropped frame. The layers used
+   to be four viewports each and drift around the clock; now each is one viewport plus one tile, holds still at rest, and
+   slides at its own speed while the page scrolls, which is what gives the sky its depth. */
+.zl-stars { position: fixed; inset: -24px; z-index: -1; pointer-events: none; background: #000; overflow: hidden; will-change: transform; }
+.zl-stars::before, .zl-stars::after, .zl-stars > i { content: ''; position: absolute; inset: 0; background-repeat: repeat; }
 .zl-stars::before {
   background-image:
     radial-gradient(1px 1px at 20px 30px, rgba(255,255,255,.55), transparent 60%),
@@ -631,7 +636,6 @@ html[data-nav-tone="dark"] .kn-header:not(.kn-header-open) button .bg-ink { back
     radial-gradient(1px 1px at 90px 230px, rgba(255,255,255,.3), transparent 60%),
     radial-gradient(1px 1px at 310px 40px, rgba(255,255,255,.4), transparent 60%);
   background-size: 340px 280px;
-  animation: zl-drift 240s linear infinite;
 }
 .zl-stars::after {
   background-image:
@@ -639,27 +643,25 @@ html[data-nav-tone="dark"] .kn-header:not(.kn-header-open) button .bg-ink { back
     radial-gradient(1px 1px at 380px 60px, rgba(190,215,255,.55), transparent 60%),
     radial-gradient(1px 1px at 250px 330px, rgba(255,255,255,.5), transparent 60%);
   background-size: 520px 460px;
-  animation: zl-drift 420s linear infinite reverse, zl-twinkle 7s ease-in-out infinite;
 }
 .zl-stars > i {
   background-image:
     radial-gradient(1.6px 1.6px at 180px 200px, rgba(255,255,255,.9), transparent 60%),
     radial-gradient(1.4px 1.4px at 620px 90px, rgba(200,220,255,.8), transparent 60%);
   background-size: 900px 760px;
-  animation: zl-twinkle 11s ease-in-out infinite 2s;
+  opacity: .85;
 }
-@keyframes zl-drift { to { transform: translate3d(-340px, -280px, 0); } }
-@keyframes zl-twinkle { 0%, 100% { opacity: .55; } 50% { opacity: 1; } }
-@media (prefers-reduced-motion: reduce) { .zl-stars::before, .zl-stars::after, .zl-stars > i { animation: none; } }
-@media (min-width: 1024px) and (hover: hover) {
-  .zl-stars::before, .zl-stars::after { will-change: transform; }
+/* Desktop only: on phones, fixed layers that move force iOS Safari to repaint the whole viewport every frame. */
+@supports (animation-timeline: scroll()) {
+  @media (min-width: 1024px) and (hover: hover) and (prefers-reduced-motion: no-preference) {
+    .zl-stars::before { bottom: -280px; animation: zl-par-a linear 6 both; animation-timeline: scroll(root); }
+    .zl-stars::after { bottom: -460px; animation: zl-par-b linear 9 both; animation-timeline: scroll(root); }
+    .zl-stars > i { bottom: -760px; animation: zl-par-c linear 11 both; animation-timeline: scroll(root); }
+  }
 }
-/* Phones and touch screens: a still sky. Oversized fixed layers that drift or twinkle force iOS Safari to repaint
-   the whole viewport every frame, and the frosted bars above them multiply the cost — so no motion, no blur. */
-@media (max-width: 1023px), (hover: none) {
-  .zl-stars::before, .zl-stars::after, .zl-stars > i { animation: none; inset: 0; }
-  .zl-stars > i { opacity: .8; }
-}
+@keyframes zl-par-a { to { transform: translate3d(0, -280px, 0); } }
+@keyframes zl-par-b { to { transform: translate3d(0, -460px, 0); } }
+@keyframes zl-par-c { to { transform: translate3d(0, -760px, 0); } }
 @media (max-width: 1023px) {
   .space *, .space *::before, .space *::after { backdrop-filter: none !important; -webkit-backdrop-filter: none !important; }
   /* Without blur, any translucency lets the text scrolling underneath ghost through — keep these bars solid. */
@@ -1140,13 +1142,13 @@ html[data-rv] [data-reveal]:not([data-in]) .ent-pkt { animation-play-state: paus
 .zl-chip:active { transform: scale(.96); }
 .zl-chip[aria-pressed="true"] { background: var(--ink); border-color: var(--ink); color: var(--ivory); }
 
-/* CaseScroll: the sticky screenshot follows the step being read — faded and out of focus for "invisible", a scan
-   sweeps it into focus for "the rebuild", full colour with the result chips for "the result". Desktop only (the
+/* CaseScroll: the sticky screenshot follows the step being read — almost dark for "invisible", a scan
+   lights it up for "the rebuild", full colour with the result chips for "the result". Desktop only (the
    frame is only sticky there); without JS, below lg, or before the first step it stays in its finished state. */
 @media (min-width: 1024px) {
-  .cs-frame .cs-shot { transition: filter .9s var(--ease-out), opacity .9s var(--ease-out), transform 1.2s var(--ease-out); }
-  .cs-frame[data-step="1"] .cs-shot { filter: grayscale(1) blur(3px); opacity: .5; transform: scale(1.03); }
-  .cs-frame[data-step="2"] .cs-shot { filter: grayscale(.15); opacity: .92; transform: scale(1.015); }
+  .cs-frame .cs-shot { transition: opacity .9s var(--ease-out), transform 1.2s var(--ease-out); }
+  .cs-frame[data-step="1"] .cs-shot { opacity: .22; transform: scale(1.05); }
+  .cs-frame[data-step="2"] .cs-shot { opacity: .8; transform: scale(1.02); }
   .cs-scan {
     position: absolute; inset: 0 0 auto 0; height: 30%; pointer-events: none; opacity: 0;
     background: linear-gradient(180deg, rgba(41,151,255,0) 0%, rgba(41,151,255,.16) 82%, rgba(41,151,255,.55) 100%);
@@ -1165,3 +1167,100 @@ html:lang(ko) { --ovl-track: .04em; }
 
 /* `.overline` is our small-label style; Tailwind has a utility with the same name that draws a line above the text. */
 .overline { text-decoration-line: none; }
+
+/* ── Depth that answers the pointer (components/ui/motion/MotionLayer) ── */
+[data-lit] { position: relative; will-change: transform; transition: border-color .25s var(--ease-out), background-color .25s var(--ease-out) !important; }
+[data-tilt-img] { scale: 1.05; }
+.zl-lit { position: absolute; inset: 0; overflow: hidden; border-radius: inherit; pointer-events: none; animation: zl-lit-in .3s var(--ease-out); transition: opacity .3s; }
+.zl-lit[data-off] { opacity: 0; }
+.zl-lit > b { position: absolute; left: -260px; top: -260px; width: 520px; height: 520px; background: radial-gradient(circle, rgba(120,190,255,.17), rgba(41,151,255,.07) 40%, transparent 68%); }
+@keyframes zl-lit-in { from { opacity: 0; } }
+
+/* Light behind the hero laptop, moved by the player. */
+.lh-lume {
+  position: absolute; left: 50%; top: 62%; width: 1100px; height: 760px; margin: -380px 0 0 -550px; pointer-events: none; opacity: 0;
+  background: radial-gradient(closest-side, rgba(41,151,255,.3), rgba(41,151,255,.1) 48%, transparent);
+  will-change: opacity, transform;
+}
+
+/* ── Launch turntable (sections/LaunchTurntable) ── */
+.lt { --lt-w: min(60vw, 760px); --lt-r: min(43vw, 540px); }
+.lt-stage {
+  position: relative; display: grid; place-items: center; height: calc(var(--lt-w) * .625 + 190px); margin-top: 8px;
+  perspective: 1500px; perspective-origin: 50% 34%; touch-action: pan-y; cursor: grab; user-select: none; -webkit-user-select: none;
+}
+.lt-stage[data-drag] { cursor: grabbing; }
+.lt-float, .lt-tilt { width: var(--lt-w); height: calc(var(--lt-w) * .625 + 34px); transform-style: preserve-3d; }
+.lt-tilt { position: relative; }
+/* Only the screens take clicks: the flat boxes around them stand in front of the side screens in 3D and would eat them. */
+.lt-float, .lt-tilt, .lt-card { pointer-events: none; }
+.lt-face { pointer-events: auto; }
+.lt-card { position: absolute; inset: 0; transform-style: preserve-3d; will-change: transform; }
+.lt-face {
+  position: absolute; inset: 0; display: flex; flex-direction: column; overflow: hidden; border-radius: 14px; background: #101114;
+  box-shadow: 0 0 0 1px rgba(255,255,255,.14), 0 50px 90px -40px rgba(41,151,255,.45);
+}
+.lt-bar { display: flex; align-items: center; gap: 6px; height: 34px; padding: 0 14px; background: linear-gradient(#24262b, #191b1f); }
+.lt-bar i { width: 9px; height: 9px; border-radius: 50%; background: rgba(255,255,255,.2); }
+.lt-bar b { margin-left: 10px; font-size: 12px; font-weight: 500; color: #A1A1A6; }
+.lt-shot { position: relative; flex: 1; }
+.lt-shade { position: absolute; inset: 0; background: #020306; opacity: var(--shade); }
+/* The slab's thickness: two strips turned 90 degrees at its sides. */
+.lt-edge { position: absolute; top: 12px; bottom: 12px; width: 14px; background: linear-gradient(#4a4e57, #17181c 60%); }
+.lt-edge-l { left: 0; transform-origin: 0 50%; transform: rotateY(90deg); }
+.lt-edge-r { right: 0; transform-origin: 100% 50%; transform: rotateY(-90deg); }
+.lt-chip {
+  position: absolute; padding: 10px 16px; border-radius: 12px; font-size: 14px; font-weight: 600; letter-spacing: -.01em; white-space: nowrap; color: #F5F5F7;
+  background: #16181d; border: 1px solid rgba(255,255,255,.16); box-shadow: 0 24px 40px -18px #000; pointer-events: none; opacity: var(--front);
+}
+.lt-chip-0 { left: -7%; top: 20%; transform: translateZ(70px); }
+.lt-chip-1 { right: -8%; top: 44%; transform: translateZ(120px); }
+.lt-chip-2 { left: 7%; bottom: -5%; transform: translateZ(95px); }
+.lt-floor {
+  position: absolute; left: 50%; bottom: 10px; width: min(92vw, 1080px); height: 170px; transform: translateX(-50%); pointer-events: none;
+  background: radial-gradient(closest-side, rgba(41,151,255,.26), rgba(41,151,255,.07) 55%, transparent);
+}
+@media (prefers-reduced-motion: no-preference) {
+  .lt-float { animation: lt-float 7s ease-in-out infinite; animation-play-state: paused; }
+  .lt-stage[data-live="1"] .lt-float { animation-play-state: running; }
+}
+@keyframes lt-float { 0%, 100% { transform: translate3d(0, -7px, 0); } 50% { transform: translate3d(0, 7px, 0); } }
+.lt-info { display: grid; gap: 0 36px; margin-top: 36px; }
+.lt-info > li { transition: opacity .5s var(--ease-out); }
+.lt-line { display: block; height: 1px; margin-bottom: 20px; background: rgba(255,255,255,.14); position: relative; }
+.lt-line::after { content: ''; position: absolute; inset: 0; background: #2997FF; transform: scaleX(0); transform-origin: 0 50%; transition: transform .7s var(--ease-out); }
+.lt-info > li[data-on] .lt-line::after { transform: none; }
+@media (min-width: 768px) {
+  .lt-info > li:not([data-on]) { opacity: .62; }
+  .lt-info > li:not([data-on]):hover, .lt-info > li:focus-within { opacity: 1; }
+}
+@media (max-width: 767px) {
+  .lt { --lt-w: 80vw; --lt-r: 58vw; }
+  .lt-stage { height: calc(var(--lt-w) * .625 + 128px); perspective: 900px; }
+  .lt-chip { padding: 7px 11px; font-size: 12px; border-radius: 10px; }
+  .lt-chip-0 { left: -3%; top: 16%; transform: translateZ(26px); }
+  .lt-chip-1 { right: -3%; top: 48%; transform: translateZ(44px); }
+  .lt-chip-2 { left: 6%; bottom: -7%; transform: translateZ(34px); }
+  /* One description at a time; the tallest one sets the height, so nothing jumps while it turns. */
+  .lt-info > li { grid-area: 1 / 1; }
+  .lt-info > li:not([data-on]) { opacity: 0; visibility: hidden; transition: none; }
+}
+
+/* ── AI job demo (sections/AiJobDemo) ── */
+.aj-steps { display: grid; gap: 10px; }
+.aj-step { position: relative; padding: 16px 18px; border-radius: 14px; background: #0c0e12; border: 1px solid rgba(255,255,255,.1); }
+.aj-step small { display: block; margin-bottom: 6px; font-size: 12px; font-weight: 600; color: #8E8E93; }
+.aj-step p { font-size: 15px; line-height: 1.5; color: #F5F5F7; word-break: keep-all; }
+.aj-step[data-ai] { border-color: rgba(41,151,255,.5); background: #071321; }
+.aj-step[data-ai] small { color: #5fb1ff; }
+@media (min-width: 640px) { .aj-steps { grid-template-columns: repeat(3, 1fr); gap: 26px; } }
+.aj-wire { position: absolute; background: rgba(41,151,255,.35); overflow: hidden; }
+.aj-wire::after { content: ''; position: absolute; inset: 0; background: #9fd0ff; }
+@media (min-width: 640px) { .aj-wire { left: -26px; top: 50%; width: 26px; height: 2px; } }
+@media (max-width: 639px) { .aj-wire { left: 26px; top: -11px; width: 2px; height: 11px; } }
+@media (prefers-reduced-motion: no-preference) {
+  .aj-step { animation: aj-in .7s var(--ease-out) both; animation-delay: calc(var(--k) * 650ms + 80ms); }
+  .aj-wire::after { animation: aj-x .8s ease-in-out both; animation-delay: calc(var(--k) * 650ms - 300ms); }
+}
+@keyframes aj-in { from { opacity: 0; transform: perspective(700px) translate3d(0, 18px, -60px) rotateX(-28deg); } }
+@keyframes aj-x { from { transform: translate3d(-101%, 0, 0); } to { transform: translate3d(101%, 0, 0); } }

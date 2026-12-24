@@ -1,10 +1,9 @@
-import Image from 'next/image'
-import Link from 'next/link'
+import LaunchTurntable from './LaunchTurntable'
 
 /**
- * "NEW" band on the home page: client sites we just launched, each linking to the
- * live site and its case study. Newest first; drop an entry once it is no longer new
- * (it stays in Selected Work and the portfolio).
+ * "NEW" section on the home page: client sites we just launched, on a 3D turntable, each linking to the
+ * live site and its case study. Newest first; drop an entry once it is no longer new, and drop its 'new' status in
+ * SelectedWork too (the home page's Selected Work grid skips the launches shown here).
  */
 
 type Launch = {
@@ -82,70 +81,26 @@ export default function NewLaunch({ locale = 'en', clinic = false }: { locale?: 
   const l10n = isKo ? 'ko' : 'en'
   const prefix = isKo ? '/ko' : ''
 
+  const items = launches.map((l) => ({
+    name: l.name[l10n], meta: l.meta[l10n], body: l.body[l10n], chips: l.chips[l10n],
+    url: l.url, domain: l.url.replace(/^https:\/\/(www\.)?|\/$/g, ''), caseStudy: l.caseStudy, b2b: l.b2b, image: l.image,
+  }))
+
   return (
-    <section id="new" className="bg-ivory pb-16 md:pb-24" aria-labelledby="new-title">
+    <section id="new" className="overflow-x-clip bg-ivory section-pad" aria-labelledby="new-title">
       <div className="container-edge">
-        <div data-reveal className="flex items-center gap-3">
-          {/* Fixed colors so the badge reads the same in both themes. */}
-          <span className="rounded-full bg-[#0071E3] text-white text-[12px] font-bold tracking-[0.08em] px-3 py-1">NEW</span>
-          <h2 id="new-title" className="text-[15px] font-semibold text-gold">
+        <div data-reveal className="mx-auto max-w-3xl text-center">
+          <p className="flex items-center justify-center gap-3 text-[15px] font-semibold text-gold">
+            {/* Fixed colors so the badge reads the same in both themes. */}
+            <span className="rounded-full bg-[#0071E3] px-3 py-1 text-[12px] font-bold tracking-[0.08em] text-white">NEW</span>
             {isKo ? '새로 오픈한 웹사이트' : 'Just launched'}
+          </p>
+          <h2 id="new-title" className="mt-4 font-display text-display-lg text-ink text-balance">
+            {isKo ? '화면 위에서 ' : 'Live on the '}
+            <em>{isKo ? '살아있는 작업.' : 'open web.'}</em>
           </h2>
         </div>
-
-        <ul data-reveal-group className="mt-6 grid gap-5 md:gap-6">
-          {launches.map((l) => (
-            <li key={l.url}>
-              <article className="kn-card overflow-hidden grid grid-cols-1 lg:grid-cols-12">
-                <a
-                  href={l.url}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="group relative block aspect-[16/10] lg:col-span-7 bg-bone overflow-hidden"
-                >
-                  <Image
-                    src={l.image}
-                    alt={`${l.name[l10n]} — ${l.meta[l10n]}`}
-                    fill
-                    sizes="(max-width: 1024px) 92vw, 760px"
-                    className="object-cover object-top transition-transform duration-700 ease-out group-hover:scale-[1.02]"
-                  />
-                </a>
-                <div className="lg:col-span-5 p-7 md:p-10 flex flex-col gap-4">
-                  <p className="text-[13px] text-ash flex flex-wrap items-center gap-x-2 gap-y-1">
-                    {l.b2b && (
-                      // Fixed colors so the label reads the same in both themes.
-                      <span className="rounded-full bg-[#1d1d1f] text-white text-[11px] font-bold tracking-[0.08em] px-2.5 py-0.5">B2B</span>
-                    )}
-                    {l.meta[l10n]}
-                  </p>
-                  <h3 className="text-[28px] md:text-[34px] font-semibold tracking-[-0.035em] leading-[1.1] text-ink">
-                    {l.name[l10n]}
-                  </h3>
-                  <p className="text-[15px] md:text-[16px] text-graphite leading-relaxed">{l.body[l10n]}</p>
-                  <ul className="flex flex-wrap gap-2">
-                    {l.chips[l10n].map((c) => (
-                      <li key={c} className="text-[12px] text-graphite bg-bone rounded-full px-3 py-1">{c}</li>
-                    ))}
-                  </ul>
-                  <div className="mt-auto pt-3 flex flex-wrap items-center gap-x-6 gap-y-3">
-                    <a href={l.url} target="_blank" rel="noopener noreferrer" className="btn-ink">
-                      {isKo ? '사이트 보기' : 'Visit the site'} <span aria-hidden>↗</span>
-                    </a>
-                    {l.caseStudy && (
-                      <Link
-                        href={`${prefix}/blog/${l.caseStudy}`}
-                        className="inline-flex items-center min-h-[44px] text-[15px] font-semibold text-link hover:underline"
-                      >
-                        {isKo ? '제작 사례 읽기' : 'Read the case study'} <span aria-hidden>›</span>
-                      </Link>
-                    )}
-                  </div>
-                </div>
-              </article>
-            </li>
-          ))}
-        </ul>
+        <LaunchTurntable items={items} isKo={isKo} prefix={prefix} />
       </div>
     </section>
   )

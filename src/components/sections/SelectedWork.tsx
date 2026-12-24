@@ -153,12 +153,16 @@ export const projects: Project[] = [
   },
 ]
 
+// `skipNew`: the home page shows the new launches on the turntable right above, so the grid leaves them out.
 export default function SelectedWork({
   locale = 'en',
+  skipNew = false,
 }: {
   locale?: string
   sectionNumber?: string
+  skipNew?: boolean
 }) {
+  const shown = skipNew ? projects.filter((p) => p.status !== 'new') : projects
   const isKo = locale === 'ko'
   const prefix = isKo ? '/ko' : ''
 
@@ -170,7 +174,7 @@ export default function SelectedWork({
             <p className="text-[15px] font-semibold text-gold">
               {isKo ? '작업' : 'Selected Work'}
               <span className="ml-2 text-ash font-normal tabular-nums">
-                · {isKo ? `${projects.length}개 도판` : `${String(projects.length).padStart(2, '0')} plates`}
+                · {isKo ? `${shown.length}개 도판` : `${String(shown.length).padStart(2, '0')} plates`}
               </span>
             </p>
             <h2 id="work-title" className="mt-3 font-display text-display-lg text-ink text-balance">
@@ -184,11 +188,12 @@ export default function SelectedWork({
         </div>
 
         <ul data-reveal-group className="mt-14 md:mt-16 grid grid-cols-1 md:grid-cols-2 gap-5 md:gap-6">
-          {projects.map((p, i) => (
+          {shown.map((p) => (
             <li key={p.name} className={p.status === 'new' ? 'md:col-span-2' : ''}>
-              <article className="kn-card overflow-hidden h-full flex flex-col">
+              <article data-tilt className="kn-card overflow-hidden h-full flex flex-col">
                 <Link href={`${prefix}/portfolio`} className="block relative aspect-[16/10] bg-bone overflow-hidden group">
                   <Image
+                    data-tilt-img
                     src={p.image}
                     alt={`${p.name} — ${p.industry.en}, ${p.location}`}
                     fill
@@ -197,7 +202,7 @@ export default function SelectedWork({
                   />
                   {/* Fixed colors: the badge sits on a screenshot, so it must not flip with the theme tokens. */}
                   {p.status === 'in-progress' && (
-                    <span className="absolute top-4 left-4 inline-flex items-center gap-2 rounded-full bg-black/80 text-white text-[12px] font-semibold px-3 py-1.5 backdrop-blur">
+                    <span className="absolute top-4 left-4 inline-flex items-center gap-2 rounded-full bg-black/80 text-white text-[12px] font-semibold px-3 py-1.5">
                       <span className="w-1.5 h-1.5 rounded-full bg-[#2997FF] animate-pulse" aria-hidden />
                       {isKo ? '제작 중' : 'In progress'}
                     </span>

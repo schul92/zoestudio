@@ -1,5 +1,5 @@
 import Link from 'next/link'
-import AiOrbit from '@/components/ui/AiOrbit'
+import AiJobDemo from './AiJobDemo'
 import { aiConsulting, AI_CONSULTING_PATH } from '@/data/aiConsulting'
 
 /** Home page, right after the hero: AI consulting is more than half of the work (Steve, 2026-12-24), so it leads. */
@@ -8,7 +8,7 @@ export default function AiConsultingBand({ locale = 'en' }: { locale?: string })
   const t = aiConsulting[ko ? 'ko' : 'en']
   const p = ko ? '/ko' : ''
   return (
-    <section id="ai-consulting" aria-labelledby="ai-consulting-title" className="relative overflow-hidden bg-ivory section-pad">
+    <section id="ai-consulting" aria-labelledby="ai-consulting-title" className="relative overflow-hidden bg-ivory py-24 md:py-32 lg:py-28">
       <div aria-hidden className="pointer-events-none absolute inset-0" style={{ background: 'radial-gradient(60% 70% at 78% 45%, rgba(41,151,255,.16), transparent 70%)' }} />
       <div className="container-edge relative grid items-center gap-10 lg:grid-cols-12">
         <div className="lg:col-span-6">
@@ -30,7 +30,7 @@ export default function AiConsultingBand({ locale = 'en' }: { locale?: string })
             <Link href={`${p}/contact`} className="inline-flex min-h-[44px] items-center text-[15px] font-semibold text-link hover:underline">{t.band.cta2} ›</Link>
           </div>
         </div>
-        <div className="lg:col-span-6"><AiOrbit labels={t.labels} core={t.core} /></div>
+        <div className="lg:col-span-6"><AiJobDemo labels={t.labels} core={t.core} jobs={t.jobs} t={t.demo} /></div>
       </div>
     </section>
   )

@@ -94,6 +94,7 @@ export default function LumosHero({
           // eslint-disable-next-line @next/next/no-img-element
           <img src="/portfolio/tj-flowers.jpg" alt="TJ Flowers Shopify store" className="lh-fallback" />
         )}
+        <div className="lh-lume" aria-hidden />
         <canvas ref={seqRef} className="lh-seq" role="img" aria-label={t.sceneLabel} />
 
         <div ref={copyRef} className="lh-copy">

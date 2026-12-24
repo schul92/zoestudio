@@ -10,6 +10,8 @@ const span = (p: number, a: number, b: number) => ease(clamp((p - a) / (b - a)))
 // Mirrored in the .lh-copy padding-bottom so the server-rendered first frame sits in the same band.
 const BOTTOM_RESERVE = 150
 const BAND_GAP = 16
+// How far into the story the laptop lid may open for a nearby mouse pointer while the page is still at the top.
+const PEEK = 0.112
 
 function setHidden(el: HTMLElement | null, hidden: boolean) {
   if (!el) return
@@ -70,6 +72,14 @@ export function mountLumos({ story, stage, canvas, copy, sub, cta, pill, hint, c
     let dirty = true
     let running = false
     let lastT = 0
+    // Pointer play (mouse only): the lid opens as the cursor nears the laptop, and the layers shift against each other.
+    // to* are targets, at* follow them; `near` is 0 (far) to 1 (on the laptop).
+    const mouse = !reduce && window.matchMedia('(hover: hover) and (pointer: fine)').matches
+    const lume = stage.querySelector<HTMLElement>('.lh-lume')
+    const to = { x: 0, y: 0, near: 0 }
+    const at = { x: 0, y: 0, near: 0 }
+    let greeted = false
+    let greetTimer = 0
     let frame: (now: number) => void = () => {}
     const kick = () => {
       if (running || !visible || disposed) return
@@ -211,10 +221,22 @@ export function mountLumos({ story, stage, canvas, copy, sub, cta, pill, hint, c
           if (disposed || !keep(k)) { if ('close' in bm) bm.close(); else bm.src = ''; return }
           bitmaps[k] = bm
           if (k === pickIdx(pNow) || !shownFirst) dirty = true
+          greet()
           kick()
           pumpDecode()
         }).catch(() => { decoding.delete(k) })
       }
+    }
+
+    // Once the first lid frames are decoded, the laptop opens a little and closes again on its own, so a visitor sees
+    // that it is alive (on a phone, where nothing hovers, this is the only hint before the first scroll).
+    const greet = () => {
+      if (greeted || reduce || !meta || pNow > 0.005) return
+      for (let i = 0; i < N && meta.f[i].p <= PEEK; i++) if (!bitmaps[i]) return
+      greeted = true
+      if (to.near) return
+      to.near = 0.85
+      greetTimer = window.setTimeout(() => { if (to.near === 0.85) { to.near = 0; kick() } }, 1500)
     }
 
     // Fetch order: the whole opening segment first, in order, then outwards from the reader; 4 requests at a time.
@@ -327,7 +349,8 @@ export function mountLumos({ story, stage, canvas, copy, sub, cta, pill, hint, c
         // Scroll distance over which the stage is pinned: story height minus the (stable) stage height.
         pin: Math.max(1, story.offsetHeight - H),
       }
-      const dpr = Math.min(window.devicePixelRatio || 1, set.maxDpr)
+      // The desktop frames are 1920px renders: a canvas much denser than that adds pixels to fill, not detail.
+      const dpr = Math.min(window.devicePixelRatio || 1, set.maxDpr, phone ? 9 : Math.max(1.25, 2100 / Math.max(1, W)))
       const cw = Math.round(W * dpr)
       const ch = Math.round(H * dpr)
       if (canvas.width !== cw || canvas.height !== ch) {
@@ -364,7 +387,7 @@ export function mountLumos({ story, stage, canvas, copy, sub, cta, pill, hint, c
     let drawnK = -1
     let drawnRect = ''
     const g = canvas.getContext('2d')
-    const draw = (p: number, ctaOn: boolean) => {
+    const draw = (p: number, pose: number, ctaOn: boolean) => {
       if (!g || !meta) return
       if (!lay.W) measure()
       const { W, H } = lay
@@ -379,7 +402,7 @@ export function mountLumos({ story, stage, canvas, copy, sub, cta, pill, hint, c
       const bandW = phone ? W - 24 : Math.min(W - 32, lerp(W * 0.62, W - 32, span(p, 0.1, 0.28)))
       // Phones: the final line-up sits low in its band (the empty space goes above, under the caption).
       const align = phone ? lerp(0.5, 0.72, span(p, 0.8, 0.95)) : 0.5
-      const want = pickIdx(p)
+      const want = pickIdx(pose)
       let k = want
       if (!bitmaps[k]) {
         k = nearestFrame(k)
@@ -397,8 +420,8 @@ export function mountLumos({ story, stage, canvas, copy, sub, cta, pill, hint, c
       const dpr = canvas.width / (W || 1)
       g.setTransform(dpr, 0, 0, dpr, 0, 0)
       g.imageSmoothingEnabled = true
-      // Phones draw the 860px frames near 1:1, where bilinear looks the same as 'high' and costs WebKit far less per frame.
-      g.imageSmoothingQuality = phone ? 'low' : 'high'
+      // Frames are drawn near 1:1, where bilinear looks the same as 'high' and costs far less per frame.
+      g.imageSmoothingQuality = 'low'
       g.clearRect(0, 0, W, H)
       g.drawImage(bitmaps[k]!, x, y, w, h)
       drawnK = k
@@ -470,6 +493,25 @@ export function mountLumos({ story, stage, canvas, copy, sub, cta, pill, hint, c
     const onOrient = () => { lastW = -1; onResize() }
     document.fonts?.ready.then(() => { if (!disposed) { measure(); kick() } })
 
+    const shift = () => {
+      canvas.style.translate = `${(at.x * 16).toFixed(1)}px ${(at.y * 10).toFixed(1)}px`
+      if (copy) copy.style.translate = `${(-at.x * 9).toFixed(1)}px ${(-at.y * 6).toFixed(1)}px`
+      if (lume) {
+        lume.style.opacity = String(Math.round((0.35 + at.near * 0.65) * 100) / 100)
+        lume.style.transform = `translate3d(${(at.x * lay.W * 0.32).toFixed(1)}px,${(at.y * lay.H * 0.14).toFixed(1)}px,0)`
+      }
+    }
+    const onPointer = (e: PointerEvent) => {
+      if (e.pointerType === 'touch') return
+      to.x = clamp((e.clientX / lay.W - 0.5) * 2, -1, 1)
+      to.y = clamp((e.clientY / lay.H - 0.5) * 2, -1, 1)
+      const dx = (e.clientX - lay.W / 2) / (lay.W * 0.42)
+      const dy = (e.clientY - lay.H * 0.66) / (lay.H * 0.5)
+      to.near = ease(clamp(1.15 - Math.hypot(dx, dy)))
+      kick()
+    }
+    const onPointerOut = () => { to.x = to.y = to.near = 0; kick() }
+
     frame = (now: number) => {
       if (!visible || disposed) { running = false; return }
       const dt = lastT ? Math.min(64, now - lastT) : 16
@@ -480,17 +522,25 @@ export function mountLumos({ story, stage, canvas, copy, sub, cta, pill, hint, c
       progress = progress < 0 || reduce || touch ? target : progress + (target - progress) * (1 - Math.exp(-dt / 24))
       if (Math.abs(target - progress) < 2e-4) progress = target
       const p = progress
-      pNow = p
-      const moved = Math.abs(p - prevP) > 1e-5
+      const ease3 = 1 - Math.exp(-dt / 170)
+      at.x += (to.x - at.x) * ease3
+      at.y += (to.y - at.y) * ease3
+      at.near += (to.near - at.near) * ease3
+      const playing = Math.abs(to.x - at.x) + Math.abs(to.y - at.y) + Math.abs(to.near - at.near) > 0.003
+      if (playing || dirty) shift()
+      // The pose the laptop is drawn in: the story's own progress plus the pointer's peek, which fades as the story starts.
+      const pose = p + PEEK * at.near * (1 - span(p, 0, 0.14))
+      pNow = pose
+      const moved = Math.abs(p - prevP) > 1e-5 || playing
       if (moved || dirty) {
         dirty = false
         const t0 = trace ? performance.now() : 0
-        const k = pickIdx(p)
+        const k = pickIdx(pose)
         // Frames per ms, smoothed: sets how far ahead the decode window reaches.
         vel = vel * 0.6 + (Math.abs(k - cur) / dt) * 0.4
         if (k !== cur) { dir = k > cur ? 1 : -1; cur = k; pumpDecode() }
         const ctaOn = applyChrome(p)
-        draw(p, ctaOn)
+        draw(p, pose, ctaOn)
         if (trace) trace.push({ work: performance.now() - t0 })
       }
       if (!moved && !dirty && progress === target) { running = false; vel = 0; return }
@@ -514,6 +564,10 @@ export function mountLumos({ story, stage, canvas, copy, sub, cta, pill, hint, c
     })
     io.observe(stage)
 
+    if (mouse) {
+      stage.addEventListener('pointermove', onPointer, { passive: true })
+      stage.addEventListener('pointerleave', onPointerOut)
+    }
     window.addEventListener('scroll', onScroll, { passive: true })
     window.addEventListener('resize', onResize)
     window.addEventListener('orientationchange', onOrient)
@@ -524,6 +578,9 @@ export function mountLumos({ story, stage, canvas, copy, sub, cta, pill, hint, c
     return () => {
       disposed = true
       cancelAnimationFrame(raf)
+      clearTimeout(greetTimer)
+      stage.removeEventListener('pointermove', onPointer)
+      stage.removeEventListener('pointerleave', onPointerOut)
       io.disconnect()
       navIo.disconnect()
       root.dataset.navTone = ''

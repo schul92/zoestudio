@@ -6,6 +6,8 @@ export const AI_CONSULTING_COVER = '/covers/ai-consulting.jpg'
 
 type Pair = [string, string]
 type Use = { t: string; d: string; href?: string }
+/** One example job per label, in the same order: what comes in, what the AI does, what comes out. */
+type Job = [string, string, string]
 
 export const aiConsulting = {
   en: {
@@ -27,6 +29,16 @@ export const aiConsulting = {
     cta: 'Ask for a free first call', cta2: 'See prices',
     core: 'AI', labels: ['Inquiries', 'Bookings', 'Documents', 'Email', 'Inventory', 'Accounting', 'Reports'],
     drag: 'Drag to turn',
+    demo: { title: 'Choose a job and see how it runs', example: 'Examples', heads: ['Comes in', 'AI does', 'Comes out'], pause: 'Pause', play: 'Play' },
+    jobs: [
+      ['“Are you open on Saturdays?”', 'Finds the opening hours on your site and writes the answer', 'A reply right away. Questions it cannot answer go to your team'],
+      ['“Can I move to Tuesday afternoon?”', 'Looks up open times and suggests a few', 'Staff confirm, and the booking changes'],
+      ['“What is our refund policy?”', 'Finds the clause in your company documents', 'The answer, with the document it came from'],
+      ['An order sent by email', 'Reads the items, quantities and delivery date', 'Entered into your system once a person confirms'],
+      ['Stock counts from store and warehouse', 'Picks out the items about to run short', 'A draft order for the person in charge'],
+      ['Photos of receipts and invoices', 'Reads the amount, date and vendor', 'Draft entries for your bookkeeper to check'],
+      ['Numbers from several systems', 'Sums up what changed since last week', 'One page to read on Monday morning'],
+    ] as Job[],
     waysTitle: 'Three ways to work with us',
     waysFit: 'Good for',
     ways: [
@@ -101,6 +113,16 @@ export const aiConsulting = {
     cta: '무료 첫 상담 신청', cta2: '비용 보기',
     core: 'AI', labels: ['문의', '예약', '문서', '이메일', '재고', '회계', '보고서'],
     drag: '드래그해서 돌려보세요',
+    demo: { title: '업무를 골라 보세요', example: '예시', heads: ['들어오는 것', 'AI가 하는 일', '결과'], pause: '멈추기', play: '재생' },
+    jobs: [
+      ['“토요일에도 여나요?”', '홈페이지에서 영업시간을 찾아 답을 씁니다', '바로 답장이 갑니다. 모르는 질문은 담당자에게 넘깁니다'],
+      ['“화요일 오후로 바꿀 수 있나요?”', '빈 시간을 찾아 몇 가지를 제안합니다', '직원이 확인하면 예약이 바뀝니다'],
+      ['“환불 규정이 어떻게 되죠?”', '사내 문서에서 해당 조항을 찾습니다', '근거가 된 문서와 함께 답을 보여줍니다'],
+      ['이메일로 온 주문서', '품목, 수량, 납기를 읽어냅니다', '사람이 확인하면 시스템에 입력됩니다'],
+      ['매장과 창고의 재고 수량', '곧 모자랄 품목을 골라냅니다', '담당자에게 발주 초안이 갑니다'],
+      ['영수증과 송장 사진', '금액, 날짜, 거래처를 읽어냅니다', '장부 초안이 나오고, 확인은 사람이 합니다'],
+      ['여러 시스템의 숫자', '지난주와 달라진 점을 정리합니다', '월요일 아침에 읽을 한 장이 나옵니다'],
+    ] as Job[],
     waysTitle: '맡기는 방법은 세 가지입니다',
     waysFit: '이런 회사에',
     ways: [
