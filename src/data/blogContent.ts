@@ -43,6 +43,248 @@ export interface BlogPost {
 }
 
 const allBlogPosts: BlogPost[] = [
+  // 2026-12-24 — Comparing dental website redesign agencies: 8 checks an owner can do. Sources read today: privacy.go.kr / sen.go.kr guidance on 개인정보 보호법 제15조 (consent notice: purpose, items, retention period, right to refuse and its consequence; privacy policy must be published). Site facts: /korean-dental-website-study-2026 numbers (public/research/korean-dental-websites-2026.json), 의료법 56조 rules, 301 redirect, domain ownership posts.
+  {
+    slug: "dental-website-agency-comparison-8-criteria-2026",
+    date: "2026-12-24",
+    updatedDate: "2026-12-24",
+    readTime: 9,
+    category: { en: "Industry Guide", ko: "업종별 가이드" },
+    title: {
+      en: "Before You Pick a Dental Website Redesign Agency: 8 Things a Clinic Owner Can Compare Yourself (2026)",
+      ko: "치과 홈페이지 리뉴얼 업체 추천받기 전에: 원장님이 직접 비교하는 기준 8가지 (2026)",
+    },
+    metaDescription: {
+      en: "Open the sites an agency already built and check 8 things: https, mobile, search basics, Naver, ad-law copy, ownership, redirects, privacy consent and upkeep.",
+      ko: "업체가 만든 치과 홈페이지를 직접 열어 보면 실력이 보입니다. https, 휴대폰 화면, 검색 기본기, 네이버 등록, 의료광고 문구, 소유권, 이전, 사후 관리까지 8가지 기준.",
+    },
+    author: "Steve Song",
+    image: "/blog/dental-website-agency-comparison-8-criteria-2026.jpg",
+    faq: [
+      {
+        q: {
+          en: "How can I check an agency's skill if I am not technical?",
+          ko: "기술을 잘 몰라도 업체 실력을 확인할 수 있나요?",
+        },
+        a: {
+          en: "Yes. Ask for three clinic sites the agency built and open them on your phone. Check for the lock icon in the address bar, a phone number you can tap to call, and how the clinic name appears when you search it on Google and Naver. These take a few minutes and show the agency's habits.",
+          ko: "네. 업체가 만든 병원 홈페이지 세 곳을 받아서 휴대폰으로 열어 보세요. 주소창의 자물쇠 표시, 누르면 바로 전화되는 번호, 구글과 네이버에서 병원 이름을 검색했을 때 나오는 제목과 설명을 보면 됩니다. 몇 분이면 끝나고, 업체의 작업 습관이 그대로 보입니다.",
+        },
+      },
+      {
+        q: {
+          en: "What must be written next to a consultation form on a clinic website in Korea?",
+          ko: "홈페이지 상담 신청서 옆에는 무엇을 적어야 하나요?",
+        },
+        a: {
+          en: "Under Article 15 of Korea's Personal Information Protection Act, when you ask for consent you must tell people the purpose of collection, the items collected, how long you keep them, and that they can refuse along with what happens if they do. The site also needs a published privacy policy.",
+          ko: "개인정보 보호법 제15조에 따라 동의를 받을 때는 수집 목적, 수집 항목, 보유 기간, 동의를 거부할 권리와 거부했을 때의 불이익을 알려야 합니다. 홈페이지에는 개인정보처리방침도 공개해야 합니다.",
+        },
+      },
+      {
+        q: {
+          en: "Should the domain be registered by the agency or the clinic?",
+          ko: "도메인은 업체 이름으로 사도 되나요?",
+        },
+        a: {
+          en: "Register it in the clinic's or owner's name, with a login the clinic controls. The same goes for hosting, the admin account, and the Google and Naver accounts. If the agency holds them, moving to another agency later becomes slow and costly.",
+          ko: "병원이나 원장님 명의로, 병원이 직접 로그인할 수 있는 계정으로 사세요. 호스팅, 관리자 계정, 구글 · 네이버 계정도 마찬가지입니다. 업체가 쥐고 있으면 나중에 업체를 바꿀 때 시간과 비용이 많이 듭니다.",
+        },
+      },
+    ],
+    sections: {
+      ko: [
+        {
+          type: "intro",
+          content: "치과 홈페이지 리뉴얼 업체를 고를 때는 업체가 이미 만든 병원 홈페이지를 원장님이 직접 열어 보고, 같은 기준으로 비교하는 것이 가장 확실합니다. https 보안 연결, 휴대폰 화면, 검색 기본기, 네이버 등록, 의료광고 문구, 소유권, 기존 주소 이전, 오픈 후 관리 8가지를 보면 됩니다. 기술을 몰라도 이 기준이면 업체 사이의 차이가 드러납니다.",
+        },
+        {
+          type: "p",
+          content: "주변에서 업체를 추천받으면 \"디자인이 예쁘다\", \"가격이 괜찮다\"는 말을 많이 듣습니다. 둘 다 중요하지만, 홈페이지는 오픈하고 몇 년을 쓰는 물건입니다. 아래 기준은 계약 전 상담 한 번과 휴대폰 몇 분이면 확인할 수 있는 것들입니다. 견적 금액과 기간은 \"치과 홈페이지 리뉴얼 비용과 기간\" 글에서 따로 다뤘습니다.",
+        },
+        { type: "h2", content: "먼저, 업체가 만든 치과 홈페이지 세 곳을 받으세요" },
+        {
+          type: "p",
+          content: "상담 때 \"최근에 만든 병원 홈페이지 주소 세 개만 보내 주세요\"라고 요청하세요. 화면 캡처나 소개서가 아니라 지금 실제로 열리는 주소여야 합니다. 이 세 곳이 아래 8가지 기준을 확인할 재료가 됩니다. 주소를 주지 못하거나, 열어 보니 대부분 닫혀 있다면 그것도 판단 근거입니다.",
+        },
+        {
+          type: "p",
+          content: "업체를 소개해 준 원장님께도 물어볼 것이 있습니다. 디자인이 마음에 들었는지보다, 오픈 후에 수정 요청을 하면 얼마나 빨리 고쳐 줬는지, 도메인과 관리자 계정을 받았는지, 계약이 끝난 뒤에도 사이트를 그대로 쓸 수 있었는지를 물어보세요. 몇 년 써 본 사람만 아는 내용이라, 추천 한마디보다 훨씬 쓸모가 있습니다.",
+        },
+        { type: "h2", content: "기준 1. 주소창에 자물쇠가 뜨나요?" },
+        {
+          type: "p",
+          content: "https는 홈페이지와 방문자 사이의 연결을 암호화하는 방식입니다. 연결이 안 되어 있으면 브라우저 주소창에 \"주의 요함\" 같은 경고가 뜹니다. 상담 신청서를 받는 병원 사이트라면 꼭 필요합니다. \"한국 치과 홈페이지 조사 2026\"(korean-dental-website-study-2026)에서 전국 치과 홈페이지 556곳을 살펴보니, https로 열리는 곳은 48.2%였습니다. 절반 넘는 곳이 아직 이 기본을 놓치고 있다는 뜻입니다. 업체가 만든 사이트에서 자물쇠가 안 보인다면, 원장님 사이트도 그렇게 될 수 있습니다.",
+        },
+        { type: "h2", content: "기준 2. 휴대폰에서 보기 편하고, 전화가 바로 걸리나요?" },
+        {
+          type: "p",
+          content: "환자는 대부분 휴대폰으로 병원을 찾습니다. 글자를 확대하지 않아도 읽히는지, 메뉴가 손가락으로 누르기 쉬운지 보세요. 그리고 전화번호를 눌러 보세요. 바로 전화 앱이 열려야 합니다. 같은 조사에서 누르면 전화되는 링크가 있는 치과는 63.8%였습니다. 작은 차이지만, 예약 전화 한 통이 여기서 갈립니다.",
+        },
+        { type: "h2", content: "기준 3. 검색 결과에 제목과 설명이 제대로 나오나요?" },
+        {
+          type: "p",
+          content: "구글이나 네이버에서 그 병원 이름을 검색해 보세요. 결과에 뜨는 굵은 제목과 그 아래 두세 줄 설명은 업체가 홈페이지 안에 써 넣는 것입니다. 이 설명을 메타 디스크립션(meta description)이라고 부르고, 페이지의 대표 제목은 H1이라고 부릅니다. 조사에서 설명문이 있는 치과는 71.0%, 대표 제목(H1)이 있는 치과는 52.9%였습니다. https, 휴대폰 화면 설정, 제목, 설명문, H1, 구조화 데이터 6가지를 모두 갖춘 곳은 19.1%뿐이었습니다.",
+        },
+        {
+          type: "tip",
+          content: "구조화 데이터는 검색엔진에게 \"이곳은 치과이고, 주소와 진료 시간은 이렇다\"고 정해진 형식으로 알려 주는 코드입니다. 화면에는 보이지 않으니, 업체에 \"치과 정보 구조화 데이터를 넣어 주시나요?\"라고 직접 물어보세요.",
+        },
+        { type: "h2", content: "기준 4. 네이버 등록까지 해 주나요?" },
+        {
+          type: "p",
+          content: "한국 환자에게는 네이버 검색이 중요합니다. 네이버 서치어드바이저는 홈페이지를 네이버에 알리고 검색 상태를 확인하는 무료 도구입니다. 조사에서 서치어드바이저 확인 태그가 있는 치과는 39.0%였습니다. 리뉴얼 범위에 서치어드바이저 등록과 사이트맵 제출이 들어 있는지 견적서에서 확인하세요. 외국인 환자를 위해 영어 · 중국어 페이지를 만든다면, 언어별 페이지를 서로 연결해 주는 hreflang 표시도 물어보세요. 조사에서 이 표시가 있는 곳은 7.9%였습니다.",
+        },
+        { type: "h2", content: "기준 5. 의료광고 규칙을 알고 쓰나요?" },
+        {
+          type: "p",
+          content: "병원 홈페이지 문구는 의료법 56조의 적용을 받습니다. 업체가 만든 사이트에서 아래 표현이 보이는지 확인하세요. 문제가 생기면 책임은 업체가 아니라 병원이 집니다.",
+        },
+        {
+          type: "ul",
+          content: "",
+          items: [
+            "환자 후기나 치료 경험담을 그대로 올린 페이지",
+            "치료 전후 사진 비교",
+            "할인 가격을 미끼로 내건 배너",
+            "\"최고\", \"1위\" 같은 비교 표현",
+            "전문의 자격이 없는데 \"○○ 전문\"이라고 쓴 문구",
+          ],
+        },
+        {
+          type: "p",
+          content: "이런 문구가 여러 사이트에서 보인다면, 업체가 규칙을 모르거나 신경 쓰지 않는다는 신호입니다.",
+        },
+        { type: "h2", content: "기준 6. 도메인과 계정이 병원 명의로 남나요?" },
+        {
+          type: "p",
+          content: "도메인(홈페이지 주소), 호스팅(사이트가 올라가 있는 서버), 관리자 계정, 구글 · 네이버 계정을 누구 이름으로 만드는지 계약 전에 정하세요. 원장님이 직접 로그인할 수 있어야 합니다. 업체 명의로 되어 있으면 나중에 업체를 바꿀 때 주소를 옮기기 어렵습니다. 자세한 내용은 \"도메인은 반드시 사장님 명의로 사세요\" 글에 정리했습니다.",
+        },
+        { type: "h2", content: "기준 7. 기존 주소를 새 주소로 옮겨 주나요?" },
+        {
+          type: "p",
+          content: "리뉴얼하면서 페이지 주소가 바뀌면, 예전 주소로 들어온 환자와 검색엔진은 \"없는 페이지\"를 만나게 됩니다. 그동안 쌓은 검색 순위도 흔들릴 수 있습니다. 예전 주소를 새 주소로 자동으로 넘겨 주는 설정을 301 리디렉션이라고 합니다. 업체에 \"기존 페이지 목록을 뽑아서 하나씩 연결해 주시나요?\"라고 물어보세요. 순서는 \"홈페이지 리뉴얼 때 검색 순위를 잃지 않는 법\" 글에 있습니다.",
+        },
+        { type: "h2", content: "기준 8. 상담 신청서와 오픈 후 관리는 누가 책임지나요?" },
+        {
+          type: "p",
+          content: "상담 신청서는 환자의 이름과 연락처를 받습니다. 개인정보 보호법 제15조에 따라 동의를 받을 때는 수집 목적, 수집 항목, 보유 기간, 동의를 거부할 권리와 거부했을 때의 불이익을 알려야 합니다. 개인정보처리방침도 공개해야 합니다. 업체가 만든 사이트의 신청서 옆에 이 내용이 있는지 보세요.",
+        },
+        {
+          type: "p",
+          content: "오픈 후도 중요합니다. 진료 시간이나 의료진이 바뀌면 누가, 며칠 안에 고쳐 주는지 물어보세요. 실제 작업을 그 업체가 직접 하는지, 다른 곳에 맡기는지도 확인하세요. GA4(구글 애널리틱스 4, 방문자와 전화 · 예약 클릭을 재는 도구) 설치와 월간 리포트가 포함되는지도 함께 정하면 좋습니다.",
+        },
+        { type: "h2", content: "비교는 어떻게 정리하면 될까요?" },
+        {
+          type: "p",
+          content: "종이 한 장에 업체 이름을 가로로, 8가지 기준을 세로로 적고 칸마다 O, X, \"물어봐야 함\"을 표시하세요. 금액은 맨 아래에 따로 적습니다. 그러면 가장 싼 곳보다, 같은 일을 더 잘해 주는 곳이 보입니다. X가 많은 업체에는 이유를 물어보고, 그 답을 계약서에 적어 달라고 하세요.",
+        },
+        {
+          type: "p",
+          content: "Zoe Lumos는 한국 치과와 미국 한인 병원의 홈페이지 제작과 검색 마케팅을 하고 있으며, 위 조사 결과는 누구나 볼 수 있게 공개되어 있습니다.",
+        },
+        {
+          type: "cta",
+          content: "비교 중인 업체가 만든 홈페이지 주소를 보내 주세요. 8가지 기준으로 함께 확인하고, 상담 때 물어볼 질문을 정리해 드립니다.",
+        },
+      ],
+      en: [
+        {
+          type: "intro",
+          content: "The most reliable way to choose a dental website redesign agency is to open the clinic sites it has already built and compare them on the same checklist. Look at 8 things: https, the mobile view, search basics, Naver setup, ad-law copy, ownership, old-address redirects and upkeep after launch. Even if you are not technical, these checks show the difference between agencies.",
+        },
+        {
+          type: "p",
+          content: "When colleagues recommend an agency, you mostly hear that the design looks nice or the price is fair. Both matter, but a website is something you use for years after launch. The checks below take one consultation and a few minutes on your phone. Cost and timeline are covered separately in our post \"Dental Website Redesign Cost and Timeline\".",
+        },
+        { type: "h2", content: "First, ask for three dental sites the agency built" },
+        {
+          type: "p",
+          content: "In the consultation, ask: \"Please send me the addresses of three clinic websites you built recently.\" They should be live addresses, not screenshots or a brochure. Those three sites are the material for the 8 checks below. If the agency cannot send them, or most of them no longer load, that tells you something too.",
+        },
+        {
+          type: "p",
+          content: "There are questions for the colleague who recommended the agency, too. Rather than whether they liked the design, ask how quickly the agency handled change requests after launch, whether they received the domain and admin account, and whether they could keep using the site after the contract ended. Only someone who has used the site for a few years knows these answers, and they are worth more than a quick recommendation.",
+        },
+        { type: "h2", content: "Check 1. Is there a lock in the address bar?" },
+        {
+          type: "p",
+          content: "https encrypts the connection between the website and the visitor. Without it, the browser shows a warning such as \"Not secure\" in the address bar. A clinic site that takes consultation requests needs it. In the Korean Dental Website Study 2026 (korean-dental-website-study-2026), 48.2% of the 556 dental clinic websites checked opened over https. More than half are still missing this basic. If the agency's sites show no lock, yours may end up the same way.",
+        },
+        { type: "h2", content: "Check 2. Is it easy to use on a phone, and does the number call?" },
+        {
+          type: "p",
+          content: "Most patients look for a clinic on their phone. See whether the text reads without zooming and the menu is easy to tap. Then tap the phone number. It should open the phone app straight away. In the same study, 63.8% of dental sites had a tap-to-call link. It is a small detail, but a booking call can be won or lost right there.",
+        },
+        { type: "h2", content: "Check 3. Do the title and description show properly in search?" },
+        {
+          type: "p",
+          content: "Search the clinic's name on Google or Naver. The bold title and the two or three lines below it are written into the site by the agency. Those lines are called the meta description, and the main heading on the page is called the H1. In the study, 71.0% of dental sites had a meta description and 52.9% had an H1. Only 19.1% had all six basics: https, a mobile viewport setting, a title, a description, an H1 and structured data.",
+        },
+        {
+          type: "tip",
+          content: "Structured data is code that tells search engines, in a fixed format, \"this is a dental clinic, and here are its address and hours.\" It is invisible on the page, so ask the agency directly: \"Do you add dental clinic structured data?\"",
+        },
+        { type: "h2", content: "Check 4. Do they set up Naver as well?" },
+        {
+          type: "p",
+          content: "For patients in Korea, Naver search matters. Naver Search Advisor is a free tool that tells Naver about your website and shows how it is being indexed. In the study, 39.0% of dental sites had the Search Advisor verification tag. Check that Search Advisor registration and sitemap submission are in the scope of the quote. If you are adding English or Chinese pages for international patients, also ask about hreflang, the markup that links the language versions of a page to each other. Only 7.9% of the sites in the study had it.",
+        },
+        { type: "h2", content: "Check 5. Do they know the medical advertising rules?" },
+        {
+          type: "p",
+          content: "Clinic website copy in Korea falls under Article 56 of the Medical Service Act. Look for the following on the agency's sites. If there is a problem, the clinic carries the responsibility, not the agency.",
+        },
+        {
+          type: "ul",
+          content: "",
+          items: [
+            "Pages that post patient reviews or treatment stories",
+            "Before-and-after photo comparisons",
+            "Banners that use discount prices as bait",
+            "Comparative words such as \"best\" or \"No. 1\"",
+            "Calling the clinic a \"specialist\" in a field without a licensed specialist",
+          ],
+        },
+        {
+          type: "p",
+          content: "If you see these on several of the sites, the agency either does not know the rules or does not pay attention to them.",
+        },
+        { type: "h2", content: "Check 6. Will the domain and accounts stay in the clinic's name?" },
+        {
+          type: "p",
+          content: "Before signing, agree on whose name the domain (the web address), the hosting (the server the site lives on), the admin account and the Google and Naver accounts will be under. You should be able to log in yourself. If they are in the agency's name, moving the address later becomes hard. We cover this in our post on buying your domain in your own name.",
+        },
+        { type: "h2", content: "Check 7. Will they move your old addresses to the new ones?" },
+        {
+          type: "p",
+          content: "If page addresses change in a redesign, patients and search engines that arrive at an old address hit a missing page, and the rankings you built can slip. The setting that forwards an old address to the new one automatically is called a 301 redirect. Ask the agency: \"Will you list the existing pages and map each one?\" The steps are in our 301 redirect checklist for website redesigns.",
+        },
+        { type: "h2", content: "Check 8. Who is responsible for the consultation form and upkeep after launch?" },
+        {
+          type: "p",
+          content: "A consultation form collects patients' names and contact details. Under Article 15 of Korea's Personal Information Protection Act, when you ask for consent you must state the purpose, the items collected, the retention period, and the right to refuse along with what happens if someone refuses. The site also needs a published privacy policy. Check whether the forms on the agency's sites show this.",
+        },
+        {
+          type: "p",
+          content: "After launch matters too. Ask who fixes the site when your hours or doctors change, and how many days it takes. Confirm whether the agency does the work itself or passes it to someone else. It also helps to agree on whether GA4 (Google Analytics 4, which measures visitors and phone and booking clicks) and a monthly report are included.",
+        },
+        { type: "h2", content: "How should you lay out the comparison?" },
+        {
+          type: "p",
+          content: "On one sheet of paper, write the agencies across the top and the 8 checks down the side, then mark each box yes, no, or \"need to ask\". Write the price separately at the bottom. This shows which agency does the same work better, rather than only which one is cheapest. Ask the agencies with many \"no\" marks why, and have the answers written into the contract.",
+        },
+        {
+          type: "p",
+          content: "Zoe Lumos builds websites and runs search marketing for dental clinics in Korea and Korean-American clinics in the US, and the study above is open for anyone to read.",
+        },
+        {
+          type: "cta",
+          content: "Send us the addresses of sites built by the agencies you are comparing. We will go through the 8 checks with you and put together the questions to ask in your consultations.",
+        },
+      ],
+    },
+  },
   // 2026-12-22 — How to read a monthly marketing report. Sources read today: Search Console Help answer/7042828 (impressions, clicks, CTR = clicks ÷ impressions, average position, 1 = top) and answer/96568 (data normally available in 2-3 days); GA4 Help answer/13965727 (important events now called "key events"; "conversion" now refers to ad campaign measurement) and answer/13128484 (up to 30 key events on standard properties, up to 24 hours to show in reports); Google Ads Help answer/6320 (impression = each time ad is shown), answer/31799 (invalid clicks filtered, not charged), answer/6365 (conversion definition), answer/13278730 (CPA = total cost ÷ actions). Naver booking/TalkTalk not tracked by website script, check Smartplace statistics (fact already on site).
   {
     slug: "monthly-marketing-report-impressions-clicks-conversions-2026",

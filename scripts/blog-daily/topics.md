@@ -27,7 +27,7 @@ Audience: doctors and clinics in Korea and the US, Korean B2B / apparel brands s
 - [x] 2026-12-20 korea-hq-us-branch-website-one-site-or-two-2026 — 한국 본사 · 미국 지사 홈페이지: 한 사이트로 갈까 두 사이트로 갈까
 - [x] 2026-12-21 clinic-marketing-agency-contract-account-ownership-reports-exit-2026 — 병원 마케팅 대행사 계약 전에 확인할 것: 계정 소유권 · 리포트 · 해지 조건
 - [x] 2026-12-22 monthly-marketing-report-impressions-clicks-conversions-2026 — 월간 마케팅 리포트 읽는 법: 노출 · 클릭 · 전환, 원장님이 볼 숫자 3개
-- [ ] 치과 홈페이지 리뉴얼 업체 추천받기 전에: 원장님이 직접 비교하는 기준 8가지
+- [x] 2026-12-24 dental-website-agency-comparison-8-criteria-2026 — 치과 홈페이지 리뉴얼 업체 추천받기 전에: 원장님이 직접 비교하는 기준 8가지
 - [ ] (data) 우리 치과 홈페이지는 몇 점일까: 전국 556곳 조사로 보는 기본 6가지 자가 점검
 - [ ] 홈페이지 주소창에 "주의 요함"이 뜨는 이유와 https 인증서 고치는 순서 (병원용) (data)
 - [ ] ChatGPT에 우리 업체가 안 나오는 이유 7가지와 확인하는 법
