@@ -1,0 +1,17 @@
+﻿id,finding_en,finding_ko,count,sample,percent
+https,"Opens over https (or redirects to it)","https로 열림 (자동 전환 포함)",268,556,48.2
+mobileViewport,"Has a mobile viewport setting","휴대폰 화면 설정(viewport) 있음",486,556,87.4
+metaDescription,"Has a meta description","검색 설명문(meta description) 있음",395,556,71.0
+h1,"Has an H1 heading","대표 제목(H1) 있음",294,556,52.9
+tapToCall,"Has a tap-to-call link","누르면 전화되는 링크 있음",355,556,63.8
+naverVerified,"Verified with Naver Search Advisor by meta tag","네이버 서치어드바이저 확인 태그 있음",217,556,39.0
+kakaoChannel,"Links to a KakaoTalk Channel","카카오톡 채널 링크 있음",202,556,36.3
+anyJsonLd,"Has any structured data (JSON-LD)","구조화 데이터(JSON-LD)가 하나라도 있음",188,556,33.8
+clinicSchema,"Structured data names it as a clinic or local business","구조화 데이터에 병원 · 업체 정보 있음",105,556,18.9
+hreflang,"Marks other language versions (hreflang)","다른 언어 페이지 표시(hreflang) 있음",44,556,7.9
+allSix,"Has all six basics: https, viewport, title, description, H1, JSON-LD","기본 6가지 모두 갖춤 (https · viewport · 제목 · 설명문 · H1 · JSON-LD)",106,556,19.1
+thinText,"Home page HTML holds under 200 characters of text","첫 화면 HTML 글자 수 200자 미만",70,556,12.6
+blocksGptBot,"robots.txt blocks GPTBot (OpenAI training)","robots.txt에서 GPTBot(OpenAI 학습용) 차단",33,556,5.9
+blocksOaiSearchBot,"robots.txt blocks OAI-SearchBot (ChatGPT search)","robots.txt에서 OAI-SearchBot(ChatGPT 검색용) 차단",15,556,2.7
+blocksGooglebot,"robots.txt blocks Googlebot","robots.txt에서 Googlebot 차단",12,556,2.2
+watchWords,"Home page text contains a word medical-ad reviewers often question","첫 화면에 의료광고 심의에서 자주 문제 되는 단어가 있음",232,556,41.7

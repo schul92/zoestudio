@@ -6,7 +6,7 @@ export async function GET(request: Request) {
   try {
     const { searchParams } = new URL(request.url)
     const title = searchParams.get('title') || 'ZOE LUMOS'
-    const subtitle = searchParams.get('subtitle') || 'Professional SEO Services, Google Ads & Web Design'
+    const subtitle = searchParams.get('subtitle') || 'Clinic & B2B Websites · Korea + US'
 
     return new ImageResponse(
       (

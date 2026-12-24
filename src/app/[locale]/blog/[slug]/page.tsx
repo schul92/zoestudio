@@ -2,6 +2,7 @@ import { Fragment } from 'react'
 import { Metadata } from 'next'
 import { notFound } from 'next/navigation'
 import Link from 'next/link'
+import Image from 'next/image'
 import HeaderWrapper from '@/components/layout/HeaderWrapper'
 import Footer from '@/components/layout/Footer'
 import RelatedCluster from '@/components/blog/RelatedCluster'
@@ -11,6 +12,7 @@ import { blogContent, BlogSection } from '@/data/blogContent'
 import { PILLARS, POST_TO_PILLAR } from '@/data/blogClusters'
 import { MONEY_PAGES, DEFAULT_MONEY_PAGE, moneyPageHref, pillarHubExists, pillarHubHref } from '@/components/blog/pillarLinks'
 import { SITE_URL } from '@/lib/siteUrl'
+import { blogCover } from '@/lib/blogCover'
 
 // ─── Static params: every slug × every locale ────────────────────────────────
 export function generateStaticParams() {
@@ -37,6 +39,7 @@ export async function generateMetadata({
   const baseUrl = SITE_URL
   const prefix = locale === 'ko' ? '/ko' : ''
   const url = `${baseUrl}${prefix}/blog/${post.slug}`
+  const cover = blogCover(post)
 
   return {
     title: `${post.title[locale]} | ZOE LUMOS`,
@@ -61,9 +64,9 @@ export async function generateMetadata({
       publishedTime: post.date,
       modifiedTime: post.updatedDate,
       authors: [post.author],
-      ...(post.image && { images: [{ url: `${baseUrl}${post.image}`, width: 1200, height: 630, alt: post.title[locale] }] }),
+      images: [{ url: `${baseUrl}${cover.src}`, width: cover.width, height: cover.height, alt: post.title[locale] }],
     },
-    ...(post.image && { twitter: { card: 'summary_large_image', images: [`${baseUrl}${post.image}`] } }),
+    twitter: { card: 'summary_large_image', images: [`${baseUrl}${cover.src}`] },
     robots: { index: true, follow: true },
   }
 }
@@ -78,6 +81,7 @@ function BlogPostingSchema({
 }) {
   const baseUrl = SITE_URL
   const prefix = locale === 'ko' ? '/ko' : ''
+  const cover = blogCover(post)
   const schema = {
     '@context': 'https://schema.org',
     '@type': 'BlogPosting',
@@ -118,11 +122,9 @@ function BlogPostingSchema({
     articleSection: post.category[locale],
     image: {
       '@type': 'ImageObject',
-      url: post.image
-        ? `${baseUrl}${post.image}`
-        : `${baseUrl}/api/og?title=ZOE+LUMOS&subtitle=Korean+Web+Design+%26+SEO`,
-      width: 1200,
-      height: 630,
+      url: `${baseUrl}${cover.src}`,
+      width: cover.width,
+      height: cover.height,
     },
     mainEntityOfPage: {
       '@type': 'WebPage',
@@ -207,6 +209,15 @@ const KAKAO_MAGNET_SLUGS = new Set([
 // Ordered longest-phrase-first ('SEO' last so 'local SEO' / '로컬 SEO' win).
 // Each keyword links at most once per post; max 3 auto-links per post total.
 const AUTO_LINK_TARGETS: Array<{ term: string; href: string }> = [
+  { term: '치과 홈페이지', href: '/industries/치과-홈페이지-제작' },
+  { term: '병원 홈페이지', href: '/industries/병원-홈페이지-제작' },
+  { term: 'dental website', href: '/industries/dental-website-design' },
+  { term: 'clinic website', href: '/industries/clinic-websites' },
+  { term: 'AI 검색', href: '/ai-search-optimization' },
+  { term: 'AI search', href: '/ai-search-optimization' },
+  { term: 'ChatGPT', href: '/ai-search-optimization' },
+  { term: '네이버 플레이스', href: '/naver-marketing' },
+  { term: 'Naver Place', href: '/naver-marketing' },
   { term: '웹사이트 제작', href: '/웹사이트-제작' },
   { term: '홈페이지 제작', href: '/웹사이트-제작' },
   { term: '구글 광고', href: '/광고대행' },
@@ -569,6 +580,7 @@ export default function BlogPostPage({
 
   const prefix = locale === 'ko' ? '/ko' : ''
   const sections = post.sections[locale]
+  const cover = blogCover(post)
 
   // ─── Pillar funnel wiring ───────────────────────────────────────────────────
   const pillarKey = POST_TO_PILLAR[post.slug]
@@ -748,6 +760,19 @@ export default function BlogPostPage({
                 </p>
               )}
             </div>
+
+            {!cover.generated && (
+              <div className="relative mt-12 aspect-[16/9] max-w-4xl overflow-hidden rounded-2xl bg-bone">
+                <Image
+                  src={cover.src}
+                  alt={post.title[locale]}
+                  fill
+                  priority
+                  sizes="(max-width: 960px) 100vw, 896px"
+                  className="object-cover"
+                />
+              </div>
+            )}
           </div>
         </section>
 

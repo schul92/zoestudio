@@ -23,12 +23,12 @@ export async function generateMetadata({
   return {
     title:
       locale === 'ko'
-        ? '카카오톡 마케팅·광고 대행 (미국 한인 비즈니스) | ZOE LUMOS'
-        : 'KakaoTalk Marketing & Advertising Agency for US Korean Businesses | Zoe Lumos',
+        ? '카카오톡 광고 대행 · 채널 운영 (미국 업체) | 비용 공개 | 조이루모스'
+        : 'KakaoTalk Advertising Agency: Paid Ads & Channel Setup for US Businesses | ZOE LUMOS',
     description:
       locale === 'ko'
-        ? '미국 한인 비즈니스를 위한 카카오톡 채널·알림톡·광고 셋업. 이중언어 템플릿, 카카오 승인, POS·예약 연동, ROI 중심. 알림톡 재참여 $1당 $8–$25 회수.'
-        : 'KakaoTalk Channel, alimtalk automation, and advertising setup for Korean-American businesses in the US. Bilingual templates, Kakao approval, POS/booking integration — tuned for ROI ($8–$25 returned per $1 of messaging).',
+        ? '미국 한인 비즈니스를 위한 카카오톡 채널·알림톡·광고 셋업. 가입과 카카오 승인, 한국어 · 영어 메시지, 예약 시스템 연동까지. 발송 단가와 월 예산을 그대로 공개합니다.'
+        : 'We set up and run KakaoTalk paid ads, Channels and automatic messages for US businesses, from Kakao approval to monthly runs. See per-message cost and budgets.',
     alternates: {
       canonical: url,
       languages: { 'x-default': enUrl, en: enUrl, ko: koUrl },
@@ -43,8 +43,8 @@ export async function generateMetadata({
           : 'KakaoTalk Marketing & Advertising for US Korean Businesses',
       description:
         locale === 'ko'
-          ? '카카오톡 채널·알림톡·광고 — 이중언어, ROI 중심.'
-          : 'KakaoTalk Channel, alimtalk & ads — bilingual, ROI-focused.',
+          ? '카카오톡 채널·알림톡·광고 — 가입부터 운영까지, 비용 공개.'
+          : 'KakaoTalk Channel, alimtalk & ads — from account approval to monthly runs, with costs.',
       url,
       siteName: 'ZOE LUMOS',
       locale: locale === 'ko' ? 'ko_KR' : 'en_US',
@@ -60,11 +60,11 @@ const COPY = {
     h1Lead: 'KakaoTalk advertising agency',
     h1Sub: 'marketing that pays for itself.',
     intro:
-      'Zoe Lumos is a bilingual KakaoTalk advertising agency that sets up and runs KakaoTalk paid ad services for Korean-American businesses across the US — Channel marketing, alimtalk/friendtalk automation, Biz Board ads, and bilingual creative. We wire it into your POS or booking system so messages fire automatically, and we tune for ROI: alimtalk re-engagement typically returns $8–$25 for every $1 of messaging cost, because the per-message cost is pennies and the audience already knows you.',
+      'Zoe Lumos is a bilingual KakaoTalk advertising agency that sets up and runs KakaoTalk paid ad services for Korean-American businesses across the US — Channel marketing, alimtalk/friendtalk automation, Biz Board ads, and bilingual creative. We wire it into your POS or booking system so messages go out automatically. Each message costs pennies and goes to people who already know you, so we start there and add paid ads once the Channel works.',
     whatTitle: 'What our KakaoTalk paid ad services set up',
     whatItems: [
       'KakaoTalk Channel + bizmessage account — registration and Kakao approval handled for you',
-      'Alimtalk (transactional) — reservation confirmations, order-ready alerts, waitlist updates, ~80%+ open rate',
+      'Alimtalk (transactional) — reservation confirmations, order-ready alerts, waitlist updates',
       'Friendtalk (marketing) — promotions, new-menu announcements, birthday and win-back coupons',
       'POS / booking integration — Toast, Square, Yelp/OpenTable webhooks so sends trigger automatically',
       'Bilingual templates (Korean + English) — written and submitted for Kakao approval',
@@ -75,7 +75,7 @@ const COPY = {
     qa: [
       {
         q: 'How much does KakaoTalk advertising cost?',
-        a: 'For a US Korean business, Channel messages (alimtalk/friendtalk) run roughly $0.007–$0.015 per send. Biz Board display ads are bid-based and need a few hundred dollars/month to test. Most US Korean small businesses spend $300–$1,500/month total. A managed KakaoTalk advertising agency campaign adds $500–$2,000/month on top of media spend.',
+        a: 'For a US Korean business, Channel messages (alimtalk/friendtalk) run roughly $0.007–$0.015 per send. Biz Board display ads are bid-based and need a few hundred dollars/month to test. A small business can start with a total of $300–$1,500/month. A managed KakaoTalk advertising agency campaign adds $500–$2,000/month on top of media spend.',
       },
       {
         q: 'Can a US business run KakaoTalk ads?',
@@ -95,7 +95,7 @@ const COPY = {
       },
       {
         q: 'How do you measure ROI?',
-        a: 'Every send carries a unique coupon code or a tracked link, and we divide attributed revenue by total cost. Alimtalk-driven re-engagement (winback, birthday, waitlist) typically returns $8–$25 per dollar of messaging cost because the audience already knows you.',
+        a: 'Every send carries a unique coupon code or a tracked link, and we divide the revenue tied to it by the total cost. You see that number per campaign every month. We do not quote a typical return in advance, because it depends on your prices and on how many people have added your Channel.',
       },
     ],
     whyTitle: 'Why Zoe Lumos for KakaoTalk advertising',
@@ -116,11 +116,11 @@ const COPY = {
     h1Lead: '카카오톡 광고 대행,',
     h1Sub: '본전을 뽑는 방식.',
     intro:
-      'ZOE LUMOS는 미국 전역 한인 비즈니스를 위한 카카오톡 광고 대행·채널 마케팅을 셋업·운영합니다 — 채널, 알림톡/친구톡 자동화, 비즈보드 광고, 이중언어 크리에이티브. POS·예약 시스템에 연결해 메시지가 자동 발송되게 하고, ROI에 맞춰 조율합니다. 알림톡 재참여는 보통 메시지 비용 $1당 $8–$25를 돌려줍니다 — 발송당 비용이 몇 센트이고 오디언스가 이미 당신을 알기 때문입니다.',
+      'ZOE LUMOS는 미국 전역 한인 비즈니스를 위한 카카오톡 광고 대행·채널 마케팅을 셋업·운영합니다 — 채널, 알림톡/친구톡 자동화, 비즈보드 광고, 이중언어 크리에이티브. POS·예약 시스템에 연결해 메시지가 자동 발송되게 합니다. 메시지는 한 건에 몇 센트이고 이미 우리를 아는 고객에게 가므로 여기서 시작하고, 채널이 자리 잡으면 유료 광고를 더합니다.',
     whatTitle: '카카오톡 채널 마케팅 셋업 항목',
     whatItems: [
       '카카오톡 채널 + 비즈메시지 계정 — 등록과 카카오 승인 대행',
-      '알림톡 (거래성) — 예약 확인, 주문 준비 알림, 웨이팅 업데이트, 오픈율 약 80% 이상',
+      '알림톡 (거래성) — 예약 확인, 주문 준비 알림, 웨이팅 업데이트',
       '친구톡 (마케팅) — 프로모션, 신메뉴 공지, 생일·윈백 쿠폰',
       'POS·예약 연동 — Toast, Square, Yelp/OpenTable 웹훅으로 자동 발송',
       '이중언어 템플릿 (한국어 + 영어) — 작성 및 카카오 승인 제출',
@@ -131,7 +131,7 @@ const COPY = {
     qa: [
       {
         q: '카카오톡 광고 대행 비용은? (미국 한인 비즈니스 기준)',
-        a: '채널 메시지(알림톡/친구톡)는 발송당 약 $0.007–$0.015. 비즈보드 디스플레이 광고는 입찰 기반으로 테스트에 월 수백 달러 필요. 대부분 미국 한인 소상공인은 월 총 $300–$1,500을 씁니다. 관리형 카카오톡 광고 대행 캠페인은 매체비 위에 월 $500–$2,000 추가.',
+        a: '채널 메시지(알림톡/친구톡)는 발송당 약 $0.007–$0.015. 비즈보드 디스플레이 광고는 입찰 기반으로 테스트에 월 수백 달러 필요. 소규모 업체는 월 총 $300–$1,500 정도로 시작할 수 있습니다. 관리형 카카오톡 광고 대행 캠페인은 매체비 위에 월 $500–$2,000 추가.',
       },
       {
         q: '미국 비즈니스도 카카오톡 광고를 집행할 수 있나요?',
@@ -151,7 +151,7 @@ const COPY = {
       },
       {
         q: 'ROI는 어떻게 측정하나요?',
-        a: '모든 발송에 고유 쿠폰 코드나 추적 링크를 넣고 귀속 매출을 총비용으로 나눕니다. 알림톡 기반 재참여(윈백, 생일, 웨이팅)는 오디언스가 이미 당신을 알기에 보통 메시지 비용 $1당 $8–$25를 돌려줍니다.',
+        a: '모든 발송에 고유 쿠폰 코드나 추적 링크를 넣고 거기서 나온 매출을 총비용으로 나눕니다. 이 숫자를 캠페인별로 매달 보여드립니다. 객단가와 채널 친구 수에 따라 크게 달라서, 평균 수익률을 미리 말씀드리지는 않습니다.',
       },
     ],
     whyTitle: '왜 ZOE LUMOS 카카오톡 광고 대행인가',
@@ -207,7 +207,7 @@ export default function Page({ params }: { params: { locale: string } }) {
     '@type': 'BreadcrumbList',
     itemListElement: [
       { '@type': 'ListItem', position: 1, name: locale === 'ko' ? '홈' : 'Home', item: locale === 'ko' ? `${BASE}/ko` : BASE },
-      { '@type': 'ListItem', position: 2, name: locale === 'ko' ? '서비스' : 'Services', item: pageUrl },
+      { '@type': 'ListItem', position: 2, name: locale === 'ko' ? '서비스' : 'Services', item: locale === 'ko' ? `${BASE}/ko/services` : `${BASE}/services` },
       { '@type': 'ListItem', position: 3, name: locale === 'ko' ? '카카오톡 마케팅' : 'KakaoTalk Marketing', item: pageUrl },
     ],
   }

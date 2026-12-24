@@ -82,7 +82,7 @@ export const pillarPages: PillarPageContent[] = [
       "en": "On this page",
       "ko": "이 페이지에서"
     },
-    "ogImage": "/blog/naver-marketing-glossary-2026.png",
+    "ogImage": "/blog/naver-marketing-glossary-2026.jpg",
     "datePublished": "2026-12-01",
     "dateModified": "2026-12-01",
     "service": {
@@ -513,7 +513,7 @@ export const pillarPages: PillarPageContent[] = [
     },
     "metaDescription": {
       "en": "What a clinic or dental website needs in 2026: a page per treatment, medical-ad compliant copy, Naver Place and Google listings, and AI search. With a 10-point check.",
-      "ko": "2026년 병원 · 치과 홈페이지에 필요한 것: 진료별 페이지, 의료법 기준 문구, 네이버 플레이스 · 구글 등록, AI 검색 대응. 치과 882곳 점검 결과와 10가지 체크리스트."
+      "ko": "2026년 병원 · 치과 홈페이지에 필요한 것: 진료별 페이지, 의료법 기준 문구, 네이버 플레이스 · 구글 등록, AI 검색 대응. 치과 556곳 점검 결과와 10가지 체크리스트."
     },
     "heroEyebrow": {
       "en": "Clinic & Dental Guide",
@@ -524,8 +524,8 @@ export const pillarPages: PillarPageContent[] = [
       "ko": "원장님을 위한 병원 홈페이지 · 마케팅 가이드."
     },
     "heroIntro": {
-      "en": "What a clinic website needs in 2026, in Korea and in the US: pages patients can find, copy that fits medical-ad rules, and listings on Naver and Google that agree with the site. Written from two clinic sites we opened in November 2026 and a check of 882 dental websites.",
-      "ko": "2026년 병원 홈페이지에 필요한 것을 한국과 미국 기준으로 정리했습니다. 환자가 찾을 수 있는 페이지, 의료법에 맞는 문구, 홈페이지와 내용이 일치하는 네이버 · 구글 등록 정보. 2026년 11월에 오픈한 병원 사이트 두 곳과 치과 홈페이지 882곳을 점검한 결과를 바탕으로 썼습니다."
+      "en": "What a clinic website needs in 2026, in Korea and in the US: pages patients can find, copy that fits medical-ad rules, and listings on Naver and Google that agree with the site. Written from two clinic sites we opened in November 2026 and a December 2026 check of 556 dental websites.",
+      "ko": "2026년 병원 홈페이지에 필요한 것을 한국과 미국 기준으로 정리했습니다. 환자가 찾을 수 있는 페이지, 의료법에 맞는 문구, 홈페이지와 내용이 일치하는 네이버 · 구글 등록 정보. 2026년 11월에 오픈한 병원 사이트 두 곳과 12월에 치과 홈페이지 556곳을 점검한 결과를 바탕으로 썼습니다."
     },
     "ogImage": "/blog/seoul-choice-dental/og.jpg",
     "datePublished": "2026-12-01",
@@ -616,7 +616,7 @@ export const pillarPages: PillarPageContent[] = [
         },
         {
           "type": "p",
-          "content": "In November 2026 we checked 882 dental clinic websites in Korea. 37% had no mobile viewport setting, so on a phone they shrink to a tiny desktop page. 61% opened without https. 55% showed words a medical-ad review would flag, such as reviews, \"free\", discounts or \"best\"."
+          "content": "In December 2026 we checked 556 dental clinic websites in Korea. 52% opened without https. Only 19% described the clinic in structured data, and 13% had no mobile viewport setting, so on a phone they shrink to a tiny desktop page. 42% showed a word medical-ad reviewers often question, such as reviews, event, \"free\" or \"best\"."
         },
         {
           "type": "p",
@@ -758,7 +758,7 @@ export const pillarPages: PillarPageContent[] = [
         },
         {
           "type": "p",
-          "content": "2026년 11월에 전국 치과 홈페이지 882곳을 직접 점검했습니다. 37%는 휴대폰 화면 설정(viewport)이 없어서 휴대폰에서 PC 화면이 그대로 작게 보였습니다. 61%는 보안 연결(https) 없이 열렸습니다. 55%에서는 후기, 무료, 할인, 최고처럼 의료광고 심의에 걸릴 수 있는 단어가 보였습니다."
+          "content": "2026년 12월에 전국 치과 홈페이지 556곳을 직접 점검했습니다. 52%는 보안 연결(https) 없이 열렸습니다. 구조화 데이터에 병원 정보를 넣은 곳은 19%뿐이었고, 13%는 휴대폰 화면 설정(viewport)이 없어 PC 화면이 그대로 작게 보였습니다. 42%의 첫 화면에는 후기, 이벤트, 무료, 최고처럼 의료광고 심의에서 자주 문제 되는 단어가 있었습니다."
         },
         {
           "type": "p",

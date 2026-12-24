@@ -1,0 +1,181 @@
+{
+ "name": "Korean dental clinic website study 2026",
+ "publisher": "ZOE LUMOS (ZOE STUDIO LLC)",
+ "url": "https://www.zoelumos.com/korean-dental-website-study-2026",
+ "license": "https://creativecommons.org/licenses/by/4.0/",
+ "collected": "2026-12-24",
+ "sample": 556,
+ "funnel": {
+  "clinicsInHiraFile": 19681,
+  "withHomepageListed": 1718,
+  "ownWebsiteAddresses": 1654,
+  "answered": 876,
+  "countedAfterCleaning": 556
+ },
+ "results": [
+  {
+   "id": "https",
+   "en": "Opens over https (or redirects to it)",
+   "ko": "https로 열림 (자동 전환 포함)",
+   "count": 268,
+   "percent": 48.2
+  },
+  {
+   "id": "mobileViewport",
+   "en": "Has a mobile viewport setting",
+   "ko": "휴대폰 화면 설정(viewport) 있음",
+   "count": 486,
+   "percent": 87.4
+  },
+  {
+   "id": "metaDescription",
+   "en": "Has a meta description",
+   "ko": "검색 설명문(meta description) 있음",
+   "count": 395,
+   "percent": 71.0
+  },
+  {
+   "id": "h1",
+   "en": "Has an H1 heading",
+   "ko": "대표 제목(H1) 있음",
+   "count": 294,
+   "percent": 52.9
+  },
+  {
+   "id": "tapToCall",
+   "en": "Has a tap-to-call link",
+   "ko": "누르면 전화되는 링크 있음",
+   "count": 355,
+   "percent": 63.8
+  },
+  {
+   "id": "naverVerified",
+   "en": "Verified with Naver Search Advisor by meta tag",
+   "ko": "네이버 서치어드바이저 확인 태그 있음",
+   "count": 217,
+   "percent": 39.0
+  },
+  {
+   "id": "kakaoChannel",
+   "en": "Links to a KakaoTalk Channel",
+   "ko": "카카오톡 채널 링크 있음",
+   "count": 202,
+   "percent": 36.3
+  },
+  {
+   "id": "anyJsonLd",
+   "en": "Has any structured data (JSON-LD)",
+   "ko": "구조화 데이터(JSON-LD)가 하나라도 있음",
+   "count": 188,
+   "percent": 33.8
+  },
+  {
+   "id": "clinicSchema",
+   "en": "Structured data names it as a clinic or local business",
+   "ko": "구조화 데이터에 병원 · 업체 정보 있음",
+   "count": 105,
+   "percent": 18.9
+  },
+  {
+   "id": "hreflang",
+   "en": "Marks other language versions (hreflang)",
+   "ko": "다른 언어 페이지 표시(hreflang) 있음",
+   "count": 44,
+   "percent": 7.9
+  },
+  {
+   "id": "allSix",
+   "en": "Has all six basics: https, viewport, title, description, H1, JSON-LD",
+   "ko": "기본 6가지 모두 갖춤 (https · viewport · 제목 · 설명문 · H1 · JSON-LD)",
+   "count": 106,
+   "percent": 19.1
+  },
+  {
+   "id": "thinText",
+   "en": "Home page HTML holds under 200 characters of text",
+   "ko": "첫 화면 HTML 글자 수 200자 미만",
+   "count": 70,
+   "percent": 12.6
+  },
+  {
+   "id": "blocksGptBot",
+   "en": "robots.txt blocks GPTBot (OpenAI training)",
+   "ko": "robots.txt에서 GPTBot(OpenAI 학습용) 차단",
+   "count": 33,
+   "percent": 5.9
+  },
+  {
+   "id": "blocksOaiSearchBot",
+   "en": "robots.txt blocks OAI-SearchBot (ChatGPT search)",
+   "ko": "robots.txt에서 OAI-SearchBot(ChatGPT 검색용) 차단",
+   "count": 15,
+   "percent": 2.7
+  },
+  {
+   "id": "blocksGooglebot",
+   "en": "robots.txt blocks Googlebot",
+   "ko": "robots.txt에서 Googlebot 차단",
+   "count": 12,
+   "percent": 2.2
+  },
+  {
+   "id": "watchWords",
+   "en": "Home page text contains a word medical-ad reviewers often question",
+   "ko": "첫 화면에 의료광고 심의에서 자주 문제 되는 단어가 있음",
+   "count": 232,
+   "percent": 41.7
+  }
+ ],
+ "watchWords": [
+  {
+   "word": "후기",
+   "count": 109,
+   "percent": 19.6
+  },
+  {
+   "word": "이벤트",
+   "count": 57,
+   "percent": 10.3
+  },
+  {
+   "word": "무료",
+   "count": 51,
+   "percent": 9.2
+  },
+  {
+   "word": "최고",
+   "count": 38,
+   "percent": 6.8
+  },
+  {
+   "word": "완벽",
+   "count": 19,
+   "percent": 3.4
+  },
+  {
+   "word": "통증·부작용 없음",
+   "count": 16,
+   "percent": 2.9
+  },
+  {
+   "word": "100%",
+   "count": 15,
+   "percent": 2.7
+  },
+  {
+   "word": "최초",
+   "count": 14,
+   "percent": 2.5
+  },
+  {
+   "word": "유일",
+   "count": 9,
+   "percent": 1.6
+  },
+  {
+   "word": "할인",
+   "count": 8,
+   "percent": 1.4
+  }
+ ]
+}

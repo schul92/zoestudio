@@ -402,9 +402,9 @@ export const industries: Industry[] = [
       { num: '90', suf: '+', label: { en: 'mobile speed target (Google Lighthouse)', ko: '휴대폰 속도 목표 (Google Lighthouse)' } },
     ],
     problems: [
-      { icon: 'mobile', title: { en: 'Clinic sites that break on phones', ko: '휴대폰에서 깨지는 병원 홈페이지' }, body: { en: 'We checked 882 Korean dental clinic websites in November 2026: 37% had no mobile viewport at all.', ko: '2026년 11월 전국 치과 홈페이지 882곳을 점검해 보니 37%가 휴대폰 화면 설정조차 없었습니다.' } },
-      { icon: 'lock', title: { en: 'No secure connection', ko: '보안 연결(https)이 없는 사이트' }, body: { en: 'In the same check, 61% opened without https, so browsers warn patients before they read a word.', ko: '같은 점검에서 61%가 https 없이 열렸습니다. 환자가 글을 읽기도 전에 브라우저가 "주의 요함"을 띄웁니다.' } },
-      { icon: 'shield', title: { en: 'Copy that breaks medical-ad rules', ko: '의료법에 걸리는 문구' }, body: { en: '55% showed words a Korean medical-ad review would flag: reviews, "free", discounts, "best".', ko: '55%에서 의료광고 심의에 걸릴 수 있는 단어가 보였습니다. 후기, 무료, 할인, 최고 같은 표현입니다.' } },
+      { icon: 'mobile', title: { en: 'Search engines cannot tell it is a clinic', ko: '검색엔진이 병원인 줄 모르는 홈페이지' }, body: { en: 'We checked 556 Korean dental clinic websites in December 2026. Only 19% describe the clinic in structured data, the part search engines and AI assistants can read without guessing.', ko: '2026년 12월 전국 치과 홈페이지 556곳을 점검했습니다. 검색엔진과 AI가 읽는 구조화 데이터에 병원 정보를 넣은 곳은 19%뿐이었습니다.' } },
+      { icon: 'lock', title: { en: 'No secure connection', ko: '보안 연결(https)이 없는 사이트' }, body: { en: 'In the same check, 52% opened without https, so browsers warn patients before they read a word.', ko: '같은 점검에서 52%가 https 없이 열렸습니다. 환자가 글을 읽기도 전에 브라우저가 "주의 요함"을 띄웁니다.' } },
+      { icon: 'shield', title: { en: 'Copy that breaks medical-ad rules', ko: '의료법에 걸리는 문구' }, body: { en: '42% showed a word Korean medical-ad reviewers often question: reviews, events, "free", "best".', ko: '42%의 첫 화면에 의료광고 심의에서 자주 문제 되는 단어가 있었습니다. 후기, 이벤트, 무료, 최고 같은 표현입니다.' } },
       { icon: 'palette', title: { en: 'Templates that all look alike', ko: '어디서 본 듯한 템플릿' }, body: { en: 'The same banner and stock smile. If the treatment is never drawn, patients cannot tell one clinic from the next.', ko: '같은 배너, 같은 모델 사진. 진료가 그림으로 보이지 않으면 환자는 병원의 차이를 알 수 없습니다.' } },
     ],
     features: [
@@ -512,12 +512,12 @@ export const industries: Industry[] = [
     stats: [
       { num: "19", suf: "", label: { en: "treatment pages per language in the Seoul Choice Dental rebuild", ko: "서울초이스치과의원 리뉴얼의 언어별 진료 페이지 수" } },
       { num: "4", suf: "", label: { en: "languages on one site: Korean, English, Japanese, Chinese", ko: "한 사이트에 담은 언어: 한국어 · 영어 · 일본어 · 중국어" } },
-      { num: "882", suf: "", label: { en: "Korean dental websites we checked in November 2026", ko: "2026년 11월에 직접 점검한 전국 치과 홈페이지 수" } },
+      { num: "556", suf: "", label: { en: "Korean dental websites we checked in December 2026", ko: "2026년 12월에 직접 점검한 전국 치과 홈페이지 수" } },
     ],
     problems: [
       { icon: "search", title: { en: "Every treatment on one page", ko: "모든 진료가 한 페이지에" }, body: { en: "One \"treatments\" page cannot answer a search for implants, braces and wisdom teeth at the same time. Patients look up one treatment and one neighbourhood at a time.", ko: "\"진료 안내\" 한 페이지로는 임플란트, 교정, 사랑니 검색에 동시에 답할 수 없습니다. 환자는 진료 하나와 동네 하나를 묶어 검색합니다." } },
-      { icon: "mobile", title: { en: "Broken on phones, no https", ko: "휴대폰에서 깨지고, https가 없고" }, body: { en: "Of the 882 dental sites we checked, 37% had no mobile viewport and 61% opened without a secure connection.", ko: "점검한 치과 홈페이지 882곳 중 37%는 휴대폰 화면 설정이 없었고, 61%는 보안 연결(https) 없이 열렸습니다." } },
-      { icon: "shield", title: { en: "Words a review would flag", ko: "심의에 걸릴 수 있는 단어" }, body: { en: "55% showed words a Korean medical-ad review would flag: reviews, \"free\", discounts, \"best\".", ko: "55%에서 의료광고 심의에 걸릴 수 있는 단어가 보였습니다. 후기, 무료, 할인, 최고 같은 표현입니다." } },
+      { icon: "mobile", title: { en: "No https, nothing for machines to read", ko: "https가 없고, 검색엔진이 못 읽고" }, body: { en: "Of the 556 dental sites we checked, 52% opened without a secure connection and only 19% described the clinic in structured data.", ko: "점검한 치과 홈페이지 556곳 중 52%는 보안 연결(https) 없이 열렸고, 구조화 데이터에 병원 정보를 넣은 곳은 19%뿐이었습니다." } },
+      { icon: "shield", title: { en: "Words a review would flag", ko: "심의에 걸릴 수 있는 단어" }, body: { en: "42% showed a word Korean medical-ad reviewers often question: reviews, events, \"free\", \"best\".", ko: "42%의 첫 화면에 의료광고 심의에서 자주 문제 되는 단어가 있었습니다. 후기, 이벤트, 무료, 최고 같은 표현입니다." } },
       { icon: "calendar", title: { en: "Hours shown as a picture", ko: "그림 한 장으로 올린 진료시간" }, body: { en: "Evening and Saturday hours often decide the choice. A timetable saved as an image goes stale the first time the schedule changes, and search engines cannot read it.", ko: "야간 · 토요 진료는 병원을 고르는 큰 이유입니다. 이미지로 올린 진료시간표는 일정이 바뀌는 순간 틀린 정보가 되고, 검색엔진도 읽지 못합니다." } },
     ],
     features: [

@@ -1162,3 +1162,6 @@ html[data-rv] [data-reveal]:not([data-in]) .ent-pkt { animation-play-state: paus
    near-normal value. Used by labels that set letter-spacing: var(--ovl-track). */
 :root { --ovl-track: .18em; }
 html:lang(ko) { --ovl-track: .04em; }
+
+/* `.overline` is our small-label style; Tailwind has a utility with the same name that draws a line above the text. */
+.overline { text-decoration-line: none; }

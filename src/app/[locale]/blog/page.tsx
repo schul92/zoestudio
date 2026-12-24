@@ -4,30 +4,8 @@ import Footer from '@/components/layout/Footer'
 import BlogListing from '@/components/blog/BlogListing'
 import { blogContent } from '@/data/blogContent'
 import { POST_TO_PILLAR } from '@/data/blogClusters'
-import fs from 'fs'
-import path from 'path'
 import { SITE_URL } from '@/lib/siteUrl'
-
-// Build-time check: which blog slugs have a static PNG on disk vs. need
-// the dynamic /api/og fallback. Runs once at SSG time, zero runtime cost.
-const BLOG_IMG_DIR = path.join(process.cwd(), 'public', 'blog')
-const STATIC_BLOG_IMAGES: Set<string> = (() => {
-  try {
-    return new Set(
-      fs.readdirSync(BLOG_IMG_DIR)
-        .filter((f) => /\.(png|jpg|jpeg|webp)$/i.test(f))
-        .map((f) => f.replace(/\.[^.]+$/, ''))
-    )
-  } catch {
-    return new Set<string>()
-  }
-})()
-
-function blogImageUrl(slug: string, title: string): string {
-  if (STATIC_BLOG_IMAGES.has(slug)) return `/blog/${slug}.png`
-  const encodedTitle = encodeURIComponent(title.slice(0, 60))
-  return `/api/og?title=${encodedTitle}&subtitle=Zoe+Lumos+%C2%B7+Korean+Web+%26+SEO`
-}
+import { blogCover } from '@/lib/blogCover'
 
 export async function generateStaticParams() {
   return [
@@ -120,7 +98,7 @@ const content = {
   en: {
     title: 'Blog',
     subtitle: 'Digital Marketing Insights',
-    description: 'Tips, strategies, and best practices to grow your Korean-American business online',
+    description: 'Clinic and B2B websites, Naver, Google and AI search, in Korea and the US',
     readMore: 'Read',
     minRead: 'min read',
     featured: 'Featured',
@@ -131,7 +109,7 @@ const content = {
   ko: {
     title: '블로그',
     subtitle: '디지털 마케팅 인사이트',
-    description: '한인 비즈니스 온라인 성장을 위한 팁, 전략, 모범 사례',
+    description: '병원 · B2B 홈페이지, 네이버 · 구글 · AI 검색. 한국과 미국에서 일하며 정리한 글입니다',
     readMore: '읽기',
     minRead: '분',
     featured: '추천',
@@ -168,9 +146,7 @@ const postsWithImages = sortedContent.map((p, i) => ({
   category: p.category,
   title: p.title,
   excerpt: p.metaDescription,
-  // Static PNG if it exists, dynamic /api/og fallback otherwise.
-  // Falls back automatically for any future post without a generated hero.
-  image: blogImageUrl(p.slug, p.title.en),
+  image: blogCover(p).src,
   // Pillar cluster key — powers the series filter pills in BlogListing.
   pillarKey: POST_TO_PILLAR[p.slug],
 }))

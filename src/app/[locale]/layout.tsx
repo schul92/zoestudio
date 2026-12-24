@@ -195,10 +195,10 @@ export default function RootLayout({
               "url": "https://www.zoelumos.com",
               "publisher": { "@id": "https://www.zoelumos.com/#organization" },
               "name": "ZOE LUMOS",
-              "alternateName": locale === 'ko' ? "조이루모스 - 뉴저지 웹사이트 제작" : "ZOE LUMOS",
+              "alternateName": ["조이루모스", "Zoe Lumos", "ZOE STUDIO LLC"],
               "description": locale === 'ko'
-                ? "뉴저지 웹사이트 제작, 뉴욕 웹사이트 제작 전문. 구글광고, 옐프광고, SEO 서비스."
-                : "Professional SEO Services, Google Ads Management & Web Design",
+                ? "한국과 미국의 병원 · 치과 홈페이지와 B2B 웹사이트 제작, 네이버 · 구글 · AI 검색 노출을 맡는 뉴저지 스튜디오."
+                : "New Jersey studio building clinic, dental and B2B websites in the US and Korea, with Naver, Google and AI search visibility.",
               "inLanguage": ["en-US", "ko-KR"],
               "potentialAction": {
                 "@type": "SearchAction",

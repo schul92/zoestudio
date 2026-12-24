@@ -118,7 +118,7 @@ export const structuredData = {
     "@id": "https://www.zoelumos.com/#localbusiness",
     "name": "ZOE LUMOS",
     "alternateName": ["ZOE STUDIO LLC", "조이루모스"],
-    "description": "American-Korean design studio in Fort Lee, NJ. Editorial web design, SEO, Google Ads, and Shopify e-commerce for Korean-American businesses across the US. Bilingual studio (English · Korean).",
+    "description": "Web and marketing studio in Fort Lee, NJ. Websites for clinics, dental practices and B2B companies in the US and Korea, plus Naver, Google and AI search work, in English and Korean.",
     "slogan": "Websites worth remembering.",
     "image": "https://www.zoelumos.com/logo.svg",
     "email": "info@zoelumos.com",

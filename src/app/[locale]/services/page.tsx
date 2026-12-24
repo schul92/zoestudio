@@ -117,6 +117,14 @@ export default function ServicesHub({ params }: { params: { locale: string } }) 
         : 'For clinics and businesses in Korea: Naver Place management, your own Naver brand blog, Powerlink and Place ads, and a monthly rank report. Written to Korean medical-ad rules; every account stays in your name.',
     },
     {
+      href: isKo ? '/ko/ai-search-optimization' : '/ai-search-optimization',
+      kicker: isKo ? 'ChatGPT · 구글 AI · 퍼플렉시티' : 'ChatGPT, Google AI, Perplexity',
+      title: isKo ? 'AI 검색 최적화 (GEO)' : 'AI search optimization (GEO)',
+      body: isKo
+        ? 'AI가 홈페이지를 열고, 이해하고, 인용하기 쉽게 만듭니다. 로봇 접속 점검, 본문과 구조화 데이터 정리, 고객 질문별 페이지, 월간 기록. 노출 보장은 하지 않습니다.'
+        : 'Make your site easy for AI assistants to open, understand and quote: crawler access, readable pages, structured data, one page per customer question, and a monthly record. No guaranteed placement.',
+    },
+    {
       href: isKo ? '/ko/englewood-nj-seo' : '/englewood-nj-seo',
       kicker: isKo ? '버겐카운티 SEO · 로컬 검색' : 'Bergen County SEO',
       title: isKo ? '버겐카운티 SEO 업체 — 구글 검색 상위 노출' : 'SEO company in Bergen County, NJ',

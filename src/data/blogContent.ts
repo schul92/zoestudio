@@ -59,7 +59,7 @@ const allBlogPosts: BlogPost[] = [
       ko: "마케팅 리포트가 길고 어렵다면 노출 · 클릭 · 전환 세 숫자만 보세요. 서치 콘솔, GA4, 구글 광고에서 각 숫자의 뜻과 대행사에 물어볼 질문을 정리했습니다.",
     },
     author: "Steve Song",
-    image: "/blog/monthly-marketing-report-impressions-clicks-conversions-2026.png",
+    image: "/blog/monthly-marketing-report-impressions-clicks-conversions-2026.jpg",
     faq: [
       {
         q: {
@@ -275,7 +275,7 @@ const allBlogPosts: BlogPost[] = [
       ko: "병원 마케팅 대행사와 계약하기 전에 구글 광고 · GA4 · 구글 비즈니스 프로필 · 네이버 계정을 누구 이름으로 둘지, 리포트와 해지 조건은 어떻게 적을지 정리했습니다.",
     },
     author: "Steve Song",
-    image: "/blog/clinic-marketing-agency-contract-account-ownership-reports-exit-2026.png",
+    image: "/blog/clinic-marketing-agency-contract-account-ownership-reports-exit-2026.jpg",
     faq: [
       {
         q: {
@@ -535,7 +535,7 @@ const allBlogPosts: BlogPost[] = [
       ko: "한국 본사와 미국 지사, 홈페이지를 하나로 합칠지 따로 만들지 고민이라면. 하위 폴더 · 서브도메인 · 국가 도메인 장단점과 hreflang, 자동 이동 주의점을 정리했습니다.",
     },
     author: "Steve Song",
-    image: "/blog/korea-hq-us-branch-website-one-site-or-two-2026.png",
+    image: "/blog/korea-hq-us-branch-website-one-site-or-two-2026.jpg",
     faq: [
       {
         q: {
@@ -803,7 +803,7 @@ const allBlogPosts: BlogPost[] = [
       ko: "병원 홈페이지 상담 버튼, 전화 · 카카오톡 채널 · 네이버 톡톡 중 무엇을 달까요? 버튼 개수, 상담 시간과 부재 안내 설정, 클릭 측정, 의료법상 주의점까지 정리했습니다.",
     },
     author: "Steve Song",
-    image: "/blog/clinic-consultation-button-naver-talktalk-kakao-channel-phone-2026.png",
+    image: "/blog/clinic-consultation-button-naver-talktalk-kakao-channel-phone-2026.jpg",
     faq: [
       {
         q: {
@@ -1049,7 +1049,7 @@ const allBlogPosts: BlogPost[] = [
       ko: "병원 홈페이지 구조화 데이터를 원장님 눈높이로 정리했습니다. Dentist · MedicalClinic 고르는 법, 구글 필수 항목, 후기 · 별점을 넣으면 안 되는 이유, 확인 방법까지.",
     },
     author: "Steve Song",
-    image: "/blog/clinic-structured-data-dentist-medicalclinic-schema-2026.png",
+    image: "/blog/clinic-structured-data-dentist-medicalclinic-schema-2026.jpg",
     faq: [
       {
         q: {
@@ -1297,7 +1297,7 @@ const allBlogPosts: BlogPost[] = [
       ko: "홈페이지 리뉴얼 후 검색 순위가 떨어지는 가장 흔한 이유는 바뀐 주소입니다. 301 리디렉션, 주소 대응표, 사이트맵, 서치 콘솔 점검까지 순서대로 정리했습니다.",
     },
     author: "Steve Song",
-    image: "/blog/website-redesign-301-redirect-checklist-keep-rankings-2026.png",
+    image: "/blog/website-redesign-301-redirect-checklist-keep-rankings-2026.jpg",
     faq: [
       {
         q: {
@@ -1531,7 +1531,7 @@ const allBlogPosts: BlogPost[] = [
       ko: "병원 인스타그램에 올려도 되는 글과 피해야 할 글을 의료법 56조 · 57조 기준으로 나눴습니다. 진료 안내, 건강 정보, 심의 후 홍보 글, 후기 · 협찬 · 이벤트 주의점.",
     },
     author: "Steve Song",
-    image: "/blog/clinic-instagram-medical-ad-law-safe-post-types-2026.png",
+    image: "/blog/clinic-instagram-medical-ad-law-safe-post-types-2026.jpg",
     faq: [
       {
         q: {
@@ -1795,7 +1795,7 @@ const allBlogPosts: BlogPost[] = [
       ko: "화주의 90%가 3PL을 고를 때 기술 역량을 봅니다. 문의 전화를 줄이는 고객 포털 기능 5가지: 실시간 재고, 주문 추적, 입고 예정 등록, 청구 내역, 리포트.",
     },
     author: "Steve Song",
-    image: "/blog/3pl-customer-portal-features-shippers-want-2026.png",
+    image: "/blog/3pl-customer-portal-features-shippers-want-2026.jpg",
     faq: [
       {
         q: {
@@ -2086,7 +2086,7 @@ const allBlogPosts: BlogPost[] = [
       "ko": "510(k)를 받은 의료기기는 'FDA 승인'이 아니라 'FDA cleared'입니다. 한국 의료기기 회사가 미국 홈페이지에 510(k) 번호, 등급, US Agent를 바르게 표시하는 법."
     },
     author: "Steve Song",
-    image: "/blog/medical-device-company-us-website-fda-510k-2026.png",
+    image: "/blog/medical-device-company-us-website-fda-510k-2026.jpg",
     faq: [
       {
         "q": {
@@ -2379,7 +2379,7 @@ const allBlogPosts: BlogPost[] = [
       "ko": "미국에서 한국어를 쓰는 사람 중 약 절반은 영어가 아주 편하지 않다고 답합니다. 한인 병원 홈페이지의 한국어 페이지 구성과 hreflang 설정을 쉽게 정리했습니다."
     },
     author: "Steve Song",
-    image: "/blog/korean-language-page-us-clinic-website-hreflang-2026.png",
+    image: "/blog/korean-language-page-us-clinic-website-hreflang-2026.jpg",
     faq: [
       {
         "q": {
@@ -2714,7 +2714,7 @@ const allBlogPosts: BlogPost[] = [
       "ko": "병원 홈페이지가 휴대폰에서 느리면 환자는 다른 병원으로 갑니다. 구글 코어 웹 바이탈(LCP · INP · CLS) 기준과 PageSpeed Insights로 10분 만에 점검하는 법을 정리했습니다."
     },
     author: "Steve Song",
-    image: "/blog/clinic-website-mobile-speed-core-web-vitals-2026.png",
+    image: "/blog/clinic-website-mobile-speed-core-web-vitals-2026.jpg",
     faq: [
       {
         "q": {
@@ -3017,7 +3017,7 @@ const allBlogPosts: BlogPost[] = [
       "ko": "홈페이지를 네이버 검색에 올리는 서치어드바이저 등록 순서. 주소 고르기, 소유확인, 사이트맵 · RSS 제출, robots.txt와 네이버 검색로봇 Yeti, 자주 막히는 곳까지 정리했습니다."
     },
     author: "Steve Song",
-    image: "/blog/naver-search-advisor-registration-guide-2026.png",
+    image: "/blog/naver-search-advisor-registration-guide-2026.jpg",
     faq: [
       {
         "q": {
@@ -3344,7 +3344,7 @@ const allBlogPosts: BlogPost[] = [
       "ko": "구글 광고를 하는 병원이 전화, 예약 버튼, 문의 접수를 성과로 잡는 방법. 전화 전환 4가지, GA4 주요 이벤트 가져오기, HIPAA 주의점, 건강 광고 정책까지 정리했습니다."
     },
     author: "Steve Song",
-    image: "/blog/google-ads-conversion-tracking-clinic-calls-bookings-2026.png",
+    image: "/blog/google-ads-conversion-tracking-clinic-calls-bookings-2026.jpg",
     faq: [
       {
         "q": {
@@ -3511,7 +3511,7 @@ const allBlogPosts: BlogPost[] = [
       "ko": "병원 글은 네이버 블로그에 쓸까, 홈페이지 블로그에 쓸까? 글의 주인, 네이버 · 구글 검색 노출, 의료광고 심의 기준, 두 곳을 같이 운영하는 순서를 정리했습니다."
     },
     author: "Steve Song",
-    image: "/blog/naver-blog-vs-website-blog-clinic-2026.png",
+    image: "/blog/naver-blog-vs-website-blog-clinic-2026.jpg",
     faq: [
       {
         "q": {
@@ -3798,7 +3798,7 @@ const allBlogPosts: BlogPost[] = [
       "ko": "2025년 미국 연방법원 웹 접근성 소송은 3,117건이었습니다. 병원 홈페이지에서 먼저 고칠 5가지(대체 텍스트, 색 대비, 키보드, 폼, 자막)를 쉽게 정리했습니다."
     },
     author: "Steve Song",
-    image: "/blog/clinic-website-ada-accessibility-lawsuit-fixes-2026.png",
+    image: "/blog/clinic-website-ada-accessibility-lawsuit-fixes-2026.jpg",
     faq: [
       {
         "q": {
@@ -4105,7 +4105,7 @@ const allBlogPosts: BlogPost[] = [
       "ko": "미국 병원 홈페이지 문의 폼에서 받으면 안 되는 정보, 폼 업체와 BAA가 필요한 경우, GA4와 광고 픽셀을 다룰 때 주의할 점을 HIPAA 기준으로 쉽게 정리했습니다."
     },
     author: "Steve Song",
-    image: "/blog/clinic-website-hipaa-contact-form-2026.png",
+    image: "/blog/clinic-website-hipaa-contact-form-2026.jpg",
     faq: [
       {
         "q": {
@@ -4400,7 +4400,7 @@ const allBlogPosts: BlogPost[] = [
       "ko": "미국에서 만 12세 이하 어린이 제품을 온라인으로 팔 때 어린이 제품 인증서(CPC), 추적 라벨, 질식 위험 경고를 홈페이지 어디에 어떻게 보여줘야 하는지 정리했습니다."
     },
     author: "Steve Song",
-    image: "/blog/kids-product-cpsia-cpc-website-display-2026.png",
+    image: "/blog/kids-product-cpsia-cpc-website-display-2026.jpg",
     faq: [
       {
         "q": {
@@ -4745,7 +4745,7 @@ const allBlogPosts: BlogPost[] = [
       "ko": "한국 의류 · 유아복 브랜드가 미국에 진출할 때 Shopify, 아마존, Faire 같은 도매 사이트를 수수료, 브랜드 관리, 라벨 · 어린이 제품 규정 기준으로 비교했습니다."
     },
     author: "Steve Song",
-    image: "/blog/korean-apparel-kids-brand-us-shopify-amazon-wholesale-2026.png",
+    image: "/blog/korean-apparel-kids-brand-us-shopify-amazon-wholesale-2026.jpg",
     faq: [
       {
         "q": {
@@ -5028,7 +5028,7 @@ const allBlogPosts: BlogPost[] = [
       "ko": "미국 바이어는 한국 공급사의 영문 홈페이지에서 무엇을 확인할까요? 견적 요청(RFQ) 폼, 최소 주문 수량(MOQ), 인코텀즈, FDA · ISO · UL · FCC 인증을 바르게 적는 법을 정리했습니다."
     },
     author: "Steve Song",
-    image: "/blog/korean-b2b-english-website-rfq-moq-certification-2026.png",
+    image: "/blog/korean-b2b-english-website-rfq-moq-certification-2026.jpg",
     faq: [
       {
         "q": {
@@ -5329,7 +5329,7 @@ const allBlogPosts: BlogPost[] = [
       "ko": "ChatGPT와 구글 AI 개요에 우리 병원이 출처로 나오려면 무엇을 해야 할까요? 구글 · OpenAI 공식 문서 기준 설정과 의료법상 주의할 점을 쉽게 정리했습니다."
     },
     author: "Steve Song",
-    image: "/blog/clinic-geo-chatgpt-google-ai-overviews-2026.png",
+    image: "/blog/clinic-geo-chatgpt-google-ai-overviews-2026.jpg",
     faq: [
       {
         "q": {
@@ -5658,7 +5658,7 @@ const allBlogPosts: BlogPost[] = [
       "ko": "외국인 환자 201만 명 시대, 병원 홈페이지에 영어 · 일본어 · 중국어 페이지를 만드는 법. 언어별 주소, hreflang, 간체 · 번체, 의료광고 기준까지 정리했습니다."
     },
     author: "Steve Song",
-    image: "/blog/multilingual-clinic-website-foreign-patients-2026.png",
+    image: "/blog/multilingual-clinic-website-foreign-patients-2026.jpg",
     faq: [
       {
         "q": {
@@ -5981,7 +5981,7 @@ const allBlogPosts: BlogPost[] = [
       "ko": "미국 한인 치과가 구글 비즈니스 프로필에서 점검할 9가지. 상호명, 원장님 프로필, 카테고리, 750자 설명, 리뷰 요청과 답글까지 구글 · FTC · HIPAA 기준으로 정리했습니다."
     },
     author: "Steve Song",
-    image: "/blog/google-business-profile-korean-american-dental-checklist-2026.png",
+    image: "/blog/google-business-profile-korean-american-dental-checklist-2026.jpg",
     faq: [
       {
         "q": {
@@ -6328,7 +6328,7 @@ const allBlogPosts: BlogPost[] = [
       "ko": "의료법 57조 사전심의를 원장님 눈높이로 정리했습니다. 심의 대상 매체, 블로그 · 인스타 게시물 판단 기준, 심의가 면제되는 내용, 네이버 광고 심의번호까지."
     },
     author: "Steve Song",
-    image: "/blog/medical-ad-pre-review-blog-instagram-naver-ads-2026.png",
+    image: "/blog/medical-ad-pre-review-blog-instagram-naver-ads-2026.jpg",
     faq: [
       {
         "q": {
@@ -6671,7 +6671,7 @@ const allBlogPosts: BlogPost[] = [
       "ko": "네이버가 밝힌 플레이스 순위 기준 4가지를 병원 입장에서 풀었습니다. 병원이 직접 바꿀 수 있는 것, 네이버 정책과 의료법 때문에 하면 안 되는 리뷰 방법까지 정리."
     },
     author: "Steve Song",
-    image: "/blog/naver-place-ranking-clinic-medical-law-2026.png",
+    image: "/blog/naver-place-ranking-clinic-medical-law-2026.jpg",
     faq: [
       {
         "q": {
@@ -6948,7 +6948,7 @@ const allBlogPosts: BlogPost[] = [
       "ko": "치과 홈페이지 리뉴얼 견적서를 받았다면 계약 전에 확인하세요. 페이지 범위, 소유권, 일정, 의료광고 문구, 검색 이전, GA4 측정, 유지비까지 한국 · 미국 병원 기준 7가지."
     },
     author: "Steve Song",
-    image: "/blog/dental-website-redesign-cost-timeline-quote-checklist-2026.png",
+    image: "/blog/dental-website-redesign-cost-timeline-quote-checklist-2026.jpg",
     faq: [
       {
         "q": {
@@ -7207,7 +7207,7 @@ const allBlogPosts: BlogPost[] = [
       "ko": "뉴저지 · 뉴욕 · LA · 애틀랜타 · 달라스의 한인 치과 · 피부과 · 가정의학과를 위한 홈페이지 점검표 12가지. 모바일 속도, 한국어 · 영어 페이지, 보험 안내, 온라인 예약, 구글 비즈니스 프로필, ADA 웹 접근성, HIPAA 기준 양식, AI 검색까지."
     },
     author: "Steve Song",
-    image: "/blog/korean-american-dental-clinic-website-checklist-2026.png",
+    image: "/blog/korean-american-dental-clinic-website-checklist-2026.jpg",
     faq: [
       {
         "q": {
@@ -7418,7 +7418,7 @@ const allBlogPosts: BlogPost[] = [
       "ko": "2026년 기준 네이버 마케팅 용어를 사장님 말로 정리했습니다. 네이버 플레이스 · 스마트플레이스, 파워링크, 쇼핑검색광고, 브랜드검색, 디스플레이 광고(옛 GFA), 비즈머니, 서치어드바이저, 네이버 애널리틱스, 전환추적까지. 2026년에 바뀐 것과 병원이 못 쓰는 상품도 함께."
     },
     author: "Steve Song",
-    image: "/blog/naver-marketing-glossary-2026.png",
+    image: "/blog/naver-marketing-glossary-2026.jpg",
     faq: [
       {
         "q": {
@@ -7748,7 +7748,7 @@ const allBlogPosts: BlogPost[] = [
       "ko": "네이버 광고 보고서에 클릭만 있고 예약 · 문의가 0이라면 홈페이지에 추적 장치가 없을 가능성이 큽니다. 네이버 애널리틱스와 전환추적(옛 프리미엄 로그분석)의 차이, 2026년 3월에 바뀐 점, 병원 · 쇼핑몰이 잡아야 할 전환, 설치와 확인 방법을 정리했습니다."
     },
     author: "Steve Song",
-    image: "/blog/naver-ads-conversion-tracking-naver-analytics-2026.png",
+    image: "/blog/naver-ads-conversion-tracking-naver-analytics-2026.jpg",
     howto: {
       "name": {
         "en": "How to set up Naver Analytics and Naver ad conversion tracking",
@@ -8105,7 +8105,7 @@ const allBlogPosts: BlogPost[] = [
       "ko": "한국 손님은 네이버로, 미국 손님은 구글로 찾습니다. 외국인 환자를 받는 한국 병원, B2B 의류 · OEM 회사, 유아복 브랜드가 홈페이지 하나로 두 시장을 함께 공략하는 방법. 한영 구조, 서치어드바이저와 서치 콘솔, 스마트스토어와 Shopify, 양쪽 광고와 측정까지. 컨설팅만도 가능합니다."
     },
     author: "Steve Song",
-    image: "/blog/korea-us-two-markets-naver-google-2026.png",
+    image: "/blog/korea-us-two-markets-naver-google-2026.jpg",
     faq: [
       {
         "q": {
@@ -11755,11 +11755,11 @@ const allBlogPosts: BlogPost[] = [
   author: 'Steve Song',
   category: { en: 'Guide', ko: '가이드' },
   title: {
-    en: 'How to Create a KakaoTalk Account Without a Korean Phone Number (2026 Guide)',
+    en: 'KakaoTalk Sign Up Without a Korean Phone Number: US Number Steps (2026)',
     ko: '전화번호 없이 카카오톡 계정 만들기 2026 — 한국 번호 없이 미국에서 가입하는 법'
   },
   metaDescription: {
-    en: 'Create or verify a KakaoTalk account from overseas in 2026 using only a US phone number — no Korean SIM needed. Step-by-step SMS and email verification, common error fixes, and re-verifying an existing account.',
+    en: 'Sign up for KakaoTalk with a US phone number, no Korean SIM needed. Screen-by-screen steps, what to do when the code never arrives, adding an email login, and getting back into an old account.',
     ko: '2026년 한국 번호 없이 미국 전화번호만으로 카카오톡 계정을 만들고 인증하는 방법을 단계별로 안내합니다. SMS·이메일 인증, 자주 나는 오류 해결, 기존 계정 재인증까지 한 번에 정리했습니다.'
   },
   faq: [
@@ -19005,7 +19005,7 @@ const allBlogPosts: BlogPost[] = [
       },
       {
         q: { en: 'How do I measure ROI on KakaoTalk advertising?', ko: '카카오톡 광고 ROI는 어떻게 측정하나요?' },
-        a: { en: 'Tie each send to an outcome: unique coupon codes, a tracked booking link, or a "mention this message" offer at the register. The cleanest metric is revenue per send — total attributed revenue divided by messages sent. For our Korean SMB clients, alimtalk-driven re-engagement (winback, birthday, waitlist) typically returns $8-$25 per dollar of messaging cost, because the per-message cost is pennies and the audience already knows you.', ko: '각 발송을 결과에 연결하세요 — 고유 쿠폰 코드, 추적 가능한 예약 링크, 또는 계산대에서 "이 메시지 보여주세요" 오퍼. 가장 깔끔한 지표는 발송당 매출 — 귀속 총매출을 발송 수로 나눈 값. 우리 한인 소상공인 고객 기준, 알림톡 기반 재참여 (윈백, 생일, 웨이팅) 는 보통 메시지 비용 1달러당 $8~$25를 돌려줍니다. 발송당 비용이 몇 센트이고 오디언스가 이미 당신을 알기 때문입니다.' },
+        a: { en: 'Tie each send to an outcome: unique coupon codes, a tracked booking link, or a "mention this message" offer at the register. The cleanest metric is revenue per send — total attributed revenue divided by messages sent. Start with alimtalk re-engagement (winback, birthday, waitlist): each message costs pennies and the audience already knows you, so even a small lift covers the cost.', ko: '각 발송을 결과에 연결하세요 — 고유 쿠폰 코드, 추적 가능한 예약 링크, 또는 계산대에서 "이 메시지 보여주세요" 오퍼. 가장 깔끔한 지표는 발송당 매출 — 귀속 총매출을 발송 수로 나눈 값. 알림톡 재참여 (윈백, 생일, 웨이팅) 부터 시작하세요. 한 건에 몇 센트이고 받는 사람이 이미 우리 가게를 알기 때문에, 재방문이 조금만 늘어도 비용이 빠집니다.' },
       },
     ],
     sections: {
@@ -19020,7 +19020,7 @@ const allBlogPosts: BlogPost[] = [
         { type: 'h2', content: 'The three KakaoTalk ad formats and what each costs' },
         { type: 'p', content: "There are three things people mean by \"KakaoTalk advertising.\" First, Channel messages — alimtalk (transactional) and friendtalk (marketing) — billed per send at roughly a penny each. Second, Biz Board, the display ad at the top of the KakaoTalk chat list, which is bid-based and needs a few hundred dollars a month to test. Third, KakaoTalk Channel itself, which is free to operate and is where most of the real ROI lives. Knowing which one you actually need is half the battle — most businesses overspend on Biz Board and underuse the Channel." },
         { type: 'h2', content: 'Where the ROI actually comes from' },
-        { type: 'p', content: "The counterintuitive truth: the cheapest format delivers the best return. Alimtalk and friendtalk sends cost pennies and go to people who already know you, so re-engagement campaigns — winback, birthday coupons, waitlist alerts, \"your order is ready\" — return $8-$25 per dollar spent. Biz Board display ads, by contrast, are acquisition spend competing for cold attention and return far less. If your budget is tight, skip the display ads entirely and put everything into Channel-based re-engagement." },
+        { type: 'p', content: "The counterintuitive truth: the cheapest format delivers the best return. Alimtalk and friendtalk sends cost pennies and go to people who already know you, so re-engagement campaigns — winback, birthday coupons, waitlist alerts, \"your order is ready\" — are the first place to spend. Biz Board display ads, by contrast, are acquisition spend competing for cold attention, so they need a bigger budget before you can judge them. If your budget is tight, skip the display ads entirely and put everything into Channel-based re-engagement." },
         { type: 'h2', content: 'Acquisition vs retention: KakaoTalk is a retention channel' },
         { type: 'p', content: "The most common mistake is treating KakaoTalk as a customer-acquisition machine. It is not — its strength is reaching people who already know you, where they actually spend their day. The winning structure for US Korean businesses: acquire new customers through Google and Meta (and local SEO), then capture them into your KakaoTalk Channel, then retain and re-activate them through low-cost Channel messages. KakaoTalk closes the loop; it does not open it." },
         { type: 'h2', content: 'What an agency adds — and when to skip it' },
@@ -19041,7 +19041,7 @@ const allBlogPosts: BlogPost[] = [
         { type: 'h2', content: '카카오톡 광고 3가지 포맷과 각각의 비용' },
         { type: 'p', content: "사람들이 “카카오톡 광고”라고 할 때 의미하는 건 세 가지입니다. 첫째, 채널 메시지 — 알림톡 (거래성) 과 친구톡 (마케팅) — 발송당 약 1센트씩 과금. 둘째, 비즈보드, 카카오톡 채팅 목록 상단 디스플레이 광고로 입찰 기반이며 테스트에 월 수백 달러 필요. 셋째, 카카오톡 채널 자체로 운영은 무료이며 실제 ROI 대부분이 여기 있습니다. 실제로 필요한 게 뭔지 아는 게 절반의 싸움입니다 — 대부분 비즈보드에 과지출하고 채널을 덜 씁니다." },
         { type: 'h2', content: 'ROI는 실제로 어디서 나오나' },
-        { type: 'p', content: "직관에 반하는 진실 — 가장 싼 포맷이 최고의 회수를 줍니다. 알림톡·친구톡 발송은 몇 센트이고 이미 당신을 아는 사람에게 가므로, 재참여 캠페인 — 윈백, 생일 쿠폰, 웨이팅 알림, “주문 준비됐어요” — 은 지출 1달러당 $8~$25를 돌려줍니다. 반면 비즈보드 디스플레이 광고는 차가운 관심을 두고 경쟁하는 획득 지출이라 훨씬 적게 회수합니다. 예산이 빠듯하면 디스플레이 광고는 통째로 건너뛰고 전부 채널 기반 재참여에 넣으세요." },
+        { type: 'p', content: "직관에 반하는 진실 — 가장 싼 포맷이 최고의 회수를 줍니다. 알림톡·친구톡 발송은 몇 센트이고 이미 당신을 아는 사람에게 가므로, 재참여 캠페인 — 윈백, 생일 쿠폰, 웨이팅 알림, “주문 준비됐어요” — 에 먼저 쓰는 것이 좋습니다. 반면 비즈보드 디스플레이 광고는 우리를 모르는 사람의 관심을 두고 경쟁하는 신규 고객용 지출이라, 효과를 판단하려면 예산이 더 필요합니다. 예산이 빠듯하면 디스플레이 광고는 통째로 건너뛰고 전부 채널 기반 재참여에 넣으세요." },
         { type: 'h2', content: '획득 vs 유지: 카카오톡은 유지 채널' },
         { type: 'p', content: "가장 흔한 실수는 카카오톡을 손님 획득 기계로 취급하는 것입니다. 아닙니다 — 강점은 이미 당신을 아는 사람에게, 그들이 실제로 하루를 보내는 곳에서 도달하는 것. 미국 한인 비즈니스의 승리 구조 — 구글·메타 (와 로컬 SEO) 로 신규 손님 획득, 그다음 카카오톡 채널로 포섭, 그다음 저비용 채널 메시지로 유지·재활성화. 카카오톡은 고리를 닫지, 열지 않습니다." },
         { type: 'h2', content: '대행사가 더하는 가치 — 그리고 건너뛸 때' },
