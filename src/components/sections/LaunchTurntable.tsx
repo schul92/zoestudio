@@ -166,7 +166,7 @@ export default function LaunchTurntable({ items, isKo, prefix }: { items: Launch
                   aria-hidden={copy || undefined}
                   style={{ transform: s.transform, ['--shade' as string]: s.shade, ['--front' as string]: s.front }}
                 >
-                  <a href={l.url} target="_blank" rel="noopener noreferrer" draggable={false} tabIndex={i === active && !copy ? 0 : -1} className="lt-face" aria-label={`${l.name} ↗`}>
+                  <a href={l.url} target="_blank" rel="noopener noreferrer" draggable={false} tabIndex={i === active && !copy ? 0 : -1} className="lt-face" aria-label={`${l.domain} — ${l.name}`}>
                     <span className="lt-bar" aria-hidden><i /><i /><i /><b>{l.domain}</b></span>
                     <span className="lt-shot">
                       <Image src={l.image} alt={`${l.name} — ${l.meta}`} fill draggable={false} sizes="(max-width: 768px) 82vw, 760px" className="object-cover object-top" />
