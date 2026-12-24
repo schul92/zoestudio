@@ -147,22 +147,26 @@ export async function POST(request: Request) {
     const encoder = new TextEncoder()
     const body = new ReadableStream({
       async start(controller) {
+        let sent = false
         try {
           for await (const event of stream) {
             if (
               event.type === 'content_block_delta' &&
               event.delta.type === 'text_delta'
             ) {
+              sent = true
               controller.enqueue(encoder.encode(event.delta.text))
             }
           }
         } catch (err) {
           console.error('[chat] stream error', err)
-          controller.enqueue(
-            encoder.encode(
-              '\n\nSorry — something went wrong. Please email info@zoelumos.com.'
-            )
-          )
+          // The model is down (bad key, no credit, outage): open the contact form instead of a dead end, so the lead
+          // still reaches us. The widget turns [[CONTACT_FORM]] into the form.
+          const ko = /[가-힣]/.test(messages[messages.length - 1].content)
+          const text = ko
+            ? '지금은 AI가 답변을 드리지 못하고 있습니다. 아래에 이름과 연락처를 남겨 주시면 영업일 기준 하루 안에 직접 답해 드리겠습니다.'
+            : 'The assistant cannot answer right now. Leave your name and contact details below and a person will reply within one business day.'
+          controller.enqueue(encoder.encode(`${sent ? '\n\n' : ''}${text}\n[[CONTACT_FORM]]`))
         } finally {
           controller.close()
         }

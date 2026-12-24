@@ -26,19 +26,21 @@ import LeadFallback from '@/components/ui/LeadFallback'
 type Msg = { role: 'user' | 'assistant'; content: string }
 
 const GREETING_KO =
-  '안녕하세요. 조이루모스입니다. 웹사이트 제작, 가격, 진행 방식 등 궁금한 점을 물어보세요.'
+  '안녕하세요. 조이루모스입니다. AI 자문, 웹사이트 제작, 가격, 진행 방식 등 궁금한 점을 물어보세요.'
 const GREETING_EN =
-  "Hi — this is ZOE LUMOS. Ask me about websites, pricing, or how we work."
+  "Hi, this is ZOE LUMOS. Ask me about AI consulting, websites, pricing, or how we work."
 
 // Starter questions. These also give the fullscreen mobile sheet something to
 // show — a greeting alone on a 900px-tall panel reads as a broken screen. All
 // are answerable from chatKnowledge.ts, so none of them dead-ends.
 const STARTERS_KO = [
+  'AI 자문만 받을 수도 있나요?',
   '제작 비용이 얼마나 드나요?',
   '기간은 얼마나 걸리나요?',
   '이런 AI 챗봇, 우리 가게에도 달 수 있나요?',
 ]
 const STARTERS_EN = [
+  'Can I hire you for AI advice only?',
   'How much does a website cost?',
   'How long does a build take?',
   'Can I get this AI chat on my site?',

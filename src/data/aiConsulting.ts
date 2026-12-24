@@ -52,8 +52,8 @@ export const aiConsulting = {
       ['Connect', 'It goes into the systems you use, with a step where a person checks the result.'],
       ['Hand over', 'Staff training and a written manual. Accounts and code are in your name.'],
     ] as Pair[],
-    tryTitle: 'You can try one now',
-    try: 'The chat button at the bottom right of this page is our own product. We write its answers from your materials and install it on your website: $600 for setup, then $79 a month for up to 300 conversations.',
+    tryTitle: 'One is ready to install',
+    try: 'Our own AI chat answers visitors on your website in English and Korean, and takes contact details when a person should reply. We prepare it from your materials and install it: $600 for setup, then $79 a month for up to 300 conversations.',
     limitsTitle: 'What we say up front',
     limits: [
       ['AI gets things wrong', 'Where money, health or a contract is involved, a person confirms the answer. We do not build AI that diagnoses patients or gives legal advice.'],
@@ -126,8 +126,8 @@ export const aiConsulting = {
       ['연결', '지금 쓰는 시스템에 붙이고, 사람이 결과를 확인하는 단계를 넣습니다.'],
       ['넘겨드리기', '직원 교육과 사용 설명서까지 드립니다. 계정과 코드는 고객 명의입니다.'],
     ] as Pair[],
-    tryTitle: '하나는 지금 써 보실 수 있습니다',
-    try: '이 화면 오른쪽 아래의 상담 버튼이 저희가 만든 AI 제품입니다. 고객사 자료로 답변을 준비해 홈페이지에 설치해 드립니다. 설치 $600, 이후 월 $79이고 매달 상담 300건까지 포함됩니다.',
+    tryTitle: '바로 설치할 수 있는 제품도 있습니다',
+    try: '저희가 만든 AI 상담 챗봇입니다. 홈페이지 방문자의 질문에 한국어와 영어로 답하고, 사람이 답해야 할 때는 연락처를 받습니다. 고객사 자료로 답변을 준비해 설치해 드립니다. 설치 $600, 이후 월 $79이고 매달 상담 300건까지 포함됩니다.',
     limitsTitle: '미리 말씀드리는 것',
     limits: [
       ['AI는 틀릴 수 있습니다', '돈, 건강, 계약이 걸린 답은 사람이 확인하게 만듭니다. 환자를 진단하거나 법률 판단을 내리는 AI는 만들지 않습니다.'],
