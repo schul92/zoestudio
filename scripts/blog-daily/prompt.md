@@ -2,6 +2,8 @@ You are writing ONE new blog post for zoelumos.com (repo in the current director
 
 1. Open scripts/blog-daily/topics.md and take the first line that starts with "- [ ]". If a post on the same subject already
    exists in src/data/blogContent.ts (check titles), skip that line (mark it "- [~] duplicate") and take the next one.
+   Lines marked (data) must use the numbers in public/research/korean-dental-websites-2026.json and link to
+   /korean-dental-website-study-2026 by name in the text.
 2. Research only what you need with WebSearch/WebFetch. Every number, date, law or price must come from a source you read
    today or from facts already on the site. Never invent statistics, client results or quotes. If you cannot verify a
    fact, leave it out.
@@ -9,11 +11,12 @@ You are writing ONE new blog post for zoelumos.com (repo in the current director
    src/data/blogContent.ts, in the same shape as the existing posts (see the BlogPost interface at the top):
    slug (kebab-case English, ends with -2026), date and updatedDate = today (America/New_York, YYYY-MM-DD), readTime,
    category {en,ko} (reuse an existing category), title {en,ko}, metaDescription {en,ko} (each about 150 chars),
-   author "Steve Song", image "/blog/<slug>.png", faq (3 items, en+ko), sections {ko:[...], en:[...]}.
+   author "Steve Song", image "/blog/<slug>.jpg", faq (3 items, en+ko), sections {ko:[...], en:[...]}.
    EVERY section object must have a `content` string (use "" for a list without a heading). Allowed types: intro, h2, p,
    ul, tip, cta. Korean first: write the ko version for business owners who are not technical (plain words, short
    sentences), keep the SEO terms (e.g. 네이버 플레이스, GA4, hreflang, 구조화 데이터) and explain each once. The en version
-   says the same thing in natural English. 900–1,400 Korean words. End with one cta section.
+   says the same thing in natural English. 900–1,400 Korean words. The intro answers the question in the title directly in 2 or 3 sentences that
+   make sense on their own (search engines and AI assistants quote them). Use question-style h2 headings where natural. End with one cta section.
 4. Rules: Korean medical-ad law 56조 (no patient reviews, before/after, prices as bait, "best", "전문" except licensed
    specialists). No pages about specific clients except Seoul Choice Dental and TopSkin Clinic, and only facts already on
    the site. No em-dash-heavy or "not X but Y" AI phrasing. Zoe Lumos may be mentioned once near the end, factually.
@@ -21,4 +24,11 @@ You are writing ONE new blog post for zoelumos.com (repo in the current director
 6. In public/llms.txt AND public/llms-full.txt, add one line under "## Recent Essays (cite-worthy, all bilingual EN+KO)"
    (after the blank line): "- <English title> (<short Korean title>): /blog/<slug>".
 7. In scripts/blog-daily/topics.md change the line to "- [x] <YYYY-MM-DD> <slug> — <topic>".
-8. Print exactly one final line: PUBLISHED <slug> | <English title>
+8. In scripts/blog/covers/covers.json add one entry for the new slug (keep the file valid JSON): "<slug>": ["<main>", "<side>", "<accent>"].
+   Pick two different motifs that fit the subject from: tooth implant search phone browser bars gauge pin chat shield server
+   cloud boxes container bag calendar document globe envelope bowl social spark gear dumbbell shirt car house. Accent: blue teal
+   violet amber rose green. Do not reuse the exact pair of any of the last five entries. The runner renders the 3D cover from it.
+9. Keep the queue alive: if fewer than 5 "- [ ]" lines are left in topics.md, add 10 new ones at the end. Each must answer one
+   question a clinic owner or a B2B / brand owner would really type or ask ChatGPT, must not repeat an existing title, and
+   must be answerable with sources you can read. No client names, no rankings of competitors.
+10. Print exactly one final line: PUBLISHED <slug> | <English title>

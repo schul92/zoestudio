@@ -39,7 +39,7 @@ const nextConfig = {
   async redirects() {
     return [
       // Text-card covers replaced by rendered ones (2026-12-24): keep the old .png addresses working in shared links.
-      ...Object.keys(require('./scripts/blog/covers/covers.json')).map((slug) => ({
+      ...Object.keys(require('./scripts/blog/covers/covers.json')).filter((slug) => require('fs').existsSync(`./public/blog/${slug}.jpg`)).map((slug) => ({
         source: `/blog/${slug}.png`,
         destination: `/blog/${slug}.jpg`,
         permanent: true,
