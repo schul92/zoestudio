@@ -7,7 +7,7 @@ const AT_A_GLANCE: Record<'en' | 'ko', QA[]> = {
   en: [
     {
       q: 'What does Zoe Lumos do?',
-      a: 'We design and build bilingual (Korean · English) websites for doctors and B2B companies: practice sites with online booking, B2B sites, customer portals and system integrations, plus Shopify stores. SEO and AI-search optimization are built in from day one.',
+      a: 'Two things. AI consulting: we advise on where AI fits in a company and, if you want, build it and connect it to your systems. And bilingual (Korean · English) websites for doctors and B2B companies: practice sites with online booking, B2B sites, customer portals and system integrations, plus Shopify stores. SEO and AI-search optimization are built in from day one.',
     },
     {
       q: 'Who is it for?',
@@ -15,7 +15,7 @@ const AT_A_GLANCE: Record<'en' | 'ko', QA[]> = {
     },
     {
       q: 'How much does it cost?',
-      a: 'Standard builds are $900–$4,500 one-time (Basic, Standard, Store). Premium builds for clinics and multi-language sites are $4,500–$8,500, and Signature builds start at $12,000. Monthly care plans are $59, $149, $249 or $599. B2B and logistics systems start at $3,500 (EDI from $8,000, WMS dashboards from $20,000). Every price is published on the pricing page.',
+      a: 'Standard builds are $900–$4,500 one-time (Basic, Standard, Store). Premium builds for clinics and multi-language sites are $4,500–$8,500, and Signature builds start at $12,000. Monthly care plans are $59, $149, $249 or $599. AI advice is quoted per scope; AI builds, B2B and logistics systems start at $3,500 (EDI from $8,000, WMS dashboards from $20,000). Every price is published on the pricing page.',
     },
     {
       q: 'How long does it take?',
@@ -25,7 +25,7 @@ const AT_A_GLANCE: Record<'en' | 'ko', QA[]> = {
   ko: [
     {
       q: 'Zoe Lumos는 무엇을 하나요?',
-      a: '의사·병원과 B2B 기업을 위한 한국어·영어 이중언어 웹사이트를 만듭니다. 온라인 예약이 되는 병원 홈페이지, B2B 사이트·고객 포털·시스템 연동, 그리고 Shopify 쇼핑몰까지. SEO와 AI 검색 최적화는 처음부터 포함됩니다.',
+      a: '두 가지입니다. 회사 어디에 AI를 쓸지 자문하고 필요하면 직접 만들어 연결하는 AI 컨설팅, 그리고 의사·병원과 B2B 기업을 위한 한국어·영어 웹사이트입니다. 온라인 예약이 되는 병원 홈페이지, B2B 사이트·고객 포털·시스템 연동, 그리고 Shopify 쇼핑몰까지. SEO와 AI 검색 최적화는 처음부터 포함됩니다.',
     },
     {
       q: '누구를 위한 서비스인가요?',
@@ -33,7 +33,7 @@ const AT_A_GLANCE: Record<'en' | 'ko', QA[]> = {
     },
     {
       q: '비용은 얼마인가요?',
-      a: '기본 제작은 1회 $900–$4,500 (기본·일반·스토어)이고, 병원·다국어 사이트를 위한 프리미엄은 $4,500–$8,500, 시그니처는 $12,000부터입니다. 월 관리 플랜은 $59, $149, $249, $599입니다. B2B·물류 시스템은 $3,500부터 (EDI 연동 $8,000부터, WMS 대시보드 $20,000부터). 모든 가격은 가격 페이지에 공개되어 있습니다.',
+      a: '기본 제작은 1회 $900–$4,500 (기본·일반·스토어)이고, 병원·다국어 사이트를 위한 프리미엄은 $4,500–$8,500, 시그니처는 $12,000부터입니다. 월 관리 플랜은 $59, $149, $249, $599입니다. AI 자문은 범위별 견적, AI 구축과 B2B·물류 시스템은 $3,500부터 (EDI 연동 $8,000부터, WMS 대시보드 $20,000부터). 모든 가격은 가격 페이지에 공개되어 있습니다.',
     },
     {
       q: '기간은 얼마나 걸리나요?',

@@ -22,12 +22,12 @@ export async function generateMetadata({
   
   const metadata = {
     en: {
-      title: 'About ZOE LUMOS | Websites & Marketing for Doctors and B2B, US and Korea',
-      description: 'Zoe Lumos is a Fort Lee, NJ studio building websites, Google and Naver marketing for doctors, clinics and B2B companies in the US and Korea, in English and Korean.',
+      title: 'About ZOE LUMOS | AI Consulting & Websites for Doctors and B2B',
+      description: 'Zoe Lumos is a Fort Lee, NJ studio for AI consulting, websites, Google and Naver marketing. We work with doctors, clinics and B2B companies in the US and Korea, in English and Korean.',
     },
     ko: {
-      title: '조이루모스 소개 | 병원 · B2B 홈페이지와 구글 · 네이버 마케팅, 한국 · 미국',
-      description: '조이루모스는 미국 뉴저지 포트리의 스튜디오입니다. 한국과 미국의 병원 · 치과 · B2B 기업 홈페이지 제작과 구글 · 네이버 마케팅을 한국어와 영어로 진행합니다.',
+      title: '조이루모스 소개 | AI 컨설팅 · 병원 · B2B 홈페이지 · 마케팅, 한국 · 미국',
+      description: '조이루모스는 미국 뉴저지 포트리의 스튜디오입니다. 한국과 미국의 병원 · 치과 · B2B 기업의 AI 컨설팅, 홈페이지 제작, 구글 · 네이버 마케팅을 한국어와 영어로 진행합니다.',
     }
   }
   
@@ -121,10 +121,10 @@ const content = {
     services: {
       title: 'How We Bring Light',
       items: [
+        { title: 'AI consulting', description: 'Advice and builds for clinics and B2B companies' },
         { title: 'SEO', description: 'Illuminate your presence on Google' },
         { title: 'Google Ads', description: 'Spotlight on your business' },
         { title: 'Web Design', description: 'Radiant digital experiences' },
-        { title: 'LLC Formation', description: 'Birth of your business journey' },
       ],
     },
     founder: {
@@ -135,7 +135,7 @@ const content = {
       bio2: 'I\'ve built websites for corner restaurants, multi-location healthcare providers, nonprofit organizations, real estate teams, and e-commerce brands. Whether you\'re a solo business owner opening your first location or a growing organization ready to scale — I can build the right solution. No gatekeeping, no upselling what you don\'t need.',
       bio3: '100% transparent pricing is non-negotiable here. You see the full cost upfront — no surprise invoices, no hidden fees. And right now, I\'m running special launch promotions for new clients. Reach out and let\'s talk.',
       bio4: 'Here\'s something most agencies won\'t tell you: for e-commerce and content-driven sites, I build you a CMS — a simple dashboard where you can upload products, write posts, and manage your own content, without touching a line of code. That means you don\'t need to call me every time something needs updating. Your monthly bill goes down. Most agencies deliberately avoid doing this because recurring management fees are how they make money. I\'d rather build you something you own and control. Honest businesses grow through trust, not dependency.',
-      skills: ['Web Performance', 'SEO & Analytics', 'Google Ads', 'Shopify', 'Core Web Vitals', 'Bilingual Sites'],
+      skills: ['AI Consulting', 'Web Performance', 'SEO & Analytics', 'Google Ads', 'Shopify', 'Core Web Vitals', 'Bilingual Sites'],
       promoLabel: 'Current promos available',
       promoButton: 'Get in touch',
     },
@@ -199,10 +199,10 @@ const content = {
     services: {
       title: '우리가 제공하는 서비스',
       items: [
+        { title: 'AI 컨설팅', description: '병원 · B2B 기업의 AI 자문과 구축' },
         { title: '웹사이트 제작', description: 'NY/NJ 비즈니스를 위한 전문 홈페이지' },
         { title: '구글 광고', description: 'Google Ads로 즉시 고객 확보' },
-        { title: '옐프 광고', description: 'Yelp Ads로 지역 고객 타겟팅' },
-        { title: 'SEO 최적화', description: '검색 1페이지 상위 노출 보장' },
+        { title: 'SEO 최적화', description: '구글 · 네이버 · AI 검색에서 찾기 쉽게' },
       ],
     },
     founder: {
@@ -213,7 +213,7 @@ const content = {
       bio2: '작은 식당부터 다지점 의료기관, 비영리 단체, 부동산 팀, 이커머스 브랜드까지 다양한 업종의 웹사이트를 제작해왔습니다. 처음 사업을 시작하는 소규모 사업자부터 확장을 준비하는 중견 기업까지 — 필요에 맞는 솔루션을 제공합니다. 필요하지 않은 서비스를 억지로 팔지 않습니다.',
       bio3: '100% 투명한 가격 정책은 저의 원칙입니다. 전체 비용을 미리 확인할 수 있으며, 숨겨진 요금이 없습니다. 지금 신규 고객을 위한 특별 프로모션을 진행 중입니다. 연락 주세요.',
       bio4: '대부분의 웹 에이전시들이 절대 알려주지 않는 사실이 있습니다. 이커머스나 콘텐츠 중심 사이트의 경우, 저는 직접 관리할 수 있는 CMS 시스템을 함께 구축해 드립니다. 코드 한 줄 몰라도 상품을 올리고, 글을 쓰고, 콘텐츠를 직접 관리할 수 있는 대시보드입니다. 업데이트가 필요할 때마다 저에게 연락할 필요가 없습니다. 월 유지비가 줄어듭니다. 대부분의 에이전시들이 이걸 일부러 안 해주는 이유가 있습니다. 월 관리 수수료가 그들의 수익 모델이기 때문입니다. 저는 고객이 직접 소유하고 운영할 수 있는 것을 만들어 드리고 싶습니다. 신뢰로 성장하는 비즈니스가 진짜라고 믿기 때문입니다.',
-      skills: ['웹 성능 최적화', 'SEO & 분석', '구글 광고', 'Shopify', '코어 웹 바이탈', '이중언어 사이트'],
+      skills: ['AI 컨설팅', '웹 성능 최적화', 'SEO & 분석', '구글 광고', 'Shopify', '코어 웹 바이탈', '이중언어 사이트'],
       promoLabel: '현재 프로모션 진행 중',
       promoButton: '문의하기',
     },
@@ -240,7 +240,7 @@ export default function AboutPage({ params }: { params: { locale: string } }) {
       '@id': `${baseUrl}/#organization`,
     },
     sameAs: ['https://www.linkedin.com/in/stevesong'],
-    knowsAbout: ['Web Design', 'SEO', 'Next.js', 'Google Ads', 'Shopify', 'Core Web Vitals', 'Bilingual Websites'],
+    knowsAbout: ['AI Consulting', 'AI Implementation', 'Web Design', 'SEO', 'Next.js', 'Google Ads', 'Shopify', 'Core Web Vitals', 'Bilingual Websites'],
     url: `${baseUrl}/${locale === 'ko' ? 'ko/' : ''}about`,
     address: {
       '@type': 'PostalAddress',

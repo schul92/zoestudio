@@ -202,7 +202,7 @@ export const PILLARS = {
   },
   'ai-services': {
     label: { en: 'AI for Korean Small Businesses', ko: '한인 스몰비즈니스 AI 활용' },
-    pillarUrl: '/ai-consulting-korean-business',
+    pillarUrl: '/ai-consulting',
     pillarSlug: 'ai-consulting-korean-small-business-decision-guide-2026',
     posts: [
       'ai-consulting-korean-small-business-decision-guide-2026',

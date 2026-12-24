@@ -3,6 +3,7 @@ import dynamic from 'next/dynamic'
 import HeaderWrapper from '@/components/layout/HeaderWrapper'
 import Footer from '@/components/layout/Footer'
 import HeroNew from '@/components/HeroNew'
+import AiConsultingBand from '@/components/sections/AiConsultingBand'
 import HomeContactStrip from '@/components/sections/HomeContactStrip'
 import TrustRibbon from '@/components/sections/TrustRibbon'
 import NewLaunch from '@/components/sections/NewLaunch'
@@ -104,7 +105,7 @@ export async function generateMetadata({
       // Naver reads og:image as the result thumbnail.
       images: [
         {
-          url: `${baseUrl}/api/og?title=${encodeURIComponent(seo.openGraph.title)}&subtitle=${encodeURIComponent(locale === 'ko' ? '의사 · 병원 · B2B 웹사이트 · 한·영 이중언어' : 'Websites for doctors & B2B · Bilingual EN/KR')}`,
+          url: `${baseUrl}/api/og?title=${encodeURIComponent(seo.openGraph.title)}&subtitle=${encodeURIComponent(locale === 'ko' ? 'AI 자문 · 병원 · B2B 웹사이트 · 한·영 이중언어' : 'AI consulting & websites for doctors & B2B')}`,
           width: 1200,
           height: 630,
           alt: seo.openGraph.title,
@@ -284,6 +285,7 @@ export default function Home({ params }: { params: { locale: string } }) {
       <HeaderWrapper locale={locale} />
       <main className="min-h-screen relative overflow-x-clip">
         <HeroNew locale={locale} />
+        <AiConsultingBand locale={locale} />
         <HomeContactStrip locale={locale} />
         <TrustRibbon locale={locale} />
         <NewLaunch locale={locale} />

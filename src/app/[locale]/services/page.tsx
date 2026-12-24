@@ -22,11 +22,11 @@ export async function generateMetadata({
   const baseUrl = SITE_URL
   return {
     title: isKo
-      ? '서비스 — 홈페이지 제작 · 구글 광고 · 네이버 마케팅 · SEO | 조이루모스'
-      : 'Services — Websites, Google Ads, Naver Marketing & SEO | ZOE LUMOS',
+      ? '서비스: AI 컨설팅 · 홈페이지 제작 · 광고 · 네이버 · SEO | 조이루모스'
+      : 'Services: AI Consulting, Websites, Ads, Naver & SEO | ZOE LUMOS',
     description: isKo
-      ? '한국 · 미국 병원과 B2B 기업, 한인 비즈니스를 위한 홈페이지 제작 · 관리, 구글 광고, 네이버 마케팅, SEO, 쇼핑몰. 한영 이중언어, 계정은 100% 고객 명의. 무료 상담.'
-      : 'Websites, Google Ads, Naver marketing, SEO and e-commerce for clinics, B2B companies and Korean-American businesses in the US and Korea. Bilingual; you own every account.',
+      ? '한국 · 미국 병원과 B2B 기업, 한인 비즈니스를 위한 AI 컨설팅 · 자문, 홈페이지 제작 · 관리, 구글 광고, 네이버 마케팅, SEO, 쇼핑몰. 한영 이중언어, 계정은 100% 고객 명의. 무료 상담.'
+      : 'AI consulting, websites, Google Ads, Naver marketing and SEO for clinics, B2B companies and Korean-American businesses in the US and Korea. Bilingual; you own every account.',
     keywords: isKo
       ? '한인 마케팅 서비스, 웹사이트 제작, 구글 광고대행, 한인 SEO, 카카오톡 마케팅, 네이버 마케팅, 네이버 플레이스, 미국 한인 디지털 마케팅, 홈페이지 제작 유지보수'
       : 'Korean marketing services, website design, Google Ads agency, Korean SEO, KakaoTalk marketing, Naver marketing, Korean American digital marketing',
@@ -68,6 +68,14 @@ export default function ServicesHub({ params }: { params: { locale: string } }) 
   const p = isKo ? '/ko' : ''
 
   const services = [
+    {
+      href: `${p}/ai-consulting`,
+      kicker: isKo ? 'AI 컨설팅 · 자문 · 구축' : 'AI consulting, advisory & builds',
+      title: isKo ? 'AI 컨설팅: 자문부터 구축까지' : 'AI consulting, from advice to a working system',
+      body: isKo
+        ? 'AI에 맡길 일을 함께 정하고, 직접 만들어 지금 쓰는 시스템에 연결합니다. 자문만 받으셔도 됩니다. 저희 일의 절반 이상이 이 일입니다.'
+        : 'We decide with you which jobs AI should do, then build it into the systems you use. Advice on its own is fine too. This is more than half of our work.',
+    },
     {
       href: isKo ? US_LAUNCH_PATHS.ko : US_LAUNCH_PATHS.en,
       kicker: isKo ? '미국 진출 기업 · 프랜차이즈 본사' : 'Korean companies entering the US',
@@ -196,8 +204,8 @@ export default function ServicesHub({ params }: { params: { locale: string } }) 
           </h1>
           <p className="mt-8 text-graphite text-lg md:text-xl max-w-2xl leading-[1.7]">
             {isKo
-              ? '웹사이트 제작과 유지보수부터 구글 광고, SEO, 카카오톡 마케팅까지. 한영 이중언어로 처음부터 끝까지. 계정과 도메인 소유권은 언제나 고객님께 있습니다.'
-              : 'From website design and maintenance to Google Ads, SEO, and KakaoTalk marketing — bilingual from start to finish. You always own your accounts and your domain.'}
+              ? 'AI 자문과 구축, 웹사이트 제작과 유지보수부터 구글 광고, SEO, 카카오톡 마케팅까지. 한영 이중언어로 처음부터 끝까지. 계정과 도메인 소유권은 언제나 고객님께 있습니다.'
+              : 'From AI consulting, website design and maintenance to Google Ads, SEO, and KakaoTalk marketing — bilingual from start to finish. You always own your accounts and your domain.'}
           </p>
         </section>
 

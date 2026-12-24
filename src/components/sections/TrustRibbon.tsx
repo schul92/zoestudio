@@ -1,6 +1,6 @@
 /**
  * Trust ribbon — the four signals that say who we build for: doctors and B2B
- * companies first. Client names live in the hero row directly above.
+ * companies first, with AI consulting leading. Client names live in the hero row directly above.
  */
 
 type Stat = {
@@ -10,6 +10,11 @@ type Stat = {
 }
 
 const stats: Stat[] = [
+  {
+    value: 'AI',
+    label: { en: 'Consulting & builds', ko: '컨설팅 · 자문 · 구축' },
+    sub: { en: 'advice only, or advice and build', ko: '자문만도 가능' },
+  },
   {
     value: { en: 'Medical', ko: '의료' },
     label: { en: 'Doctor & clinic websites', ko: '의사 · 병원 홈페이지' },
@@ -24,11 +29,6 @@ const stats: Stat[] = [
     value: '150+',
     label: { en: 'Projects delivered', ko: '완료 프로젝트' },
     sub: { en: 'since 2019', ko: '2019년부터' },
-  },
-  {
-    value: 'KO ↔ EN',
-    label: { en: 'Bilingual delivery', ko: '한·영 동시 제작' },
-    sub: { en: 'native both sides', ko: '양쪽 모두 네이티브' },
   },
 ]
 

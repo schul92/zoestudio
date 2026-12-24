@@ -24,6 +24,7 @@ export default function Footer({ locale = 'en' }: { locale?: string }) {
     {
       title: isKo ? '서비스' : 'Services',
       links: [
+        [isKo ? 'AI 컨설팅 · 자문' : 'AI consulting', `${prefix}/ai-consulting`],
         [isKo ? '미국 진출 기업 홈페이지' : 'US launch for Korean brands', isKo ? US_LAUNCH_PATHS.ko : US_LAUNCH_PATHS.en],
         [isKo ? 'AWS · API 연동 · 대시보드' : 'AWS, APIs & dashboards', isKo ? AWS_PATHS.ko : AWS_PATHS.en],
         [isKo ? '웹사이트 제작' : 'Website design', isKo ? '/ko/웹사이트-제작' : '/웹사이트-제작'],
@@ -103,7 +104,7 @@ export default function Footer({ locale = 'en' }: { locale?: string }) {
           <div className="zl-wordmark">Zoe Lumos</div>
         </Link>
         <p className="mt-4 text-[15px] text-ash">
-          {isKo ? '한인 · 미국인 디자인 스튜디오 · 뉴저지 포트리' : 'An American-Korean design studio · Fort Lee, New Jersey'}
+          {isKo ? 'AI 컨설팅 · 웹 스튜디오 · 뉴저지 포트리' : 'AI consulting and web studio · Fort Lee, New Jersey'}
         </p>
 
         <div className="mt-14 flex flex-col items-center gap-6 text-center">

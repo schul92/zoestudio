@@ -64,12 +64,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
     '/website-pricing-guide',
     // Content-cluster pillar guides
     '/naver-marketing',
+    '/ai-consulting',
     '/ai-search-optimization',
     '/korean-dental-website-study-2026',
     '/clinic-website-marketing-guide',
     '/bilingual-seo-guide',
     '/kakaotalk-marketing-guide',
-    '/ai-consulting-korean-business',
     '/korean-restaurant-marketing-guide',
     '/korean-beauty-wellness-website-guide',
     '/website-cost-guide',

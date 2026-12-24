@@ -219,6 +219,16 @@ const GROWTH_SERVICES: Array<{ name: L; price: L; note: L; href: { en: string; k
 // an assessment, and cloud costs bill to the client's own AWS account.
 const B2B_SYSTEMS: Array<{ name: L; detail: L; price: L }> = [
   {
+    name: { en: 'AI consulting & advisory', ko: 'AI 컨설팅 · 자문' },
+    detail: { en: 'Advice only, one-time or monthly; a written plan and vendor review', ko: '자문만도 가능 · 1회 또는 매달 · 도입 계획 문서와 업체 견적 검토' },
+    price: { en: 'Quoted per scope', ko: '범위별 견적' },
+  },
+  {
+    name: { en: 'AI build', ko: 'AI 구축' },
+    detail: { en: 'Inquiries, document search, data entry or reports, connected to your systems', ko: '문의 응대 · 문서 검색 · 입력 작업 · 보고서를 지금 쓰는 시스템에 연결' },
+    price: { en: 'from $3,500', ko: '$3,500부터' },
+  },
+  {
     name: { en: 'B2B website + quote requests (RFQ)', ko: 'B2B 홈페이지 + 견적 요청(RFQ)' },
     detail: { en: 'Locations, capacity and services; RFQs routed to sales', ko: '거점·규모·서비스 정리, 견적 요청은 영업 담당자에게 바로' },
     price: { en: 'from $3,500', ko: '$3,500부터' },

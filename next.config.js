@@ -44,6 +44,8 @@ const nextConfig = {
         destination: `/blog/${slug}.jpg`,
         permanent: true,
       })),
+      // The AI guide for small shops became the AI consulting service page (2026-12-24).
+      ...['', '/en', '/ko'].map((l) => ({ source: `${l}/ai-consulting-korean-business`, destination: `${l === '/ko' ? l : ''}/ai-consulting`, permanent: true })),
       // Recover truncated link traffic (analytics showed 1+ visitor/mo to this 404)
       {
         source: '/blog/kakaotalk-channel-us-kor',

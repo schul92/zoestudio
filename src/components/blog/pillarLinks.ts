@@ -25,7 +25,7 @@ export const MONEY_PAGES: Record<PillarKey, string> = {
   'website-cost': '/웹사이트-제작',
   'kakaotalk-marketing': '/services/kakaotalk-marketing-usa',
   'professional-services': '/웹사이트-제작',
-  'ai-services': '/services',
+  'ai-services': '/ai-consulting',
   'switching-vendor': '/services',
 }
 

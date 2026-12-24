@@ -64,6 +64,14 @@ export default function Services({ locale = 'en' }: { locale?: string }) {
 
   const enterprise = [
     {
+      href: `${prefix}/ai-consulting`,
+      kicker: isKo ? 'AI 컨설팅 · 자문' : 'AI consulting & advisory',
+      title: isKo ? 'AI를 어디에 쓸지, 자문부터 구축까지' : 'Where AI fits, from advice to a working system',
+      blurb: isKo
+        ? '업무를 같이 살펴보고 AI에 맡길 일을 정한 뒤, 직접 만들어 지금 쓰는 시스템에 연결합니다. 문의 응대, 문서 검색, 입력 작업, 보고서까지. 자문만 받으셔도 됩니다.'
+        : 'We go through your work, choose the jobs AI should do, then build it into the systems you use: inquiries, document search, data entry, reports. Advice on its own is fine too.',
+    },
+    {
       href: isKo ? '/ko/industries/병원-홈페이지-제작' : '/industries/korean-medical-dental',
       kicker: isKo ? '의사 · 병원 · 치과' : 'Doctors · Clinics · Dental',
       title: isKo ? '진료 예약으로 이어지는 병원 홈페이지' : 'Practice websites that book patients',
@@ -109,12 +117,12 @@ export default function Services({ locale = 'en' }: { locale?: string }) {
           <p className="mt-5 text-body-lg text-graphite">{t.services.subtitle}</p>
         </div>
 
-        {/* Our focus — doctors and B2B companies (medical practices, Korean HQs launching in the US, systems on AWS, logistics). Set above the SMB disciplines. */}
+        {/* Our focus — AI consulting first (full width), then doctors and B2B companies (medical practices, Korean HQs launching in the US, systems on AWS, logistics). Set above the SMB disciplines. */}
         <div className="mt-14 md:mt-20">
-          <p className="text-[13px] font-semibold text-gold">{isKo ? '의사 · 병원 · B2B 전문' : 'Our focus: doctors & B2B companies'}</p>
+          <p className="text-[13px] font-semibold text-gold">{isKo ? 'AI · 병원 · B2B' : 'Our focus: AI, doctors & B2B companies'}</p>
           <ul data-reveal-group className="mt-4 grid grid-cols-1 md:grid-cols-2 gap-4 md:gap-5">
-            {enterprise.map((e) => (
-              <li key={e.href} className="flex">
+            {enterprise.map((e, i) => (
+              <li key={e.href} className={`flex ${i === 0 ? 'md:col-span-2' : ''}`}>
                 <Link
                   href={e.href}
                   className="group kn-card flex flex-col w-full p-7 md:p-8 transition-[transform,box-shadow] duration-300 hover:-translate-y-1 hover:shadow-[0_24px_60px_-30px_rgba(0,0,0,.25)]"

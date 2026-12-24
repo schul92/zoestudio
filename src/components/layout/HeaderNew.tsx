@@ -95,6 +95,7 @@ export default function HeaderNew({ locale = 'en' }: { locale?: string }) {
 
   const ko = locale === 'ko'
   const nav = [
+    { href: `${prefix}/ai-consulting`, label: ko ? 'AI 컨설팅' : 'AI consulting' },
     { href: `${prefix}/portfolio`, label: ko ? '작업' : 'Work' },
     { href: `${prefix}/services`, label: ko ? '서비스' : 'Services' },
     { href: `${prefix}/pricing`, label: ko ? '가격' : 'Pricing' },
@@ -178,7 +179,7 @@ export default function HeaderNew({ locale = 'en' }: { locale?: string }) {
               </Link>
             ))}
           </nav>
-          <div className="zl-mi flex flex-col gap-3" style={{ '--i': 8 } as CSSProperties}>
+          <div className="zl-mi flex flex-col gap-3" style={{ '--i': 9 } as CSSProperties}>
             <Link href={`${prefix}/audit`} onClick={() => setMenuOpen(false)} className="btn-ink justify-center">{ko ? '무료 진단 받기' : 'Get a free audit'}</Link>
             <Link href={otherLocaleHref} onClick={() => setMenuOpen(false)} className="text-center text-[15px] text-link py-3">{ko ? 'English' : '한국어'}</Link>
           </div>
