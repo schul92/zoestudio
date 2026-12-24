@@ -1,5 +1,6 @@
 # Daily blog topic queue (zoelumos.com)
 One post a day, top unchecked line first. The bot ticks the line and adds the date and slug. Steve can reorder or add lines.
+AI consulting topics alternate with the rest: AI is more than half of the work (Steve, 2026-12-24).
 Audience: doctors and clinics in Korea and the US, Korean B2B / apparel brands selling in the US, Korean-American small businesses.
 
 - [x] 2026-11-28 dental-website-redesign-cost-timeline-quote-checklist-2026 — 치과 홈페이지 리뉴얼 비용과 기간: 한국 · 미국 병원이 견적서에서 확인할 7가지
@@ -29,17 +30,29 @@ Audience: doctors and clinics in Korea and the US, Korean B2B / apparel brands s
 - [x] 2026-12-22 monthly-marketing-report-impressions-clicks-conversions-2026 — 월간 마케팅 리포트 읽는 법: 노출 · 클릭 · 전환, 원장님이 볼 숫자 3개
 - [x] 2026-12-24 dental-website-agency-comparison-8-criteria-2026 — 치과 홈페이지 리뉴얼 업체 추천받기 전에: 원장님이 직접 비교하는 기준 8가지
 - [ ] (data) 우리 치과 홈페이지는 몇 점일까: 전국 556곳 조사로 보는 기본 6가지 자가 점검
+- [ ] 병원에서 AI를 쓸 수 있는 일과 쓰면 안 되는 일: 예약 안내부터 진단까지
 - [ ] 홈페이지 주소창에 "주의 요함"이 뜨는 이유와 https 인증서 고치는 순서 (병원용) (data)
+- [ ] AI 컨설팅은 무엇을 해주나: 자문만 받을 때와 구축까지 맡길 때의 차이
 - [ ] ChatGPT에 우리 업체가 안 나오는 이유 7가지와 확인하는 법
+- [ ] 회사에 AI를 도입할 때 첫 업무를 고르는 법: 작게 시험하고 멈추는 기준
 - [ ] ChatGPT 검색 유입을 GA4에서 보는 법: utm_source=chatgpt.com 설정과 읽는 법
+- [ ] AI 컨설턴트에게 계약 전에 물어볼 질문 8가지
 - [ ] OAI-SearchBot · GPTBot · PerplexityBot 차이: robots.txt에서 무엇을 열고 무엇을 막을까
+- [ ] 환자 정보를 ChatGPT에 넣어도 되나: 미국 HIPAA · BAA와 한국 개인정보 보호법
 - [ ] llms.txt는 필요한가: 효과가 확인된 것과 아직 모르는 것
+- [ ] 사내 문서 검색 AI(RAG)란: 매뉴얼과 계약서에서 답을 찾는 방식과 한계
 - [ ] 구글 AI 개요(AI Overviews)가 병원 검색에 뜰 때 홈페이지가 할 일
+- [ ] 이메일 주문서와 송장을 AI로 입력하기: 사람이 확인해야 하는 지점
 - [ ] 네이버 AI 브리핑이 병원 · 업체 글을 고르는 기준: 공식 안내로 정리
+- [ ] 병원 · 업체 홈페이지 AI 챗봇: 답하게 할 것과 사람에게 넘길 것
 - [ ] 서울 치과 홈페이지 제작 비용: 견적이 다른 이유와 항목별 확인표
+- [ ] ChatGPT · Claude · Gemini 회사용 요금제 비교: 자료 보관과 학습 조건
 - [ ] 피부과 홈페이지에 시술 가격을 올려도 되나: 비급여 고지 의무와 의료광고 기준
+- [ ] 직원들이 AI를 제각각 쓸 때 필요한 사내 AI 사용 규칙 한 장
 - [ ] 병원 홈페이지에 후기를 올리면 안 되는 이유와 대신 보여줄 수 있는 것 (의료법 56조)
+- [ ] AI 도입 비용은 어떻게 구성되나: 자문 · 구축 · 사용료 · 유지
 - [ ] 병원 홈페이지 비급여 진료비 고지: 위치 · 형식 · 자주 빠뜨리는 항목
+- [ ] AI가 쓴 병원 블로그 글을 올리기 전에 확인할 것: 의료광고 기준과 사실 확인
 - [ ] 임플란트 페이지 쓰는 법: 환자가 검색하는 질문 순서대로 구성하기
 - [ ] 교정 치과 홈페이지에 필요한 페이지 7개
 - [ ] 한의원 홈페이지 제작: 진료별 페이지와 의료광고 문구 기준
