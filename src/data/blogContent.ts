@@ -51,7 +51,7 @@ const allBlogPosts: BlogPost[] = [
     readTime: 9,
     category: { en: "Industry Guide", ko: "업종별 가이드" },
     title: {
-      en: "Before You Pick a Dental Website Redesign Agency: 8 Things a Clinic Owner Can Compare Yourself (2026)",
+      en: "Before You Pick a Dental Website Redesign Agency: 8 Things to Compare Yourself (2026)",
       ko: "치과 홈페이지 리뉴얼 업체 추천받기 전에: 원장님이 직접 비교하는 기준 8가지 (2026)",
     },
     metaDescription: {
@@ -114,7 +114,7 @@ const allBlogPosts: BlogPost[] = [
         { type: "h2", content: "기준 1. 주소창에 자물쇠가 뜨나요?" },
         {
           type: "p",
-          content: "https는 홈페이지와 방문자 사이의 연결을 암호화하는 방식입니다. 연결이 안 되어 있으면 브라우저 주소창에 \"주의 요함\" 같은 경고가 뜹니다. 상담 신청서를 받는 병원 사이트라면 꼭 필요합니다. \"한국 치과 홈페이지 조사 2026\"(korean-dental-website-study-2026)에서 전국 치과 홈페이지 556곳을 살펴보니, https로 열리는 곳은 48.2%였습니다. 절반 넘는 곳이 아직 이 기본을 놓치고 있다는 뜻입니다. 업체가 만든 사이트에서 자물쇠가 안 보인다면, 원장님 사이트도 그렇게 될 수 있습니다.",
+          content: "https는 홈페이지와 방문자 사이의 연결을 암호화하는 방식입니다. 연결이 안 되어 있으면 브라우저 주소창에 \"주의 요함\" 같은 경고가 뜹니다. 상담 신청서를 받는 병원 사이트라면 꼭 필요합니다. 「전국 치과 홈페이지 조사 2026」에서 전국 치과 홈페이지 556곳을 살펴보니, https로 열리는 곳은 48.2%였습니다. 절반 넘는 곳이 아직 이 기본을 놓치고 있다는 뜻입니다. 업체가 만든 사이트에서 자물쇠가 안 보인다면, 원장님 사이트도 그렇게 될 수 있습니다.",
         },
         { type: "h2", content: "기준 2. 휴대폰에서 보기 편하고, 전화가 바로 걸리나요?" },
         {
@@ -138,7 +138,7 @@ const allBlogPosts: BlogPost[] = [
         { type: "h2", content: "기준 5. 의료광고 규칙을 알고 쓰나요?" },
         {
           type: "p",
-          content: "병원 홈페이지 문구는 의료법 56조의 적용을 받습니다. 업체가 만든 사이트에서 아래 표현이 보이는지 확인하세요. 문제가 생기면 책임은 업체가 아니라 병원이 집니다.",
+          content: "병원 홈페이지 문구는 의료법 56조의 적용을 받습니다. 업체가 만든 사이트에서 아래 표현이 보이는지 확인하세요. 문제가 생기면 병원도 책임을 져야 합니다.",
         },
         {
           type: "ul",
@@ -209,7 +209,7 @@ const allBlogPosts: BlogPost[] = [
         { type: "h2", content: "Check 1. Is there a lock in the address bar?" },
         {
           type: "p",
-          content: "https encrypts the connection between the website and the visitor. Without it, the browser shows a warning such as \"Not secure\" in the address bar. A clinic site that takes consultation requests needs it. In the Korean Dental Website Study 2026 (korean-dental-website-study-2026), 48.2% of the 556 dental clinic websites checked opened over https. More than half are still missing this basic. If the agency's sites show no lock, yours may end up the same way.",
+          content: "https encrypts the connection between the website and the visitor. Without it, the browser shows a warning such as \"Not secure\" in the address bar. A clinic site that takes consultation requests needs it. In our Korean Dental Website Study 2026, 48.2% of the 556 dental clinic websites checked opened over https. More than half are still missing this basic. If the agency's sites show no lock, yours may end up the same way.",
         },
         { type: "h2", content: "Check 2. Is it easy to use on a phone, and does the number call?" },
         {
@@ -233,7 +233,7 @@ const allBlogPosts: BlogPost[] = [
         { type: "h2", content: "Check 5. Do they know the medical advertising rules?" },
         {
           type: "p",
-          content: "Clinic website copy in Korea falls under Article 56 of the Medical Service Act. Look for the following on the agency's sites. If there is a problem, the clinic carries the responsibility, not the agency.",
+          content: "Clinic website copy in Korea falls under Article 56 of the Medical Service Act. Look for the following on the agency's sites. If there is a problem, the clinic is held responsible too.",
         },
         {
           type: "ul",

@@ -2,8 +2,9 @@ You are writing ONE new blog post for zoelumos.com (repo in the current director
 
 1. Open scripts/blog-daily/topics.md and take the first line that starts with "- [ ]". If a post on the same subject already
    exists in src/data/blogContent.ts (check titles), skip that line (mark it "- [~] duplicate") and take the next one.
-   Lines marked (data) must use the numbers in public/research/korean-dental-websites-2026.json and link to
-   /korean-dental-website-study-2026 by name in the text.
+   Lines marked (data) must use the numbers in public/research/korean-dental-websites-2026.json and name the
+   study exactly "전국 치과 홈페이지 조사 2026" (ko) and "Korean Dental Website Study 2026" (en) once in a p section; the page
+   turns that name into a link. Never print a raw slug or path in the text.
 2. Research only what you need with WebSearch/WebFetch. Every number, date, law or price must come from a source you read
    today or from facts already on the site. Never invent statistics, client results or quotes. If you cannot verify a
    fact, leave it out.

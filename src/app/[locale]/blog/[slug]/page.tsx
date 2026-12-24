@@ -209,6 +209,8 @@ const KAKAO_MAGNET_SLUGS = new Set([
 // Ordered longest-phrase-first ('SEO' last so 'local SEO' / '로컬 SEO' win).
 // Each keyword links at most once per post; max 3 auto-links per post total.
 const AUTO_LINK_TARGETS: Array<{ term: string; href: string }> = [
+  { term: '전국 치과 홈페이지 조사 2026', href: '/korean-dental-website-study-2026' },
+  { term: 'Korean Dental Website Study 2026', href: '/korean-dental-website-study-2026' },
   { term: '치과 홈페이지', href: '/industries/치과-홈페이지-제작' },
   { term: '병원 홈페이지', href: '/industries/병원-홈페이지-제작' },
   { term: 'dental website', href: '/industries/dental-website-design' },
