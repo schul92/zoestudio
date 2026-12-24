@@ -43,7 +43,7 @@ git add -A && git -c commit.gpgsign=false commit -q -m "blog(daily): $TITLE
 
 Written and checked by the daily blog runner (scripts/blog-daily).
 
-Co-Authored-By: Claude <noreply@anthropic.com>" && git push -q origin main || { log "push failed"; exit 1; }
+Co-Authored-By: Claude <noreply@anthropic.com>" && { git push -q origin main || { git pull -q --rebase origin main && git push -q origin main; }; } || { log "push failed"; exit 1; }
 print -r -- $TODAY > $HOME/.cache/zoelumos-daily-blog.last
 log "pushed $SLUG ($TITLE)"
 for i in {1..40}; do c=$(curl -s -o /dev/null -w '%{http_code}' $SITE/ko/blog/$SLUG); [[ $c == 200 ]] && break; sleep 20; done

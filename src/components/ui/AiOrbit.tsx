@@ -4,7 +4,7 @@ import { useEffect, useRef } from 'react'
 
 /**
  * Interactive 3D scene for the AI-search page: a particle core (the answer) with the sources it reads orbiting it.
- * Plain WebGL, no library. Starts when it scrolls into view, stops off-screen, draws one still frame when motion is
+ * Plain WebGL, no library. Starts after page load, runs only while on screen, draws one still frame when motion is
  * reduced, and leaves the CSS glow behind it if WebGL is missing. Drag to turn it.
  */
 const VS = `attribute vec3 p;attribute float s;uniform mat3 r;uniform float t,a,d,k;varying float v;
@@ -19,6 +19,14 @@ export default function AiOrbit({ labels, core }: { labels: string[]; core: stri
   const tags = useRef<(HTMLSpanElement | null)[]>([])
 
   useEffect(() => {
+    // Set up only once the page has loaded and the browser is idle, so the scene never delays the text.
+    let dispose: (() => void) | undefined, idle = 0
+    const start = () => { dispose = mount() }
+    const wait = () => { idle = 'requestIdleCallback' in window ? requestIdleCallback(start, { timeout: 2500 }) : (setTimeout(start, 300) as unknown as number) }
+    if (document.readyState === 'complete') wait(); else addEventListener('load', wait, { once: true })
+    return () => { removeEventListener('load', wait); 'cancelIdleCallback' in window ? cancelIdleCallback(idle) : clearTimeout(idle); dispose?.() }
+
+    function mount(): (() => void) | undefined {
     const el = box.current!, canvas = cv.current!
     const gl = canvas.getContext('webgl', { alpha: true, antialias: true, premultipliedAlpha: true, powerPreference: 'low-power' })
     if (!gl) return
@@ -87,10 +95,16 @@ export default function AiOrbit({ labels, core }: { labels: string[]; core: stri
       gl.uniform1f(u.k, 0); gl.uniform3f(u.c, 0.35, 0.72, 1); gl.uniform1f(u.o, 1); gl.drawArrays(gl.POINTS, 0, n * 15)
     }
     const still = matchMedia('(prefers-reduced-motion: reduce)').matches
-    const loop = (now: number) => { draw(now); raf = requestAnimationFrame(loop) }
+    // A device that cannot hold about 22 frames a second keeps a still picture (dragging still turns it).
+    let slow = false, count = 0, t0 = 0
+    const loop = (now: number) => {
+      if (!count++) t0 = now
+      if (count === 16) { slow = (now - t0) / 15 > 45; if (slow) { raf = 0; return } }
+      draw(now); raf = requestAnimationFrame(loop)
+    }
     const stop = () => { cancelAnimationFrame(raf); raf = 0; last = 0 }
     size(); draw(0)
-    const io = new IntersectionObserver(([e]) => { if (still) return; if (e.isIntersecting && !raf) raf = requestAnimationFrame(loop); if (!e.isIntersecting) stop() })
+    const io = new IntersectionObserver(([e]) => { if (still || slow) return; if (e.isIntersecting && !raf) raf = requestAnimationFrame(loop); if (!e.isIntersecting) stop() })
     io.observe(el)
     const ro = new ResizeObserver(() => { size(); if (!raf) draw(0) }); ro.observe(el)
     const down = (e: PointerEvent) => { drag = true; lx = e.clientX; ly = e.clientY; canvas.setPointerCapture(e.pointerId) }
@@ -105,6 +119,7 @@ export default function AiOrbit({ labels, core }: { labels: string[]; core: stri
       stop(); io.disconnect(); ro.disconnect()
       canvas.removeEventListener('pointerdown', down); canvas.removeEventListener('pointermove', move); canvas.removeEventListener('pointerup', up); canvas.removeEventListener('pointercancel', up)
       gl.deleteBuffer(bs); gl.deleteBuffer(br); gl.deleteBuffer(bd); gl.deleteProgram(pr)
+    }
     }
   }, [labels])
 
