@@ -43,6 +43,212 @@ export interface BlogPost {
 }
 
 const allBlogPosts: BlogPost[] = [
+  // 2026-12-25 — Dental website self-check of the six basics. Sources: public/research/korean-dental-websites-2026.json (collected 2026-12-24, n=556) and the study page method notes (first HTML only, no scripts run; most http sites had a certificate that did not match the address). Read today: Google Search Console Help "Rich Results Test" (support.google.com/webmasters/answer/7445569): test a live URL, reports detected structured data items and fetch problems such as an invalid SSL certificate.
+  {
+    slug: "dental-website-six-basics-self-check-2026",
+    date: "2026-12-25",
+    updatedDate: "2026-12-25",
+    readTime: 8,
+    category: { en: "Industry Guide", ko: "업종별 가이드" },
+    title: {
+      en: "How Does Your Dental Website Score? A 6-Point Self-Check Based on 556 Clinic Sites (2026)",
+      ko: "우리 치과 홈페이지는 몇 점일까: 전국 556곳 조사로 보는 기본 6가지 자가 점검 (2026)",
+    },
+    metaDescription: {
+      en: "Only 19.1% of 556 Korean dental websites have all six basics. Check yours in 10 minutes: https, mobile view, title, description, H1 and structured data.",
+      ko: "치과 홈페이지 556곳 중 기본 6가지를 모두 갖춘 곳은 19.1%였습니다. https, 휴대폰 화면, 제목, 설명문, H1, 구조화 데이터를 10분 안에 직접 점검하는 법.",
+    },
+    author: "Steve Song",
+    image: "/blog/dental-website-six-basics-self-check-2026.jpg",
+    faq: [
+      {
+        q: {
+          en: "What are the six basics of a dental clinic website?",
+          ko: "치과 홈페이지 기본 6가지는 무엇인가요?",
+        },
+        a: {
+          en: "https (a secure connection), a mobile viewport setting, a page title, a meta description, an H1 heading and structured data (JSON-LD). In a check of 556 Korean dental websites in December 2026, 19.1% had all six.",
+          ko: "https 보안 연결, 휴대폰 화면 설정(viewport), 페이지 제목, 검색 설명문(meta description), 대표 제목(H1), 구조화 데이터(JSON-LD)입니다. 2026년 12월 치과 홈페이지 556곳을 점검했을 때 6가지를 모두 갖춘 곳은 19.1%였습니다.",
+        },
+      },
+      {
+        q: {
+          en: "How can I check structured data on my clinic website for free?",
+          ko: "우리 병원 홈페이지의 구조화 데이터는 어떻게 무료로 확인하나요?",
+        },
+        a: {
+          en: "Open Google's Rich Results Test, enter your home page address and run the test. It shows whether Google could fetch the page and which structured data items it detected. If nothing is detected, the site has no structured data Google can read.",
+          ko: "구글의 리치 결과 테스트(Rich Results Test)에 홈페이지 주소를 넣고 실행하세요. 구글이 페이지를 읽을 수 있었는지, 어떤 구조화 데이터를 찾았는지 보여 줍니다. 찾은 항목이 없으면 구글이 읽을 수 있는 구조화 데이터가 없는 것입니다.",
+        },
+      },
+      {
+        q: {
+          en: "My site scored low. Do I need a new website?",
+          ko: "점수가 낮게 나왔습니다. 홈페이지를 새로 만들어야 하나요?",
+        },
+        a: {
+          en: "Usually not. Most of the six can be added to an existing site. In the study, many sites without https already answered on https but had a certificate that did not match the clinic's address, so fixing the certificate and the automatic switch was enough.",
+          ko: "대부분은 그럴 필요가 없습니다. 6가지 중 다수는 지금 사이트에 추가할 수 있습니다. 조사에서 https가 없던 곳도 상당수는 서버가 https에 응답은 하는데 인증서가 병원 주소와 맞지 않는 경우라, 인증서와 자동 전환만 고치면 되었습니다.",
+        },
+      },
+    ],
+    sections: {
+      ko: [
+        {
+          type: "intro",
+          content: "치과 홈페이지 기본 6가지는 https, 휴대폰 화면 설정, 페이지 제목, 검색 설명문, 대표 제목(H1), 구조화 데이터입니다. 전국 치과 홈페이지 556곳 중 6가지를 모두 갖춘 곳은 19.1%였습니다. 아래 순서대로 휴대폰과 PC로 10분만 확인하면, 우리 치과가 6점 만점에 몇 점인지 원장님이 직접 알 수 있습니다.",
+        },
+        {
+          type: "p",
+          content: "이 숫자는 2026년 12월 24일에 공개된 전국 치과 홈페이지 조사 2026에서 나왔습니다. 건강보험심사평가원 자료에 홈페이지 주소가 등록된 치과를 하나씩 열어 보고, 정리 후 남은 556곳을 세었습니다. 항목마다 1점씩 매기면서 읽어 보세요. 종이에 1번부터 6번까지 적어 두면 편합니다.",
+        },
+        { type: "h2", content: "1점: 주소창에 \"주의 요함\"이 뜨나요?" },
+        {
+          type: "p",
+          content: "https는 홈페이지와 환자 사이의 연결을 암호화하는 방식입니다. 휴대폰으로 우리 홈페이지를 열고 주소창을 보세요. \"주의 요함\"이나 \"안전하지 않음\"이 보이면 0점입니다. 주소 앞에 http://를 직접 붙여 입력했을 때 https로 자동으로 바뀌는지도 확인하세요. 바뀌면 1점입니다.",
+        },
+        {
+          type: "p",
+          content: "조사에서 https로 열린 치과는 48.2%였습니다. 절반 넘는 곳이 여기서 점수를 잃었습니다. 다행히 이 중 대부분은 서버가 https에 응답은 하는데 인증서가 병원 주소와 맞지 않는 경우였습니다. 인증서를 바로잡고 자동 전환을 설정하면 되는 일이라, 홈페이지를 새로 만들 필요는 없습니다.",
+        },
+        { type: "h2", content: "2점: 휴대폰에서 글자가 제대로 보이나요?" },
+        {
+          type: "p",
+          content: "휴대폰으로 열었을 때 PC 화면이 그대로 작게 줄어들어 보이고, 손가락으로 벌려야 글자가 읽힌다면 0점입니다. 이런 사이트에는 휴대폰 화면 설정(viewport)이 빠져 있습니다. 글자가 화면 폭에 맞게 바로 읽히면 1점입니다. 조사에서는 87.4%가 이 설정을 갖추고 있었습니다. 대부분 통과하는 항목이니, 여기서 0점이라면 다른 항목보다 먼저 고치세요.",
+        },
+        { type: "h2", content: "3점, 4점: 검색 결과에 제목과 설명이 나오나요?" },
+        {
+          type: "p",
+          content: "PC에서 홈페이지를 열고 브라우저 맨 위 탭에 적힌 글자를 보세요. 이것이 페이지 제목(title)입니다. 병원 이름과 지역, 진료 과목이 들어 있으면 1점입니다. \"Home\"이나 \"무제\", 업체 이름만 있다면 0점으로 적으세요.",
+        },
+        {
+          type: "p",
+          content: "다음은 검색 설명문(meta description)입니다. 구글에서 검색했을 때 제목 아래 두세 줄로 보이는 소개 글의 원본입니다. 확인하려면 PC 크롬에서 홈페이지를 연 뒤 Ctrl+U(맥은 Option+Command+U)를 누르세요. 페이지 코드가 새 창에 열립니다. Ctrl+F로 description을 찾아서, 그 옆에 병원 소개 문장이 적혀 있으면 1점입니다. 조사에서 설명문이 있는 치과는 71.0%였습니다.",
+        },
+        {
+          type: "tip",
+          content: "제목과 설명문을 고칠 때도 의료법 56조가 적용됩니다. \"최고\", \"1위\", 할인 가격 같은 표현은 넣지 마세요. 조사에서 첫 화면에 \"최고\"라는 단어가 있던 치과는 6.8%였습니다. 병원 이름, 지역, 진료 과목, 진료 시간처럼 사실만 적으면 충분합니다.",
+        },
+        { type: "h2", content: "5점: 첫 화면에 대표 제목(H1)이 있나요?" },
+        {
+          type: "p",
+          content: "H1은 그 페이지가 무엇에 관한 것인지 알려 주는 가장 큰 제목입니다. 사람 눈에는 큰 글씨로 보이고, 검색엔진은 이 제목을 중요하게 읽습니다. 앞에서 연 페이지 코드 창에서 Ctrl+F로 <h1을 찾아보세요. 찾으면 1점, 없으면 0점입니다. 조사에서 H1이 있는 치과는 52.9%로, 절반 가까이가 여기서 점수를 잃었습니다.",
+        },
+        {
+          type: "p",
+          content: "같은 창에서 글자가 거의 없고 이미지 주소만 줄줄이 보인다면 함께 적어 두세요. 조사에서 첫 화면 코드의 글자가 200자도 안 되는 치과가 12.6%였습니다. 소개 글이 전부 이미지 안에 들어 있으면 검색엔진과 AI는 그 내용을 읽기 어렵습니다.",
+        },
+        { type: "h2", content: "6점: 검색엔진에 \"여기는 치과입니다\"라고 알려 주나요?" },
+        {
+          type: "p",
+          content: "구조화 데이터(JSON-LD)는 검색엔진에게 병원 이름, 주소, 전화번호, 진료 시간을 정해진 형식으로 알려 주는 코드입니다. 화면에는 보이지 않아서 눈으로는 확인할 수 없습니다. 대신 구글의 무료 도구인 리치 결과 테스트(Rich Results Test)를 쓰면 됩니다. 홈페이지 주소를 넣고 실행하면, 구글이 페이지를 읽었는지와 찾아낸 구조화 데이터 항목을 보여 줍니다.",
+        },
+        {
+          type: "p",
+          content: "찾은 항목이 하나라도 있으면 1점입니다. 조사에서 구조화 데이터가 하나라도 있는 치과는 33.8%였고, 그 안에 병원 · 업체 정보까지 넣은 곳은 18.9%였습니다. 이 도구는 인증서 오류처럼 페이지를 읽지 못한 이유도 알려 주니, 1번 항목을 다시 확인하는 데도 쓸 수 있습니다.",
+        },
+        { type: "h2", content: "점수가 나왔다면 무엇부터 고칠까요?" },
+        {
+          type: "ul",
+          content: "",
+          items: [
+            "6점: 556곳 중 106곳(19.1%)과 같은 그룹입니다. 이제는 글의 내용과 네이버 등록 상태를 볼 차례입니다.",
+            "4~5점: 빠진 항목은 대부분 지금 사이트에 바로 추가할 수 있습니다. 관리 업체에 항목 이름을 그대로 전달하세요.",
+            "3점 이하: https와 휴대폰 화면부터 고치세요. 환자가 바로 느끼는 두 가지입니다.",
+          ],
+        },
+        {
+          type: "p",
+          content: "업체에 요청할 때는 \"https 인증서와 자동 전환, viewport, title, meta description, H1, 치과 구조화 데이터를 확인해 주세요\"라고 항목 이름을 그대로 쓰면 오해가 줄어듭니다. 고친 뒤에는 같은 방법으로 다시 점검해서 점수가 올랐는지 보세요.",
+        },
+        {
+          type: "p",
+          content: "이 점검은 서버가 처음 보내 주는 첫 화면 코드를 기준으로 합니다. 조사도 같은 방식으로 했습니다. 이 6가지는 검색엔진이 사이트를 이해하는 출발점일 뿐이고, 순위나 환자 수를 보장하지는 않습니다. 그래도 기본이 빠져 있으면 좋은 진료 내용도 검색에서 제대로 전달되지 않습니다. Zoe Lumos는 치과와 병원의 홈페이지 제작과 검색 마케팅을 하고 있으며, 이 조사의 숫자와 방법은 누구나 볼 수 있게 공개되어 있습니다.",
+        },
+        {
+          type: "cta",
+          content: "점검해 보니 몇 점이 나왔나요? 홈페이지 주소를 보내 주시면 6가지 항목을 함께 확인하고, 무엇부터 고치면 되는지 정리해 드립니다.",
+        },
+      ],
+      en: [
+        {
+          type: "intro",
+          content: "The six basics of a dental website are https, a mobile viewport setting, a page title, a meta description, an H1 heading and structured data. Of 556 Korean dental clinic websites, 19.1% had all six. With 10 minutes on your phone and computer, you can find out for yourself how your clinic scores out of 6.",
+        },
+        {
+          type: "p",
+          content: "The numbers come from the Korean Dental Website Study 2026, published on December 24, 2026. We opened every dental clinic that lists a homepage address in Korea's Health Insurance Review and Assessment Service data and counted the 556 sites left after cleaning. Give yourself one point per item as you read. Writing 1 to 6 on a sheet of paper helps.",
+        },
+        { type: "h2", content: "Point 1: Does the address bar say \"Not secure\"?" },
+        {
+          type: "p",
+          content: "https encrypts the connection between your website and the patient. Open your site on your phone and look at the address bar. If you see \"Not secure\", score 0. Also type the address with http:// in front and see whether it switches to https by itself. If it does, score 1.",
+        },
+        {
+          type: "p",
+          content: "In the study, 48.2% of dental sites opened over https. More than half lost this point. The good news is that most of them already answered on https but had a certificate that did not match the clinic's address. Fixing the certificate and setting up the automatic switch is enough, with no need for a new website.",
+        },
+        { type: "h2", content: "Point 2: Is the text readable on a phone?" },
+        {
+          type: "p",
+          content: "If your site shows the desktop layout shrunk down on a phone, and you have to pinch to read it, score 0. That site is missing the mobile viewport setting. If the text fits the screen and reads right away, score 1. In the study, 87.4% had this setting. Most sites pass, so if you score 0 here, fix it before anything else.",
+        },
+        { type: "h2", content: "Points 3 and 4: Do search results show a title and a description?" },
+        {
+          type: "p",
+          content: "Open your site on a computer and read the text on the browser tab. That is the page title. If it includes the clinic name, area and type of care, score 1. If it says \"Home\", \"Untitled\" or only the agency's name, score 0.",
+        },
+        {
+          type: "p",
+          content: "Next is the meta description, the source of the two or three lines that can appear under the title in Google results. To check it, open your site in Chrome on a computer and press Ctrl+U (Option+Command+U on a Mac). The page code opens in a new tab. Press Ctrl+F and search for description. If a sentence about the clinic sits next to it, score 1. In the study, 71.0% of dental sites had one.",
+        },
+        {
+          type: "tip",
+          content: "Korea's Medical Service Act Article 56 applies to titles and descriptions too. Leave out words such as \"best\", \"No. 1\" or discount prices. In the study, 6.8% of dental home pages used the word 최고 (\"best\"). Facts are enough: clinic name, area, type of care and hours.",
+        },
+        { type: "h2", content: "Point 5: Does the home page have an H1 heading?" },
+        {
+          type: "p",
+          content: "The H1 is the main heading that says what a page is about. People see it as the largest text, and search engines give it weight. In the page code tab you opened, press Ctrl+F and search for <h1. Found it, score 1. Not there, score 0. In the study, 52.9% of dental sites had an H1, so nearly half lost this point.",
+        },
+        {
+          type: "p",
+          content: "If the same tab shows almost no words and mostly image addresses, note that too. In the study, 12.6% of dental home pages held fewer than 200 characters of text in their code. When the introduction lives inside images, search engines and AI assistants have a hard time reading it.",
+        },
+        { type: "h2", content: "Point 6: Does the site tell search engines it is a dental clinic?" },
+        {
+          type: "p",
+          content: "Structured data (JSON-LD) is code that tells search engines the clinic's name, address, phone number and hours in a fixed format. It does not show on screen, so you cannot check it by eye. Use Google's free Rich Results Test instead. Enter your home page address and run it, and it shows whether Google could fetch the page and which structured data items it found.",
+        },
+        {
+          type: "p",
+          content: "If it finds at least one item, score 1. In the study, 33.8% of dental sites had any structured data, and 18.9% included clinic or business details. The tool also reports why it could not read a page, such as a certificate error, so it doubles as a second check on point 1.",
+        },
+        { type: "h2", content: "You have a score. What should you fix first?" },
+        {
+          type: "ul",
+          content: "",
+          items: [
+            "6 points: you are in the same group as 106 of the 556 sites (19.1%). Next, look at your content and your Naver setup.",
+            "4 to 5 points: the missing items can usually be added to your current site. Pass the item names to whoever maintains it.",
+            "3 points or fewer: fix https and the mobile view first. Those are the two patients notice right away.",
+          ],
+        },
+        {
+          type: "p",
+          content: "When you ask your agency, use the item names as they are: \"Please check the https certificate and redirect, the viewport, title, meta description, H1 and dental structured data.\" That avoids misunderstandings. After the fix, run the same checks again to see whether the score went up.",
+        },
+        {
+          type: "p",
+          content: "This self-check reads the first page code the server sends, which is how the study was done too. The six basics are a starting point for search engines to understand a site, and they do not guarantee rankings or patients. Still, when they are missing, even good care is hard to find in search. Zoe Lumos builds websites and runs search marketing for dental and medical clinics, and the study's numbers and method are public for anyone to use.",
+        },
+        {
+          type: "cta",
+          content: "What did your site score? Send us the address and we will go through the six items with you and list what to fix first.",
+        },
+      ],
+    },
+  },
   // 2026-12-24 — Comparing dental website redesign agencies: 8 checks an owner can do. Sources read today: privacy.go.kr / sen.go.kr guidance on 개인정보 보호법 제15조 (consent notice: purpose, items, retention period, right to refuse and its consequence; privacy policy must be published). Site facts: /korean-dental-website-study-2026 numbers (public/research/korean-dental-websites-2026.json), 의료법 56조 rules, 301 redirect, domain ownership posts.
   {
     slug: "dental-website-agency-comparison-8-criteria-2026",
