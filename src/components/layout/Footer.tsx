@@ -72,6 +72,7 @@ export default function Footer({ locale = 'en' }: { locale?: string }) {
 
   return (
     <footer className="zl-foot">
+      <i className="zl-sun" aria-hidden="true" />
       <div className="container-edge pt-24 md:pt-32 pb-10">
         <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-5 gap-x-10 gap-y-14">
           <div>

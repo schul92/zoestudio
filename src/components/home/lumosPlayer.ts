@@ -76,6 +76,8 @@ export function mountLumos({ story, stage, canvas, copy, sub, cta, pill, hint, c
     // to* are targets, at* follow them; `near` is 0 (far) to 1 (on the laptop).
     const mouse = !reduce && window.matchMedia('(hover: hover) and (pointer: fine)').matches
     const lume = stage.querySelector<HTMLElement>('.lh-lume')
+    const rays = reduce ? null : stage.querySelector<HTMLElement>('.lh-rays')
+    let lastRays = ''
     const to = { x: 0, y: 0, near: 0 }
     const at = { x: 0, y: 0, near: 0 }
     let greeted = false
@@ -501,6 +503,18 @@ export function mountLumos({ story, stage, canvas, copy, sub, cta, pill, hint, c
         lume.style.transform = `translate3d(${(at.x * lay.W * 0.32).toFixed(1)}px,${(at.y * lay.H * 0.14).toFixed(1)}px,0)`
       }
     }
+    // Light breaking out from behind the lid: it follows how far the laptop is open, and calms down for the close-up.
+    const shine = (p: number, pose: number) => {
+      if (!rays) return
+      const open = span(pose, 0.012, 0.15)
+      const o = open * (1 - 0.86 * span(p, 0.2, 0.36))
+      const css = `${o.toFixed(2)}|translate3d(${(at.x * 26).toFixed(1)}px,${(at.y * 14).toFixed(1)}px,0) rotate(${(pose * 70).toFixed(1)}deg) scale(${(0.45 + open * 0.75).toFixed(3)})`
+      if (css === lastRays) return
+      lastRays = css
+      const cut = css.indexOf('|')
+      rays.style.opacity = css.slice(0, cut)
+      rays.style.transform = css.slice(cut + 1)
+    }
     const onPointer = (e: PointerEvent) => {
       if (e.pointerType === 'touch') return
       to.x = clamp((e.clientX / lay.W - 0.5) * 2, -1, 1)
@@ -541,6 +555,7 @@ export function mountLumos({ story, stage, canvas, copy, sub, cta, pill, hint, c
         if (k !== cur) { dir = k > cur ? 1 : -1; cur = k; pumpDecode() }
         const ctaOn = applyChrome(p)
         draw(p, pose, ctaOn)
+        shine(p, pose)
         if (trace) trace.push({ work: performance.now() - t0 })
       }
       if (!moved && !dirty && progress === target) { running = false; vel = 0; return }

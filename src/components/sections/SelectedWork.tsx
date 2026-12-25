@@ -187,9 +187,9 @@ export default function SelectedWork({
           </Link>
         </div>
 
-        <ul data-reveal-group className="mt-14 md:mt-16 grid grid-cols-1 md:grid-cols-2 gap-5 md:gap-6">
+        <ul className="mt-14 md:mt-16 grid grid-cols-1 md:grid-cols-2 gap-5 md:gap-6">
           {shown.map((p) => (
-            <li key={p.name} className={p.status === 'new' ? 'md:col-span-2' : ''}>
+            <li key={p.name} className={`zl-swing ${p.status === 'new' ? 'md:col-span-2' : ''}`}>
               <article data-tilt className="kn-card overflow-hidden h-full flex flex-col">
                 <Link href={`${prefix}/portfolio`} className="block relative aspect-[16/10] bg-bone overflow-hidden group">
                   <Image

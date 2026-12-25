@@ -17,14 +17,14 @@ export type LaunchItem = {
 }
 
 /** Where a screen sits when it is `d` places away from the front of a turntable that holds `n` screens. */
-const place = (d: number, n: number) => {
+const place = (d: number, n: number, far = 0) => {
   const a = (d / n) * Math.PI * 2
   const x = Math.sin(a)
   const back = 1 - Math.cos(a)
   return {
-    transform: `translate3d(calc(var(--lt-r) * ${x.toFixed(4)}), 0, calc(var(--lt-r) * ${(-back).toFixed(4)})) rotateY(${(-x * 30).toFixed(2)}deg)`,
-    shade: Math.min(0.86, back * 0.42),
-    front: Math.max(0, 1 - Math.abs(d) * 2.4),
+    transform: `translate3d(calc(var(--lt-r) * ${(x * (1 + far * 0.9)).toFixed(4)}), ${(-far * 120).toFixed(1)}px, calc(var(--lt-r) * ${(-back - far * 3.4).toFixed(4)})) rotateY(${(-x * 30 + far * 150).toFixed(2)}deg)`,
+    shade: Math.min(0.92, back * 0.42 + far),
+    front: Math.max(0, 1 - Math.abs(d) * 2.4) * (1 - Math.min(1, far * 3)),
   }
 }
 const wrap = (v: number, n: number) => ((((v + n / 2) % n) + n) % n) - n / 2
@@ -57,17 +57,22 @@ export default function LaunchTurntable({ items, isKo, prefix }: { items: Launch
     setAuto(!still)
     let pos = 0, target = 0, v = 0, raf = 0, last = 0, seen = false, hover = false, shown = 0
     let tx = 0, ty = 0, cx = 0, cy = 0
+    // Entrance: `far` runs from 1 (deep in the dark) to 0 once, the first time the stage is properly in view.
+    let far = 0, coming = false
+    if (!still && el.getBoundingClientRect().top > innerHeight) far = 1
+    const beams = Array.from(el.querySelectorAll<HTMLElement>('.lt-beam'))
 
     const render = () => {
       for (let i = 0; i < n; i++) {
         const c = cards.current[i]
         if (!c) continue
-        const s = place(wrap(i - pos, n), n)
+        const s = place(wrap(i - pos + far * 1.6, n), n, far)
         c.style.transform = s.transform
         c.style.setProperty('--shade', s.shade.toFixed(3))
         c.style.setProperty('--front', s.front.toFixed(3))
       }
       tl.style.transform = `rotateX(${(-cy * 7).toFixed(2)}deg) rotateY(${(cx * 11).toFixed(2)}deg)`
+      beams.forEach((b, i) => { b.style.transform = `rotate(${((i ? 17 : -17) + cx * 9 + v * 5).toFixed(2)}deg)`; b.style.opacity = (1 - far).toFixed(2) })
     }
     const settle = () => {
       const i = ((Math.round(target) % n) + n) % n
@@ -76,10 +81,11 @@ export default function LaunchTurntable({ items, isKo, prefix }: { items: Launch
     const loop = (now: number) => {
       const dt = Math.min(0.032, last ? (now - last) / 1000 : 0.016)
       last = now
+      if (coming) { far *= Math.exp(-dt * 3.1); if (far < 0.002) { far = 0; coming = false } }
       if (!drag) { v += ((target - pos) * 70 - v * 14.5) * dt; pos += v * dt }
       const e = 1 - Math.exp(-dt * 8)
       cx += (tx - cx) * e; cy += (ty - cy) * e
-      const rest = !drag && Math.abs(target - pos) < 0.0006 && Math.abs(v) < 0.002 && Math.abs(tx - cx) + Math.abs(ty - cy) < 0.002
+      const rest = !drag && !coming && Math.abs(target - pos) < 0.0006 && Math.abs(v) < 0.002 && Math.abs(tx - cx) + Math.abs(ty - cy) < 0.002
       if (rest) { pos = target; v = 0 }
       render()
       raf = rest || !seen ? 0 : requestAnimationFrame(loop)
@@ -133,8 +139,9 @@ export default function LaunchTurntable({ items, isKo, prefix }: { items: Launch
     const io = new IntersectionObserver(([e]) => {
       seen = e.isIntersecting
       el.dataset.live = seen ? '1' : ''
+      if (far === 1 && e.intersectionRatio > 0.3) coming = true
       if (seen) kick()
-    }, { threshold: 0.15 })
+    }, { threshold: [0.15, 0.32] })
     io.observe(el)
     const timer = still ? 0 : window.setInterval(() => { if (seen && play.current && !hover && !drag && !document.hidden) turn(Math.round(target) + 1) }, 4600)
     return () => {
@@ -152,6 +159,7 @@ export default function LaunchTurntable({ items, isKo, prefix }: { items: Launch
     <div className="lt">
       <div ref={stage} className="lt-stage">
         <div className="lt-floor" aria-hidden />
+        <div className="lt-beam" aria-hidden /><div className="lt-beam" aria-hidden />
         <div className="lt-float">
           <div ref={tilt} className="lt-tilt">
             {slots.map((l, i) => {
@@ -173,6 +181,9 @@ export default function LaunchTurntable({ items, isKo, prefix }: { items: Launch
                     </span>
                     <span className="lt-shade" aria-hidden />
                   </a>
+                  <span className="lt-mirror" aria-hidden>
+                    <Image src={l.image} alt="" fill draggable={false} sizes="(max-width: 768px) 82vw, 760px" className="object-cover object-top" />
+                  </span>
                   <span className="lt-edge lt-edge-l" aria-hidden />
                   <span className="lt-edge lt-edge-r" aria-hidden />
                   {l.chips.map((c, j) => <span key={c} aria-hidden className={`lt-chip lt-chip-${j}`}>{c}</span>)}
