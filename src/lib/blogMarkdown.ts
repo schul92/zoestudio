@@ -80,6 +80,10 @@ export function blogPostMarkdown(post: BlogPost, locale: 'en' | 'ko'): string {
     for (const f of post.faq) lines.push('', `### ${f.q[locale]}`, '', f.a[locale])
   }
 
+  if (post.sources?.length) {
+    lines.push('', locale === 'ko' ? '## 확인한 자료' : '## Sources', '', ...post.sources.map((s) => `- [${s.label[locale]}](${s.url})`))
+  }
+
   lines.push(
     '',
     '---',

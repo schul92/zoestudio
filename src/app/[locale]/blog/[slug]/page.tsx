@@ -99,6 +99,7 @@ function BlogPostingSchema({
         'https://www.linkedin.com/in/stevesong',
       ],
       knowsAbout: [
+        'AI consulting for clinics and B2B companies',
         'Korean-American web design',
         'Bilingual SEO',
         'Shopify development',
@@ -130,6 +131,7 @@ function BlogPostingSchema({
       '@type': 'WebPage',
       '@id': `${baseUrl}${prefix}/blog/${post.slug}`,
     },
+    ...(post.sources?.length ? { citation: post.sources.map((s) => ({ '@type': 'WebPage', name: s.label[locale], url: s.url })) } : {}),
     ...post.schemaExtras,
   }
   return (
@@ -215,6 +217,8 @@ const AUTO_LINK_TARGETS: Array<{ term: string; href: string }> = [
   { term: '병원 홈페이지', href: '/industries/병원-홈페이지-제작' },
   { term: 'dental website', href: '/industries/dental-website-design' },
   { term: 'clinic website', href: '/industries/clinic-websites' },
+  { term: 'AI 컨설팅', href: '/ai-consulting' },
+  { term: 'AI consulting', href: '/ai-consulting' },
   { term: 'AI 검색', href: '/ai-search-optimization' },
   { term: 'AI search', href: '/ai-search-optimization' },
   { term: 'ChatGPT', href: '/ai-search-optimization' },
@@ -835,6 +839,27 @@ export default function BlogPostPage({
                   )}
                 </Fragment>
               ))}
+              {post.sources && post.sources.length > 0 && (
+                <aside className="mt-10" aria-labelledby="post-sources">
+                  <h2 id="post-sources" className="overline text-ash m-0">
+                    {locale === 'ko' ? '확인한 자료' : 'Sources'}
+                  </h2>
+                  <ul className="mt-3 space-y-2">
+                    {post.sources.map((s) => (
+                      <li key={s.url} className="text-[14px] leading-[1.65]">
+                        <a
+                          href={s.url}
+                          target="_blank"
+                          rel="noopener"
+                          className="text-graphite underline decoration-hairline underline-offset-4 hover:text-ink transition-colors"
+                        >
+                          {s.label[locale]}
+                        </a>
+                      </li>
+                    ))}
+                  </ul>
+                </aside>
+              )}
             </article>
           </div>
         </section>
@@ -900,8 +925,8 @@ export default function BlogPostPage({
                   </p>
                   <p className="mt-2 text-[14px] text-graphite leading-[1.7]">
                     {locale === 'ko'
-                      ? '포트리 NJ에서 한인 비즈니스를 위한 이중언어 웹사이트, 로컬 SEO, 구글 광고를 직접 만들고 운영합니다.'
-                      : 'Builds bilingual websites and runs local SEO and Google Ads for Korean-American businesses from Fort Lee, NJ.'}
+                      ? '뉴저지 포트리에서 병원과 B2B 회사의 AI 컨설팅과 구축, 한·영 홈페이지, 검색 노출을 직접 맡고 있습니다.'
+                      : 'Advises clinics and B2B companies on AI and builds it, along with bilingual websites and search visibility, from Fort Lee, NJ.'}
                   </p>
                   <Link
                     href={`${prefix}/about`}

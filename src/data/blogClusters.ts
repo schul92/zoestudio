@@ -18,6 +18,7 @@ export const PILLARS = {
     posts: [
       'seoul-dental-clinic-website-case-study',
       'med-spa-website-case-study-duluth-ga',
+      'chatgpt-doctor-appointments-zocdoc-us-clinics-2026',
       'korean-american-dental-clinic-website-checklist-2026',
       'dental-website-redesign-cost-timeline-quote-checklist-2026',
       'medical-ad-pre-review-blog-instagram-naver-ads-2026',
@@ -202,10 +203,13 @@ export const PILLARS = {
     ],
   },
   'ai-services': {
-    label: { en: 'AI for Korean Small Businesses', ko: '한인 스몰비즈니스 AI 활용' },
+    label: { en: 'AI Consulting and AI at Work', ko: 'AI 컨설팅과 업무 활용' },
     pillarUrl: '/ai-consulting',
     pillarSlug: 'ai-consulting-korean-small-business-decision-guide-2026',
     posts: [
+      'what-ai-consulting-includes-advice-vs-build-2026',
+      'why-chatgpt-does-not-mention-your-business-2026',
+      'chatgpt-traffic-ga4-ai-assistant-channel-2026',
       'ai-consulting-korean-small-business-decision-guide-2026',
       'chatgpt-for-korean-restaurant-owners-2026',
       'ai-bilingual-customer-service-korean-business-2026',
@@ -256,6 +260,7 @@ export const POST_TO_PILLAR: Record<string, PillarKey> = {
   'monthly-marketing-report-impressions-clicks-conversions-2026': 'clinic-marketing',
   'dental-website-agency-comparison-8-criteria-2026': 'clinic-marketing',
   'dental-website-six-basics-self-check-2026': 'clinic-marketing',
+  'chatgpt-doctor-appointments-zocdoc-us-clinics-2026': 'clinic-marketing',
   'clinic-structured-data-dentist-medicalclinic-schema-2026': 'clinic-marketing',
   'korean-american-dental-clinic-website-checklist-2026': 'clinic-marketing',
   'naver-ads-conversion-tracking-naver-analytics-2026': 'naver-marketing',
@@ -345,6 +350,9 @@ export const POST_TO_PILLAR: Record<string, PillarKey> = {
   'korean-food-truck-catering-website-guide-2026': 'restaurant-marketing',
 
   // 2026-05-13 — AI services cluster (5 new posts + 2 pre-existing moved here)
+  'what-ai-consulting-includes-advice-vs-build-2026': 'ai-services',
+  'why-chatgpt-does-not-mention-your-business-2026': 'ai-services',
+  'chatgpt-traffic-ga4-ai-assistant-channel-2026': 'ai-services',
   'ai-consulting-korean-small-business-decision-guide-2026': 'ai-services',
   'chatgpt-for-korean-restaurant-owners-2026': 'ai-services',
   'ai-bilingual-customer-service-korean-business-2026': 'ai-services',

@@ -19,7 +19,7 @@ export const AI_SEARCH_META = {
 }
 
 const STUDY = 'https://arxiv.org/abs/2610.15382'
-const FAQ_OPENAI = 'https://help.openai.com/en/articles/12627856-publishers-and-developers-faq'
+const OPENAI_BOTS = 'https://developers.openai.com/api/docs/bots'
 
 const COPY = {
   en: {
@@ -43,13 +43,14 @@ const COPY = {
       ['Answer the real question first', 'One page per question a customer asks, with the price, time, place and limits in the first lines.'],
       ['Say who you are, the same way everywhere', 'Structured data for the clinic or company, and one spelling of the name, address and hours on your site, Google, Naver and directories.'],
       ['Get named on other sites', 'Directories, associations, partners and press. We prepare the texts; every account stays in your name.'],
-      ['Measure it', 'GA4 shows visits from ChatGPT because it adds utm_source=chatgpt.com to links. We also ask the same customer questions several times a month and record who is named.'],
+      ['Measure it', 'GA4 groups visits from ChatGPT, Gemini and Claude under AI Assistant, and Search Console reports clicks from Google AI answers. We also ask the same customer questions several times a month and record who is named.'],
     ],
     noTitle: 'What nobody can promise',
     no: 'No agency can guarantee a place in an AI answer. The answer changes from one run to the next, and the companies behind these tools change how they search. We promise the work and an honest monthly record, not a position.',
     botTitle: 'Which crawler does what',
     botCols: ['Crawler', 'Company', 'Used for'],
     bots: [['OAI-SearchBot', 'OpenAI', 'Finding pages for ChatGPT search'], ['ChatGPT-User', 'OpenAI', 'Opening a page because a user asked'], ['GPTBot', 'OpenAI', 'Collecting training data'], ['PerplexityBot', 'Perplexity', 'Perplexity search results'], ['Claude-SearchBot', 'Anthropic', 'Claude search results'], ['Googlebot', 'Google', 'Google Search, including AI Overviews'], ['Bingbot', 'Microsoft', 'Bing and Copilot'], ['Yeti', 'Naver', 'Naver Search']],
+    botSrc: 'OpenAI crawler guide',
     botNote: `Blocking GPTBot does not remove you from ChatGPT search; blocking OAI-SearchBot can. In our check of ${clinicStudy.sample} Korean dental websites, ${pct('blocksOaiSearchBot')}% blocked OAI-SearchBot.`,
     studyTitle: 'Where most sites stand',
     study: [[`${rnd('clinicSchema')}%`, 'describe the clinic in structured data'], [`${rnd('thinText')}%`, 'show a crawler under 200 characters of text'], [`${rnd('allSix')}%`, 'have all six basics']],
@@ -65,7 +66,7 @@ const COPY = {
       ['Does it work in Korean?', 'Yes. We write separate Korean and English pages and link them with hreflang, so a Korean question can find the Korean page. For patients in Korea we also set up Naver.'],
     ],
     relTitle: 'Read next',
-    links: [['AI search guide for clinics', '/blog/clinic-geo-chatgpt-google-ai-overviews-2026'], ['Korean dental website study', CLINIC_STUDY_PATH], ['Clinic websites', '/industries/clinic-websites'], ['Naver marketing', '/naver-marketing'], ['Case study: Seoul Choice Dental', '/blog/seoul-dental-clinic-website-case-study'], ['SEO in Bergen County, NJ', '/englewood-nj-seo']],
+    links: [['Why ChatGPT does not mention your business', '/blog/why-chatgpt-does-not-mention-your-business-2026'], ['Seeing ChatGPT visits in GA4', '/blog/chatgpt-traffic-ga4-ai-assistant-channel-2026'], ['AI search guide for clinics', '/blog/clinic-geo-chatgpt-google-ai-overviews-2026'], ['Korean dental website study', CLINIC_STUDY_PATH], ['Clinic websites', '/industries/clinic-websites'], ['Naver marketing', '/naver-marketing'], ['Case study: Seoul Choice Dental', '/blog/seoul-dental-clinic-website-case-study'], ['SEO in Bergen County, NJ', '/englewood-nj-seo']],
     end: 'Send us your address. We will tell you what ChatGPT can and cannot read on it.',
   },
   ko: {
@@ -89,13 +90,14 @@ const COPY = {
       ['고객 질문에 먼저 답합니다', '실제로 묻는 질문마다 페이지를 하나씩 만들고 비용, 기간, 위치, 한계를 첫 줄에 적습니다.'],
       ['어디서나 같은 이름으로 알립니다', '병원 · 회사 구조화 데이터를 넣고, 홈페이지 · 구글 · 네이버 · 업체 목록의 이름, 주소, 시간을 똑같이 맞춥니다.'],
       ['다른 사이트에도 이름을 올립니다', '업체 목록, 협회, 협력사, 언론입니다. 문구는 저희가 준비하고 계정은 모두 고객 명의로 둡니다.'],
-      ['숫자로 확인합니다', 'ChatGPT는 링크에 utm_source=chatgpt.com을 붙여 GA4에서 방문을 볼 수 있습니다. 고객이 할 만한 질문을 매달 여러 번 물어 누가 나오는지도 기록합니다.'],
+      ['숫자로 확인합니다', 'ChatGPT, Gemini, Claude에서 온 방문은 GA4의 AI 어시스턴트 채널로, 구글 AI 답변에서 온 클릭은 서치콘솔 보고서로 봅니다. 고객이 할 만한 질문을 매달 여러 번 물어 누가 나오는지도 기록합니다.'],
     ],
     noTitle: '아무도 보장할 수 없는 것',
     no: 'AI 답변에 반드시 나오게 해준다는 약속은 어떤 업체도 지킬 수 없습니다. 답은 물을 때마다 바뀌고, 검색 방식도 수시로 바뀝니다. 저희는 순위가 아니라 해야 할 작업과 솔직한 월간 기록을 약속합니다.',
     botTitle: 'AI 검색 로봇, 이름별로 하는 일',
     botCols: ['로봇 이름', '회사', '쓰이는 곳'],
     bots: [['OAI-SearchBot', 'OpenAI', 'ChatGPT 검색에 쓸 페이지 찾기'], ['ChatGPT-User', 'OpenAI', '사용자가 요청한 페이지 열기'], ['GPTBot', 'OpenAI', '학습 자료 수집'], ['PerplexityBot', 'Perplexity', '퍼플렉시티 검색 결과'], ['Claude-SearchBot', 'Anthropic', '클로드 검색 결과'], ['Googlebot', 'Google', '구글 검색과 AI 개요'], ['Bingbot', 'Microsoft', '빙과 코파일럿'], ['Yeti', '네이버', '네이버 검색']],
+    botSrc: 'OpenAI 크롤러 안내',
     botNote: `GPTBot을 막아도 ChatGPT 검색에서 빠지지는 않지만, OAI-SearchBot을 막으면 빠질 수 있습니다. 저희가 점검한 치과 홈페이지 ${clinicStudy.sample}곳 중 ${pct('blocksOaiSearchBot')}%가 OAI-SearchBot을 막고 있었습니다.`,
     studyTitle: '다른 홈페이지들은 어디쯤일까요',
     study: [[`${rnd('clinicSchema')}%`, '구조화 데이터에 병원 정보가 있음'], [`${rnd('thinText')}%`, '로봇이 읽을 글자가 200자 미만'], [`${rnd('allSix')}%`, '기본 6가지를 모두 갖춤']],
@@ -111,7 +113,7 @@ const COPY = {
       ['한국어 질문에도 효과가 있나요?', '네. 한국어와 영어 페이지를 따로 쓰고 hreflang으로 연결해, 한국어 질문에는 한국어 페이지가 잡히게 합니다. 한국 환자를 보는 병원은 네이버도 함께 준비합니다.'],
     ],
     relTitle: '이어서 보기',
-    links: [['병원용 AI 검색 가이드', '/blog/clinic-geo-chatgpt-google-ai-overviews-2026'], ['전국 치과 홈페이지 조사', CLINIC_STUDY_PATH], ['병원 홈페이지 제작', '/industries/병원-홈페이지-제작'], ['네이버 마케팅', '/naver-marketing'], ['제작 사례: 서울초이스치과', '/blog/seoul-dental-clinic-website-case-study'], ['버겐카운티 SEO', '/englewood-nj-seo']],
+    links: [['ChatGPT에 우리 업체가 안 나오는 이유 7가지', '/blog/why-chatgpt-does-not-mention-your-business-2026'], ['ChatGPT 방문을 GA4에서 보는 법', '/blog/chatgpt-traffic-ga4-ai-assistant-channel-2026'], ['병원용 AI 검색 가이드', '/blog/clinic-geo-chatgpt-google-ai-overviews-2026'], ['전국 치과 홈페이지 조사', CLINIC_STUDY_PATH], ['병원 홈페이지 제작', '/industries/병원-홈페이지-제작'], ['네이버 마케팅', '/naver-marketing'], ['제작 사례: 서울초이스치과', '/blog/seoul-dental-clinic-website-case-study'], ['버겐카운티 SEO', '/englewood-nj-seo']],
     end: '홈페이지 주소를 보내주세요. ChatGPT가 읽을 수 있는 것과 없는 것을 알려드립니다.',
   },
 }
@@ -193,7 +195,7 @@ export default function AiSearchPage({ locale }: { locale: 'en' | 'ko' }) {
             <thead><tr className="border-b border-hairline text-[13px] text-ash">{t.botCols.map((c, i) => <th key={c} scope="col" className={`py-3 pr-4 font-normal ${i === 1 ? 'hidden sm:table-cell' : ''}`}>{c}</th>)}</tr></thead>
             <tbody>{t.bots.map(([a, b, c]) => <tr key={a} className="border-b border-hairline"><th scope="row" className="py-3.5 pr-4 font-medium text-ink">{a}</th><td className="hidden py-3.5 pr-4 text-graphite sm:table-cell">{b}</td><td className="py-3.5 text-graphite [word-break:keep-all]">{c}</td></tr>)}</tbody>
           </table>
-          <p className={`${body} mt-6 max-w-3xl`}>{t.botNote} <a href={FAQ_OPENAI} target="_blank" rel="noopener" className="border-b border-ash/40 text-ink">OpenAI FAQ</a></p>
+          <p className={`${body} mt-6 max-w-3xl`}>{t.botNote} <a href={OPENAI_BOTS} target="_blank" rel="noopener" className="border-b border-ash/40 text-ink">{t.botSrc}</a></p>
         </section>
 
         <section className="container-edge border-t border-hairline py-16">

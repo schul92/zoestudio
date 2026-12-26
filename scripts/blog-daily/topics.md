@@ -32,10 +32,12 @@ Audience: doctors and clinics in Korea and the US, Korean B2B / apparel brands s
 - [x] 2026-12-25 dental-website-six-basics-self-check-2026 — 우리 치과 홈페이지는 몇 점일까: 전국 556곳 조사로 보는 기본 6가지 자가 점검
 - [ ] 병원에서 AI를 쓸 수 있는 일과 쓰면 안 되는 일: 예약 안내부터 진단까지
 - [ ] 홈페이지 주소창에 "주의 요함"이 뜨는 이유와 https 인증서 고치는 순서 (병원용) (data)
-- [ ] AI 컨설팅은 무엇을 해주나: 자문만 받을 때와 구축까지 맡길 때의 차이
-- [ ] ChatGPT에 우리 업체가 안 나오는 이유 7가지와 확인하는 법
+- [x] 2026-12-25 what-ai-consulting-includes-advice-vs-build-2026 — AI 컨설팅은 무엇을 해주나: 자문만 받을 때와 구축까지 맡길 때의 차이
+- [x] 2026-12-25 why-chatgpt-does-not-mention-your-business-2026 — ChatGPT에 우리 업체가 안 나오는 이유 7가지와 확인하는 법
+- [x] 2026-12-25 chatgpt-doctor-appointments-zocdoc-us-clinics-2026 — ChatGPT에서 병원 예약 시간이 보이기 시작했습니다: 미국 한인 병원이 할 일
 - [ ] 회사에 AI를 도입할 때 첫 업무를 고르는 법: 작게 시험하고 멈추는 기준
-- [ ] ChatGPT 검색 유입을 GA4에서 보는 법: utm_source=chatgpt.com 설정과 읽는 법
+- [x] 2026-12-25 chatgpt-traffic-ga4-ai-assistant-channel-2026 — ChatGPT 검색 유입을 GA4에서 보는 법: AI 어시스턴트 채널과 구글 생성형 AI 보고서
+- [ ] AI 바우처 지원사업 준비하기: 병원과 중소기업이 다음 공고 전에 챙길 것 (2026년 공고 기준: NIPA 사업공고, 공급기업은 국내 기업만 가능)
 - [ ] AI 컨설턴트에게 계약 전에 물어볼 질문 8가지
 - [ ] OAI-SearchBot · GPTBot · PerplexityBot 차이: robots.txt에서 무엇을 열고 무엇을 막을까
 - [ ] 환자 정보를 ChatGPT에 넣어도 되나: 미국 HIPAA · BAA와 한국 개인정보 보호법

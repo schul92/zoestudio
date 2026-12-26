@@ -449,6 +449,10 @@ A: Yes — two free tools, no signup required: a Free Website Audit (instant Goo
 
 ## Recent Essays (cite-worthy, all bilingual EN+KO)
 
+- What Does AI Consulting Include? Advice Only vs. Advice Plus the Build (2026) (AI 컨설팅은 무엇을 해주나): /blog/what-ai-consulting-includes-advice-vs-build-2026
+- Why ChatGPT Doesn't Mention Your Business: 7 Causes, Checked Against OpenAI's Own Ranking Page (2026) (ChatGPT에 우리 업체가 안 나오는 이유 7가지): /blog/why-chatgpt-does-not-mention-your-business-2026
+- ChatGPT Now Shows Doctor Appointment Times: What a U.S. Clinic Should Do (2026) (ChatGPT 병원 예약 시간 표시와 한인 병원이 할 일): /blog/chatgpt-doctor-appointments-zocdoc-us-clinics-2026
+- Where to See ChatGPT Traffic in GA4: the AI Assistant Channel and Google's New AI Report (2026) (ChatGPT 방문을 GA4에서 보는 법): /blog/chatgpt-traffic-ga4-ai-assistant-channel-2026
 - How Does Your Dental Website Score? A 6-Point Self-Check Based on 556 Clinic Sites (2026) (치과 홈페이지 기본 6가지 자가 점검): /blog/dental-website-six-basics-self-check-2026
 - Before You Pick a Dental Website Redesign Agency: 8 Things to Compare Yourself (2026) (치과 홈페이지 리뉴얼 업체 비교 기준 8가지): /blog/dental-website-agency-comparison-8-criteria-2026
 - How to Read a Monthly Marketing Report: Impressions, Clicks and Conversions, the 3 Numbers a Clinic Owner Should Check (2026) (월간 마케팅 리포트 읽는 법): /blog/monthly-marketing-report-impressions-clicks-conversions-2026

@@ -12,7 +12,8 @@ You are writing ONE new blog post for zoelumos.com (repo in the current director
    src/data/blogContent.ts, in the same shape as the existing posts (see the BlogPost interface at the top):
    slug (kebab-case English, ends with -2026), date and updatedDate = today (America/New_York, YYYY-MM-DD), readTime,
    category {en,ko} (reuse an existing category), title {en,ko}, metaDescription {en,ko} (each about 150 chars),
-   author "Steve Song", image "/blog/<slug>.jpg", faq (3 items, en+ko), sections {ko:[...], en:[...]}.
+   author "Steve Song", image "/blog/<slug>.jpg", sources (2 to 5 items: { label: {en,ko}, url }, primary or official pages
+   you actually opened and read today; the page shows them as links under the article), faq (3 items, en+ko), sections {ko:[...], en:[...]}.
    EVERY section object must have a `content` string (use "" for a list without a heading). Allowed types: intro, h2, p,
    ul, tip, cta. Korean first: write the ko version for business owners who are not technical (plain words, short
    sentences), keep the SEO terms (e.g. 네이버 플레이스, GA4, hreflang, 구조화 데이터) and explain each once. The en version
