@@ -30,7 +30,7 @@ Audience: doctors and clinics in Korea and the US, Korean B2B / apparel brands s
 - [x] 2026-12-22 monthly-marketing-report-impressions-clicks-conversions-2026 — 월간 마케팅 리포트 읽는 법: 노출 · 클릭 · 전환, 원장님이 볼 숫자 3개
 - [x] 2026-12-24 dental-website-agency-comparison-8-criteria-2026 — 치과 홈페이지 리뉴얼 업체 추천받기 전에: 원장님이 직접 비교하는 기준 8가지
 - [x] 2026-12-25 dental-website-six-basics-self-check-2026 — 우리 치과 홈페이지는 몇 점일까: 전국 556곳 조사로 보는 기본 6가지 자가 점검
-- [ ] 병원에서 AI를 쓸 수 있는 일과 쓰면 안 되는 일: 예약 안내부터 진단까지
+- [x] 2026-12-26 ai-in-clinics-what-to-use-and-avoid-2026 — 병원에서 AI를 쓸 수 있는 일과 쓰면 안 되는 일: 예약 안내부터 진단까지
 - [ ] 홈페이지 주소창에 "주의 요함"이 뜨는 이유와 https 인증서 고치는 순서 (병원용) (data)
 - [x] 2026-12-25 what-ai-consulting-includes-advice-vs-build-2026 — AI 컨설팅은 무엇을 해주나: 자문만 받을 때와 구축까지 맡길 때의 차이
 - [x] 2026-12-25 why-chatgpt-does-not-mention-your-business-2026 — ChatGPT에 우리 업체가 안 나오는 이유 7가지와 확인하는 법

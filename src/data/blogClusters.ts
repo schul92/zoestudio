@@ -207,6 +207,7 @@ export const PILLARS = {
     pillarUrl: '/ai-consulting',
     pillarSlug: 'ai-consulting-korean-small-business-decision-guide-2026',
     posts: [
+      'ai-in-clinics-what-to-use-and-avoid-2026',
       'what-ai-consulting-includes-advice-vs-build-2026',
       'why-chatgpt-does-not-mention-your-business-2026',
       'chatgpt-traffic-ga4-ai-assistant-channel-2026',
@@ -350,6 +351,7 @@ export const POST_TO_PILLAR: Record<string, PillarKey> = {
   'korean-food-truck-catering-website-guide-2026': 'restaurant-marketing',
 
   // 2026-05-13 — AI services cluster (5 new posts + 2 pre-existing moved here)
+  'ai-in-clinics-what-to-use-and-avoid-2026': 'ai-services',
   'what-ai-consulting-includes-advice-vs-build-2026': 'ai-services',
   'why-chatgpt-does-not-mention-your-business-2026': 'ai-services',
   'chatgpt-traffic-ga4-ai-assistant-channel-2026': 'ai-services',

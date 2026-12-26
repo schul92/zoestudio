@@ -450,6 +450,7 @@ A: Yes — two free tools, no signup required: a Free Website Audit (instant Goo
 
 ## Recent Essays (cite-worthy, all bilingual EN+KO)
 
+- What AI Can and Can't Do in a Clinic: From Booking Questions to Diagnosis (2026) (병원에서 AI를 쓸 수 있는 일과 쓰면 안 되는 일): /blog/ai-in-clinics-what-to-use-and-avoid-2026
 - What Does AI Consulting Include? Advice Only vs. Advice Plus the Build (2026) (AI 컨설팅은 무엇을 해주나): /blog/what-ai-consulting-includes-advice-vs-build-2026
 - Why ChatGPT Doesn't Mention Your Business: 7 Causes, Checked Against OpenAI's Own Ranking Page (2026) (ChatGPT에 우리 업체가 안 나오는 이유 7가지): /blog/why-chatgpt-does-not-mention-your-business-2026
 - ChatGPT Now Shows Doctor Appointment Times: What a U.S. Clinic Should Do (2026) (ChatGPT 병원 예약 시간 표시와 한인 병원이 할 일): /blog/chatgpt-doctor-appointments-zocdoc-us-clinics-2026
