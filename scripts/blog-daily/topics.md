@@ -31,6 +31,8 @@ Audience: doctors and clinics in Korea and the US, Korean B2B / apparel brands s
 - [x] 2026-12-24 dental-website-agency-comparison-8-criteria-2026 — 치과 홈페이지 리뉴얼 업체 추천받기 전에: 원장님이 직접 비교하는 기준 8가지
 - [x] 2026-12-25 dental-website-six-basics-self-check-2026 — 우리 치과 홈페이지는 몇 점일까: 전국 556곳 조사로 보는 기본 6가지 자가 점검
 - [x] 2026-12-26 ai-in-clinics-what-to-use-and-avoid-2026 — 병원에서 AI를 쓸 수 있는 일과 쓰면 안 되는 일: 예약 안내부터 진단까지
+- [ ] Bergen County 소상공인 SEO: 업체에 맡기기 전에 직접 할 수 있는 6가지
+- [ ] 외국인 네이버 회원가입과 여권 인증: 해외에 사는 사람이 네이버 아이디 만드는 법 (네이버 공식 보도자료 기준)
 - [ ] 홈페이지 주소창에 "주의 요함"이 뜨는 이유와 https 인증서 고치는 순서 (병원용) (data)
 - [x] 2026-12-25 what-ai-consulting-includes-advice-vs-build-2026 — AI 컨설팅은 무엇을 해주나: 자문만 받을 때와 구축까지 맡길 때의 차이
 - [x] 2026-12-25 why-chatgpt-does-not-mention-your-business-2026 — ChatGPT에 우리 업체가 안 나오는 이유 7가지와 확인하는 법
@@ -66,10 +68,9 @@ Audience: doctors and clinics in Korea and the US, Korean B2B / apparel brands s
 - [ ] 미국 치과 홈페이지 보험 안내 페이지 쓰는 법: 환자가 묻는 질문 중심
 - [ ] 미국에서 병원 개원할 때 홈페이지는 언제 만들어야 하나: 개원 6개월 일정표
 - [ ] 뉴저지 한인 병원이 구글 지도에 나오게 하는 순서 (버겐카운티)
-- [ ] Bergen County 소상공인 SEO: 업체에 맡기기 전에 직접 할 수 있는 6가지
 - [ ] 메디스파 홈페이지(미국): 시술 안내와 전후사진에 적용되는 광고 기준
-- [ ] 카카오톡 채널 광고 비용과 준비물: 미국 업체가 시작하는 순서
-- [ ] 카카오톡 이메일로 가입할 수 있나: 전화번호 인증과 이메일 로그인의 차이
+- [x] 2026-12-26 kakaotalk-business-channel-cost-documents-2026 — 카카오톡 채널 광고 비용과 준비물 (광고 대행사 · 광고 비용 글도 같은 날 다시 씀)
+- [x] 2026-12-26 kakaotalk-account-without-korean-phone-2026 — 카카오톡 이메일로 가입할 수 있나 (기존 글을 고쳐 답함: 이메일은 문자 인증을 대신하지 못함)
 - [ ] 미국 도매 바이어가 한국 브랜드 홈페이지에서 먼저 보는 것: 라인시트 · 최소수량 · 납기
 - [ ] B2B 홈페이지 견적 요청(RFQ) 폼에 넣을 항목과 빼야 할 항목
 - [ ] 한국 화장품 브랜드 미국 홈페이지: MoCRA 등록과 표시 사항

@@ -49,8 +49,8 @@ const FEATURED: Post[] = [
       ko: '미국에서 카카오톡 채널 20분 만에 만들기 (한국 번호 없이)',
     },
     excerpt: {
-      en: '85% of Korean-Americans use KakaoTalk daily. Step-by-step setup, ads, broadcasts, website integration — without a Korean phone number.',
-      ko: '미주 한인 85%가 매일 쓰는 카카오톡. 한국 번호 없이 비즈니스 채널 설정, 광고, 단체 메시지, 웹사이트 연동까지.',
+      en: 'Open a business channel with a US phone number: setup, documents, message prices and the button on your website.',
+      ko: '한국 번호 없이 미국 번호로 비즈니스 채널을 만드는 순서, 서류, 메시지 단가, 홈페이지 버튼 연결까지 정리했습니다.',
     },
     category: { en: 'Marketing', ko: '마케팅' },
     date: '2026-04-11',

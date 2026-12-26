@@ -45,6 +45,485 @@ export interface BlogPost {
 }
 
 const allBlogPosts: BlogPost[] = [
+  // 2026-12-26 — chosen from 90 days of Search Console queries and checked against Kakao Help, the Kakao Business guides and OpenAI Help the same day.
+  {
+    slug: "chatgpt-ads-cost-how-to-start-clinics-2026",
+    date: "2026-12-26",
+    updatedDate: "2026-12-26",
+    readTime: 8,
+    category: { en: "Advertising", ko: "광고" },
+    title: {
+      en: "ChatGPT Ads in 2026: Cost, How to Start, and Why Korean Clinics Can't Run Them",
+      ko: "ChatGPT 광고 하는 법과 비용 2026: 하루 25,000원부터, 한국 병원은 아직 안 되는 이유",
+    },
+    metaDescription: {
+      en: "ChatGPT ads start at $25 or 25,000 KRW a day and are open to businesses in Korea and the US. Who sees them, formats, bidding, and the categories OpenAI does not accept.",
+      ko: "ChatGPT 광고는 한국 사업자도 하루 25,000원부터 직접 집행할 수 있습니다. 비용, 광고 형식, 시작 순서와 병원 · 법률 · 건강식품처럼 한국에서 안 되는 업종을 OpenAI 공식 문서로 정리했습니다.",
+    },
+    author: "Steve Song",
+    image: "/blog/chatgpt-ads-cost-how-to-start-clinics-2026.jpg",
+    sources: [
+      { label: { en: "OpenAI: Ad policies (updated December 21, 2026)", ko: "OpenAI: 광고 정책 (2026년 12월 21일 수정)" }, url: "https://openai.com/policies/ad-policies" },
+      { label: { en: "OpenAI Help: Ads Manager availability by country", ko: "OpenAI 도움말: 광고 관리자를 쓸 수 있는 나라" }, url: "https://help.openai.com/en/articles/20001245-ads-manager-availability-by-country" },
+      { label: { en: "OpenAI Help: Campaign budgets and minimums", ko: "OpenAI 도움말: 캠페인 예산과 최소 금액" }, url: "https://help.openai.com/en/articles/20001210" },
+      { label: { en: "OpenAI Help: ChatGPT ads overview for advertisers", ko: "OpenAI 도움말: 광고주를 위한 ChatGPT 광고 안내" }, url: "https://help.openai.com/en/articles/20001207-chatgpt-ads-overview-for-advertisers" },
+      { label: { en: "OpenAI Help: Ads and privacy controls in ChatGPT", ko: "OpenAI 도움말: ChatGPT의 광고와 개인정보 설정" }, url: "https://help.openai.com/en/articles/20001047-ads-in-chatgpt" },
+    ],
+    faq: [
+      {
+        q: { en: "How much do ChatGPT ads cost?", ko: "ChatGPT 광고 비용은 얼마인가요?" },
+        a: {
+          en: "The standard minimum is $25 a day for accounts billed in US dollars and 25,000 KRW a day for accounts billed in won. The price per click or view is set by auction. OpenAI suggests starting click campaigns with a maximum bid of $3 to $5.",
+          ko: "하루 최소 예산은 원화 계정이 25,000원, 달러 계정이 25달러입니다. 클릭이나 노출 한 번의 가격은 경매로 정해집니다. OpenAI는 클릭 캠페인의 최대 입찰가를 3~5달러로 시작해 보라고 권합니다.",
+        },
+      },
+      {
+        q: { en: "Can a clinic or hospital in Korea advertise on ChatGPT?", ko: "한국 병원도 ChatGPT에 광고할 수 있나요?" },
+        a: {
+          en: "No, not at the moment. OpenAI's policy says ads for healthcare and medicine outside of the US are generally prohibited, and its category table marks hospitals, medical procedures and minimally invasive cosmetic procedures as not allowed in other countries.",
+          ko: "지금은 안 됩니다. OpenAI 정책은 미국 밖의 의료 광고를 원칙적으로 금지합니다. 업종 표에도 병원, 의료 시술, 최소 침습 미용 시술이 미국 외 국가에서 허용되지 않는 것으로 나옵니다.",
+        },
+      },
+      {
+        q: { en: "Will buying ads make ChatGPT recommend my business?", ko: "광고를 하면 ChatGPT가 우리 업체를 추천해 주나요?" },
+        a: {
+          en: "No. OpenAI says ads do not influence ChatGPT's answers. Ads appear below the response and are kept separate. To be mentioned in the answer itself, your website has to be readable, specific and trusted by search.",
+          ko: "아닙니다. OpenAI는 광고가 답변 내용에 영향을 주지 않는다고 밝힙니다. 광고는 답변 아래에 따로 나옵니다. 답변 안에 이름이 나오려면 홈페이지 정보가 검색에서 잘 읽히고 구체적이어야 합니다.",
+        },
+      },
+    ],
+    sections: {
+      ko: [
+        { type: "intro", content: "ChatGPT 광고는 한국 사업자도 직접 집행할 수 있고, 하루 최소 예산은 25,000원입니다. 광고는 답변 아래에 따로 나오며 답변 내용을 바꾸지 않습니다. 다만 업종 제한이 큽니다. 한국의 병원, 치과, 피부과는 지금 광고할 수 없습니다. 2026년 12월 26일에 OpenAI 공식 문서를 확인하고 쓴 글입니다." },
+        { type: "stats", content: "2026년 12월 기준 ChatGPT 광고", items: [
+          "25,000원|하루 최소 예산|원화 계정, 캠페인 기준",
+          "$25|하루 최소 예산|달러 계정, 캠페인 기준",
+          "$3~5|권장 시작 입찰가|클릭 1회 최대",
+          "89개국|직접 집행 가능|한국과 미국 포함",
+        ] },
+        { type: "h2", content: "누구에게 보이나요?" },
+        { type: "p", content: "무료와 Go 요금제를 쓰는 사람에게 보일 수 있습니다. Plus, Pro, Business, Enterprise, Edu 요금제와 18세 미만으로 확인된 계정에는 나오지 않습니다. 위치는 답변 아래입니다. 지금 나누는 대화의 주제와 의도, 광고 문구, 연결된 페이지 내용을 보고 어떤 광고를 보여 줄지 정합니다." },
+        { type: "p", content: "광고주는 이용자의 대화를 볼 수 없습니다. OpenAI는 대화를 광고주와 공유하지 않고, 건강이나 정신 건강, 정치 같은 민감한 주제 근처에는 광고를 넣지 않는다고 안내합니다." },
+        { type: "h2", content: "비용은 어떻게 정해지나요?" },
+        { type: "p", content: "하루 예산을 정하고 경매로 입찰합니다. 노출, 클릭, 전환 중 하나를 목표로 고릅니다. 하루 예산은 일주일 평균이라서 어떤 날은 설정 금액의 두 배까지 쓸 수 있습니다. 일주일 합계는 하루 예산의 7배를 넘지 않습니다." },
+        { type: "p", content: "하루 25달러에 클릭당 3~5달러라면 하루 5~8번의 클릭입니다. 한 달이면 750달러 정도로 150~250번입니다. 이 숫자로 문의가 몇 건 나와야 남는지 먼저 계산해 보세요. 객단가가 낮은 가게라면 맞지 않을 수 있습니다." },
+        { type: "h2", content: "한국에서 광고할 수 없는 업종은?" },
+        { type: "ul", content: "OpenAI의 업종 표에서 미국 외 국가에 허용되지 않는 항목 중 자주 묻는 것만 추렸습니다.", items: [
+          "병원과 응급 진료, 의료 시술, 검사와 진단",
+          "보톡스 같은 최소 침습 미용 시술",
+          "원격 진료, 온라인 약국, 처방약",
+          "건강기능식품 같은 보충제",
+          "건강보험 상품",
+          "법률 서비스",
+        ] },
+        { type: "p", content: "병원용 예약 프로그램처럼 의료기관에 파는 소프트웨어는 허용 항목에 들어 있습니다. 허용되는 업종도 계정과 광고마다 심사를 받습니다. 정책은 자주 바뀌고 있어서 집행 직전에 원문을 다시 확인해야 합니다." },
+        { type: "h2", content: "미국 한인 병원은 되나요?" },
+        { type: "p", content: "일부는 가능합니다. OpenAI 정책은 미국에서 승인받은 의료 광고주에게 치과 진료, 최소 침습 미용 시술, 병원과 긴급 진료 등을 사안별로 허용할 수 있다고 적고 있습니다. 면허와 규정 준수 증빙을 요구할 수도 있습니다. 승인 신청을 받지 않는 항목도 있으니, 광고를 만들기 전에 우리 진료과가 대상인지부터 확인하세요." },
+        { type: "h2", content: "시작하는 순서" },
+        { type: "ul", content: "", items: [
+          "사업자 확인: 개인 용도로는 가입할 수 없습니다. 개인사업자는 됩니다. 비용을 내는 사업자가 지원 국가에 있어야 합니다.",
+          "계정 만들기: 광고 관리자(ads.openai.com)에서 사업자 등록 정보와 신원 확인을 마칩니다.",
+          "랜딩 페이지 준비: 질문 하나에 답하는 페이지를 따로 만듭니다. 첫 화면에 가격 기준, 대상, 문의 방법을 적습니다.",
+          "광고 문구 쓰기: 제목은 50자, 설명은 100자까지입니다. 이미지는 정사각형 1200×1200픽셀을 준비합니다.",
+          "전환 측정 달기: OpenAI 픽셀이나 전환 API로 문의와 구매를 기록합니다. 이것 없이는 효과를 알 수 없습니다.",
+          "2주 뒤 판단: 클릭 수보다 문의 한 건에 든 비용을 봅니다. 구글 광고와 같은 기준으로 비교합니다.",
+        ] },
+        { type: "h2", content: "한국 병원은 대신 무엇을 해야 하나요?" },
+        { type: "p", content: "광고가 막혀 있어도 답변에 나오는 길은 열려 있습니다. ChatGPT는 웹을 검색해 답하고, 이 부분은 광고와 별개입니다. 진료 과목, 위치, 진료 시간, 의료진, 주차를 홈페이지에 글자로 정확히 적고, robots.txt에서 OAI-SearchBot을 막지 않았는지 확인하세요. 돈이 드는 광고는 네이버 플레이스 광고와 파워링크처럼 의료광고 기준이 정리된 곳에서 하는 편이 안전합니다." },
+        { type: "tip", content: "\"병원도 ChatGPT 광고에 올려 드립니다\"라는 제안을 받으면 어느 업종으로 등록하는지 물어보세요. 업종을 속여 올리면 광고가 거절되거나 계정이 정지될 수 있고, 의료법상 광고 책임은 병원에 남습니다." },
+        { type: "h2", content: "어떤 업체에 잘 맞나요?" },
+        { type: "p", content: "사람들이 비교하며 길게 묻는 상품에 맞습니다. 예를 들면 업무용 소프트웨어, 미국에 물건을 파는 한국 브랜드의 온라인 쇼핑몰, 교육 서비스입니다. 반대로 동네 손님만 받는 가게라면 지도와 검색 광고가 먼저입니다. 이미 구글 광고에서 문의가 꾸준히 나오고 있다면, 그 예산의 일부로 한 달 시험해 보는 정도가 알맞습니다." },
+        { type: "cta", content: "우리 업종이 ChatGPT 광고가 되는지, 아니면 답변에 나오게 하는 쪽이 나은지 궁금하신가요? ZOE LUMOS가 정책 확인부터 랜딩 페이지와 전환 측정까지 봐 드립니다. 첫 상담은 무료입니다." },
+      ],
+      en: [
+        { type: "intro", content: "Businesses in the US and Korea can buy ChatGPT ads themselves, starting at $25 or 25,000 KRW a day. Ads appear below the answer and do not change what ChatGPT says. The catch is the category rules: clinics, dentists and dermatologists in Korea cannot advertise right now. This article is based on OpenAI's own documents as read on December 26, 2026." },
+        { type: "stats", content: "ChatGPT ads as of December 2026", items: [
+          "$25|Minimum per day|USD accounts, per campaign",
+          "25,000 KRW|Minimum per day|KRW accounts, per campaign",
+          "$3–5|Suggested first bid|maximum per click",
+          "89|Countries with self-service|including the US and Korea",
+        ] },
+        { type: "h2", content: "Who sees ChatGPT ads?" },
+        { type: "p", content: "People on the Free and Go plans may see them. Plus, Pro, Business, Enterprise and Edu accounts do not show ads, and neither do accounts identified as under 18. Ads sit below the response. OpenAI picks them by looking at the topic and intent of the current conversation, the ad copy and the landing page." },
+        { type: "p", content: "Advertisers cannot read conversations. OpenAI says it does not share chats with advertisers and does not place ads near sensitive topics such as personal health, mental health or politics." },
+        { type: "h2", content: "How is the price decided?" },
+        { type: "p", content: "You set a daily budget and bid in an auction, with views, clicks or conversions as the goal. The daily budget is a weekly average, so a single day can cost up to twice the amount you set. A full week will not exceed seven times the daily budget." },
+        { type: "p", content: "At $25 a day and $3 to $5 per click, you get about 5 to 8 clicks a day. Over a month that is roughly $750 for 150 to 250 clicks. Work out how many inquiries you need from that number before you start. For a shop with a small average sale, it may not add up." },
+        { type: "h2", content: "Which categories are not accepted outside the US?" },
+        { type: "ul", content: "These are the items people ask about most, taken from OpenAI's category table for all other countries.", items: [
+          "Hospitals and urgent care, medical procedures, medical testing and diagnosis",
+          "Minimally invasive cosmetic procedures such as Botox",
+          "Telehealth, online pharmacies and prescription medicines",
+          "Dietary supplements",
+          "Health insurance",
+          "Legal services",
+        ] },
+        { type: "p", content: "Health software sold to providers, such as a booking system for clinics, is on the allowed list. Accepted categories still go through account and ad review. The policy changes often, so read the original again just before you launch." },
+        { type: "h2", content: "Can a clinic in the US advertise?" },
+        { type: "p", content: "Some can. OpenAI's policy says it may allow ads from approved health advertisers in the US, case by case, for categories that include dental services, minimally invasive cosmetic procedures, and hospitals and urgent care. It may ask for proof of licensure or compliance. OpenAI is not taking applications in some categories, so confirm that your specialty is open before you spend money on creative." },
+        { type: "h2", content: "How to start" },
+        { type: "ul", content: "", items: [
+          "Check eligibility: accounts are for businesses, including sole proprietors, and the business that pays must be based in a supported country.",
+          "Open the account: in Ads Manager (ads.openai.com), complete the business and identity checks.",
+          "Prepare a landing page: one page that answers one question, with price basis, who it is for and how to contact you on the first screen.",
+          "Write the ad: up to 50 characters for the headline and 100 for the description. Prepare a square image, 1200 × 1200 pixels.",
+          "Add conversion tracking: use the OpenAI Pixel or the Conversions API. Without it you cannot judge the result.",
+          "Decide after two weeks: look at cost per inquiry, not clicks, and compare it with Google Ads on the same basis.",
+        ] },
+        { type: "h2", content: "What should clinics in Korea do instead?" },
+        { type: "p", content: "Appearing in the answer is still open to you. ChatGPT searches the web to reply, and that part is separate from ads. Write your specialties, address, hours, doctors and parking as plain text on your site, and make sure robots.txt does not block OAI-SearchBot. For paid promotion, Naver Place ads and Naver search ads are safer because the medical advertising rules there are already established." },
+        { type: "tip", content: "If someone offers to put your clinic on ChatGPT ads, ask which category they will register. A false category can get the ad rejected or the account suspended, and the clinic remains responsible under medical advertising law." },
+        { type: "h2", content: "Who is it a good fit for?" },
+        { type: "p", content: "Products people compare and ask long questions about: business software, a Korean brand's online store for US customers, or education services. A shop that depends on neighborhood customers should put maps and search ads first. If Google Ads already brings steady inquiries, a one-month test with part of that budget is a sensible size." },
+        { type: "cta", content: "Not sure whether your category is allowed, or whether you should work on being mentioned in answers instead? ZOE LUMOS checks the policy, the landing page and the tracking with you. The first consultation is free, in English or Korean." },
+      ],
+    },
+  },
+  {
+    slug: "kakaotalk-business-channel-cost-documents-2026",
+    date: "2026-12-26",
+    updatedDate: "2026-12-26",
+    readTime: 7,
+    category: { en: "Marketing", ko: "마케팅" },
+    title: {
+      en: "KakaoTalk Business Channel in 2026: Cost, Documents and Review Time",
+      ko: "카카오톡 비즈니스 채널 만들기 2026: 비용, 서류, 심사 기간 (병원 · 사업자용)",
+    },
+    metaDescription: {
+      en: "A KakaoTalk Channel is free to open. Messages cost 15 or 20 KRW each. Which documents a business, clinic or US company needs for the business badge, and how long review takes.",
+      ko: "카카오톡 채널 개설은 무료이고, 단체 메시지는 건당 15~20원입니다. 비즈니스 채널 전환 서류, 심사 기간, 병원 인허가 서류, 미국 사업자 신청 방법을 카카오 공식 안내로 정리했습니다.",
+    },
+    author: "Steve Song",
+    image: "/blog/kakaotalk-business-channel-cost-documents-2026.jpg",
+    sources: [
+      { label: { en: "Kakao Business Guide: Creating a channel (Korean)", ko: "카카오비즈니스 가이드: 채널 만들기" }, url: "https://kakaobusiness.gitbook.io/main/channel/start" },
+      { label: { en: "Kakao Business Guide: Messages and prices (Korean)", ko: "카카오비즈니스 가이드: 메시지와 비용" }, url: "https://kakaobusiness.gitbook.io/main/channel/run/message" },
+      { label: { en: "Kakao Help: Applying for a business channel (Korean)", ko: "카카오 고객센터: 비즈니스 채널 신청은 어떻게 해야 하나요?" }, url: "https://cs.kakao.com/helps_html/1073211888" },
+      { label: { en: "Kakao Business Guide: Documents for US businesses (Korean)", ko: "카카오비즈니스 가이드: 미국 사업자 제출 서류" }, url: "https://kakaobusiness.gitbook.io/global/channel/createchannel/licenses" },
+      { label: { en: "Kakao Business Guide: AlimTalk (Korean)", ko: "카카오비즈니스 가이드: 알림톡" }, url: "https://kakaobusiness.gitbook.io/main/ad/infotalk" },
+    ],
+    faq: [
+      {
+        q: { en: "How much does a KakaoTalk business channel cost?", ko: "카카오톡 비즈니스 채널 비용은 얼마인가요?" },
+        a: {
+          en: "Opening a channel is free. You pay when you send messages to your channel friends: 15 KRW per message to everyone and 20 KRW when you target by group, gender or age, before VAT.",
+          ko: "채널을 만드는 것은 무료입니다. 채널 친구에게 단체 메시지를 보낼 때 비용이 듭니다. 전체 발송은 건당 15원, 그룹이나 성별, 연령을 골라 보내면 건당 20원이고 부가세는 따로입니다.",
+        },
+      },
+      {
+        q: { en: "How long does the business channel review take?", ko: "비즈니스 채널 심사는 며칠 걸리나요?" },
+        a: {
+          en: "Kakao says 3 to 5 business days. It takes longer if the documents do not match the information you entered, because a rejected application has to be corrected and submitted again.",
+          ko: "카카오는 영업일 기준 3~5일로 안내합니다. 서류와 입력한 정보가 다르면 반려되고, 고쳐서 다시 신청해야 하므로 그만큼 늦어집니다.",
+        },
+      },
+      {
+        q: { en: "Can a US business open a KakaoTalk business channel?", ko: "미국 사업자도 비즈니스 채널로 전환할 수 있나요?" },
+        a: {
+          en: "Yes. Among overseas businesses Kakao currently supports the US. Open a regular channel first, then apply through Kakao's inquiry form with a copy of the applicant's passport and the business registration.",
+          ko: "네. 해외 사업자 가운데 미국만 지원합니다. 먼저 일반 채널을 만든 뒤 카카오 문의 양식으로 신청하고, 신청자 여권 사본과 사업자등록증을 냅니다.",
+        },
+      },
+    ],
+    sections: {
+      ko: [
+        { type: "intro", content: "카카오톡 채널은 무료로 만들 수 있습니다. 돈이 드는 것은 채널 친구에게 보내는 단체 메시지이고, 건당 15원 또는 20원입니다. 비즈니스 채널로 바꾸려면 사업자 서류를 내고 영업일 기준 3~5일 심사를 받습니다. 병원처럼 인허가가 필요한 업종은 서류가 하나 더 있습니다." },
+        { type: "stats", content: "2026년 12월 카카오 공식 안내 기준 (부가세 별도)", items: [
+          "0원|채널 개설|일반 채널, 비즈니스 채널 모두",
+          "15원|전체 발송 메시지|건당",
+          "20원|타겟 발송 메시지|그룹 · 성별 · 연령 선택",
+          "3~5일|비즈니스 채널 심사|영업일 기준",
+        ] },
+        { type: "h2", content: "일반 채널과 비즈니스 채널은 무엇이 다른가요?" },
+        { type: "p", content: "사업자등록번호가 없어도 일반 채널은 만들 수 있습니다. 대신 일반 채널에는 사업자 정보가 확인되지 않은 채널이라는 주의 문구가 보입니다. 손님 입장에서는 사칭 채널과 구분하기 어렵습니다. 심사를 통과해 비즈니스 채널이 되면 이 문제가 사라집니다. 상담을 받을 계획이라면 전환하는 편이 좋습니다." },
+        { type: "h2", content: "만드는 순서" },
+        { type: "ul", content: "", items: [
+          "카카오비즈니스 파트너센터에 카카오계정으로 로그인하고 통합 회원으로 가입합니다. 해외 전화번호도 국가번호를 골라 등록할 수 있습니다.",
+          "새 비즈니스 만들기를 눌러 사업자등록번호를 넣습니다. 번호가 없으면 나중에 할게요를 고릅니다.",
+          "채널 이름, 프로필 사진(640×640픽셀), 검색용 아이디, 소개를 입력합니다.",
+          "비즈니스 채널 심사 서류를 올립니다.",
+          "만든 뒤 채널 공개하기와 검색 허용하기를 켭니다. 켜지 않으면 손님이 찾을 수 없습니다.",
+          "웰컴 메시지를 우리 말로 바꿉니다. 채널을 추가한 손님이 가장 먼저 보는 글입니다.",
+        ] },
+        { type: "h2", content: "비즈니스 채널 심사 서류" },
+        { type: "ul", content: "신청하는 사람이 누구인지에 따라 다릅니다.", items: [
+          "개인사업자 대표: 본인 명의 카카오톡으로 받는 전자증명서",
+          "법인 대표: 사업자등록증 파일과 대표자 휴대폰 본인인증",
+          "직원: 사업자등록증 파일과 본인 명의 카카오톡 전자증명서",
+          "대행사: 광고주와 대행사의 사업자등록증, 업무 대행 계약서 또는 위임장",
+        ] },
+        { type: "p", content: "파일은 jpg, png, pdf로 하나에 10MB까지 올립니다. 주민등록번호 같은 개인정보는 가리고 내야 합니다. 채널 이름이 사업자등록증의 상호와 다르면 이유를 적는 칸이 있습니다. 간판 사진이나 홈페이지 주소를 같이 내면 설명이 쉬워집니다." },
+        { type: "h2", content: "병원과 치과는 무엇을 더 내나요?" },
+        { type: "p", content: "의료 서비스는 인허가 서류가 필요한 업종으로 안내되어 있습니다. 의료기관 개설신고증이나 허가증을 준비하세요. 메시지를 보낼 때도 기준이 있습니다. 카카오는 의료법을 어기는 메시지는 보낼 수 없고, 법에서 사전심의를 받도록 정한 광고는 심의받은 내용 그대로 보내야 한다고 안내합니다. 할인 이벤트를 보내기 전에 심의 대상인지 먼저 확인하세요." },
+        { type: "h2", content: "메시지 비용은 한 달에 얼마나 될까요?" },
+        { type: "p", content: "채널 친구가 1,000명이고 한 달에 두 번 전체 발송을 한다면 1,000명 × 2회 × 15원으로 30,000원입니다. 부가세를 더하면 33,000원입니다. 같은 조건으로 연령이나 성별을 골라 보내면 건당 20원이라 40,000원, 부가세 포함 44,000원입니다. 손님이 먼저 보낸 1:1 채팅에 답하는 데는 이 메시지 비용이 들지 않습니다." },
+        { type: "p", content: "광고성 메시지는 밤 9시부터 다음 날 아침 8시까지 보내는 데 제한이 있습니다. 광고 표시와 수신 거부 방법도 들어가야 합니다. 파트너센터에서 광고성 메시지로 체크하면 이 표시는 자동으로 붙습니다." },
+        { type: "h2", content: "알림톡과는 무엇이 다른가요?" },
+        { type: "p", content: "알림톡은 예약 확인, 결제 완료, 배송 안내처럼 손님이 꼭 알아야 하는 정보만 보낼 수 있습니다. 채널을 추가하지 않은 손님에게도 전화번호로 갑니다. 대신 카카오가 미리 승인한 문구만 쓸 수 있고 할인이나 이벤트 소식은 넣을 수 없습니다. 보통 발송 대행 업체를 통해 쓰고 단가는 업체마다 다릅니다. 병원이라면 예약 확인은 알림톡, 휴진 안내와 새 소식은 채널 메시지로 나누면 됩니다." },
+        { type: "h2", content: "미국 사업자는 어떻게 신청하나요?" },
+        { type: "p", content: "사업자등록번호가 한국 것이 아니면 일반 채널을 먼저 만듭니다. 그다음 카카오 문의 양식에서 해외 비즈니스 채널 전환을 고르고 서류를 냅니다. 대표가 신청하면 여권 사본과 사업자등록증, 직원이 신청하면 재직 증명서가 추가됩니다. 미국 의료기관은 주 의료기관 면허나 NPI 번호 같은 서류를 요구받을 수 있습니다." },
+        { type: "tip", content: "채널은 대행사 계정이 아니라 우리 회사 카카오계정으로 만드세요. 대행사는 매니저로 초대하면 됩니다. 심사 신청은 채널을 만든 마스터 계정만 할 수 있어서, 나중에 대행사를 바꿀 때 문제가 됩니다." },
+        { type: "h2", content: "만든 다음이 더 중요합니다" },
+        { type: "p", content: "채널을 열어 두고 답을 늦게 하면 없는 것보다 못합니다. 상담 가능 시간을 채널과 홈페이지에 똑같이 적고, 시간 외에는 자동 응답으로 언제 답하는지 알려 주세요. 홈페이지에는 상담 버튼을 달아 바로 대화가 열리게 하고, 버튼 클릭을 GA4에 기록하면 채널에서 문의가 얼마나 나오는지 볼 수 있습니다." },
+        { type: "cta", content: "채널 개설, 심사 서류, 홈페이지 상담 버튼, 클릭 측정까지 한 번에 준비하고 싶으신가요? ZOE LUMOS가 한국과 미국 사업자 모두 도와드립니다. 첫 상담은 무료입니다." },
+      ],
+      en: [
+        { type: "intro", content: "A KakaoTalk Channel is free to open. What costs money is sending messages to your channel friends, at 15 or 20 KRW each. To become a verified business channel you submit business documents and wait 3 to 5 business days. Clinics and other licensed businesses need one more document, and US companies can apply too." },
+        { type: "stats", content: "Kakao's published figures, December 2026 (before VAT)", items: [
+          "Free|Opening a channel|regular or business",
+          "15 KRW|Message to all friends|each",
+          "20 KRW|Targeted message|by group, gender or age",
+          "3–5 days|Business channel review|business days",
+        ] },
+        { type: "h2", content: "Regular channel or business channel?" },
+        { type: "p", content: "Anyone can open a regular channel, even without a business number. The drawback is a notice saying that the business information has not been verified, which makes it hard for customers to tell you apart from an impostor. After review, a business channel no longer has that problem. If you plan to answer customers there, apply for it." },
+        { type: "h2", content: "Steps to open one" },
+        { type: "ul", content: "", items: [
+          "Log in to the Kakao Business Partner Center with a Kakao Account and join as a business member. Overseas phone numbers are accepted; choose your country code.",
+          "Create a new business and enter your Korean business number, or choose to add it later.",
+          "Enter the channel name, a 640 × 640 profile image, a search ID and a short introduction.",
+          "Upload the documents for the business channel review.",
+          "Turn on both settings, public channel and allow search. Until you do, customers cannot find you.",
+          "Rewrite the welcome message. It is the first thing a new friend reads.",
+        ] },
+        { type: "h2", content: "Documents for businesses in Korea" },
+        { type: "ul", content: "They depend on who applies.", items: [
+          "Sole proprietor: an electronic certificate issued through the owner's own KakaoTalk",
+          "Company representative: the business registration file and identity verification on the representative's phone",
+          "Employee: the business registration file and an electronic certificate through their own KakaoTalk",
+          "Agency: business registrations of both client and agency, plus the service contract or a letter of authorization",
+        ] },
+        { type: "p", content: "Files can be JPG, PNG or PDF, up to 10 MB each. Personal data such as resident registration numbers must be covered. If the channel name differs from the registered company name, there is a field to explain why. A photo of your sign or your website address helps." },
+        { type: "h2", content: "What clinics need to add" },
+        { type: "p", content: "Medical services are listed as a licensed category, so prepare the certificate that shows your clinic is registered or permitted. The rules also cover what you send. Kakao does not allow messages that break Korean medical law, and advertising that requires prior review must be sent exactly as it was approved. Check that before you announce a discount." },
+        { type: "h2", content: "What will messages cost per month?" },
+        { type: "p", content: "With 1,000 channel friends and two messages a month to everyone, the cost is 1,000 × 2 × 15 KRW, or 30,000 KRW before VAT. Choosing age or gender raises the rate to 20 KRW, which makes 40,000 KRW. Replying to a one-to-one chat that a customer started does not use these paid messages." },
+        { type: "p", content: "Promotional messages are restricted between 9 p.m. and 8 a.m. Korean time, and they must carry an advertising label and a way to opt out. If you mark the message as promotional in the Partner Center, the label is added for you." },
+        { type: "h2", content: "How is AlimTalk different?" },
+        { type: "p", content: "AlimTalk is for information the customer must have, such as a booking confirmation, a payment receipt or a delivery update. It goes to a phone number even if the person has not added your channel. Only wording that Kakao approved in advance can be sent, and discounts or events are not allowed. It is usually sent through a messaging provider, and prices differ by provider. A clinic could use AlimTalk for booking confirmations and channel messages for closures and news." },
+        { type: "h2", content: "How does a US business apply?" },
+        { type: "p", content: "Without a Korean business number, open a regular channel first. Then use Kakao's inquiry form, choose the overseas business channel category and send your documents. An owner needs a passport copy and the business registration. An employee also needs proof of employment. US medical facilities may be asked for a state facility license or an NPI number." },
+        { type: "tip", content: "Open the channel with your company's own Kakao Account, not your agency's. Invite the agency as a manager. Only the master account that owns the channel can apply for the review, and this becomes a problem when you change agencies." },
+        { type: "h2", content: "After it is open" },
+        { type: "p", content: "A channel that nobody answers is worse than none. Show the same reply hours on the channel and on your website, and use an automatic reply outside those hours that says when you will answer. Put a chat button on your site and record the clicks in GA4, so you can see how many inquiries the channel brings." },
+        { type: "cta", content: "Would you like the channel, the review documents, the website button and click tracking set up together? ZOE LUMOS works with businesses in Korea and the US. The first consultation is free." },
+      ],
+    },
+  },
+  {
+    slug: "kakaotalk-second-account-one-phone-2026",
+    date: "2026-12-26",
+    updatedDate: "2026-12-26",
+    readTime: 6,
+    category: { en: "Guide", ko: "가이드" },
+    title: {
+      en: "Can You Have Two KakaoTalk Accounts on One Phone? The 2026 Rules",
+      ko: "카카오톡 부계정 만들기 2026: 번호 하나로 될까? 갤럭시 · 아이폰 · 공기계 정리",
+    },
+    metaDescription: {
+      en: "Two KakaoTalk accounts need two phone numbers. What happens if you reuse one number, how Galaxy Dual Messenger works, and when a multi-profile or a channel is the better answer.",
+      ko: "카카오톡 부계정은 번호가 하나 더 있어야 합니다. 같은 번호로 만들면 생기는 일, 갤럭시 듀얼 메신저, 공기계, 멀티프로필과 채널로 대신하는 방법을 카카오 안내로 정리했습니다.",
+    },
+    author: "Steve Song",
+    image: "/blog/kakaotalk-second-account-one-phone-2026.jpg",
+    sources: [
+      { label: { en: "Kakao Help: Another KakaoTalk is registered with the same number (Korean)", ko: "카카오 고객센터: 같은 전화번호로 가입된 카카오톡이 있다고 보여요" }, url: "https://cs.kakao.com/helps_html/1073209535" },
+      { label: { en: "Kakao Help: How many Kakao Accounts one number can verify (Korean)", ko: "카카오 고객센터: SMS 인증을 받으려는데 이미 가입한 번호라고 나와요" }, url: "https://cs.kakao.com/helps_html/1073209964" },
+      { label: { en: "Kakao Help: Creating a multi-profile (Korean)", ko: "카카오 고객센터: 멀티프로필은 어떻게 만들 수 있나요?" }, url: "https://cs.kakao.com/helps_html/1073209581" },
+      { label: { en: "Kakao Help: Buying or selling accounts (Korean)", ko: "카카오 고객센터: 카카오계정을 팔거나 구매해도 되나요?" }, url: "https://cs.kakao.com/helps_html/1073210152" },
+      { label: { en: "Samsung: How to activate Dual Messenger", ko: "삼성전자: 듀얼 메신저 켜는 방법 (영문)" }, url: "https://www.samsung.com/in/support/mobile-devices/how-to-activate-dual-messenger-feature/" },
+    ],
+    faq: [
+      {
+        q: { en: "Can I make a second KakaoTalk account with the same phone number?", ko: "같은 번호로 카카오톡 부계정을 만들 수 있나요?" },
+        a: {
+          en: "You can create another Kakao Account, but only one KakaoTalk can stay verified on a number. The earlier KakaoTalk loses its verification, and it is closed if you do not verify it again within 14 days.",
+          ko: "카카오계정은 더 만들 수 있지만, 한 번호로 인증된 카카오톡은 하나만 유지됩니다. 새 계정으로 로그인하면 먼저 쓰던 카카오톡의 인증이 끊기고, 14일 안에 다시 인증하지 않으면 탈퇴 처리됩니다.",
+        },
+      },
+      {
+        q: { en: "Can I run two KakaoTalk accounts on an iPhone?", ko: "아이폰 하나로 카카오톡 두 개를 쓸 수 있나요?" },
+        a: {
+          en: "The usual answer is a second device. Samsung's Dual Messenger, which installs a second copy of an app, is a Galaxy feature. On an iPhone, a multi-profile covers most cases without a second account.",
+          ko: "보통은 기기가 하나 더 필요합니다. 앱을 하나 더 설치해 주는 듀얼 메신저는 삼성 갤럭시 기능입니다. 아이폰에서는 부계정 없이 멀티프로필로 해결되는 경우가 많습니다.",
+        },
+      },
+      {
+        q: { en: "How many multi-profiles can I create?", ko: "멀티프로필은 몇 개까지 되나요?" },
+        a: {
+          en: "Up to three, in addition to your main profile. You choose which friends see which profile. The account and phone number stay the same.",
+          ko: "기본 프로필 말고 3개까지 만들 수 있습니다. 친구마다 어떤 프로필을 보여 줄지 고를 수 있고, 계정과 전화번호는 그대로입니다.",
+        },
+      },
+    ],
+    sections: {
+      ko: [
+        { type: "intro", content: "카카오톡 부계정을 따로 쓰려면 문자를 받을 수 있는 번호가 하나 더 있어야 합니다. 번호 하나로는 카카오톡 하나만 유지됩니다. 프로필만 다르게 보이고 싶다면 부계정보다 멀티프로필이 빠르고, 손님 응대용이라면 카카오톡 채널이 맞습니다." },
+        { type: "h2", content: "번호 하나로 부계정을 만들면 어떻게 되나요?" },
+        { type: "p", content: "헷갈리기 쉬운 부분입니다. 카카오계정과 카카오톡은 규칙이 다릅니다. 카카오계정은 로그인 아이디라서 번호 하나로 모두 5개까지 만들 수 있습니다. 같은 번호로는 하루 1회, 한 달 2회까지만 인증됩니다." },
+        { type: "p", content: "카카오톡은 다릅니다. 같은 번호로 다른 계정에 로그인하면 먼저 쓰던 카카오톡에 \"같은 전화번호로 가입된 카카오톡이 있습니다\"라는 화면이 뜹니다. 그 화면을 본 날부터 14일 안에 다시 인증하지 않으면 예전 카카오톡은 탈퇴되고 정보도 남지 않습니다. 시험 삼아 만들었다가 본계정을 잃을 수 있습니다." },
+        { type: "h2", content: "나에게 맞는 방법은?" },
+        { type: "ul", content: "왜 두 개가 필요한지부터 정하면 방법이 쉽게 나옵니다.", items: [
+          "직장 사람에게 다른 사진과 이름을 보이고 싶다: 멀티프로필. 번호가 더 필요 없습니다.",
+          "손님 문의를 개인 카톡과 나누고 싶다: 카카오톡 채널. 무료이고 직원과 함께 답할 수 있습니다.",
+          "완전히 다른 사람으로 보이는 계정이 필요하다: 번호를 하나 더 개통하고 두 번째 카카오톡을 만듭니다.",
+          "부모님이나 아이 계정이다: 부계정이 아니라 그 사람의 번호로 새로 가입합니다.",
+        ] },
+        { type: "h2", content: "멀티프로필 만드는 방법" },
+        { type: "p", content: "카카오톡 친구 탭 오른쪽 위의 설정에서 멀티프로필, 멀티프로필 만들기를 누릅니다. 3개까지 만들 수 있습니다. 만든 뒤 친구관리에서 이 프로필을 볼 친구를 고릅니다. 고르지 않은 친구에게는 기본프로필이 보입니다. 친구를 새로 추가할 때 바로 정할 수도 있습니다." },
+        { type: "h2", content: "갤럭시에서 카카오톡을 두 개 쓰는 방법" },
+        { type: "p", content: "갤럭시에는 듀얼 메신저 기능이 있습니다. 설정, 유용한 기능, 듀얼 메신저로 들어가 카카오톡을 켜면 앱 아이콘이 하나 더 생깁니다. 두 번째 카카오톡에는 두 번째 번호로 가입합니다. 듀얼 메신저는 앱만 하나 더 깔아 줄 뿐이고, 번호는 만들어 주지 않습니다. 기종과 소프트웨어 버전에 따라 메뉴 이름이 조금 다를 수 있습니다." },
+        { type: "h2", content: "두 번째 번호는 어떻게 만드나요?" },
+        { type: "p", content: "통신사에서 정식으로 개통하고 문자나 전화를 받을 수 있는 번호여야 합니다. eSIM으로 회선을 하나 더 개통하거나 통신사의 번호 추가 서비스를 쓰는 방법이 있습니다. 신청 전에 통신사에 두 가지를 물어보세요. 그 번호로 인증 문자가 오는지, 서비스를 해지하면 번호가 바로 없어지는지입니다. 번호가 없어지면 재인증 요청이 왔을 때 계정을 되찾기 어렵습니다." },
+        { type: "h2", content: "공기계로 부계정을 만들 수 있나요?" },
+        { type: "p", content: "와이파이만 연결된 공기계는 번호가 없어서 인증 문자를 받지 못합니다. 문자를 받을 수 있는 다른 번호가 따로 있어야 합니다. 이때 지금 쓰는 본계정 번호를 넣으면 위에서 설명한 것처럼 본계정 인증이 끊깁니다." },
+        { type: "h2", content: "하지 말아야 할 것 3가지" },
+        { type: "ul", content: "", items: [
+          "계정 사기: 카카오는 계정 판매, 구매, 양도를 금지합니다. 돈을 냈어도 소유권을 인정받지 못하고 언제든 제한될 수 있습니다.",
+          "인증번호 알려 주기: 대신 만들어 주겠다는 사람에게 인증번호를 보내면 계정을 넘기는 것과 같습니다.",
+          "탈퇴와 가입 반복: 여러 번 되풀이하면 가입이 제한될 수 있습니다.",
+        ] },
+        { type: "tip", content: "본계정부터 지키세요. 부계정을 만들기 전에 본계정의 이메일과 비밀번호를 확인하고 대화를 백업해 두세요. 다만 카카오톡이 탈퇴 처리되면 백업해 둔 대화도 복원할 수 없습니다. 본계정이 끊겼다는 화면이 보이면 미루지 말고 바로 다시 인증하세요." },
+        { type: "h2", content: "가게나 병원이라면 채널이 나은 이유" },
+        { type: "p", content: "부계정으로 손님을 받으면 그 휴대폰을 가진 사람만 답할 수 있습니다. 직원이 그만두면 그동안의 대화도 그 휴대폰에만 남습니다. 채널은 카카오계정 하나로 10개까지 만들 수 있고, 관리자를 여러 명 초대할 수 있습니다. 서류 심사를 거치면 비즈니스 채널 표시도 받습니다." },
+        { type: "cta", content: "개인 카톡으로 손님 문의를 받고 계신가요? ZOE LUMOS가 카카오톡 채널을 만들고 홈페이지 상담 버튼까지 연결해 드립니다. 첫 상담은 무료입니다." },
+      ],
+      en: [
+        { type: "intro", content: "You can have two KakaoTalk accounts, but you need two phone numbers. One number keeps only one KakaoTalk verified. If you just want to look different to different people, a multi-profile is faster. If the second account is for customers, use a KakaoTalk Channel instead." },
+        { type: "h2", content: "What happens if I use the same number twice?" },
+        { type: "p", content: "Kakao Accounts and KakaoTalk follow different rules, which causes most of the confusion. A Kakao Account is a login ID. One phone number can create up to five of them, with one verification a day and two a month." },
+        { type: "p", content: "KakaoTalk itself is stricter. When you log in to KakaoTalk with another account on the same number, the first KakaoTalk shows a message that another KakaoTalk is registered with that number. If you do not verify the first one again within 14 days of seeing it, it is closed and its data is not kept. A quick test can cost you your main account." },
+        { type: "h2", content: "Which option fits you?" },
+        { type: "ul", content: "Start with the reason you want two.", items: [
+          "A different photo and name for coworkers: multi-profile. No extra number needed.",
+          "Keeping customer messages apart from personal chats: KakaoTalk Channel. It is free and staff can share it.",
+          "A completely separate identity: open a second phone line and sign up again.",
+          "An account for a parent or child: that is not a second account. Sign up with that person's own number.",
+        ] },
+        { type: "h2", content: "How to create a multi-profile" },
+        { type: "p", content: "Open the Friends tab, tap Settings at the top right, choose Multi-profile, then create one. You can have up to three. In the profile's friend list, pick who should see it. Everyone else sees your main profile. You can also choose a profile when you add a new friend." },
+        { type: "h2", content: "Two KakaoTalk apps on a Galaxy phone" },
+        { type: "p", content: "Samsung phones have Dual Messenger. Go to Settings, Advanced features, Dual Messenger and turn on KakaoTalk. A second icon appears. Sign up in it with your second number. Dual Messenger installs another copy of the app, but it does not give you a phone number. Menu names vary slightly by model and software version." },
+        { type: "h2", content: "Where does the second number come from?" },
+        { type: "p", content: "Kakao asks for a number opened with a carrier that can receive texts or calls. An eSIM line is the simplest way to add one to the phone you have. Before you order, ask the carrier whether verification texts arrive on that line and what happens to the number if you cancel. If the number is gone when KakaoTalk asks you to verify again, getting the account back is hard." },
+        { type: "h2", content: "Can I use an old phone on Wi-Fi?" },
+        { type: "p", content: "Only if you have another active number for the code. A Wi-Fi-only phone has no number of its own. If you enter the number of your main account, your main KakaoTalk loses its verification as described above." },
+        { type: "h2", content: "Three things to avoid" },
+        { type: "ul", content: "", items: [
+          "Buying an account: Kakao bans selling, buying and handing over accounts. Paying does not make it yours, and it can be restricted at any time.",
+          "Sharing a verification code: sending a code to someone who offers to set it up for you is the same as giving them the account.",
+          "Closing and reopening accounts: repeating this can limit future sign-ups.",
+        ] },
+        { type: "tip", content: "Protect the main account first. Check its email and password and back up your chats before you create another one. A backup does not help once an account is closed, so if the main app says its verification ended, verify it again right away." },
+        { type: "h2", content: "Why businesses should use a channel" },
+        { type: "p", content: "With a second personal account, only the person holding that phone can answer, and the conversations leave with them. One Kakao Account can open up to ten channels, and you can invite other managers. After a document review the channel also gets the business badge." },
+        { type: "cta", content: "Are customers writing to your personal KakaoTalk? ZOE LUMOS sets up a KakaoTalk Channel and connects it to your website. The first consultation is free, in English or Korean." },
+      ],
+    },
+  },
+  {
+    slug: "kakaotalk-foreigner-registration-number-verification-2026",
+    date: "2026-12-26",
+    updatedDate: "2026-12-26",
+    readTime: 6,
+    category: { en: "Guide", ko: "가이드" },
+    title: {
+      en: "KakaoTalk Foreigner Registration Number: What It Is and When You Need It (2026)",
+      ko: "카카오톡 외국인 가입과 본인인증 2026: 외국인등록번호가 필요할 때와 아닐 때",
+    },
+    metaDescription: {
+      en: "Foreigners can chat on KakaoTalk without a foreigner registration number. It matters only for identity checks in Korea. Who has one, what the check requires, and why it fails.",
+      ko: "외국인도 외국인등록번호 없이 카카오톡에 가입해 대화할 수 있습니다. 본인인증이 필요한 기능은 조건이 다릅니다. 필요한 때, 준비물, 자꾸 실패하는 이유를 공식 안내로 정리했습니다.",
+    },
+    author: "Steve Song",
+    image: "/blog/kakaotalk-foreigner-registration-number-verification-2026.jpg",
+    sources: [
+      { label: { en: "Korea Immigration Service: Residence card (Korean)", ko: "출입국·외국인정책본부: 외국인 등록증" }, url: "https://www.immigration.go.kr/bbs/moj/93/559234/artclView.do" },
+      { label: { en: "Kakao Help: Can foreigners living in Korea use the certificate? (Korean)", ko: "카카오 고객센터: 국내 거주 외국인도 인증서를 이용할 수 있나요?" }, url: "https://cs.kakao.com/helps_html/1073200123" },
+      { label: { en: "Kakao Help: Identity verification keeps failing (Korean)", ko: "카카오 고객센터: 본인인증에 계속 실패해요" }, url: "https://cs.kakao.com/helps_html/1073185481" },
+      { label: { en: "Kakao Help: Identity verification on a prepaid phone (Korean)", ko: "카카오 고객센터: 선불폰을 사용 중인데 본인인증을 받을 수 없나요?" }, url: "https://cs.kakao.com/helps_html/1073207231" },
+      { label: { en: "Kakao Help: Limit on verified accounts per person (Korean)", ko: "카카오 고객센터: 본인확인 개수 제한에 걸렸어요" }, url: "https://cs.kakao.com/helps_html/1073195157" },
+    ],
+    faq: [
+      {
+        q: { en: "Can foreigners use KakaoTalk?", ko: "외국인도 카카오톡을 쓸 수 있나요?" },
+        a: {
+          en: "Yes. Choose your country, verify a mobile number that can receive a text or a call, and you can chat. A Korean number and a foreigner registration number are not required for that.",
+          ko: "네. 국가를 고르고 문자나 전화를 받을 수 있는 휴대폰 번호로 인증하면 대화할 수 있습니다. 여기에는 한국 번호도 외국인등록번호도 필요하지 않습니다.",
+        },
+      },
+      {
+        q: { en: "Where do I find my foreigner registration number?", ko: "외국인등록번호는 어디에 있나요?" },
+        a: {
+          en: "It is on the residence card that Korean immigration issues after you register as a foreign resident. Visitors who stay 90 days or less normally do not register, so they do not have one.",
+          ko: "외국인등록을 하면 받는 외국인등록증에 적혀 있습니다. 90일 이하로 머무는 방문객은 보통 외국인등록을 하지 않으므로 번호가 없습니다.",
+        },
+      },
+      {
+        q: { en: "Why does identity verification fail even though my details are right?", ko: "정보를 맞게 넣었는데 본인인증이 왜 실패하나요?" },
+        a: {
+          en: "Check the phone line first. Kakao says the check works only with a phone registered in your own name, and carriers restrict it on prepaid plans. Ask your carrier how your name is registered and whether your plan supports identity verification.",
+          ko: "휴대폰 명의부터 확인하세요. 카카오는 본인 명의 휴대폰으로만 인증된다고 안내하고, 선불폰은 통신사가 본인인증을 제한합니다. 통신사에 등록된 이름과 요금제의 본인인증 지원 여부를 물어보세요.",
+        },
+      },
+    ],
+    sections: {
+      ko: [
+        { type: "intro", content: "외국인도 카카오톡에 가입해 대화하는 데는 외국인등록번호가 필요 없습니다. 휴대폰 번호 인증이면 됩니다. 외국인등록번호는 카카오 인증서처럼 한국에서 법적 본인확인을 하는 기능에서 문제가 됩니다. 이때는 본인 명의로 개통한 한국 휴대폰도 있어야 합니다." },
+        { type: "h2", content: "외국인등록번호가 무엇인가요?" },
+        { type: "p", content: "외국인등록증에 적힌 번호입니다. 한국에 들어온 날부터 90일을 넘겨 머무르려는 외국인은 90일 안에 외국인등록을 해야 하고, 등록하면 공적 신분증인 외국인등록증을 받습니다. 한국인의 주민등록번호처럼 본인을 확인할 때 쓰입니다. 여행으로 잠깐 온 사람이나 해외에 사는 사람에게는 이 번호가 없는 것이 정상입니다." },
+        { type: "h2", content: "카카오톡에서 언제 필요한가요?" },
+        { type: "ul", content: "가입 인증과 본인인증은 서로 다른 절차입니다.", items: [
+          "가입, 채팅, 통화: 휴대폰 번호 인증만 합니다. 외국 번호도 됩니다.",
+          "카카오 인증서: 국내 통신사에 정상 가입되어 있어야 합니다. 계좌로 확인할 때는 국내 은행에 본인 명의 계좌가 있어야 합니다.",
+          "본인확인이 필요한 서비스: 본인 명의 휴대폰 정보로 확인합니다. 화면에서 외국인을 고르고 외국인등록증과 같은 정보를 넣습니다.",
+        ] },
+        { type: "h2", content: "본인인증 전에 준비할 것" },
+        { type: "ul", content: "", items: [
+          "외국인등록증: 이름의 철자와 띄어쓰기를 카드에 적힌 그대로 씁니다.",
+          "본인 명의 휴대폰: 회사나 배우자 이름으로 개통한 번호는 그대로는 통과하지 못합니다. 다른 사람 명의라면 통신사에서 실사용자 등록을 해야 합니다.",
+          "후불 요금제 확인: 선불폰은 통신사가 본인인증을 제한합니다. 지원하는 통신사도 있으니 가입 전에 물어보세요.",
+          "통신사에 등록된 이름: 여권 이름으로 개통했다면 외국인등록증을 받은 뒤 통신사 정보도 바꿨는지 확인합니다.",
+        ] },
+        { type: "h2", content: "자꾸 실패할 때 확인할 순서" },
+        { type: "p", content: "먼저 통신사에 등록된 이름과 생년월일이 외국인등록증과 같은지 봅니다. 띄어쓰기 하나만 달라도 맞지 않을 수 있습니다. 그다음 인증번호가 문자가 아니라 PASS 앱 알림으로 왔는지 확인합니다. 일부 통신사는 보안 때문에 PASS 앱으로 보냅니다. 둘 다 맞는데 안 되면 인증 화면 아래에 적힌 본인인증 업체에 문의합니다." },
+        { type: "p", content: "카카오계정이 여러 개라면 개수 제한도 봅니다. 한 사람 이름으로 본인확인을 할 수 있는 카카오계정은 3개까지입니다. 한번 저장된 본인확인 정보와 다른 정보로 다시 인증하면 실패합니다. 처음 인증할 때 정확한 정보로 하는 것이 중요합니다." },
+        { type: "h2", content: "해외에 사는 외국인과 교포는 어떻게 하나요?" },
+        { type: "p", content: "대화와 통화가 목적이라면 지금 쓰는 나라의 번호로 가입하면 됩니다. 자세한 순서는 전화번호 없이 카카오톡 계정 만들기 글에 있습니다. 한국 휴대폰이 필요한 본인확인은 해외 번호로 대신할 수 없습니다. 한국에 살게 되면 외국인등록, 본인 명의 휴대폰 개통, 본인인증 순서로 진행하는 것이 가장 빠릅니다." },
+        { type: "tip", content: "외국인등록번호와 인증번호는 다른 사람에게 보내지 마세요. 카카오는 인증번호를 넘기는 것도 계정 양도로 봅니다. \"대신 인증해 주겠다\"는 제안은 사기일 가능성이 큽니다." },
+        { type: "h2", content: "외국인 손님을 받는 가게와 병원이라면" },
+        { type: "p", content: "외국인 손님은 본인인증이 필요한 예약이나 결제 화면에서 자주 막힙니다. 예약 화면에 인증이 필요 없는 방법을 하나 더 두세요. 영어 문의 폼, 이메일, 카카오톡 채널 상담이면 충분합니다. 채널은 해외 번호로 가입한 사람도 말을 걸 수 있어서 외국인 환자나 손님의 첫 문의 창구로 쓰기 좋습니다." },
+        { type: "cta", content: "외국인 손님이 예약 화면에서 멈추고 있지 않은지 궁금하신가요? ZOE LUMOS가 영어 페이지와 예약 화면을 외국인 입장에서 점검해 드립니다. 첫 상담은 무료입니다." },
+      ],
+      en: [
+        { type: "intro", content: "You do not need a foreigner registration number to sign up for KakaoTalk or to chat. A mobile number that can receive a text is enough. The registration number matters when a Kakao feature has to confirm your legal identity in Korea, and those features also need a Korean phone line in your own name." },
+        { type: "h2", content: "What is a foreigner registration number?" },
+        { type: "p", content: "It is the number on the residence card issued by Korean immigration, also called an alien registration number or ARC number. Foreigners who plan to stay in Korea more than 90 days must register within 90 days of arrival, and the card they receive is an official ID. It plays the role that a resident registration number plays for Koreans. If you are a tourist or live abroad, it is normal not to have one." },
+        { type: "h2", content: "When does KakaoTalk ask for it?" },
+        { type: "ul", content: "Sign-up verification and identity verification are two separate steps.", items: [
+          "Signing up, chatting and calling: phone number only. Foreign numbers work.",
+          "Kakao certificate: you need a regular subscription with a Korean carrier. If you verify through a bank account, it must be an account in your name at a Korean bank.",
+          "Services that confirm who you are: they check a phone line registered in your name. Choose the foreigner option and enter the details exactly as they appear on your residence card.",
+        ] },
+        { type: "h2", content: "What to prepare before identity verification" },
+        { type: "ul", content: "", items: [
+          "Your residence card: copy the spelling and spacing of your name exactly.",
+          "A phone in your own name: a line opened by your employer or spouse will not pass as it is. If the line is in someone else's name, the carrier has to register you as the actual user.",
+          "A plan that supports it: carriers restrict identity verification on prepaid plans. Some offer a way to do it, so ask before you sign up.",
+          "Your carrier record: if you opened the line with a passport, check that the carrier updated your details after you received the residence card.",
+        ] },
+        { type: "h2", content: "Verification keeps failing: what to check" },
+        { type: "p", content: "First compare the name and birth date at your carrier with your residence card. A single space can cause a mismatch. Then check whether the code came as a notification in the PASS app instead of a text, because some carriers send it there for security. If both are fine, contact the verification company named at the bottom of the screen." },
+        { type: "p", content: "Also count your accounts. One person can complete identity verification on up to three Kakao Accounts. Once the information is saved, trying again with different details will fail, so enter it correctly the first time." },
+        { type: "h2", content: "What if I live outside Korea?" },
+        { type: "p", content: "For messages and calls, sign up with the number you already use. Our guide to KakaoTalk sign up without a Korean number has the steps. A foreign number cannot replace a Korean line for identity checks. If you move to Korea, the quickest order is to register as a foreign resident, open a phone line in your own name, and then verify." },
+        { type: "tip", content: "Never send your registration number or a verification code to anyone. Kakao treats handing over a code as handing over the account. An offer to verify for you is very likely a scam." },
+        { type: "h2", content: "For shops and clinics with foreign customers" },
+        { type: "p", content: "Foreign customers often get stuck on booking or payment screens that ask for Korean identity verification. Offer one route that does not: an English form, an email address, or a KakaoTalk Channel chat. People who signed up with a foreign number can message a channel, which makes it a good first contact point for international patients and customers." },
+        { type: "cta", content: "Not sure whether foreign customers can finish a booking on your site? ZOE LUMOS will go through your English pages and booking screens as a foreign customer would. The first consultation is free." },
+      ],
+    },
+  },
   // 2026-12-26 — What AI a clinic can and cannot use. Read today: korea.kr PIPC release 2025-08-06 (생성형 AI 개인정보 처리 안내서), korea.kr MSIT release 2026-01-21 (AI 기본법 시행), Shin & Kim newsletter 2025-02-27 summarising the MFDS generative AI medical device guideline (2025-01-24). Statute text on law.go.kr did not render, so no article numbers are quoted.
   {
     slug: "ai-in-clinics-what-to-use-and-avoid-2026",
@@ -12808,302 +13287,183 @@ const allBlogPosts: BlogPost[] = [
   // Targets the site's #1 impression query: "전화번호 없이 카카오톡 계정 만들기 2026"
   // ─────────────────────────────────────────────────────────────────
   {
-  slug: 'kakaotalk-account-without-korean-phone-2026',
-  date: '2026-06-23',
-  updatedDate: '2026-06-25',
-  readTime: 8,
-  author: 'Steve Song',
-  category: { en: 'Guide', ko: '가이드' },
-  title: {
-    en: 'KakaoTalk Sign Up Without a Korean Phone Number: US Number Steps (2026)',
-    ko: '전화번호 없이 카카오톡 계정 만들기 2026 — 한국 번호 없이 미국에서 가입하는 법'
-  },
-  metaDescription: {
-    en: 'Sign up for KakaoTalk with a US phone number, no Korean SIM needed. Screen-by-screen steps, what to do when the code never arrives, adding an email login, and getting back into an old account.',
-    ko: '2026년 한국 번호 없이 미국 전화번호만으로 카카오톡 계정을 만들고 인증하는 방법을 단계별로 안내합니다. SMS·이메일 인증, 자주 나는 오류 해결, 기존 계정 재인증까지 한 번에 정리했습니다.'
-  },
-  faq: [
-    {
-      q: {
-        en: 'Can I really sign up for KakaoTalk with a US phone number?',
-        ko: '미국 전화번호로도 정말 카카오톡 가입이 되나요?'
-      },
-      a: {
-        en: 'Yes. In 2026 KakaoTalk verifies any valid mobile number that can receive an SMS, including US numbers. Select the United States (+1) country code, enter your full mobile number, and confirm the code that arrives by text. A Korean number is not required to create a standard personal account.',
-        ko: '네, 됩니다. 2026년 현재 카카오톡은 문자(SMS)를 받을 수 있는 정상적인 휴대폰 번호라면 미국 번호도 인증해 줍니다. 국가 코드를 미국(+1)으로 선택하고 휴대폰 번호 전체를 입력한 뒤, 문자로 온 인증번호만 확인하면 됩니다. 일반 개인 계정을 만드는 데 한국 번호는 필요하지 않습니다.'
-      }
+    slug: 'kakaotalk-account-without-korean-phone-2026',
+    date: '2026-06-23',
+    updatedDate: '2026-12-26',
+    readTime: 7,
+    author: 'Steve Song',
+    category: { en: 'Guide', ko: '가이드' },
+    title: {
+      en: 'KakaoTalk Sign Up (2026): Email or Phone? No Korean Number Needed',
+      ko: '전화번호 없이 카카오톡 계정 만들기 2026 — 한국 번호 없이 미국에서 가입하는 법',
     },
-    {
-      q: {
-        en: 'What if the SMS verification code never arrives?',
-        ko: 'SMS 인증번호가 끝까지 안 오면 어떻게 하나요?'
-      },
-      a: {
-        en: 'Wait the full 60 seconds before tapping resend, and confirm you chose the +1 country code with no leading zero. Check your carrier\'s spam or blocked-message filter, and make sure you have signal. If three attempts fail, switch to the email or KakaoMail verification path, which does not depend on SMS at all.',
-        ko: '먼저 재전송을 누르기 전에 60초를 꽉 채워 기다리고, 국가 코드를 +1로 골랐는지, 앞에 0을 붙이지 않았는지 확인하세요. 통신사의 스팸·수신 차단 필터도 점검하고 신호가 잡히는지 보세요. 세 번 시도해도 안 오면 SMS가 전혀 필요 없는 이메일 또는 카카오메일 인증 방식으로 바꾸면 됩니다.'
-      }
+    metaDescription: {
+      en: 'You can sign up for KakaoTalk with a US or other non-Korean mobile number. Email alone is not enough. Steps, why the code fails, the 24-hour limit, and changing numbers, checked against Kakao Help.',
+      ko: '한국 번호가 없어도 미국 휴대폰 번호로 카카오톡에 가입할 수 있습니다. 이메일만으로는 안 됩니다. 가입 순서, 인증번호가 안 올 때, 24시간 제한, 번호 변경까지 카카오 고객센터 안내로 확인했습니다.',
     },
-    {
-      q: {
-        en: 'If I switch to a US number, do I lose my old chats?',
-        ko: '미국 번호로 바꾸면 예전 대화 내용이 사라지나요?'
-      },
-      a: {
-        en: 'No, if you re-verify the same existing account rather than creating a new one. Use Change Phone Number inside Settings so your ID, friends, and purchase history carry over. Back up your chats first, because the messages themselves live on your device and a fresh install would not restore them automatically.',
-        ko: '같은 기존 계정을 재인증하는 거라면 사라지지 않습니다. 새로 가입하지 말고 설정 안의 전화번호 변경 기능을 쓰면 아이디, 친구 목록, 구매 내역이 그대로 넘어옵니다. 다만 대화 내용 자체는 기기에 저장되므로, 새로 설치하면 자동 복원되지 않으니 먼저 대화 백업을 꼭 해 두세요.'
-      }
-    },
-    {
-      q: {
-        en: 'Is a Korean phone number ever absolutely required?',
-        ko: '한국 번호가 꼭 필요한 경우도 있나요?'
-      },
-      a: {
-        en: 'For a normal personal account, no. A Korean number is only needed for certain Korea-only services that piggyback on Kakao — domestic banking (KakaoBank), some carrier-linked identity checks, and a few age-verification flows. Everyday chatting, calls, KakaoPay between friends, and channels work fine on a US number.',
-        ko: '일반 개인 계정이라면 필요 없습니다. 한국 번호는 카카오에 연동된 한국 전용 서비스, 즉 카카오뱅크 같은 국내 금융, 일부 통신사 연동 본인확인, 몇몇 연령 인증 절차에서만 요구됩니다. 일상적인 채팅, 통화, 친구 간 카카오페이, 채널 이용은 미국 번호로도 문제없이 됩니다.'
-      }
-    },
-    {
-      q: {
-        en: 'How is this different from a business Channel?',
-        ko: '비즈니스 채널과는 무엇이 다른가요?'
-      },
-      a: {
-        en: 'A personal account is your private profile for chatting with friends. A KakaoTalk Channel is a public business page customers follow to get updates, coupons, and messages — closer to a business Instagram. US owners can run a Channel from a US number, and ZOE LUMOS helps connect it to your website. See our guide on opening a US KakaoTalk Channel.',
-        ko: '개인 계정은 친구와 대화하는 비공개 프로필입니다. 카카오톡 채널은 고객이 팔로우해 소식·쿠폰·메시지를 받는 공개 비즈니스 페이지로, 비즈니스용 인스타그램에 가깝습니다. 미국 사업자도 미국 번호로 채널을 운영할 수 있으며, ZOE LUMOS가 이를 웹사이트와 연결해 드립니다. 미국 카카오톡 채널 개설 가이드를 참고해 주세요.'
-      }
-    }
-  ],
-  howto: {
-    name: {
-      en: 'Verify a KakaoTalk Account With a US Phone Number',
-      ko: '미국 전화번호로 카카오톡 계정 인증하기'
-    },
-    description: {
-      en: 'Set up and verify a personal KakaoTalk account in 2026 using only a US (non-Korean) mobile number.',
-      ko: '2026년 한국 번호 없이 미국 휴대폰 번호만으로 개인 카카오톡 계정을 만들고 인증하는 방법입니다.'
-    },
-    totalTime: 'PT10M',
-    steps: [
-      {
-        name: { en: 'Install and open KakaoTalk', ko: '카카오톡 설치 후 열기' },
-        text: {
-          en: 'Download KakaoTalk from the App Store or Google Play, open it, and tap New Account or Sign Up. Allow notification and SMS permissions when prompted so the verification code can be read.',
-          ko: '앱스토어나 구글플레이에서 카카오톡을 내려받아 실행한 뒤 새 계정 또는 가입하기를 누릅니다. 인증번호를 받을 수 있도록 알림과 문자 권한 요청이 뜨면 허용해 주세요.'
-        }
-      },
-      {
-        name: { en: 'Choose the United States country code', ko: '국가 코드를 미국으로 선택' },
-        text: {
-          en: 'On the phone-number screen, tap the country selector and choose United States (+1). This is the step most people miss — the field often defaults to Korea (+82).',
-          ko: '전화번호 입력 화면에서 국가 선택을 눌러 미국(+1)을 고릅니다. 많은 분들이 놓치는 부분인데, 기본값이 한국(+82)으로 되어 있는 경우가 많습니다.'
-        }
-      },
-      {
-        name: { en: 'Enter your US mobile number', ko: '미국 휴대폰 번호 입력' },
-        text: {
-          en: 'Type your 10-digit US mobile number with no spaces, dashes, or leading zero (for example 2135550147). Landline and VoIP numbers often fail, so use a real cell number.',
-          ko: '미국 휴대폰 번호 10자리를 공백·하이픈·앞자리 0 없이 입력합니다(예: 2135550147). 유선전화나 인터넷 전화 번호는 실패하는 경우가 많으니 실제 휴대폰 번호를 사용하세요.'
-        }
-      },
-      {
-        name: { en: 'Enter the SMS code', ko: 'SMS 인증번호 입력' },
-        text: {
-          en: 'Within about a minute you will receive a text with a 4-to-6 digit code. Enter it before it expires. If nothing arrives in 60 seconds, tap resend once, then try the email path.',
-          ko: '약 1분 안에 4~6자리 인증번호가 문자로 도착합니다. 만료되기 전에 입력하세요. 60초가 지나도 오지 않으면 재전송을 한 번 누르고, 그래도 안 되면 이메일 인증으로 넘어가세요.'
-        }
-      },
-      {
-        name: { en: 'Set your profile and email backup', ko: '프로필과 이메일 백업 설정' },
-        text: {
-          en: 'Create your password, set a display name and profile photo, and register an email as a backup verification method. This lets you recover the account later even if you change numbers.',
-          ko: '비밀번호를 만들고 표시 이름과 프로필 사진을 정한 뒤, 보조 인증 수단으로 이메일을 등록합니다. 이렇게 해 두면 나중에 번호가 바뀌어도 계정을 복구할 수 있습니다.'
-        }
-      }
-    ]
-  },
-  sections: {
-    en: [
-      {
-        type: 'intro',
-        content: 'Moving to the US and suddenly your KakaoTalk says it needs to verify your number again — but your old Korean SIM is gone. It is one of the most common questions Korean immigrants ask in 2026, and the good news is simple: you do not need a Korean phone number to use KakaoTalk. A standard US mobile number works for SMS verification, and there is an email-based backup if the text never arrives. This guide walks through creating a fresh account, re-verifying an existing one on a new US number, fixing the errors people hit most, and where a business Channel fits in.'
-      },
-      {
-        type: 'h2',
-        content: 'Yes, a US phone number works in 2026'
-      },
-      {
-        type: 'p',
-        content: 'KakaoTalk verifies people, not countries. Any mobile number that can receive an SMS — including a regular US carrier number from T-Mobile, Verizon, AT&amp;T, or an MVNO like Mint or US Mobile — can verify a personal account. The single most important detail is the country code: when you reach the phone-number screen, change the selector from Korea (+82) to United States (+1). Skip that and your number is read as a Korean one, which is the number-one reason verification quietly fails.'
-      },
-      {
-        type: 'p',
-        content: 'You enter your 10-digit US number with no leading zero. Korean numbers drop the leading 0 after the country code, and many newcomers carry that habit over and mistype. With +1 selected, just type the area code and number exactly as you would dial it locally.'
-      },
-      {
-        type: 'h2',
-        content: 'The SMS verification path (most people)'
-      },
-      {
-        type: 'p',
-        content: 'For most users, SMS is all you need. After you enter your US number, Kakao sends a short numeric code by text, usually within a minute. Enter it, set a password and profile, and you are in. The full sequence is in the step-by-step card above, but the headline is that nothing here requires a Korean SIM, a VPN, or a Korean address.'
-      },
-      {
-        type: 'tip',
-        content: 'Tip: Use a real cellular number, not a Google Voice, TextNow, or other VoIP line. KakaoTalk increasingly blocks virtual numbers during verification, so a VoIP line that worked years ago may now be rejected. A physical US SIM or eSIM is the most reliable choice.'
-      },
-      {
-        type: 'h2',
-        content: 'When SMS fails: the email and KakaoMail backup'
-      },
-      {
-        type: 'p',
-        content: 'If the code never lands, you are not stuck. KakaoTalk supports email as a secondary verification and recovery method, and you can create a free KakaoMail address during sign-up that acts as a stable anchor for your account. Register an email even when SMS works — it is your lifeline the day you switch carriers, lose a phone, or travel somewhere your US number cannot receive texts.'
-      },
-      {
-        type: 'h2',
-        content: 'Common verification errors and how to fix them'
-      },
-      {
-        type: 'p',
-        content: 'Almost every failed verification traces back to a handful of fixable causes. Work through these before assuming your number is unsupported:'
-      },
-      {
-        type: 'ul',
-        content: 'Most-reported issues and quick fixes:',
-        items: [
-          'Wrong country code — the field defaulted to +82; switch it to United States +1 and re-enter the number.',
-          'Leading zero added — drop the 0; a US number after +1 has no leading zero.',
-          'VoIP or landline number — Google Voice and similar lines are often rejected; use a real cellular number.',
-          'Carrier spam filter — codes from short codes can be silently blocked; check blocked or filtered messages and whitelist the sender.',
-          '"Too many attempts" — wait 30 to 60 minutes before retrying, or switch to email verification instead of hammering resend.',
-          'Old number still attached — if Kakao says the number is already in use, it is likely linked to your previous account; re-verify that account rather than making a new one.'
-        ]
-      },
-      {
-        type: 'cta',
-        content: 'Getting your personal KakaoTalk working is step one — putting it to work for your business is where the payoff is. If you run a business serving Korean-American customers in the US, ZOE LUMOS connects KakaoTalk, your website, and your booking flow so every inquiry lands in one place you actually check. The consultation is free, in English or Korean, by email or right on KakaoTalk.'
-      },
-      {
-        type: 'h2',
-        content: 'Re-verifying an existing account on a new US number'
-      },
-      {
-        type: 'p',
-        content: 'If you already have a KakaoTalk account from Korea, do not create a second one — you would lose your KakaoTalk ID, friend list, and any KakaoPay or purchase history. Instead, open Settings, find Account and then Change Phone Number, and re-verify with your US number and the +1 code. Your identity, friends, and channels carry over to the new number cleanly.'
-      },
-      {
-        type: 'p',
-        content: 'Before you do this, back up your chats. Messages live on your device, not fully in the cloud, so a reinstall on a new phone will not restore conversation history automatically. Run the in-app chat backup first, then change the number, so nothing important is left behind.'
-      },
-      {
-        type: 'h2',
-        content: 'Personal account vs. business Channel — the next step for owners'
-      },
-      {
-        type: 'p',
-        content: 'Everything above covers a personal account: your private profile for chatting with friends and family. If you run a business serving Korean-American customers, the natural next step is a KakaoTalk Channel — a public page customers follow to receive updates, coupons, reservations, and one-to-one messages, much like a business profile on Instagram. A Channel can be operated from your US number and connected to your website so inquiries flow straight into a place you actually check.'
-      },
-      {
-        type: 'p',
-        content: 'Setting up a Channel, verifying it, and wiring it into your booking or contact forms is a different process from personal sign-up — and that is exactly the part US Korean business owners ask us about most. If that is you, read our guide on opening a US KakaoTalk Channel as your next move.'
-      },
-      {
-        type: 'cta',
-        content: 'Run a US business serving Korean-American customers? ZOE LUMOS helps you turn a personal KakaoTalk account into a verified business Channel and connect it directly to your website, so customer messages and bookings land in one place. We work bilingually in English and Korean from start to finish. Reach out and we will map the fastest path for your shop.'
-      }
+    sources: [
+      { label: { en: 'Kakao Help: Is verification possible only by SMS or phone call? (Korean)', ko: '카카오 고객센터: 로그인 인증은 SMS와 전화 수신만 가능한가요?' }, url: 'https://cs.kakao.com/helps_html/1073209503' },
+      { label: { en: 'Kakao Help: Using KakaoTalk with a non-Korean country code (Korean)', ko: '카카오 고객센터: 한국 외 국가번호로 카카오톡을 이용하려면' }, url: 'https://cs.kakao.com/helps_html/1073209446' },
+      { label: { en: 'Kakao Help: The SMS code does not arrive (Korean)', ko: '카카오 고객센터: 인증번호 SMS가 수신되지 않아요' }, url: 'https://cs.kakao.com/helps_html/1073209476' },
+      { label: { en: 'Kakao Help: Verification limit and the 24-hour block (Korean)', ko: '카카오 고객센터: SMS 인증 요청 제한 횟수 초과' }, url: 'https://cs.kakao.com/helps_html/1073209449' },
+      { label: { en: 'Kakao Help: Changing your phone number (Korean)', ko: '카카오 고객센터: 등록된 전화번호를 바꾸고 싶어요' }, url: 'https://cs.kakao.com/helps_html/1073209394' },
     ],
-    ko: [
+    faq: [
       {
-        type: 'intro',
-        content: '미국으로 이사 왔더니 카카오톡이 갑자기 번호를 다시 인증하라고 하는데, 예전 한국 유심은 이미 없어진 상황. 2026년 한인 이민자분들이 가장 많이 묻는 질문 중 하나입니다. 다행히 답은 간단합니다. 카카오톡을 쓰는 데 한국 번호는 필요하지 않습니다. 일반 미국 휴대폰 번호로 SMS 인증이 되고, 문자가 오지 않을 때를 대비한 이메일 인증도 있습니다. 이 가이드에서는 새 계정 만들기, 기존 계정을 미국 새 번호로 재인증하기, 자주 나는 오류 해결, 그리고 비즈니스 채널이 어디에 들어가는지까지 차근차근 정리해 드립니다.'
+        q: { en: 'Can I sign up for KakaoTalk with only an email address?', ko: '이메일만으로 카카오톡에 가입할 수 있나요?' },
+        a: {
+          en: 'No. An email can be your Kakao Account login ID, but the KakaoTalk app also requires a mobile number that can receive a text or a call. Kakao Help says it does not offer email or any other method in place of phone verification.',
+          ko: '안 됩니다. 이메일은 카카오계정의 로그인 아이디로 쓸 수 있지만, 카카오톡 앱을 쓰려면 문자나 전화를 받을 수 있는 휴대폰 번호 인증이 필요합니다. 카카오 고객센터는 이메일 등 다른 수단을 통한 인증은 제공하지 않는다고 안내합니다.',
+        },
       },
       {
-        type: 'h2',
-        content: '네, 2026년에는 미국 번호로 됩니다'
+        q: { en: 'Can I use a US phone number for KakaoTalk?', ko: '미국 전화번호로도 카카오톡 가입이 되나요?' },
+        a: {
+          en: 'Yes. Choose United States (+1) as the country, type your mobile number without the country code, and enter the code Kakao sends. The same steps apply to mobile numbers from other countries. A Korean number is not required.',
+          ko: '네, 됩니다. 국가를 미국(+1)으로 고르고 국가번호를 뺀 휴대폰 번호를 입력한 뒤, 카카오가 보낸 인증번호를 넣으면 됩니다. 다른 나라 휴대폰 번호도 순서는 같습니다. 한국 번호는 필요하지 않습니다.',
+        },
       },
       {
-        type: 'p',
-        content: '카카오톡은 국가가 아니라 사람을 인증합니다. 문자를 받을 수 있는 휴대폰 번호라면 T-Mobile, Verizon, AT&amp;T, 혹은 Mint나 US Mobile 같은 알뜰폰 번호까지 모두 개인 계정 인증에 쓸 수 있습니다. 가장 중요한 한 가지는 국가 코드입니다. 전화번호 입력 화면이 나오면 선택 항목을 한국(+82)에서 미국(+1)으로 바꿔 주세요. 이걸 놓치면 번호가 한국 번호로 읽혀 인증이 조용히 실패하는데, 이것이 가장 흔한 원인입니다.'
+        q: { en: 'What should I do if the verification code never arrives?', ko: '인증번호가 안 오면 어떻게 하나요?' },
+        a: {
+          en: 'Check the country code, spam blocking, call forwarding and roaming first. Do not keep tapping resend: too many requests lead to a 24-hour block that Kakao says it cannot lift early. If no code arrives after a full day, contact Kakao Customer Service.',
+          ko: '국가 선택, 스팸 차단, 착신 전환, 로밍 상태를 먼저 확인하세요. 재전송을 계속 누르면 24시간 동안 막히고, 카카오는 이 차단을 미리 풀어 주지 않는다고 안내합니다. 하루가 지나도 오지 않으면 고객센터에 문의하면 됩니다.',
+        },
       },
       {
-        type: 'p',
-        content: '미국 번호는 앞자리 0 없이 10자리를 그대로 입력합니다. 한국 번호는 국가 코드 뒤에서 앞의 0을 빼는데, 그 습관을 그대로 가져와 잘못 입력하는 분이 많습니다. +1을 선택했다면 지역번호와 번호를 평소 전화 걸 때처럼 그대로 입력하면 됩니다.'
+        q: { en: 'Do I lose my chats if I change to a US number?', ko: '미국 번호로 바꾸면 대화가 사라지나요?' },
+        a: {
+          en: 'Not if you use Change Phone Number inside the app you already use. Kakao says the app does not need to be reinstalled. If you also change phones, back up first: the free backup covers text only and must be restored within 14 days.',
+          ko: '쓰던 앱 안에서 전화번호 변경을 하면 사라지지 않습니다. 앱을 다시 설치할 필요도 없습니다. 휴대폰까지 바꾼다면 먼저 백업하세요. 무료 백업은 글자만 저장되고 14일 안에 복원해야 합니다.',
+        },
       },
       {
-        type: 'h2',
-        content: 'SMS 인증 방식 (대부분의 경우)'
+        q: { en: 'Is it safe to buy a KakaoTalk account?', ko: '카카오톡 계정을 사서 써도 되나요?' },
+        a: {
+          en: 'No. Kakao\'s terms prohibit selling, buying or handing over accounts. A bought account can be restricted at any time, and Kakao says the buyer cannot claim ownership of it or get it back.',
+          ko: '안 됩니다. 카카오는 약관으로 계정 판매, 구매, 양도를 금지합니다. 산 계정은 언제든 이용이 제한될 수 있고, 돈을 냈더라도 소유권을 주장하거나 되찾을 수 없다고 안내합니다.',
+        },
       },
-      {
-        type: 'p',
-        content: '대부분은 SMS 인증만으로 충분합니다. 미국 번호를 입력하면 카카오가 짧은 숫자 인증번호를 문자로 보내는데, 보통 1분 안에 도착합니다. 그 번호를 입력하고 비밀번호와 프로필을 설정하면 끝입니다. 전체 순서는 위의 단계별 카드에 있지만, 핵심은 이 과정에 한국 유심, VPN, 한국 주소가 전혀 필요 없다는 점입니다.'
+    ],
+    howto: {
+      name: { en: 'Sign Up for KakaoTalk With a US Phone Number', ko: '미국 전화번호로 카카오톡 가입하기' },
+      description: {
+        en: 'Create a KakaoTalk account in 2026 with a US or other non-Korean mobile number.',
+        ko: '2026년에 한국 번호 없이 미국 휴대폰 번호로 카카오톡 계정을 만드는 순서입니다.',
       },
-      {
-        type: 'tip',
-        content: '팁: 구글 보이스, TextNow 같은 인터넷 전화(VoIP) 번호가 아니라 실제 휴대폰 번호를 사용하세요. 카카오톡은 인증 과정에서 가상 번호를 점점 더 많이 차단하고 있어, 예전에 되던 VoIP 번호가 이제는 거부될 수 있습니다. 실물 미국 유심이나 eSIM이 가장 확실합니다.'
-      },
-      {
-        type: 'h2',
-        content: 'SMS가 안 될 때: 이메일·카카오메일 백업'
-      },
-      {
-        type: 'p',
-        content: '인증번호가 끝내 오지 않아도 방법이 막힌 건 아닙니다. 카카오톡은 보조 인증 및 복구 수단으로 이메일을 지원하고, 가입 중에 무료 카카오메일 주소를 만들어 계정의 든든한 기준점으로 삼을 수 있습니다. SMS가 잘 되더라도 이메일은 꼭 등록해 두세요. 통신사를 바꾸거나 휴대폰을 잃어버리거나, 미국 번호로 문자를 못 받는 곳을 여행할 때 생명줄이 되어 줍니다.'
-      },
-      {
-        type: 'h2',
-        content: '자주 나는 인증 오류와 해결법'
-      },
-      {
-        type: 'p',
-        content: '인증 실패는 거의 다 몇 가지 해결 가능한 원인으로 좁혀집니다. 번호가 지원되지 않는다고 단정하기 전에 아래부터 점검해 보세요:'
-      },
-      {
-        type: 'ul',
-        content: '가장 많이 보고되는 문제와 빠른 해결법:',
-        items: [
-          '국가 코드 오류 — 기본값이 +82로 되어 있던 경우, 미국 +1로 바꾸고 번호를 다시 입력하세요.',
-          '앞자리 0을 붙임 — 0을 빼세요. +1 뒤의 미국 번호에는 앞자리 0이 없습니다.',
-          'VoIP·유선 번호 — 구글 보이스 등은 거부되는 경우가 많으니 실제 휴대폰 번호를 쓰세요.',
-          '통신사 스팸 필터 — 단축번호로 온 인증번호가 조용히 차단될 수 있으니 차단·필터된 메시지를 확인하고 발신자를 허용 목록에 추가하세요.',
-          '"시도 횟수 초과" — 재전송을 계속 누르지 말고 30~60분 기다렸다 다시 하거나 이메일 인증으로 바꾸세요.',
-          '이전 번호가 아직 연결됨 — 번호가 이미 사용 중이라고 나오면 예전 계정에 연결되어 있을 가능성이 큽니다. 새로 만들지 말고 그 계정을 재인증하세요.'
-        ]
-      },
-      {
-        type: 'cta',
-        content: '개인 계정 세팅은 첫걸음일 뿐입니다. 미국에서 한인 비즈니스를 운영하고 계신다면, 카카오톡을 손님이 실제로 문의하고 예약하는 창구로 바꿀 수 있습니다. ZOE LUMOS가 카카오톡 채널과 웹사이트, 예약 흐름을 하나로 연결해 드립니다. 무료 상담은 이메일이나 카카오톡으로, 한국어로 편하게 시작하세요.'
-      },
-      {
-        type: 'h2',
-        content: '기존 계정을 미국 새 번호로 재인증하기'
-      },
-      {
-        type: 'p',
-        content: '한국에서 쓰던 카카오톡 계정이 이미 있다면 두 번째 계정을 만들지 마세요. 카카오톡 아이디, 친구 목록, 카카오페이나 구매 내역까지 잃게 됩니다. 대신 설정에서 계정 관리, 그다음 전화번호 변경을 찾아 미국 번호와 +1 인증번호로 재인증하세요. 그러면 본인 정보, 친구, 채널이 새 번호로 깔끔하게 넘어갑니다.'
-      },
-      {
-        type: 'p',
-        content: '이걸 하기 전에 대화 내용을 먼저 백업하세요. 메시지는 클라우드가 아니라 기기에 저장되므로, 새 휴대폰에 다시 설치하면 대화 기록이 자동으로 복원되지 않습니다. 앱 안의 대화 백업을 먼저 실행한 뒤 번호를 변경하면 중요한 내용을 잃지 않습니다.'
-      },
-      {
-        type: 'h2',
-        content: '개인 계정 vs 비즈니스 채널 — 사업자를 위한 다음 단계'
-      },
-      {
-        type: 'p',
-        content: '지금까지는 개인 계정, 즉 친구·가족과 대화하는 비공개 프로필 이야기였습니다. 한인 고객을 상대로 사업을 하신다면 자연스러운 다음 단계는 카카오톡 채널입니다. 채널은 고객이 팔로우해 소식, 쿠폰, 예약, 1:1 메시지를 받는 공개 페이지로, 인스타그램의 비즈니스 프로필과 비슷합니다. 채널은 미국 번호로 운영할 수 있고, 웹사이트와 연결하면 문의가 실제로 확인하는 곳으로 곧장 들어옵니다.'
-      },
-      {
-        type: 'p',
-        content: '채널을 만들고 인증하고 예약·문의 양식과 연결하는 과정은 개인 가입과는 다른 절차이며, 바로 이 부분을 미국의 한인 사업자분들이 가장 많이 물어보십니다. 해당되신다면 다음 단계로 미국 카카오톡 채널 개설 가이드를 읽어 보세요.'
-      },
-      {
-        type: 'cta',
-        content: '한인 고객을 상대로 미국에서 사업하고 계신가요? ZOE LUMOS는 개인 카카오톡 계정을 인증된 비즈니스 채널로 전환하고, 이를 웹사이트와 직접 연결해 고객 메시지와 예약이 한곳에 모이도록 도와드립니다. 처음부터 끝까지 영어와 한국어 두 언어로 함께합니다. 연락 주시면 사장님 가게에 가장 빠른 길을 함께 그려 드리겠습니다.'
-      }
-    ]
-  }
+      totalTime: 'PT10M',
+      steps: [
+        {
+          name: { en: 'Install KakaoTalk and start a new account', ko: '카카오톡을 설치하고 새 계정 시작하기' },
+          text: {
+            en: 'Install the app from the App Store or Google Play, open it, and choose to create a new Kakao Account. If you had KakaoTalk before, log in to the old account instead.',
+            ko: '앱스토어나 구글플레이에서 앱을 설치하고 열어 새로운 카카오계정 만들기를 고릅니다. 예전에 쓰던 계정이 있다면 새로 만들지 말고 그 계정으로 로그인하세요.',
+          },
+        },
+        {
+          name: { en: 'Choose your country', ko: '국가 선택하기' },
+          text: {
+            en: 'On the phone number screen, change the country to the one your number belongs to, for example United States (+1).',
+            ko: '전화번호 입력 화면에서 내 번호의 국가를 고릅니다. 미국 번호라면 미국(+1)입니다.',
+          },
+        },
+        {
+          name: { en: 'Type the number without the country code', ko: '국가번호를 빼고 번호 입력하기' },
+          text: {
+            en: 'Enter your 10-digit US mobile number. It must be an active number that can receive texts or calls.',
+            ko: '미국 휴대폰 번호 10자리를 입력합니다. 문자나 전화를 받을 수 있는 개통된 번호여야 합니다.',
+          },
+        },
+        {
+          name: { en: 'Enter the 6-digit code', ko: '인증번호 6자리 입력하기' },
+          text: {
+            en: 'Wait for the text and enter the code. It can be delayed by the network, so give it a few minutes before asking again.',
+            ko: '문자로 온 인증번호를 입력합니다. 통신 상황에 따라 늦을 수 있으니 바로 다시 누르지 말고 잠시 기다립니다.',
+          },
+        },
+        {
+          name: { en: 'Set a password, email and profile', ko: '비밀번호, 이메일, 프로필 정하기' },
+          text: {
+            en: 'Finish your profile and register an email address you check. You will need the email and password to log in on a new phone or a computer.',
+            ko: '프로필을 만들고 자주 확인하는 이메일을 등록합니다. 새 휴대폰이나 PC에서 로그인할 때 이 이메일과 비밀번호가 필요합니다.',
+          },
+        },
+      ],
+    },
+    sections: {
+      ko: [
+        { type: 'intro', content: '카카오톡은 한국 번호가 없어도 가입할 수 있습니다. 미국 번호처럼 문자나 전화를 받을 수 있는 실제 휴대폰 번호면 됩니다. 다만 번호가 아예 없으면 가입할 수 없고, 이메일로 인증을 대신할 수도 없습니다. 2026년 12월 26일에 카카오 고객센터 안내를 다시 확인해 고쳐 쓴 글입니다.' },
+        { type: 'h2', content: '전화번호 없이 카카오톡 계정을 만들 수 있나요?' },
+        { type: 'p', content: '"전화번호 없이"로 검색하는 분은 대부분 한국 번호가 없는 경우입니다. 이때는 됩니다. 카카오 고객센터는 한국 외 국가번호를 쓰는 사람도 국가를 선택하고 문자 인증을 마치면 이용할 수 있다고 안내합니다. 한국 유심이나 한국 주소는 필요하지 않습니다.' },
+        { type: 'p', content: '번호가 하나도 없는 상태라면 안 됩니다. 통신사에서 정식으로 개통되고 문자나 전화를 받을 수 있는 번호가 있어야 합니다. 와이파이만 되는 공기계는 번호가 없어서 인증번호를 받지 못합니다.' },
+        { type: 'h2', content: '이메일로 가입하면 되지 않나요?' },
+        { type: 'p', content: '이메일은 로그인 아이디로만 쓰입니다. 카카오계정을 만들 때 쓰던 이메일을 등록하거나, 이메일이 없으면 문자 인증을 받고 카카오메일을 새로 만들 수 있습니다. 그래도 카카오톡 앱을 쓰려면 휴대폰 번호 인증이 따로 필요합니다. 고객센터 안내에는 인증 과정을 생략하거나 이메일 등 다른 수단으로 인증하는 절차는 제공되지 않는다고 적혀 있습니다.' },
+        { type: 'h2', content: '전화번호 인증 없이 로그인할 수 있나요?' },
+        { type: 'p', content: '휴대폰에서는 안 됩니다. PC 버전도 먼저 휴대폰 카카오톡에서 인증한 계정이 있어야 쓸 수 있습니다. 태블릿은 카카오톡 9.7.5 이상이면 이메일을 입력하지 않고 QR코드로 로그인할 수 있지만, 이미 쓰고 있는 계정이 있을 때의 이야기입니다.' },
+        { type: 'p', content: '잘 쓰던 카카오톡이 갑자기 다시 인증하라고 할 때도 있습니다. 같은 번호로 다른 기기에서 인증했거나, 새 휴대폰에서 로그인했거나, 기기 정보가 바뀐 것으로 보일 때입니다. 지금 쓰는 번호로 인증하면 다시 쓸 수 있습니다. 이때 이미 지워진 대화는 되살리기 어렵습니다.' },
+        { type: 'h2', content: '인증번호가 안 올 때 확인할 7가지' },
+        { type: 'ul', content: '카카오 고객센터가 안내하는 원인을 확인하기 쉬운 순서로 정리했습니다.', items: [
+          '국가 선택: 한국(+82)으로 되어 있으면 내 번호의 국가로 바꿉니다. 번호는 국가번호를 빼고 입력합니다.',
+          '스팸 차단: 통신사나 휴대폰의 차단 메시지함을 봅니다.',
+          '착신 전환: 다른 번호로 전화를 돌려 두었다면 풉니다.',
+          '로밍과 정지 상태: 해외에서 로밍이 안 되거나, 정지 또는 해지된 번호로는 받을 수 없습니다.',
+          '공기계: 와이파이 전용 기기에는 문자가 오지 않습니다. 개통된 번호가 필요합니다.',
+          '횟수 초과: 여러 번 요청하면 24시간 동안 막힙니다. 마지막으로 시도한 시각부터 24시간이고, 고객센터에서도 미리 풀어 주지 않습니다.',
+          '하루가 지나도 안 오는 경우: 나라나 통신사에 따라 늦을 수 있습니다. 하루를 넘기면 고객센터에 문의합니다.',
+        ] },
+        { type: 'h2', content: '가상번호나 돈 주고 산 계정은 괜찮을까요?' },
+        { type: 'p', content: '권하지 않습니다. 카카오는 통신사에서 정식 개통한 번호로 인증하라고 안내합니다. 빌려 쓰는 가상번호는 인증이 안 될 수 있고, 되더라도 나중에 재인증이 필요할 때 그 번호를 다시 쓸 수 없으면 계정을 잃습니다. 계정을 사고파는 일은 약관으로 금지되어 있고, 산 계정은 언제든 제한될 수 있습니다.' },
+        { type: 'h2', content: '미국 번호로 가입하면 상대방에게 어떻게 보이나요?' },
+        { type: 'p', content: '아직 친구가 아닌 사람에게는 내 프로필이 주황색 지구본으로 보입니다. 채팅방 위에는 가입한 나라 이름과 주의 문구도 나옵니다. 해외 번호로 지인을 사칭하는 사기를 막으려고 카카오가 넣은 표시입니다. 상대방이 나를 친구로 추가하면 원래 프로필로 보입니다. 처음 연락할 때 이름을 먼저 밝히고 친구 추가를 부탁하면 됩니다.' },
+        { type: 'h2', content: '쓰던 계정을 미국 번호로 바꾸려면?' },
+        { type: 'p', content: '새로 가입하지 마세요. 카카오톡에서 더보기(…), 설정, 내 프로필 오른쪽의 관리, 전화번호, 전화번호 변경 순서로 들어갑니다. 카카오계정 비밀번호를 넣고 새 번호로 인증하면 끝납니다. 앱을 다시 설치하지 않아도 되고 대화도 그대로 남습니다.' },
+        { type: 'p', content: '휴대폰까지 바꾼다면 옛 휴대폰에서 먼저 백업합니다. 무료 백업은 글자만 저장되고 사진, 비밀채팅, 오픈채팅은 빠집니다. 14일 안에 복원해야 하며, 백업 비밀번호를 잊으면 찾을 수 없습니다. 새 휴대폰에서 새로운 카카오계정 만들기를 누르면 이전 정보를 불러올 수 없으니 꼭 기존 계정으로 로그인하세요.' },
+        { type: 'h2', content: '같은 번호로 계정을 하나 더 만들면?' },
+        { type: 'p', content: '같은 번호로 다른 계정을 만들어 카카오톡에 로그인하면 먼저 쓰던 카카오톡의 인증이 끊깁니다. 14일 안에 다시 인증하지 않으면 탈퇴 처리됩니다. 두 개를 쓰고 싶다면 카카오톡 부계정 만드는 방법을 먼저 읽어 보세요.' },
+        { type: 'h2', content: '해외에서 로그인이 막힐 때' },
+        { type: 'p', content: '카카오계정에는 국가별 로그인 제한 기능이 있습니다. 켜 두었다면 허용한 나라에서만 추가 인증 없이 로그인됩니다. 카카오톡 설정의 카카오계정, 국가별 로그인 제한에서 최대 3개 나라까지 등록할 수 있습니다. 이민이나 긴 출장 전에 미국을 추가해 두면 편합니다.' },
+        { type: 'tip', content: '한국을 떠나기 전에 할 일 세 가지: 카카오계정 이메일과 비밀번호를 확인하고, 로그인 허용 국가에 미국을 추가하고, 한국 번호를 해지하기 전에 전화번호를 바꿉니다.' },
+        { type: 'h2', content: '가게나 병원에서 쓰려면 무엇이 다른가요?' },
+        { type: 'p', content: '손님과 상담하는 용도라면 개인 계정 말고 카카오톡 채널을 쓰는 편이 낫습니다. 채널은 무료로 만들 수 있고, 해외 전화번호로도 가입할 수 있으며, 직원 여러 명이 함께 답할 수 있습니다. 미국 사업자는 서류를 내고 비즈니스 채널로 전환할 수 있습니다.' },
+        { type: 'cta', content: '미국에서 가게, 병원, 회사를 운영하면서 카카오톡으로 문의를 받고 싶으신가요? ZOE LUMOS가 채널을 만들고 홈페이지의 상담 버튼과 예약까지 연결해 드립니다. 첫 상담은 무료입니다.' },
+      ],
+      en: [
+        { type: 'intro', content: 'You can sign up for KakaoTalk without a Korean phone number. A US mobile number, or one from another country, works as long as it can receive a text or a call. What does not work is signing up with only an email. This guide was rewritten on December 26, 2026 after checking each step against Kakao\'s own help pages.' },
+        { type: 'h2', content: 'Can you sign up for KakaoTalk with just an email?' },
+        { type: 'p', content: 'No. An email address is only your login ID. When you create a Kakao Account you can register an email you already use, or verify by text and create a new KakaoMail address. The KakaoTalk app still needs a verified mobile number. Kakao Help states that there is no way to skip verification or to verify by email or any other method.' },
+        { type: 'h2', content: 'Which phone numbers work?' },
+        { type: 'p', content: 'Kakao asks for a number that was properly opened with a carrier and can receive an SMS or a phone call. The country does not have to be Korea: you choose your country on the number screen, for example United States (+1) or the Philippines (+63), then type the number without the country code. You do not need a Korean SIM or a Korean address.' },
+        { type: 'p', content: 'A spare phone that only has Wi-Fi cannot receive the code, because it has no number of its own. Rented virtual numbers are a bad idea as well. Even if one passes today, you will be locked out when KakaoTalk asks you to verify again and the number belongs to someone else.' },
+        { type: 'h2', content: 'Can you log in to KakaoTalk without phone verification?' },
+        { type: 'p', content: 'Not on a phone. The PC version also needs an account that was first verified in the mobile app. On a tablet, KakaoTalk 9.7.5 or later lets you log in with a QR code instead of typing your email, but only if you already have a working account.' },
+        { type: 'p', content: 'KakaoTalk may also ask an existing user to verify again. This happens when the same number was verified on another device, when you log in on a new phone, or when the device information appears to have changed. Verify with your current number and you can continue.' },
+        { type: 'h2', content: 'The code is not arriving: 7 things to check' },
+        { type: 'ul', content: 'These are the causes Kakao lists, in the order that is easiest to check.', items: [
+          'Country: if the field shows Korea (+82), change it to the country of your number, then type the number without the country code.',
+          'Spam filter: look in the blocked messages folder of your phone or carrier.',
+          'Call forwarding: turn it off if your number forwards to another one.',
+          'Roaming or suspended line: a number that is abroad without roaming, paused or cancelled cannot receive the code.',
+          'Wi-Fi-only phone: you need an active number, even if you will use the app on another device.',
+          'Too many requests: you are blocked for 24 hours, counted from your last attempt. Kakao says it cannot remove this block early.',
+          'Still nothing after a day: delivery can be slow in some countries. After a full day, contact Kakao Customer Service.',
+        ] },
+        { type: 'h2', content: 'Do foreigners need a foreigner registration number?' },
+        { type: 'p', content: 'Not for chatting. Signing up only requires phone verification. The foreigner registration number comes up when a feature checks your legal identity in Korea, such as the Kakao certificate. Those checks rely on a phone line opened in your name with a Korean carrier.' },
+        { type: 'h2', content: 'Why does my profile show an orange globe?' },
+        { type: 'p', content: 'People who have not added you as a friend see an orange globe instead of your photo when your account uses a non-Korean number. The chat also shows the country where the account was registered and a warning. Kakao added this to fight impersonation scams from foreign numbers. Once the other person adds you, your normal profile appears. Say who you are in the first message and ask them to add you.' },
+        { type: 'h2', content: 'Changing an existing account to a US number' },
+        { type: 'p', content: 'Do not create a new account. In KakaoTalk, open More (…), Settings, the Manage button next to your profile, Phone Number, then Change Phone Number. Enter your Kakao Account password and verify the new number. You do not need to reinstall the app and your chats stay in place.' },
+        { type: 'p', content: 'If you are changing phones too, back up on the old one first. The free backup saves text only: photos, secret chats and open chats are left out. Restore it within 14 days, and keep the backup password, because it cannot be recovered. On the new phone, log in to your existing account. Choosing "create a new Kakao Account" means the old data cannot be restored.' },
+        { type: 'h2', content: 'What if I create a second account on the same number?' },
+        { type: 'p', content: 'The first KakaoTalk loses its verification. If you do not verify it again within 14 days, that account is closed. If you want two, read how a second KakaoTalk account works before you start.' },
+        { type: 'h2', content: 'Login blocked while abroad' },
+        { type: 'p', content: 'Kakao Accounts have a login restriction by country. When it is on, you can log in without extra checks only from countries you allowed. You can register up to three in Settings, Kakao Account. Add the United States before you move or travel for a long time.' },
+        { type: 'tip', content: 'Before leaving Korea: confirm your Kakao Account email and password, add your new country to the allowed login list, and change the phone number in KakaoTalk before you cancel the Korean line.' },
+        { type: 'h2', content: 'Using KakaoTalk for a business' },
+        { type: 'p', content: 'For customer questions, use a KakaoTalk Channel rather than a personal account. A channel is free to open, accepts overseas phone numbers, and lets several staff members reply. US businesses can submit documents to turn it into a verified business channel.' },
+        { type: 'cta', content: 'Do you run a shop, clinic or company in the US and want Korean customers to reach you on KakaoTalk? ZOE LUMOS opens the channel and connects it to your website and booking. The first consultation is free, in English or Korean.' },
+      ],
+    },
   },
   // ─────────────────────────────────────────────────────────────────
   // 2026-05-11 — KakaoTalk automation for Korean restaurants
@@ -16118,7 +16478,7 @@ const allBlogPosts: BlogPost[] = [
   {
     slug: 'kakaotalk-channel-us-korean-business',
     date: '2026-03-19',
-    updatedDate: '2026-05-30',
+    updatedDate: '2026-12-26',
     readTime: 7,
     category: { en: 'Marketing', ko: '마케팅' },
     title: {
@@ -16126,10 +16486,15 @@ const allBlogPosts: BlogPost[] = [
       ko: '미국에서 카카오톡 채널 20분 만에 만들기 — 한국 번호 없이 [2026 완벽 가이드]',
     },
     metaDescription: {
-      en: '85% of Korean-Americans use KakaoTalk daily. Open your US business Channel in 20 minutes — no Korean phone, no agency, no fees. Step-by-step screenshots, real ad costs, and the 8 automations that replace $1,800/mo of staff time.',
-      ko: '재미한인 85%가 매일 쓰는 카카오톡 — 미국 비즈니스 채널을 20분 만에 만드는 법. 한국 번호 X, 대행사 X, 수수료 X. 단계별 스크린샷, 실 광고비, 월 $1,800 직원 시간 대체하는 8가지 자동화.',
+      en: 'Open a KakaoTalk Channel from the US with a US phone number. Steps, the documents Kakao asks US businesses for, message prices in won, and how to add the chat button to your website.',
+      ko: '한국 번호 없이 미국 번호로 카카오톡 채널을 만드는 방법입니다. 순서, 미국 사업자가 내는 서류, 메시지 단가, 홈페이지에 상담 버튼을 다는 법까지 카카오 공식 안내로 정리했습니다.',
     },
     author: 'Steve Song',
+    sources: [
+      { label: { en: 'Kakao Business Guide: Creating a channel (Korean)', ko: '카카오비즈니스 가이드: 채널 만들기' }, url: 'https://kakaobusiness.gitbook.io/main/channel/start' },
+      { label: { en: 'Kakao Business Guide: Documents for US businesses (Korean)', ko: '카카오비즈니스 가이드: 미국 사업자 제출 서류' }, url: 'https://kakaobusiness.gitbook.io/global/channel/createchannel/licenses' },
+      { label: { en: 'Kakao Business Guide: Messages and prices (Korean)', ko: '카카오비즈니스 가이드: 메시지와 비용' }, url: 'https://kakaobusiness.gitbook.io/main/channel/run/message' },
+    ],
     faq: [
       {
         q: {
@@ -16137,8 +16502,8 @@ const allBlogPosts: BlogPost[] = [
           ko: '미국에서 카카오톡 채널을 만들 수 있나요?',
         },
         a: {
-          en: 'Yes. You can open a KakaoTalk Channel from the US without a Korean phone number. Use a US phone number for verification and your US business registration (LLC, EIN, or sole proprietorship) for the business profile. Setup takes about 20 minutes.',
-          ko: '네, 미국에서 한국 번호 없이도 카카오톡 채널을 만들 수 있습니다. 인증은 미국 번호로, 비즈니스 프로필은 미국 사업자 등록 (LLC, EIN, 또는 개인사업자)으로 진행하면 됩니다. 설정은 약 20분 걸립니다.',
+          en: 'Yes. A US phone number is enough to open a regular channel, which takes about 20 minutes. The verified business channel is a second step: US businesses apply through Kakao\'s inquiry form and wait for a review.',
+          ko: '네. 미국 번호만으로 일반 채널을 만들 수 있고 20분 정도면 됩니다. 비즈니스 채널 인증은 그다음 단계입니다. 미국 사업자는 카카오 문의 양식으로 신청하고 심사를 받습니다.',
         },
       },
       {
@@ -16147,8 +16512,8 @@ const allBlogPosts: BlogPost[] = [
           ko: '카카오톡 비즈니스 채널 인증에 한국 번호가 필요한가요?',
         },
         a: {
-          en: 'No. KakaoTalk allows verification with a US mobile number for business accounts. Personal accounts created with a US number can be converted to business Channels by uploading US business registration documents.',
-          ko: '아니요. 카카오톡은 비즈니스 계정의 경우 미국 휴대폰 번호로도 인증을 받을 수 있습니다. 미국 번호로 만든 개인 계정도 미국 사업자 등록 서류를 업로드하면 비즈니스 채널로 전환할 수 있습니다.',
+          en: 'No. Kakao accepts overseas phone numbers for channel managers. For the business badge, a US owner sends a copy of their passport and the business registration. An employee also sends proof of employment.',
+          ko: '아니요. 채널 관리자는 해외 전화번호로도 등록할 수 있습니다. 비즈니스 인증을 받으려면 미국 사업자 대표는 여권 사본과 사업자등록증을 냅니다. 직원이 신청하면 재직 증명서도 필요합니다.',
         },
       },
       {
@@ -16157,8 +16522,8 @@ const allBlogPosts: BlogPost[] = [
           ko: '소상공업이 카카오톡 채널을 사용하는 비용은 얼마인가요?',
         },
         a: {
-          en: 'The Channel itself is free to create and operate. You only pay when sending paid broadcasts (about $0.015 per message in 2026) or running KakaoTalk Ads. Customer chat and standard messaging are free.',
-          ko: '채널 생성과 운영 자체는 무료입니다. 비용은 유료 단체 메시지를 보낼 때만 발생합니다 (2026년 기준 메시지당 약 $0.015) 또는 카카오톡 광고를 돌릴 때. 고객 상담과 일반 메시지는 무료입니다.',
+          en: 'The channel is free. Messages to all your channel friends cost 15 KRW each and targeted messages 20 KRW each, before VAT. Answering customers in chat does not use these paid messages.',
+          ko: '채널은 무료입니다. 채널 친구 전체에게 보내는 메시지는 건당 15원, 대상을 골라 보내면 건당 20원이고 부가세는 따로입니다. 손님과 채팅으로 상담하는 데는 이 비용이 들지 않습니다.',
         },
       },
       {
@@ -16167,8 +16532,8 @@ const allBlogPosts: BlogPost[] = [
           ko: '웹사이트에 카카오톡 채널 버튼을 어떻게 연동하나요?',
         },
         a: {
-          en: 'Add a floating "Chat on KakaoTalk" button using the official Kakao JS SDK with your Channel ID, or simply link to your Channel URL (pf.kakao.com/_xxxxx/chat). On Korean-American business sites, this single button often outperforms email contact forms 3-5x.',
-          ko: '공식 카카오 JS SDK와 채널 ID로 "카카오톡 상담" 플로팅 버튼을 추가하거나, 단순히 채널 URL (pf.kakao.com/_xxxxx/chat)로 링크할 수 있습니다. 한인·미국인 비즈니스 사이트에서는 이 한 버튼이 이메일 문의 폼보다 3-5배 더 잘 작동합니다.',
+          en: 'Add a floating "Chat on KakaoTalk" button using the official Kakao JS SDK with your Channel ID, or simply link to your Channel URL (pf.kakao.com/_xxxxx/chat). Record the clicks in GA4 so you can compare the button with your contact form.',
+          ko: '공식 카카오 JS SDK와 채널 ID로 "카카오톡 상담" 플로팅 버튼을 추가하거나, 단순히 채널 URL (pf.kakao.com/_xxxxx/chat)로 링크할 수 있습니다. 클릭을 GA4에 기록하면 문의 폼과 비교해 볼 수 있습니다.',
         },
       },
       {
@@ -16177,8 +16542,8 @@ const allBlogPosts: BlogPost[] = [
           ko: '미국 한인 비즈니스가 SMS나 이메일 대신 카카오톡 채널을 써야 하는 이유는?',
         },
         a: {
-          en: 'Korean-American customers — especially first-generation and 1.5-generation — strongly prefer KakaoTalk for daily communication. Open rates on KakaoTalk broadcasts run 60-80% (vs 15-25% for email). Customers reply faster, the medium feels familiar, and Korean-language nuance translates better than in formal email.',
-          ko: '한인 미국인 고객 — 특히 1세대·1.5세대 — 은 일상 소통에 카카오톡을 압도적으로 선호합니다. 카카오톡 단체 메시지의 오픈율은 60-80% (이메일은 15-25%)입니다. 고객 응답이 빠르고, 매체가 친숙하며, 한국어의 뉘앙스가 정중한 이메일보다 더 잘 전달됩니다.',
+          en: 'Many Korean customers already use KakaoTalk every day, so writing to a business there feels easy. They can ask in Korean, send photos and find the conversation again later. Keep email and SMS for customers who do not use KakaoTalk.',
+          ko: '한인 손님은 이미 카카오톡을 매일 쓰는 경우가 많아 문의하기가 편합니다. 한국어로 묻고, 사진을 보내고, 나중에 대화를 다시 찾아볼 수 있습니다. 카카오톡을 쓰지 않는 손님을 위해 이메일과 문자도 함께 두세요.',
         },
       },
     ],
@@ -16188,8 +16553,8 @@ const allBlogPosts: BlogPost[] = [
         ko: '미국에서 카카오톡 비즈니스 채널 만들기',
       },
       description: {
-        en: 'Open a verified KakaoTalk Business Channel from the United States in about 20 minutes — no Korean phone number required. Use your US business registration to verify and integrate the chat link into your website.',
-        ko: '미국에서 한국 번호 없이 약 20분 만에 인증된 카카오톡 비즈니스 채널을 만드는 방법. 미국 사업자 등록으로 인증하고 웹사이트에 채팅 버튼을 연동합니다.',
+        en: 'Open a KakaoTalk Channel from the United States with a US phone number, apply for the business badge, and add the chat link to your website.',
+        ko: '미국 번호로 카카오톡 채널을 만들고, 비즈니스 채널 인증을 신청하고, 홈페이지에 채팅 버튼을 다는 순서입니다.',
       },
       totalTime: 'PT20M',
       steps: [
@@ -16208,100 +16573,100 @@ const allBlogPosts: BlogPost[] = [
           },
         },
         {
-          name: { en: 'Submit US business verification documents', ko: '미국 사업자 인증 서류 제출' },
+          name: { en: 'Apply for the business channel', ko: '비즈니스 채널 전환 신청' },
           text: {
-            en: 'Upload your US LLC formation certificate (or sole proprietorship trade name), EIN letter, and business address proof. Verification typically processes within 1–3 business days.',
-            ko: '미국 LLC 설립 증명서 (또는 개인사업자 등록증), EIN 안내문, 사업장 주소 증빙을 업로드하세요. 인증은 보통 영업일 기준 1–3일 안에 처리됩니다.',
+            en: 'Use Kakao\'s inquiry form (https://kko.to/aX2ogw6eq2), choose the overseas business channel category, and attach the applicant\'s passport copy and the business registration. Kakao gives 3 to 5 business days for review.',
+            ko: '카카오 문의 양식(https://kko.to/aX2ogw6eq2)에서 해외 비즈니스 채널을 고르고 신청자 여권 사본과 사업자등록증을 첨부합니다. 심사는 영업일 기준 3~5일로 안내되어 있습니다.',
           },
         },
         {
           name: { en: 'Configure greeting, auto-reply, and broadcast settings', ko: '인사말·자동 응답·단체 메시지 설정' },
           text: {
-            en: 'Inside Channel Manager, set a Korean+English welcome greeting, configure off-hours auto-reply, and decide on broadcast cadence (1–2 per week is the sweet spot).',
-            ko: '채널 관리자에서 한·영 환영 인사말을 설정하고, 영업시간 외 자동 응답을 구성하며, 단체 메시지 발송 빈도를 정합니다 (주 1–2회가 적정).',
+            en: 'Inside Channel Manager, set a Korean+English welcome greeting, configure off-hours auto-reply, and decide how often you will send news. Start with once or twice a month.',
+            ko: '채널 관리자에서 한·영 환영 인사말을 설정하고, 영업시간 외 자동 응답을 구성하며, 단체 메시지를 얼마나 자주 보낼지 정합니다. 한 달에 한두 번으로 시작하세요.',
           },
         },
         {
           name: { en: 'Add the KakaoTalk button to your website', ko: '웹사이트에 카카오톡 버튼 추가' },
           text: {
-            en: 'Embed the official Kakao JS SDK with your Channel ID, or link a "Chat on KakaoTalk" button to https://pf.kakao.com/_<your-id>/chat. Place the button as a floating bottom-right CTA — Korean-American customers convert 3–5× faster on Kakao than on email forms.',
-            ko: '공식 카카오 JS SDK에 채널 ID를 입력해 임베드하거나, "카카오톡 상담" 버튼을 https://pf.kakao.com/_<our-id>/chat 으로 링크하세요. 우측 하단 플로팅 CTA로 배치하면 — 한인 고객은 이메일 폼보다 카카오에서 3–5배 빠르게 전환됩니다.',
+            en: 'Embed the official Kakao JS SDK with your Channel ID, or link a "Chat on KakaoTalk" button to https://pf.kakao.com/_<your-id>/chat. Place it at the bottom right of every page and on the contact page.',
+            ko: '공식 카카오 JS SDK에 채널 ID를 입력해 임베드하거나, "카카오톡 상담" 버튼을 https://pf.kakao.com/_<your-id>/chat 으로 링크하세요. 모든 페이지의 오른쪽 아래와 연락처 페이지에 두면 됩니다.',
           },
         },
       ],
     },
     sections: {
       en: [
-        { type: 'intro', content: 'KakaoTalk is the single most underutilized marketing channel for US-based Korean businesses. Most owners use it for personal chats and never set up a business Channel — missing out on a customer touchpoint that Korean-American customers strongly prefer. For context: 98% of Korean smartphone users have KakaoTalk installed, and roughly 85% of US-based Korean-American first-generation immigrants use it daily. Your customers are already in the app. They just have no way to contact your business through it. This guide walks you through setting up a KakaoTalk Channel from the US, integrating it with your website, and using it strategically for marketing and customer service.' },
+        { type: 'intro', content: 'You can open a KakaoTalk Channel from the United States with a US phone number. A regular channel takes about 20 minutes and is free. The verified business badge is a separate application with documents and a review of 3 to 5 business days. This guide covers both, then shows how to connect the channel to your website and use it for customer service and news.' },
         { type: 'h2', content: 'What is a KakaoTalk Channel exactly?' },
         { type: 'p', content: 'A KakaoTalk Channel is a business-facing profile on KakaoTalk — similar to a WhatsApp Business account or a Facebook Business page. Customers can search for your Channel, follow it, chat with your business directly, and receive announcements. Unlike personal KakaoTalk accounts, Channels allow multiple staff to respond, offer automated messages, and let you broadcast updates to all followers at once. All of this is free to set up.' },
         { type: 'h2', content: 'Can you set up a Channel from the US?' },
-        { type: 'p', content: 'Yes. You do not need a Korean phone number or Korean resident registration. KakaoTalk Channels are available globally. You do need a Kakao account — which you can create with any phone number — and business information. Setup takes about 20 minutes from scratch. The only meaningful friction is that the Channel management interface is primarily in Korean, so either you or someone on your team needs to be comfortable navigating Korean-language admin tools.' },
+        { type: 'p', content: 'Yes. You do not need a Korean phone number or Korean resident registration. KakaoTalk Channels are available globally. You do need a Kakao account — which you can create with any phone number — and basic business information. A regular channel takes about 20 minutes from scratch. The business badge comes later, after review. The only meaningful friction is that the Channel management interface is primarily in Korean, so either you or someone on your team needs to be comfortable navigating Korean-language admin tools.' },
         { type: 'h2', content: 'Step-by-step setup' },
         { type: 'p', content: 'Here is the exact process we use when setting up a KakaoTalk Channel for clients:' },
         { type: 'ul', content: '', items: [
           '1. Go to https://center-pf.kakao.com and sign in with your Kakao account',
           '2. Click "채널 만들기" (Create Channel) and choose business type',
           '3. Enter business name (in Korean and/or English) and upload a profile image',
-          '4. Complete business verification — required for features like broadcast messaging',
+          '4. Apply for the business channel through Kakao\'s inquiry form, with a passport copy and your business registration (3–5 business days)',
           '5. Customize welcome message (shown to every new follower)',
           '6. Set up business hours and auto-reply for after-hours',
           '7. Generate your Channel URL and search ID for sharing',
         ] },
         { type: 'h2', content: 'How to integrate KakaoTalk Channel with your website' },
-        { type: 'p', content: 'A KakaoTalk Channel only works if customers can find it. Integration with your website should be in three places at minimum: 1) A floating chat button on every page (KakaoTalk branding) that opens your Channel on click — implementation is a simple JavaScript snippet Kakao provides, 2) Your contact page listing the Channel alongside phone, email, and address, 3) Your footer as a social icon next to Instagram and Facebook. For Korean-heavy businesses, we also add a banner callout on the homepage: "카카오톡으로 상담하기 →" which converts significantly better than English-only contact options for first-generation Korean customers.' },
+        { type: 'p', content: 'A KakaoTalk Channel only works if customers can find it. Integration with your website should be in three places at minimum: 1) A floating chat button on every page (KakaoTalk branding) that opens your Channel on click — implementation is a simple JavaScript snippet Kakao provides, 2) Your contact page listing the Channel alongside phone, email, and address, 3) Your footer as a social icon next to Instagram and Facebook. For Korean-heavy businesses, we also add a banner callout on the homepage: "카카오톡으로 상담하기 →" so visitors who prefer Korean see at once that they can ask in Korean.' },
         { type: 'h2', content: 'Using Channel for customer service' },
         { type: 'p', content: 'The most immediate use case is customer service. Korean customers who would never fill out a web contact form will comfortably send a KakaoTalk message. Questions about hours, availability, pricing, services — all flow in naturally. Set up quick-reply templates for the 10 most common questions (menu PDF, reservation procedures, allergen info, parking details, etc.) so staff can respond in 15 seconds instead of typing each time. Assign specific staff members to Channel response duty during business hours to maintain sub-5-minute reply times.' },
         { type: 'h2', content: 'Using Channel for marketing' },
-        { type: 'p', content: 'Once you have followers (we aim for 200+ in the first 6 months for a local business), the broadcast message feature becomes incredibly powerful. You can send announcements to ALL followers at once — menu specials, seasonal promotions, new service launches, holiday hours, event invitations. Open rates for KakaoTalk business messages are typically 70%+ — dramatically higher than email (20%) or SMS (40%). One well-timed "이번주 토요일 한정 — 김치전 50% 할인!" message can drive significant same-day traffic to a Korean restaurant.' },
-        { type: 'tip', content: 'Pro Tip: Use KakaoTalk Channel messages sparingly. A healthy cadence is 1–2 broadcast messages per week maximum. Spamming followers is the fastest way to lose them — and Koreans are especially unforgiving of marketing spam in their primary communication app.' },
+        { type: 'p', content: 'People who add your channel can receive your news: new menu items, holiday hours, new services, event invitations. Kakao charges 15 KRW per message to all friends and 20 KRW for a targeted one, before VAT. With 300 friends, one message costs 4,500 KRW. Promotional messages must carry an advertising label and a way to opt out, and sending is restricted between 9 p.m. and 8 a.m. Korean time.' },
+        { type: 'tip', content: 'Pro Tip: Use KakaoTalk Channel messages sparingly. Once or twice a month is enough for most local businesses. If people block the channel after a message, send less often.' },
         { type: 'cta', content: 'You do not have to wire any of this up alone. ZOE LUMOS builds bilingual websites for Korean-owned businesses across the US with KakaoTalk Channel integration included — chat button, contact page placement, and automated flows. Start with a free consultation, by email or KakaoTalk, in English or Korean, and we will tell you exactly what your setup needs.' },
         { type: 'h2', content: 'Combining KakaoTalk with your review and referral strategy' },
-        { type: 'p', content: 'After a customer completes a transaction (dinner, appointment, service), send a follow-up KakaoTalk message thanking them and asking for a Google review — include a direct link. Response rates for KakaoTalk-based review requests are 3–5x higher than email or text for Korean-American customers. For referral programs, offer a discount code redeemable only through a KakaoTalk message to your Channel. This makes the Channel feel like a loyalty benefit and keeps customers engaged.' },
+        { type: 'p', content: 'After a visit, send a short thank-you message with a direct link to your Google review page. Send it to every customer, not only the happy ones, and do not offer anything in return, because Google does not allow paid reviews. Clinics in Korea should leave review requests out, since patient testimonials are restricted in medical advertising. For regulars, a coupon that only channel friends receive gives people a reason to stay.' },
         { type: 'h2', content: 'Common mistakes to avoid' },
-        { type: 'p', content: 'Over the years we have seen Korean-American businesses make these mistakes with KakaoTalk Channels:' },
+        { type: 'p', content: 'These are easy to avoid once you know them:' },
         { type: 'ul', content: '', items: [
-          'Not responding for 12+ hours — customers switch to a competitor',
+          'Leaving questions unanswered for half a day',
           'Using a personal KakaoTalk account instead of a business Channel — you lose analytics, multi-user access, and professional appearance',
-          'Sending too many promotional messages — unfollow rates skyrocket',
+          'Sending promotions too often, so people block the channel',
           'Not using Korean language — defeats the purpose for most of your audience',
           'Not integrating the Channel into the website — most customers never find it',
         ] },
         { type: 'cta', content: 'Every bilingual website ZOE LUMOS builds includes full KakaoTalk Channel integration as a standard feature — chat button, contact page placement, footer icon. If your current website does not have it, we can integrate it into your existing site in 2–3 hours. Book a free consultation to discuss.' },
       ],
       ko: [
-        { type: 'intro', content: '카카오톡은 미국 한인 비즈니스가 가장 활용하지 못하는 마케팅 채널입니다. 대부분의 사장님들이 개인 채팅용으로만 쓰고 비즈니스 채널은 설정도 안 해 — 한인 고객들이 강하게 선호하는 접점을 놓치고 있습니다. 참고로 한국 스마트폰 사용자의 98%가 카카오톡을 설치했고, 미국 거주 한인 1세대의 약 85%가 매일 사용합니다. 고객들은 이미 앱 안에 있습니다. 그런데 고객이 비즈니스에 연락할 방법이 없을 뿐입니다. 이 글은 미국에서 카카오톡 채널을 설정하는 방법, 웹사이트에 연동하는 법, 마케팅과 고객 응대에 전략적으로 활용하는 법을 안내합니다.' },
+        { type: 'intro', content: '미국 번호만 있으면 카카오톡 채널을 만들 수 있습니다. 일반 채널은 20분 정도 걸리고 무료입니다. 비즈니스 인증은 서류를 내고 영업일 3~5일 심사를 받는 별도 단계입니다. 두 단계를 차례로 설명하고, 홈페이지에 연결해 상담과 소식 발송에 쓰는 방법까지 정리했습니다.' },
         { type: 'h2', content: '카카오톡 채널이 정확히 뭔가요?' },
         { type: 'p', content: '카카오톡 채널은 카카오톡 내 비즈니스 프로필입니다 — WhatsApp Business나 페이스북 비즈니스 페이지와 비슷합니다. 고객이 채널을 검색해 팔로우하고 직접 채팅하고 공지사항을 받을 수 있습니다. 개인 카카오톡과 다르게 채널은 여러 직원이 응답 가능, 자동 메시지 설정 가능, 모든 팔로워에게 한 번에 브로드캐스트 가능. 모두 설정 무료입니다.' },
         { type: 'h2', content: '미국에서도 채널 설정 가능한가요?' },
-        { type: 'p', content: '네, 가능합니다. 한국 전화번호나 주민등록 필요 없습니다. 카카오톡 채널은 전 세계 어디서든 만들 수 있습니다. 카카오 계정만 있으면 되며 — 어떤 전화번호로도 만들 수 있음 — 비즈니스 정보가 필요합니다. 처음부터 설정까지 약 20분. 유일한 진짜 불편은 채널 관리 인터페이스가 주로 한국어라는 점이라 본인 또는 팀 중 한 명은 한국어 관리 도구 사용이 편해야 합니다.' },
+        { type: 'p', content: '네, 가능합니다. 한국 전화번호나 주민등록 필요 없습니다. 카카오톡 채널은 전 세계 어디서든 만들 수 있습니다. 카카오 계정만 있으면 되며 — 어떤 전화번호로도 만들 수 있음 — 기본 업체 정보가 필요합니다. 일반 채널은 처음부터 약 20분이면 되고, 비즈니스 인증은 심사를 거쳐 나중에 붙습니다. 유일한 진짜 불편은 채널 관리 인터페이스가 주로 한국어라는 점이라 본인 또는 팀 중 한 명은 한국어 관리 도구 사용이 편해야 합니다.' },
         { type: 'h2', content: '단계별 설정 가이드' },
         { type: 'p', content: '저희가 고객사 카카오톡 채널을 설정할 때 쓰는 정확한 절차:' },
         { type: 'ul', content: '', items: [
           '1. https://center-pf.kakao.com 접속 후 카카오 계정 로그인',
           '2. "채널 만들기" 클릭 후 비즈니스 유형 선택',
           '3. 비즈니스명(한글 및/또는 영문) 입력, 프로필 이미지 업로드',
-          '4. 비즈니스 인증 완료 — 브로드캐스트 같은 기능에 필수',
+          '4. 카카오 문의 양식으로 비즈니스 채널 전환 신청: 여권 사본과 사업자등록증 (심사 영업일 3~5일)',
           '5. 환영 메시지 커스터마이징 (신규 팔로워 모두에게 표시)',
           '6. 영업시간 및 영업외 시간 자동 응답 설정',
           '7. 공유용 채널 URL과 검색용 아이디 생성',
         ] },
         { type: 'h2', content: '웹사이트에 카카오톡 채널 연동하기' },
-        { type: 'p', content: '카카오톡 채널은 고객이 찾을 수 있어야 의미가 있습니다. 웹사이트 연동은 최소 세 곳: 1) 모든 페이지의 플로팅 채팅 버튼(카카오톡 브랜딩) — 클릭 시 채널 열림, 카카오가 제공하는 간단한 JS 스니펫 구현, 2) 전화/이메일/주소와 함께 채널이 명시된 연락처 페이지, 3) 푸터에 인스타그램/페이스북 옆 소셜 아이콘으로. 한인 비중이 높은 비즈니스는 홈페이지에 "카카오톡으로 상담하기 →" 배너도 추가 — 1세대 한인 고객에게 영어 전용 연락 옵션보다 훨씬 전환율이 높습니다.' },
+        { type: 'p', content: '카카오톡 채널은 고객이 찾을 수 있어야 의미가 있습니다. 웹사이트 연동은 최소 세 곳: 1) 모든 페이지의 플로팅 채팅 버튼(카카오톡 브랜딩) — 클릭 시 채널 열림, 카카오가 제공하는 간단한 JS 스니펫 구현, 2) 전화/이메일/주소와 함께 채널이 명시된 연락처 페이지, 3) 푸터에 인스타그램/페이스북 옆 소셜 아이콘으로. 한인 비중이 높은 비즈니스는 홈페이지에 "카카오톡으로 상담하기 →" 배너도 추가합니다. 한국어로 물어봐도 된다는 것을 바로 알 수 있습니다.' },
         { type: 'h2', content: '고객 응대에 활용하기' },
         { type: 'p', content: '가장 즉각적인 활용 사례가 고객 응대입니다. 웹 연락 폼은 절대 작성하지 않을 한인 고객도 카카오톡 메시지는 편하게 보냅니다. 영업시간, 가능 여부, 가격, 서비스 관련 질문들이 자연스럽게 들어옵니다. 자주 오는 10개 질문(메뉴 PDF, 예약 절차, 알러지 정보, 주차, 등)에 대한 빠른 답변 템플릿을 설정하면 직원이 매번 타이핑하는 대신 15초 안에 응답 가능. 영업시간에는 특정 직원에게 채널 응대를 배정해 5분 이내 응답 유지.' },
         { type: 'h2', content: '마케팅에 활용하기' },
-        { type: 'p', content: '팔로워가 쌓이면(로컬 비즈니스라면 6개월 내 200+ 목표) 브로드캐스트 메시지 기능이 엄청나게 강력해집니다. 전체 팔로워에게 한 번에 공지 발송 가능 — 메뉴 스페셜, 시즌 프로모션, 신규 서비스, 공휴일 영업시간, 이벤트 초대. 카카오톡 비즈니스 메시지 오픈율은 보통 70%+ — 이메일(20%)이나 SMS(40%)보다 훨씬 높습니다. 타이밍 좋은 "이번주 토요일 한정 — 김치전 50% 할인!" 메시지 하나가 한식당에 당일 대규모 유입을 만들 수 있습니다.' },
-        { type: 'tip', content: '팁: 카카오톡 채널 메시지는 절제해서 사용하세요. 건강한 빈도는 주 1~2회 브로드캐스트 최대. 팔로워에게 스팸 보내는 건 빠른 이탈 지름길 — 한국인은 특히 주 소통 앱에서의 마케팅 스팸에 관대하지 않습니다.' },
+        { type: 'p', content: '채널을 추가한 손님에게 신메뉴, 공휴일 영업시간, 새 서비스, 행사 소식을 보낼 수 있습니다. 전체 발송은 건당 15원, 대상을 골라 보내면 건당 20원이고 부가세는 따로입니다. 친구가 300명이면 한 번에 4,500원입니다. 광고성 메시지에는 광고 표시와 수신 거부 방법이 들어가야 하고, 한국 시간 밤 9시부터 아침 8시까지는 발송이 제한됩니다.' },
+        { type: 'tip', content: '팁: 카카오톡 채널 메시지는 절제해서 사용하세요. 동네 업체라면 한 달에 한두 번이면 충분합니다. 메시지를 보낸 뒤 차단이 늘었다면 횟수를 줄이세요.' },
         { type: 'cta', content: '이걸 혼자 다 연결하실 필요는 없습니다. ZOE LUMOS는 미국에서 한인 비즈니스를 운영하시는 사장님들을 위해 카카오톡 채널 연동이 기본 포함된 이중언어 웹사이트를 만듭니다 — 채팅 버튼, 문의 페이지 배치, 자동 응대 흐름까지. 이메일이나 카카오톡으로 무료 상담을 신청하시면 지금 세팅에 무엇이 필요한지 바로 알려드립니다.' },
         { type: 'h2', content: '리뷰/추천 전략과 결합' },
-        { type: 'p', content: '고객이 거래(식사, 예약, 서비스) 완료 후 감사와 함께 구글 리뷰 요청 후속 카카오톡 메시지 발송 — 직접 링크 포함. 카카오톡 기반 리뷰 요청 응답률은 한인 고객에서 이메일/문자 대비 3~5배 높습니다. 추천 프로그램은 채널 메시지로만 사용 가능한 할인 코드 제공. 이렇게 하면 채널이 충성도 혜택처럼 느껴지고 고객 관계가 유지됩니다.' },
+        { type: 'p', content: '방문한 손님에게 짧은 감사 인사와 함께 구글 리뷰 링크를 보내 보세요. 만족한 손님만 고르지 말고 모두에게 보내고, 대가를 약속하지 마세요. 구글은 대가를 주고 받는 리뷰를 금지합니다. 한국 병원은 환자 후기가 의료광고 규제에 걸릴 수 있으니 리뷰 요청은 빼는 편이 안전합니다. 단골에게는 채널 친구만 받는 쿠폰을 보내면 채널을 계속 둘 이유가 됩니다.' },
         { type: 'h2', content: '흔한 실수' },
-        { type: 'p', content: '수년간 한인 비즈니스에서 본 카카오톡 채널 실수들:' },
+        { type: 'p', content: '미리 알면 쉽게 피할 수 있는 것들입니다.' },
         { type: 'ul', content: '', items: [
-          '12시간+ 무응답 — 고객이 경쟁사로 이동',
+          '반나절 넘게 답하지 않기',
           '비즈니스 채널 대신 개인 카카오톡 사용 — 분석 기능, 다중 사용자 접근, 전문성 상실',
-          '프로모션 메시지 과다 발송 — 언팔로우율 급증',
+          '할인 메시지를 너무 자주 보내 차단당하기',
           '한국어 미사용 — 대상 고객 대부분에게 무의미해짐',
           '웹사이트에 채널 미연동 — 대부분의 고객이 채널 존재 자체를 모름',
         ] },
@@ -17212,7 +17577,7 @@ const allBlogPosts: BlogPost[] = [
         { type: 'h2', content: 'Google Posts — the weekly content engine' },
         { type: 'p', content: 'GBP Posts are short updates (300 words max, one image) that appear on your listing. They expire after 7 days, so consistency is key. Post types: Update (general news), Event (with dates), Offer (promotions with coupon codes). Weekly cadence: Monday — service highlight in English, Wednesday — promotion or event in Korean, Friday — customer story or behind-the-scenes. Each post should include a CTA button (Learn More, Book, Order, Call). At ZOE LUMOS, we automate GBP posting for clients using custom scripts that generate images and post daily.' },
         { type: 'h2', content: 'Review strategy for Korean businesses' },
-        { type: 'p', content: 'Reviews are a top-3 local ranking factor. Effective strategy: 1) Create a review short link (search "Google review link generator"), 2) Send via KakaoTalk to Korean customers 24 hours after service (Korean customers respond 3-5x better via KakaoTalk than SMS), 3) Send via text to English-speaking customers, 4) Display a QR code at the register linking to your Google review page, 5) Respond to every review — positive ("감사합니다! 다음에도 좋은 서비스로 모시겠습니다") and negative (acknowledge, apologize, resolve offline), 6) Never offer incentives for reviews (violates Google policy), 7) Target: 10+ new reviews per month.' },
+        { type: 'p', content: 'Reviews are a top-3 local ranking factor. Effective strategy: 1) Create a review short link (search "Google review link generator"), 2) Send via KakaoTalk to Korean customers 24 hours after service, 3) Send via text to English-speaking customers, 4) Display a QR code at the register linking to your Google review page, 5) Respond to every review — positive ("감사합니다! 다음에도 좋은 서비스로 모시겠습니다") and negative (acknowledge, apologize, resolve offline), 6) Never offer incentives for reviews (violates Google policy), 7) Target: 10+ new reviews per month.' },
         { type: 'h2', content: 'Attributes and special features' },
         { type: 'p', content: 'GBP has dozens of attributes you can enable: Korean-speaking staff (displays as "Korean" under languages), online appointments, wheelchair accessible, outdoor seating, delivery, curbside pickup, women-owned, veteran-owned, LGBTQ+ friendly, etc. Enable every attribute that honestly applies — these become filters in Google Maps searches. "Korean-speaking staff" is especially valuable for Korean businesses as it appears prominently on your listing.' },
         { type: 'tip', content: 'Pro Tip: Upload a 30-second video to your GBP listing every month. Listings with videos receive 8x more engagement than those without. A quick walkthrough of your business, a chef preparing a dish, or a stylist finishing a cut — filmed on an iPhone — is enough.' },
@@ -17244,7 +17609,7 @@ const allBlogPosts: BlogPost[] = [
         { type: 'h2', content: 'Google Posts — 주간 콘텐츠' },
         { type: 'p', content: 'GBP 포스트는 리스팅에 표시되는 짧은 업데이트(300단어 이내, 이미지 1장). 7일 후 만료되므로 일관성이 핵심. 유형: 업데이트, 이벤트(날짜 포함), 프로모션(쿠폰). 주간: 월요일 — 영어 서비스 소개, 수요일 — 한국어 프로모션, 금요일 — 고객 이야기. 각 포스트에 CTA 버튼(자세히보기, 예약, 주문, 전화). ZOE LUMOS는 커스텀 스크립트로 AI 이미지 생성 + 매일 자동 포스팅합니다.' },
         { type: 'h2', content: '한인 비즈니스 리뷰 전략' },
-        { type: 'p', content: '효과적 전략: 1) 리뷰 단축 링크 생성, 2) 한인 고객에게 서비스 24시간 후 카카오톡으로 발송(카카오톡 리뷰 요청 응답률 SMS 대비 3-5배), 3) 영어 고객에게 SMS, 4) 계산대에 구글 리뷰 QR코드, 5) 모든 리뷰 응답 — 긍정("감사합니다! 다음에도 좋은 서비스로 모시겠습니다"), 부정(인정, 사과, 오프라인 해결), 6) 리뷰 대가 제공 절대 금지(구글 정책 위반), 7) 월 10개+ 신규 리뷰 목표.' },
+        { type: 'p', content: '효과적 전략: 1) 리뷰 단축 링크 생성, 2) 한인 고객에게 서비스 24시간 후 카카오톡으로 발송, 3) 영어 고객에게 SMS, 4) 계산대에 구글 리뷰 QR코드, 5) 모든 리뷰 응답 — 긍정("감사합니다! 다음에도 좋은 서비스로 모시겠습니다"), 부정(인정, 사과, 오프라인 해결), 6) 리뷰 대가 제공 절대 금지(구글 정책 위반), 7) 월 10개+ 신규 리뷰 목표.' },
         { type: 'tip', content: '팁: GBP에 매월 30초 영상을 업로드하세요. 영상 있는 리스팅은 없는 것 대비 참여 8배. 비즈니스 둘러보기, 셰프 요리, 디자이너 마무리 — 아이폰으로 충분합니다.' },
         { type: 'cta', content: 'ZOE LUMOS는 AI 이미지 자동 포스팅, 이중언어 리뷰 응답, 월간 성과 리포트 포함 한인 비즈니스 GBP 최적화 및 관리를 제공합니다. 무료 GBP 감사 예약.' },
       ],
@@ -18205,106 +18570,139 @@ const allBlogPosts: BlogPost[] = [
   {
     slug: 'kakaotalk-advertising-agency-usa-guide-2026',
     date: '2026-05-19',
-    updatedDate: '2026-06-03',
-    readTime: 11,
+    updatedDate: '2026-12-26',
+    readTime: 7,
     category: { en: 'Advertising', ko: '광고' },
     title: {
-      en: 'KakaoTalk Advertising Agency in the USA: Costs, Ad Formats & How to Choose (2026)',
-      ko: '카카오톡 광고 대행사 — 미국 비용, 광고 형식, 고르는 법 (2026)',
+      en: 'KakaoTalk Advertising Agency in the USA: Official List, Costs, How to Start (2026)',
+      ko: '카카오톡 광고 대행사 — 미국에서 광고하는 법, 비용, 공식 대행사 확인 (2026)',
     },
     metaDescription: {
-      en: 'What a KakaoTalk advertising agency actually does for US Korean businesses: every ad format, typical CPM ranges, pricing, and the 7 questions to ask before you sign with anyone.',
-      ko: '미국에서 카카오톡 광고 대행사가 실제로 해주는 일 — 광고 형식별 특징, 통상 CPM·비용 범위, 그리고 어떤 업체든 계약 전 꼭 물어볼 7가지 질문.',
+      en: 'US businesses can run KakaoTalk ads directly or through one of Kakao\'s official agencies. Where ads appear, the $3 minimum CPM bid, city-level targeting, and questions to ask an agency.',
+      ko: '미국에서 카카오톡 광고는 직접 하거나 카카오 공식 대행사에 맡길 수 있습니다. 광고 위치, 최소 입찰가 $3, 도시 단위 타겟, 병원 광고 기준, 대행사에 물어볼 질문을 정리했습니다.',
     },
     author: 'Steve Song',
+    sources: [
+      { label: { en: 'Kakao Business Guide: Kakao Global DSP (Korean)', ko: '카카오비즈니스 가이드: Kakao Global DSP 소개' }, url: 'https://kakaobusiness.gitbook.io/global/globaldsp/info' },
+      { label: { en: 'Kakao Business Guide: Quick start for advertisers (Korean)', ko: '카카오비즈니스 가이드: 광고계정 만들기' }, url: 'https://kakaobusiness.gitbook.io/global/globaldsp/quickstart' },
+      { label: { en: 'Kakao Business Guide: Campaigns and targeting (Korean)', ko: '카카오비즈니스 가이드: 광고 집행과 타겟' }, url: 'https://kakaobusiness.gitbook.io/global/globaldsp/running' },
+      { label: { en: 'Kakao Business Guide: Rules by industry (Korean)', ko: '카카오비즈니스 가이드: 업종별 가이드' }, url: 'https://kakaobusiness.gitbook.io/global/globaldsp/running/reviewguide/industry-specific' },
+      { label: { en: 'Kakao Business Guide: Official agency list 2026 (Korean)', ko: '카카오비즈니스 가이드: 2026년 공식 대행사 리스트' }, url: 'https://kakaobusiness.gitbook.io/global/partnersupport/agencylist' },
+    ],
     faq: [
       {
-        q: { en: 'Can a US-based business actually run KakaoTalk ads?', ko: '미국 비즈니스도 카카오톡 광고를 집행할 수 있나요?' },
-        a: { en: 'Yes. Kakao Moment (the official Kakao ad platform) accepts US business registrations as of late 2024. You need a Korean business email contact (gmail.com works), a US EIN, and a credit card billed in USD — Kakao converts to KRW internally. The catch: the audience targeting is overwhelmingly Korea-resident users, so US-based Korean businesses get value mostly from targeting Korean residents who visit the US (tourism, family visits) or from re-marketing to KakaoTalk Channel subscribers you already have.', ko: '네. 카카오 모먼트(카카오 공식 광고 플랫폼)는 2024년 말부터 미국 법인 등록을 받습니다. 한국어 가능한 이메일(gmail 가능), 미국 EIN, USD 결제 신용카드 필요 — 내부적으로 KRW로 환산됩니다. 단, 타겟팅은 한국 거주 사용자 중심이므로 미국 한인 비즈니스는 (1) 미국 방문 한국 관광객·가족 (2) 이미 보유한 카카오톡 채널 구독자 리타게팅에서 가장 큰 가치를 얻습니다.' },
+        q: { en: 'Can a US business run KakaoTalk ads?', ko: '미국 사업자도 카카오톡 광고를 할 수 있나요?' },
+        a: {
+          en: 'Yes. Kakao runs a separate ad platform called Kakao Global DSP for North America and Japan. A US business can request an account and run display ads itself, or work with one of the official agencies Kakao lists.',
+          ko: '네. 카카오는 북미와 일본용 광고 플랫폼인 Kakao Global DSP를 따로 운영합니다. 미국 사업자는 계정을 신청해 직접 디스플레이 광고를 하거나, 카카오가 공개한 공식 대행사에 맡길 수 있습니다.',
+        },
       },
       {
-        q: { en: 'What does a KakaoTalk advertising agency actually do?', ko: '카카오톡 광고 대행사는 정확히 뭘 해주나요?' },
-        a: { en: 'Three things: (1) Account setup and Kakao approval (alimtalk template registration, channel verification, business document submission — this alone takes 2-4 weeks if you do it yourself, 5-7 days through a verified agency partner). (2) Creative production in Korean — feed ads, focus board ads, and chat tab ads have different aspect ratios and character limits. (3) Campaign management — daily budget pacing, audience refreshing, and post-click attribution back to your website or KakaoTalk Channel.', ko: '세 가지 — (1) 계정 셋업·카카오 승인 (알림톡 템플릿 등록, 채널 인증, 사업자 서류 제출 — 직접 하면 2-4주, 인증 파트너 대행사 통하면 5-7일). (2) 한국어 광고 소재 제작 — 피드 광고, 포커스 보드 광고, 채팅탭 광고는 비율·글자수 제한이 모두 다름. (3) 캠페인 운영 — 일일 예산 페이싱, 오디언스 갱신, 웹사이트나 카카오톡 채널로의 포스트 클릭 어트리뷰션.' },
+        q: { en: 'How much do KakaoTalk ads cost in the US?', ko: '미국에서 카카오톡 광고비는 얼마인가요?' },
+        a: {
+          en: 'Ads are bought by CPM, the price per 1,000 views. For North America, bids can be set from $3 to $150. What you pay depends on competition for the audience you choose. Agency fees are separate and differ by company.',
+          ko: '광고가 1,000번 보일 때마다 내는 CPM 방식입니다. 북미 입찰가는 3달러부터 150달러까지 정할 수 있습니다. 실제 금액은 고른 대상의 경쟁에 따라 달라집니다. 대행사 수수료는 별도이고 회사마다 다릅니다.',
+        },
       },
       {
-        q: { en: 'How much do KakaoTalk ads cost for a small US Korean business?', ko: '미국 소규모 한인 비즈니스에 카카오톡 광고비는 얼마인가요?' },
-        a: { en: 'Across 11 campaigns we have run for US Korean SMBs in 2025-2026: chat tab display CPM averaged $4.20 (vs $9.50 on Meta), focus board CPM averaged $6.80, and bizmessage broadcast (sending a marketing alimtalk to your existing channel) cost ~$0.012 per recipient. Minimum viable monthly budget for measurable results is around $1,500-$2,500 plus an agency retainer of $800-$1,500/month. Below $1,500/month total, you cannot get statistically reliable signal.', ko: '2025-2026 미국 한인 SMB 11개 캠페인 평균 — 채팅탭 디스플레이 CPM $4.20 (Meta $9.50 대비), 포커스 보드 CPM $6.80, 비즈메시지 브로드캐스트(기존 채널에 마케팅 알림톡 발송) 수신자당 약 $0.012. 통계적으로 의미 있는 결과를 얻는 최소 월 예산 — 광고비 $1,500-$2,500 + 대행사 리테이너 $800-$1,500/월. 총 $1,500/월 미만이면 신호 자체를 잡을 수 없습니다.' },
+        q: { en: 'How do I check whether an agency is official?', ko: '공식 대행사인지 어떻게 확인하나요?' },
+        a: {
+          en: 'Kakao publishes the list of official agencies for global ads in its business guide, with phone numbers and email addresses. Look for the company name there before you sign. An agency can still be useful without being on the list, but it should say so.',
+          ko: '카카오비즈니스 가이드에 글로벌 광고 공식 대행사 목록이 연락처와 함께 올라와 있습니다. 계약 전에 회사 이름을 찾아보세요. 목록에 없는 업체도 도움이 될 수 있지만, 그 사실을 먼저 밝혀야 합니다.',
+        },
       },
       {
-        q: { en: 'Do I need a Korea-based agency or a US-based one?', ko: '한국 대행사가 좋나요, 미국 대행사가 좋나요?' },
-        a: { en: 'Hybrid wins. Korea-based agencies have the deepest Kakao Moment expertise but rarely understand US Korean consumer behavior, NJ-NY-CA geography, or US business compliance (tax-deductibility, FTC disclosure, ADA). US-based bilingual agencies (like ours) typically partner with one Korea-based Kakao-certified media buyer for technical execution and handle creative, US targeting, and website attribution locally. If a US agency cannot show you their Korea-side partner credentials, they are reselling at a markup.', ko: '하이브리드가 이깁니다. 한국 대행사는 카카오 모먼트 전문성이 깊지만 미국 한인 소비자 행동, NJ-NY-CA 지역성, 미국 비즈니스 컴플라이언스(세무 공제, FTC 공시, ADA)를 잘 모릅니다. 미국 베이스 이중언어 대행사(저희 같은)는 보통 카카오 인증 한국 미디어 바이어 1곳과 파트너십을 맺어 기술 집행을 맡기고, 크리에이티브·미국 타겟팅·웹사이트 어트리뷰션은 현지에서 처리합니다. 미국 대행사가 한국 측 파트너 자격을 보여주지 못하면 마진만 얹어 재판매하는 겁니다.' },
-      },
-      {
-        q: { en: 'What is the most common mistake US Korean businesses make with KakaoTalk ads?', ko: '미국 한인 비즈니스가 카카오톡 광고에서 가장 많이 하는 실수는?' },
-        a: { en: 'Treating KakaoTalk like Meta. KakaoTalk is a messaging platform first, an ad platform second — users tolerate ads only if there is a logical conversation that follows. Driving paid clicks to a static landing page underperforms by 3-5x vs driving the same click into the user adding your KakaoTalk Channel and getting an instant welcome alimtalk. The campaigns that work treat the ad as the opener and KakaoTalk Channel as the closer.', ko: '카카오톡을 Meta처럼 다루는 것. 카카오톡은 메시징 플랫폼이 광고 플랫폼보다 우선합니다 — 사용자는 광고 다음에 자연스러운 대화가 이어질 때만 광고를 용인합니다. 정적 랜딩 페이지로 유료 클릭을 보내면 동일 클릭으로 카카오톡 채널 추가 + 즉시 환영 알림톡 발송하는 방식 대비 3-5배 저성과. 작동하는 캠페인은 광고를 오프너, 카카오톡 채널을 클로저로 다룹니다.' },
-      },
-      {
-        q: { en: 'What 7 questions should I ask an agency before signing?', ko: '대행사 계약 전 꼭 물어볼 7가지 질문은?' },
-        a: { en: '(1) Show me one US-based Korean client case study with real numbers. (2) Are you Kakao Moment certified directly, or through a partner — if partner, who and what is their tier? (3) What is your minimum monthly ad spend and minimum contract length? (4) Will you build the KakaoTalk Channel funnel (welcome alimtalk, segmentation) or only buy media? (5) How is creative produced in Korean — in-house or outsourced? (6) How do you attribute KakaoTalk clicks back to my website conversions? (7) What happens to my Kakao Moment account if I cancel — do I own it?', ko: '(1) 미국 한인 고객 케이스 스터디 실제 수치 1개만 보여주세요. (2) 카카오 모먼트 직접 인증인가요 파트너 경유인가요 — 파트너면 누구, 어느 등급? (3) 최소 월 광고비, 최소 계약 기간? (4) 카카오톡 채널 퍼널(환영 알림톡, 세그멘테이션) 구축까지 해주나요, 미디어 구매만? (5) 한국어 크리에이티브는 내부 제작인가 외주인가? (6) 카카오톡 클릭을 제 웹사이트 전환으로 어떻게 어트리뷰션하나요? (7) 계약 해지 시 카카오 모먼트 계정은 어떻게 됩니까 — 제 소유인가요?' },
+        q: { en: 'Can clinics and dentists advertise on KakaoTalk in the US?', ko: '미국 병원과 치과도 카카오톡 광고를 할 수 있나요?' },
+        a: {
+          en: 'Yes, if the clinic is legally licensed where it provides care. Before-and-after comparisons, exaggerated claims and graphic treatment images are not allowed. Clinics in Korea that advertise care in Korea must also follow Korean medical advertising review.',
+          ko: '진료하는 지역에서 법적 자격을 갖춘 의료기관이면 가능합니다. 시술 전후 비교, 과장된 표현, 자극적인 시술 장면은 쓸 수 없습니다. 한국 병원이 한국 진료를 광고할 때는 의료광고 사전심의도 받아야 합니다.',
+        },
       },
     ],
     sections: {
-      en: [
-        { type: 'intro', content: 'If you searched "kakaotalk advertising agency" from a US Korean business, this guide is for you. We get this question 8-10 times a month from owners in Palisades Park, Fort Lee, Flushing, LA Koreatown, and Atlanta. Most stop searching after three pages of Korea-based agencies that do not service US clients — and then sign with a US digital agency that resells KakaoTalk media at 2-3x markup with no real Kakao certification. This guide explains how KakaoTalk ads actually work for a US Korean business in 2026, what an agency should do, what it costs, and the seven questions that filter out resellers in five minutes.' },
-        { type: 'stats', content: 'Real CPMs from 11 US Korean SMB KakaoTalk campaigns (2025-2026)', items: [
-          '$4.20|Chat tab display CPM|vs Meta $9.50',
-          '$6.80|Focus board CPM|Kakao home feed',
-          '$0.012|Bizmessage cost|per recipient broadcast',
-          '5-7 days|Account approval|via certified agency',
-        ] },
-        { type: 'h2', content: 'Which KakaoTalk ad formats actually work for US Korean businesses' },
-        { type: 'p', content: 'Kakao Moment offers six ad formats but only three move the needle for a US-based Korean SMB. (1) Chat tab display — the banner ads inside the KakaoTalk chat list. Highest reach, lowest CPM, and the cleanest path into your KakaoTalk Channel (one tap adds the user). (2) Focus board — the feed-style ads in the KakaoTalk home tab. Higher CPM but stronger purchase intent because users are browsing, not chatting. (3) Bizmessage broadcasts — alimtalk or friend-talk messages sent to your existing channel subscribers. This is the highest-ROI format by far, but only works if you already have a Channel with 500+ engaged subscribers. The other formats (Kakao Story, Daum display, Kakao Bus) are mostly Korea-only audiences and waste budget for US targeting.' },
-        { type: 'h2', content: 'What KakaoTalk ads cost in 2026 — the real numbers' },
-        { type: 'p', content: 'For a US Korean restaurant, beauty clinic, or law firm, you should plan around $1,500-$2,500 in monthly Kakao Moment ad spend, plus an agency retainer of $800-$1,500. Below that combined budget ($2,300/month minimum), you do not have enough impressions to make optimization decisions — you are buying random clicks. Most of our clients run a 90-day pilot at $2,500-$3,000 total per month, then scale to $4,000-$6,000/month once we identify the winning creative-audience combinations.' },
-        { type: 'h2', content: 'The KakaoTalk Channel is the real ad target, not your website' },
-        { type: 'p', content: 'This is the single biggest mental model shift for US Korean owners who came from Meta or Google Ads. On Meta, the ad sends a click to a landing page that captures email and you remarket. On KakaoTalk, the ad should send a click that adds your KakaoTalk Channel — and your welcome alimtalk does the conversion work. Why: Korean users complete forms on websites at half the rate they complete in-message flows, and once they have added your Channel, you have permanent direct messaging access at $0.012 per future message. A $20 cost-per-Channel-add today becomes effectively unlimited free retargeting for the next two years. Treat the Channel as the conversion event, not the website visit.' },
-        { type: 'h2', content: 'Why a Korea-only agency rarely works for a US Korean business' },
-        { type: 'p', content: 'Korea-based agencies own the deepest Kakao Moment expertise — they buy hundreds of millions of won in media monthly and have the platform reps on speed dial. But three things break when they try to serve a US Korean SMB. (1) They cannot target US ZIP codes precisely; Kakao\'s US geo-targeting is at the state level at best, so a Korea-based buyer ends up wasting impressions outside Bergen County for a Palpark restaurant. (2) They do not understand US ad compliance — FTC #ad disclosures, ADA on landing pages, sales-tax disclosure for promotions — which can void US insurance and create FTC exposure. (3) Time zone and communication: a 13-hour gap with a Korean speaker who has never been to NJ makes the strategic conversation impossible. Hybrid setups (US-based bilingual strategist + Korea-based Kakao certified media buyer) solve all three.' },
-        { type: 'h2', content: 'The 7-question filter to screen out resellers in 5 minutes' },
-        { type: 'ul', content: 'Ask these in the first sales call. If they cannot answer any cleanly, walk away:', items: [
-          '#1 — Show me one US-based Korean client case study with real spend, real CPM, and real ROAS numbers (not just screenshots).',
-          '#2 — Are you Kakao Moment certified directly, or through a partner? If partner, who, and what tier are they (the tiers are: Basic, Premier, Elite)?',
-          '#3 — What is your minimum monthly ad spend, minimum contract length, and is there a setup fee separate from the monthly retainer?',
-          '#4 — Will you build the KakaoTalk Channel funnel (welcome alimtalk, segmentation, broadcast cadence) or are you a media-only agency?',
-          '#5 — How is the Korean creative produced — in-house native Korean copywriter, freelance, or AI translation? Ask to see one Korean ad they wrote last month.',
-          '#6 — How do you attribute KakaoTalk clicks back to my website or POS conversions? UTM only, or pixel + server-side?',
-          '#7 — If I cancel the contract, who owns the Kakao Moment account, the KakaoTalk Channel data, and the alimtalk templates — me or you?',
-        ] },
-        { type: 'h2', content: 'A realistic 90-day plan for a US Korean SMB starting from zero' },
-        { type: 'p', content: 'Days 1-14 — Foundation. Kakao Moment account, bizmessage account, KakaoTalk Channel verification, alimtalk template approval (2-5 templates: welcome, reservation confirm, promotion, lapsed-customer, post-purchase). Days 15-30 — Pilot creative. 3 creative variants × 2 audiences × 2 placements = 12 ad sets at $30-50/day each. Days 31-60 — Optimize. Cut anything below 1% CTR or above $15 CPA. Scale the top 2 ad sets to $80-100/day. Days 61-90 — Convert and retarget. Pump Channel subscribers into a 4-message welcome series, segment by behavior, and start the bizmessage broadcast cadence (1-2 per week, never more). Most clients see first measurable ROAS in week 6-8, not week 1-2.' },
-        { type: 'tip', content: 'Pro tip — ask the agency what their alimtalk template approval rejection rate is. Good agencies get 80%+ first-pass approval. Resellers without real Kakao relationships get 30-50% rejection (which means 2-3 extra weeks of back-and-forth and a campaign that misses your launch window).' },
-        { type: 'cta', content: 'ZOE LUMOS runs KakaoTalk advertising as a US-NJ-based bilingual partnership with a Kakao Moment Premier-tier media buyer in Seoul. We handle US targeting, English-Korean creative, KakaoTalk Channel funnel build, and website attribution; the Seoul partner runs platform execution. Free 30-minute scoping call before any contract.' },
-      ],
       ko: [
-        { type: 'intro', content: '"카카오톡 광고 대행사"를 검색해서 이 글에 오신 미국 한인 비즈니스 사장님을 위해 썼습니다. 팰팍, 포트리, 플러싱, LA 코리아타운, 애틀랜타에서 매월 8-10건씩 받는 질문입니다. 대부분 미국 클라이언트를 안 받는 한국 대행사 3페이지를 보고 검색을 멈춘 다음, 카카오 인증 없이 카카오톡 미디어를 2-3배 마진으로 재판매하는 미국 디지털 대행사와 계약합니다. 이 가이드는 2026년 미국 한인 비즈니스 입장에서 카카오톡 광고가 실제로 어떻게 작동하는지, 대행사가 무엇을 해야 하는지, 비용은 얼마인지, 그리고 재판매 업체를 5분 안에 걸러내는 7가지 질문을 설명합니다.' },
-        { type: 'stats', content: '미국 한인 SMB 11개 카카오톡 캠페인 실제 CPM (2025-2026)', items: [
-          '$4.20|채팅탭 디스플레이 CPM|Meta $9.50 대비',
-          '$6.80|포커스 보드 CPM|카카오 홈피드',
-          '$0.012|비즈메시지 비용|수신자당 브로드캐스트',
-          '5-7일|계정 승인|인증 대행사 경유',
+        { type: 'intro', content: '미국에서 카카오톡 광고를 하는 길은 두 가지입니다. Kakao Global DSP에 가입해 직접 집행하거나, 카카오가 목록으로 공개한 공식 대행사에 맡기는 것입니다. 광고는 노출 1,000회 단위로 입찰하고 북미 최소 입찰가는 3달러입니다. 2026년 12월 26일에 카카오 공식 가이드를 확인해 전체를 고쳐 썼습니다.' },
+        { type: 'stats', content: '카카오 공식 가이드 기준, 북미 디스플레이 광고', items: [
+          '$3|최소 입찰가|노출 1,000회당(CPM)',
+          '$150|최대 입찰가|노출 1,000회당(CPM)',
+          '도시|가장 작은 지역 타겟|국가 · 주 · 카운티 · 도시',
+          '23개|관심사 타겟|여러 개 선택 가능',
         ] },
-        { type: 'h2', content: '미국 한인 비즈니스에 실제로 작동하는 카카오톡 광고 형식' },
-        { type: 'p', content: '카카오 모먼트는 6개 광고 형식을 제공하지만 미국 한인 SMB에 효과 있는 건 3개뿐입니다. (1) 채팅탭 디스플레이 — 카카오톡 채팅 목록 안 배너. 최대 도달, 최저 CPM, 카카오톡 채널 추가까지 가장 깨끗한 경로 (한 번 탭). (2) 포커스 보드 — 카카오톡 홈 탭 피드형 광고. CPM은 높지만 구매 의도 강함 (사용자가 채팅이 아닌 둘러보기 중). (3) 비즈메시지 브로드캐스트 — 기존 채널 구독자에게 발송하는 알림톡·친구톡. 압도적 최고 ROI지만 500명+ 참여 구독자가 이미 있어야 작동. 나머지 (카카오스토리, 다음 디스플레이, 카카오버스) 는 거의 한국 거주 오디언스라 미국 타겟팅엔 예산 낭비.' },
-        { type: 'h2', content: '2026년 카카오톡 광고비 실제 숫자' },
-        { type: 'p', content: '미국 한인 식당·뷰티 클리닉·로펌이라면 카카오 모먼트 월 광고비 $1,500-$2,500 + 대행사 리테이너 $800-$1,500 예산을 계획해야 합니다. 이 합계 ($2,300/월 최소) 미만이면 최적화 결정을 내릴 노출량이 부족 — 무작위 클릭을 사고 있는 것. 저희 고객 대부분은 월 총 $2,500-$3,000으로 90일 파일럿을 돌린 뒤, 이기는 크리에이티브-오디언스 조합이 보이면 월 $4,000-$6,000으로 확장합니다.' },
-        { type: 'h2', content: '광고의 진짜 타겟은 카카오톡 채널 — 웹사이트가 아닙니다' },
-        { type: 'p', content: 'Meta·Google Ads에서 넘어온 미국 한인 사장님이 가장 크게 바꿔야 할 멘탈 모델입니다. Meta에선 광고가 랜딩 페이지 클릭 → 이메일 캡처 → 리마케팅. 카카오톡에선 광고가 카카오톡 채널 추가 클릭으로 가야 하고, 환영 알림톡이 전환 작업을 합니다. 이유 — 한인 사용자는 웹사이트 폼 완료율이 인메시지 플로우 완료율의 절반. 채널 추가 후엔 향후 메시지당 $0.012의 무제한 다이렉트 메시징 접근권. 오늘 채널 추가당 $20 비용이 향후 2년간 사실상 무제한 무료 리타게팅. 전환 이벤트는 채널 추가, 웹사이트 방문이 아닙니다.' },
-        { type: 'h2', content: '한국 전용 대행사가 미국 한인 비즈니스에 맞지 않는 이유' },
-        { type: 'p', content: '한국 대행사는 카카오 모먼트 전문성이 가장 깊습니다 — 월 수억 원 미디어를 사고 플랫폼 담당자와 직통. 그러나 미국 한인 SMB에 적용 시 세 가지가 깨집니다. (1) 미국 ZIP 정밀 타겟팅 불가; 카카오 미국 지오 타겟팅은 잘해야 주 단위라, 팰팍 식당에 한국 바이어가 사면 버겐 카운티 밖에 노출 낭비. (2) 미국 광고 컴플라이언스 미숙 — FTC #광고 공시, 랜딩 페이지 ADA, 프로모션 판매세 공시 — 미국 보험 무효화 + FTC 노출 위험. (3) 시차·소통 — NJ 한 번 안 가본 한국 담당자와 13시간 시차로 전략 대화 불가능. 하이브리드 (미국 베이스 이중언어 전략가 + 카카오 인증 한국 미디어 바이어) 가 셋 다 해결.' },
-        { type: 'h2', content: '재판매 업체를 5분에 걸러내는 7가지 질문' },
-        { type: 'ul', content: '첫 영업 통화에서 물어보세요. 하나라도 깔끔히 답 못 하면 다음 후보로:', items: [
-          '#1 — 미국 한인 고객 실제 케이스 스터디 1개, 실 광고비·실 CPM·실 ROAS 수치 (스크린샷 말고).',
-          '#2 — 카카오 모먼트 직접 인증인가, 파트너 경유인가? 파트너면 누구, 어느 등급? (등급: Basic, Premier, Elite)',
-          '#3 — 최소 월 광고비, 최소 계약 기간, 월 리테이너와 별도의 셋업 비용 있나?',
-          '#4 — 카카오톡 채널 퍼널 (환영 알림톡, 세그멘테이션, 브로드캐스트 케이던스) 구축까지인가, 미디어만?',
-          '#5 — 한국어 크리에이티브는 어떻게 제작? 사내 원어민 카피라이터, 프리랜서, AI 번역? 지난 달 작성한 한국어 광고 1개 보여달라고 요청.',
-          '#6 — 카카오톡 클릭을 제 웹사이트·POS 전환에 어떻게 어트리뷰션? UTM만, 픽셀 + 서버사이드?',
-          '#7 — 계약 해지 시 카카오 모먼트 계정, 카카오톡 채널 데이터, 알림톡 템플릿 소유권 — 저인가 대행사인가?',
+        { type: 'h2', content: '한국 카카오 광고와 무엇이 다른가요?' },
+        { type: 'p', content: '한국에서 쓰는 카카오모먼트와 미국에서 쓰는 Kakao Global DSP는 다른 플랫폼입니다. Global DSP는 미국, 캐나다, 일본에 있는 카카오톡 이용자에게 광고를 보여 줍니다. 미국 한인에게 광고하려면 이쪽을 써야 합니다. 한국 대행사에 문의할 때도 "Global DSP를 다뤄 봤는지"를 먼저 물어보세요.' },
+        { type: 'h2', content: '광고는 카카오톡 어디에 나오나요?' },
+        { type: 'ul', content: '', items: [
+          '친구 탭: 이미지 배너와 동영상',
+          '채팅 탭: 위쪽 배너, 그리고 채팅 목록 사이에 들어가는 네이티브 광고',
+          '통화 탭: 보이스톡이나 페이스톡이 끝난 뒤 나오는 배너',
         ] },
-        { type: 'h2', content: '제로에서 시작하는 미국 한인 SMB 현실적 90일 플랜' },
-        { type: 'p', content: '1-14일 — 기반. 카카오 모먼트 계정, 비즈메시지 계정, 카카오톡 채널 인증, 알림톡 템플릿 승인 (2-5개: 환영, 예약 확인, 프로모션, 잠든 고객, 구매 후). 15-30일 — 파일럿 크리에이티브. 3 크리에이티브 변형 × 2 오디언스 × 2 위치 = 12 광고 세트 각 일 $30-50. 31-60일 — 최적화. CTR 1% 이하 또는 CPA $15 이상 컷. 상위 2개 광고 세트 일 $80-100로 확장. 61-90일 — 전환·리타게팅. 채널 신규 구독자를 4단계 환영 시리즈에 투입, 행동 기반 세그멘테이션, 비즈메시지 브로드캐스트 케이던스 시작 (주 1-2회, 그 이상 금지). 대부분 첫 의미 있는 ROAS는 6-8주차에 나옵니다, 1-2주차 아닙니다.' },
-        { type: 'tip', content: '프로 팁 — 대행사에 "알림톡 템플릿 1차 승인 거부율"을 물어보세요. 좋은 대행사는 1차 승인 80%+. 카카오 직접 관계 없는 재판매 업체는 30-50% 거부 (= 2-3주 추가 핑퐁 + 런칭 윈도우 놓침).' },
-        { type: 'cta', content: 'ZOE LUMOS는 카카오톡 광고를 미국 NJ 베이스 이중언어 파트너십으로 운영합니다 — 서울의 카카오 모먼트 Premier 등급 미디어 바이어와 협업. 미국 타겟팅, 한·영 크리에이티브, 카카오톡 채널 퍼널 구축, 웹사이트 어트리뷰션은 저희가, 플랫폼 집행은 서울 파트너가. 계약 전 무료 30분 스코핑 통화부터.' },
+        { type: 'p', content: '내 채널 친구에게 보내는 메시지는 디스플레이 광고와 따로 움직입니다. 메시지는 이미 우리를 아는 사람에게, 디스플레이 광고는 아직 모르는 사람에게 갑니다.' },
+        { type: 'h2', content: '동네 손님에게만 보이게 할 수 있나요?' },
+        { type: 'p', content: '할 수 있습니다. 미국과 캐나다는 국가, 주, 카운티, 도시 단위로 고를 수 있습니다. 예를 들어 뉴저지 Bergen County만 고를 수 있습니다. 성별과 20세 이상 5세 단위 연령, 관심사도 정할 수 있습니다. 지역과 연령은 추정값이라 100% 정확하지는 않습니다. 너무 좁게 잡으면 노출이 거의 안 될 수 있으니 카운티 정도에서 시작해 보세요.' },
+        { type: 'h2', content: '예산은 어떻게 잡나요?' },
+        { type: 'p', content: '계산식은 간단합니다. 예산을 CPM으로 나누고 1,000을 곱하면 노출 수입니다. 예산이 300달러이고 CPM이 10달러라면 30,000번 보입니다. 그중 0.5%가 누른다고 가정하면 150번 방문입니다. 이 숫자는 계산을 보여 드리려는 예시이고 실제 성과가 아닙니다. 첫 달에는 작은 금액으로 우리 업종의 실제 CPM과 클릭률부터 알아내는 것이 목적입니다.' },
+        { type: 'p', content: '대행사 수수료는 광고비에 비율로 붙기도 하고 월 고정비로 받기도 합니다. 카카오가 정한 금액이 아니므로 견적서에 광고비와 수수료를 따로 적어 달라고 하세요.' },
+        { type: 'h2', content: '직접 할까요, 대행사에 맡길까요?' },
+        { type: 'p', content: '직접 하려면 Global DSP에서 Sign Up을 누르고 회사 정보를 냅니다. 담당자가 검토한 뒤 이메일로 승인을 알려 줍니다. 광고를 노출할 시간대는 한번 정하면 바꿀 수 없으니 우리 지역 시간으로 고르세요. 화면은 영어와 한국어를 모두 지원합니다. 지역 한 곳에서 배너 한두 개를 돌리는 정도라면 직접 해 볼 만합니다.' },
+        { type: 'p', content: '여러 지역에서 매달 소재를 바꾸거나 동영상과 이모티콘까지 쓰려면 공식 대행사가 편합니다. 카카오가 공개한 목록에는 미국과 일본의 공식 대행사와 연락처가 나옵니다.' },
+        { type: 'h2', content: '병원 광고는 무엇을 조심해야 하나요?' },
+        { type: 'p', content: '카카오 가이드는 의료 서비스를 제공하는 지역에서 법적 자격을 갖춘 의료기관만 광고할 수 있다고 정합니다. 심사 중에 면허 증빙을 요청할 수 있습니다. 시술 전후 비교, 불안감을 주는 문구, 과장된 표현은 쓸 수 없습니다. 한국에 있는 병원이 미국 교포를 한국으로 오게 하려는 광고라면 외국인환자 유치업 등록과 의료광고 사전심의가 필요하고, 심의 번호를 광고에 적어야 합니다.' },
+        { type: 'h2', content: '계약 전에 물어볼 7가지' },
+        { type: 'ul', content: '', items: [
+          '카카오 공식 대행사 목록에 있나요? 없다면 어느 공식 대행사를 통해 집행하나요?',
+          'Kakao Global DSP 계정은 우리 회사 이름으로 만드나요?',
+          '광고비와 수수료를 견적서에 따로 적어 주나요?',
+          '최소 광고비와 최소 계약 기간은 얼마인가요?',
+          '배너 문구와 이미지는 누가 만들고, 수정은 몇 번까지 되나요?',
+          '홈페이지 문의와 전화까지 어떻게 측정하나요?',
+          '계약이 끝나면 광고 계정과 데이터를 우리가 그대로 쓸 수 있나요?',
+        ] },
+        { type: 'h2', content: '광고보다 먼저 준비할 것' },
+        { type: 'p', content: '배너를 누른 사람이 도착할 곳이 있어야 합니다. 한국어 페이지, 위치와 가격 기준, 전화 버튼, 카카오톡 채널 상담 버튼을 먼저 갖추세요. 클릭을 GA4에서 볼 수 있게 광고 링크에 표시를 달아 두면 광고를 계속할지 숫자로 판단할 수 있습니다.' },
+        { type: 'tip', content: '손님 목록이 이미 있는 가게라면 배너보다 채널 메시지가 먼저입니다. 전체 발송은 건당 15원이라 적은 돈으로 반응을 볼 수 있습니다.' },
+        { type: 'cta', content: 'ZOE LUMOS는 카카오톡 광고를 받을 한국어 페이지, 채널, 문의 측정을 준비해 드립니다. 직접 집행할지 공식 대행사가 필요한지도 예산을 보고 솔직하게 말씀드립니다. 첫 상담은 무료입니다.' },
+      ],
+      en: [
+        { type: 'intro', content: 'There are two ways to advertise on KakaoTalk in the United States. You can open an account on Kakao Global DSP and run ads yourself, or hire one of the official agencies that Kakao lists publicly. Ads are bought per 1,000 views, with bids for North America starting at $3. This guide was fully rewritten on December 26, 2026 from Kakao\'s own documentation.' },
+        { type: 'stats', content: 'North America display ads, from Kakao\'s guide', items: [
+          '$3|Lowest bid|per 1,000 views (CPM)',
+          '$150|Highest bid|per 1,000 views (CPM)',
+          'City|Smallest location target|country, state, county, city',
+          '23|Interest categories|choose several',
+        ] },
+        { type: 'h2', content: 'How is this different from Kakao ads in Korea?' },
+        { type: 'p', content: 'Kakao Moment is the platform for Korea. Kakao Global DSP is a separate one that shows ads to KakaoTalk users in the United States, Canada and Japan. To reach Korean Americans, you need the second. If you talk to an agency in Korea, ask first whether it has worked with Global DSP.' },
+        { type: 'h2', content: 'Where do the ads appear?' },
+        { type: 'ul', content: '', items: [
+          'Friends tab: image banners and video',
+          'Chats tab: a banner at the top, and native ads placed inside the chat list',
+          'Calls tab: a banner after a Voice Talk or Face Talk ends',
+        ] },
+        { type: 'p', content: 'Messages to your own channel friends work separately. Messages reach people who already know you. Display ads reach people who do not.' },
+        { type: 'h2', content: 'Can I show ads only to local customers?' },
+        { type: 'p', content: 'Yes. In the US and Canada you can choose country, state, county or city, so a shop in Fort Lee can target Bergen County. You can also set gender, age in five-year bands from 20, and interests. Location and age are estimates and not fully accurate. A very small area may barely deliver, so start with a county.' },
+        { type: 'h2', content: 'How should I set a budget?' },
+        { type: 'p', content: 'Divide the budget by the CPM and multiply by 1,000 to get the number of views. With $300 and a $10 CPM, that is 30,000 views. If 0.5% of them click, you get 150 visits. These figures only show the calculation; they are not results from a campaign. Use the first month, with a small budget, to learn the real CPM and click rate for your type of business.' },
+        { type: 'p', content: 'Agencies charge a share of ad spend or a fixed monthly fee. Kakao does not set that amount, so ask for a quote that lists ad spend and fees on separate lines.' },
+        { type: 'h2', content: 'Do it yourself or hire an agency?' },
+        { type: 'p', content: 'To do it yourself, choose Sign Up on Global DSP and submit your company details. Kakao reviews the request and confirms by email. The account time zone cannot be changed later, so pick the one where your customers are. The platform is available in English and Korean. If you plan one or two banners in one area, trying it yourself is reasonable.' },
+        { type: 'p', content: 'An official agency makes more sense if you will run several regions, change creative every month, or use video and branded emoticons. Kakao\'s published list shows official agencies for the US and Japan with contact details.' },
+        { type: 'h2', content: 'Rules for clinics and dentists' },
+        { type: 'p', content: 'Kakao accepts medical ads only from providers that are legally licensed where they treat patients, and it may ask for proof during review. Before-and-after comparisons, alarming copy and exaggerated claims are not allowed. A clinic in Korea that wants Korean Americans to travel for treatment must be registered to attract foreign patients, pass Korean medical advertising review, and show the review number in the ad.' },
+        { type: 'h2', content: 'Seven questions before you sign' },
+        { type: 'ul', content: '', items: [
+          'Are you on Kakao\'s official agency list? If not, which official agency do you run ads through?',
+          'Will the Kakao Global DSP account be in our company\'s name?',
+          'Will the quote show ad spend and your fee separately?',
+          'What are the minimum ad spend and the minimum contract period?',
+          'Who writes and designs the banners, and how many revisions are included?',
+          'How will you measure website inquiries and phone calls?',
+          'If we leave, do we keep the ad account and its data?',
+        ] },
+        { type: 'h2', content: 'What to prepare before you advertise' },
+        { type: 'p', content: 'People who tap a banner need somewhere to land. Prepare a Korean page with your location and price basis, a call button, and a KakaoTalk Channel chat button. Tag the ad links so the visits show up in GA4, and you can decide with numbers whether to continue.' },
+        { type: 'tip', content: 'If you already have a customer list, try channel messages before banners. A message to all channel friends costs 15 KRW each, so you can see the response for very little money.' },
+        { type: 'cta', content: 'ZOE LUMOS prepares what your KakaoTalk ads need to work: the Korean landing page, the channel and the inquiry tracking. We will also tell you plainly whether your budget needs an official agency. The first consultation is free, in English or Korean.' },
       ],
     },
   },
@@ -20022,82 +20420,105 @@ const allBlogPosts: BlogPost[] = [
   {
     slug: 'kakaotalk-advertising-cost-roi-korean-business-2026',
     date: '2026-06-14',
-    updatedDate: '2026-06-13',
-    readTime: 8,
+    updatedDate: '2026-12-26',
+    readTime: 6,
     category: { en: 'Marketing', ko: '마케팅' },
     title: {
-      en: 'KakaoTalk Advertising Cost & ROI for Businesses [2026]',
-      ko: '카카오톡 광고 비용과 ROI: 한인 비즈니스가 실제로 내는 금액 [2026]',
+      en: 'KakaoTalk Advertising Cost in 2026: Message Prices and US Ad Bids',
+      ko: '카카오톡 광고 비용 2026: 채널 메시지, 알림톡, 미국 디스플레이 광고 단가',
     },
     metaDescription: {
-      en: 'Real KakaoTalk advertising costs for US Korean businesses — Channel messages, Biz Board, alimtalk pricing, agency fees, and the ROI math that decides whether it is worth it.',
-      ko: '미국 한인 비즈니스의 실제 카카오톡 광고 비용 — 채널 메시지, 비즈보드, 알림톡 단가, 대행 수수료, 그리고 할 가치가 있는지 결정하는 ROI 계산.',
+      en: 'What Kakao charges in 2026: 15–20 KRW per channel message, 20–30 KRW for brand messages, and $3–150 CPM bids for US display ads. Plus a simple way to work out your return.',
+      ko: '카카오가 공개한 2026년 단가로 정리했습니다. 채널 메시지 건당 15~20원, 브랜드 메시지 20~30원, 미국 디스플레이 광고 입찰가 $3~150. 손익을 계산하는 방법도 담았습니다.',
     },
     author: 'Steve Song',
+    sources: [
+      { label: { en: 'Kakao Business Guide: Channel messages and prices (Korean)', ko: '카카오비즈니스 가이드: 채널 메시지와 비용' }, url: 'https://kakaobusiness.gitbook.io/main/channel/run/message' },
+      { label: { en: 'Kakao Business Guide: Brand messages (Korean)', ko: '카카오비즈니스 가이드: 브랜드 메시지' }, url: 'https://kakaobusiness.gitbook.io/main/ad/moment/messagead/brandmessage' },
+      { label: { en: 'Kakao Business Guide: AlimTalk (Korean)', ko: '카카오비즈니스 가이드: 알림톡' }, url: 'https://kakaobusiness.gitbook.io/main/ad/infotalk' },
+      { label: { en: 'Kakao Business Guide: Kakao Global DSP bids (Korean)', ko: '카카오비즈니스 가이드: Kakao Global DSP 입찰 방식' }, url: 'https://kakaobusiness.gitbook.io/global/globaldsp/info' },
+    ],
     faq: [
       {
-        q: { en: 'How much does KakaoTalk advertising cost for a US Korean business?', ko: '미국 한인 비즈니스의 카카오톡 광고 비용은 얼마인가요?' },
-        a: { en: 'It depends on the format. KakaoTalk Channel messages (alimtalk/friendtalk) run roughly $0.007-$0.015 per message sent. Biz Board display ads are bid-based and typically need a few hundred dollars/month to test meaningfully. Most US Korean small businesses spend $300-$1,500/month total. The bigger variable is agency fees — a managed campaign adds $500-$2,000/month on top of media spend.', ko: '포맷에 따라 다릅니다. 카카오톡 채널 메시지 (알림톡/친구톡) 는 발송당 약 $0.007~$0.015. 비즈보드 디스플레이 광고는 입찰 기반이며 의미 있는 테스트에 보통 월 수백 달러가 필요합니다. 대부분의 미국 한인 소상공인은 월 총 $300~$1,500을 씁니다. 더 큰 변수는 대행 수수료 — 관리형 캠페인은 매체비 위에 월 $500~$2,000을 더합니다.' },
+        q: { en: 'How much does it cost to send a KakaoTalk channel message?', ko: '카카오톡 채널 메시지 비용은 얼마인가요?' },
+        a: {
+          en: 'Kakao charges 15 KRW per message when you send to all friends and 20 KRW when you target by group, gender or age. VAT is added. Opening and running the channel is free.',
+          ko: '전체 친구에게 보내면 건당 15원, 그룹이나 성별, 연령을 골라 보내면 건당 20원이고 부가세가 붙습니다. 채널을 만들고 운영하는 것은 무료입니다.',
+        },
       },
       {
-        q: { en: 'Is KakaoTalk advertising worth it vs Google or Meta ads?', ko: '카카오톡 광고가 구글·메타 광고 대비 할 가치가 있나요?' },
-        a: { en: 'For reaching first-generation Korean immigrants who live in KakaoTalk, yes — it reaches them where they actually are, with open rates Google and Meta cannot match. But it is a retention and re-engagement channel more than an acquisition channel. The strongest setup uses Google/Meta to acquire new customers and KakaoTalk Channel to retain and re-activate them. Used as your only acquisition channel, KakaoTalk underperforms.', ko: '카카오톡에 사는 1세대 한인 이민자에게 도달하기 위해서라면 네 — 구글·메타가 못 따라오는 오픈율로 손님이 실제로 있는 곳에서 도달합니다. 하지만 획득 채널이라기보다 유지·재참여 채널입니다. 가장 강력한 구성은 구글/메타로 신규 손님을 획득하고 카카오톡 채널로 유지·재활성화하는 것. 유일한 획득 채널로만 쓰면 카카오톡은 성과가 떨어집니다.' },
+        q: { en: 'What does a KakaoTalk display ad cost in the US?', ko: '미국 카카오톡 디스플레이 광고 비용은 얼마인가요?' },
+        a: {
+          en: 'You bid per 1,000 views on Kakao Global DSP, from $3 to $150 for North America. The final cost depends on your audience and competitors, so run a small test before planning a yearly budget.',
+          ko: 'Kakao Global DSP에서 노출 1,000회 단위로 입찰하고, 북미 입찰가는 3달러부터 150달러까지입니다. 실제 비용은 대상과 경쟁에 따라 달라지니 작은 금액으로 시험한 뒤 예산을 정하세요.',
+        },
       },
       {
-        q: { en: 'What is the difference between alimtalk and friendtalk pricing?', ko: '알림톡과 친구톡 단가 차이는 무엇인가요?' },
-        a: { en: 'Alimtalk is transactional (order confirmations, reservations) — cheaper per message and deliverable to any customer with your number, but template-approved and non-promotional. Friendtalk is marketing (promotions, announcements) — slightly pricier and only sendable to people who added your Channel. The practical split: alimtalk for operations, friendtalk for marketing. Most ROI comes from alimtalk because it rides on transactions customers actually want.', ko: '알림톡은 거래성 (주문 확인, 예약) — 발송당 더 저렴하고 번호가 있는 모든 손님에게 발송 가능하지만, 템플릿 승인 필요·비홍보성. 친구톡은 마케팅 (프로모션, 공지) — 약간 비싸고 채널을 추가한 사람에게만 발송. 실무적 구분 — 운영은 알림톡, 마케팅은 친구톡. ROI 대부분은 알림톡에서 나옵니다. 손님이 실제로 원하는 거래에 얹히기 때문입니다.' },
-      },
-      {
-        q: { en: 'Do I need an agency to run KakaoTalk advertising?', ko: '카카오톡 광고를 운영하려면 대행사가 필요한가요?' },
-        a: { en: 'Not necessarily. Channel setup, alimtalk templates, and basic friendtalk broadcasts are manageable in-house once configured — the build is the hard part, the running is not. An agency earns its fee if you want Biz Board display campaigns optimized, bilingual creative produced, and the KakaoTalk Channel wired into your POS/booking system. For a single-location small business, a one-time setup plus self-managed sends is usually the better economics.', ko: '꼭 필요하진 않습니다. 채널 셋업, 알림톡 템플릿, 기본 친구톡 브로드캐스트는 한 번 구성되면 자체 운영 가능합니다 — 어려운 건 구축이지 운영이 아닙니다. 비즈보드 디스플레이 캠페인 최적화, 이중언어 크리에이티브 제작, 카카오톡 채널을 POS·예약 시스템에 연결하길 원한다면 대행사가 수수료 값을 합니다. 단일 매장 소상공인에겐 일회성 셋업 + 자체 운영 발송이 보통 더 경제적입니다.' },
-      },
-      {
-        q: { en: 'How do I measure ROI on KakaoTalk advertising?', ko: '카카오톡 광고 ROI는 어떻게 측정하나요?' },
-        a: { en: 'Tie each send to an outcome: unique coupon codes, a tracked booking link, or a "mention this message" offer at the register. The cleanest metric is revenue per send — total attributed revenue divided by messages sent. Start with alimtalk re-engagement (winback, birthday, waitlist): each message costs pennies and the audience already knows you, so even a small lift covers the cost.', ko: '각 발송을 결과에 연결하세요 — 고유 쿠폰 코드, 추적 가능한 예약 링크, 또는 계산대에서 "이 메시지 보여주세요" 오퍼. 가장 깔끔한 지표는 발송당 매출 — 귀속 총매출을 발송 수로 나눈 값. 알림톡 재참여 (윈백, 생일, 웨이팅) 부터 시작하세요. 한 건에 몇 센트이고 받는 사람이 이미 우리 가게를 알기 때문에, 재방문이 조금만 늘어도 비용이 빠집니다.' },
+        q: { en: 'Can I send promotions with AlimTalk?', ko: '알림톡으로 할인 소식을 보내도 되나요?' },
+        a: {
+          en: 'No. AlimTalk is only for information a customer needs, such as booking or payment confirmations, and each template must be approved by Kakao. Use channel messages for promotions.',
+          ko: '안 됩니다. 알림톡은 예약 확인이나 결제 완료처럼 손님이 꼭 알아야 하는 정보만 보낼 수 있고, 문구마다 카카오의 승인을 받아야 합니다. 할인 소식은 채널 메시지로 보내세요.',
+        },
       },
     ],
     sections: {
-      en: [
-        { type: 'intro', content: "\"How much does KakaoTalk advertising cost?\" is the question every Korean business owner asks, and most agencies dodge it with \"it depends.\" It does depend — but the ranges are knowable, and the ROI math is simpler than people make it. This breaks down what US Korean businesses actually pay across each KakaoTalk ad format, what an agency adds (and when it is worth it), and the simple way to know whether your spend is paying off." },
-        { type: 'stats', content: 'KakaoTalk advertising — real cost ranges for US Korean SMBs', items: [
-          '$0.007-$0.015|Per message|alimtalk / friendtalk send',
-          '$300-$1,500/mo|Typical total spend|single-location Korean SMB',
-          '$500-$2,000/mo|Agency management fee|on top of media spend',
-          '$8-$25|Return per $1|on alimtalk re-engagement sends',
-        ] },
-        { type: 'h2', content: 'The three KakaoTalk ad formats and what each costs' },
-        { type: 'p', content: "There are three things people mean by \"KakaoTalk advertising.\" First, Channel messages — alimtalk (transactional) and friendtalk (marketing) — billed per send at roughly a penny each. Second, Biz Board, the display ad at the top of the KakaoTalk chat list, which is bid-based and needs a few hundred dollars a month to test. Third, KakaoTalk Channel itself, which is free to operate and is where most of the real ROI lives. Knowing which one you actually need is half the battle — most businesses overspend on Biz Board and underuse the Channel." },
-        { type: 'h2', content: 'Where the ROI actually comes from' },
-        { type: 'p', content: "The counterintuitive truth: the cheapest format delivers the best return. Alimtalk and friendtalk sends cost pennies and go to people who already know you, so re-engagement campaigns — winback, birthday coupons, waitlist alerts, \"your order is ready\" — are the first place to spend. Biz Board display ads, by contrast, are acquisition spend competing for cold attention, so they need a bigger budget before you can judge them. If your budget is tight, skip the display ads entirely and put everything into Channel-based re-engagement." },
-        { type: 'h2', content: 'Acquisition vs retention: KakaoTalk is a retention channel' },
-        { type: 'p', content: "The most common mistake is treating KakaoTalk as a customer-acquisition machine. It is not — its strength is reaching people who already know you, where they actually spend their day. The winning structure for US Korean businesses: acquire new customers through Google and Meta (and local SEO), then capture them into your KakaoTalk Channel, then retain and re-activate them through low-cost Channel messages. KakaoTalk closes the loop; it does not open it." },
-        { type: 'h2', content: 'What an agency adds — and when to skip it' },
-        { type: 'p', content: "A good agency earns its fee on the build: Channel and bizmessage account approval, bilingual template design and Kakao approval, and wiring the Channel into your POS or booking system so sends fire automatically. That is genuinely hard and worth paying for once. But the ongoing sends — weekly broadcasts, seasonal promotions — are manageable in-house after setup. For a single-location business, a fixed-scope build plus self-managed operation beats a $1,500/month retainer that mostly bills you to press send." },
-        { type: 'h2', content: 'The simple ROI calculation' },
-        { type: 'p', content: "Do not overthink attribution. Put a unique code or a tracked link in each campaign, then divide attributed revenue by total cost (messaging + any agency fee). If a $200 birthday-coupon campaign drives $1,800 in redeemed visits, that is 9x — keep doing it. If a $600 Biz Board month drives $400 in trackable revenue, kill it. Run this math monthly for one quarter and you will quickly see that the cheap, transactional sends carry the program and the expensive display ads rarely do." },
-        { type: 'tip', content: "Pro tip: the highest-ROI KakaoTalk \"ad\" is not an ad at all — it is the automated alimtalk that rides on a transaction the customer already wanted (reservation confirmation, order-ready alert). It costs a penny, gets 80%+ open rates, and re-exposes your brand at the exact moment of a happy interaction. Build those flows before you spend a dollar on display." },
-        { type: 'cta', content: "ZOE LUMOS sets up KakaoTalk Channel and advertising for US Korean businesses — bilingual templates, Kakao approval, POS/booking integration, and a re-engagement playbook tuned for ROI. Fixed-scope build, no monthly retainer trap. Free 30-minute scoping call. zoelumos.com." },
-      ],
       ko: [
-        { type: 'intro', content: "“카카오톡 광고 비용이 얼마예요?”는 모든 한인 사장님이 묻는 질문이고, 대부분의 대행사는 “상황에 따라 다릅니다”로 회피합니다. 정말 상황에 따라 다르긴 합니다 — 하지만 범위는 알 수 있고, ROI 계산은 사람들이 만드는 것보다 단순합니다. 이 글은 미국 한인 비즈니스가 각 카카오톡 광고 포맷에 실제로 내는 금액, 대행사가 더하는 가치 (와 그게 값어치 있을 때), 그리고 지출이 회수되는지 아는 단순한 방법을 분해합니다." },
-        { type: 'stats', content: '카카오톡 광고 — 미국 한인 소상공인 실제 비용 범위', items: [
-          '$0.007-$0.015|발송당|알림톡 / 친구톡',
-          '월 $300-$1,500|일반적 총 지출|단일 매장 한인 소상공인',
-          '월 $500-$2,000|대행 관리 수수료|매체비 위에 추가',
-          '$8-$25|$1당 회수|알림톡 재참여 발송',
+        { type: 'intro', content: '카카오톡 광고 비용은 무엇을 쓰느냐에 따라 크게 다릅니다. 내 채널 친구에게 보내는 메시지는 건당 15~20원이고, 미국의 디스플레이 광고는 노출 1,000회당 최소 3달러부터 입찰합니다. 이 글의 단가는 모두 2026년 12월 26일에 카카오 공식 가이드에서 확인한 금액입니다.' },
+        { type: 'stats', content: '카카오가 공개한 단가 (한국 단가는 부가세 별도)', items: [
+          '15원|채널 메시지, 전체 발송|건당',
+          '20원|채널 메시지, 타겟 발송|건당',
+          '20~30원|브랜드 메시지|건당, 친구 외 30원은 할인가',
+          '$3~150|미국 디스플레이 광고|노출 1,000회당 입찰가',
         ] },
-        { type: 'h2', content: '카카오톡 광고 3가지 포맷과 각각의 비용' },
-        { type: 'p', content: "사람들이 “카카오톡 광고”라고 할 때 의미하는 건 세 가지입니다. 첫째, 채널 메시지 — 알림톡 (거래성) 과 친구톡 (마케팅) — 발송당 약 1센트씩 과금. 둘째, 비즈보드, 카카오톡 채팅 목록 상단 디스플레이 광고로 입찰 기반이며 테스트에 월 수백 달러 필요. 셋째, 카카오톡 채널 자체로 운영은 무료이며 실제 ROI 대부분이 여기 있습니다. 실제로 필요한 게 뭔지 아는 게 절반의 싸움입니다 — 대부분 비즈보드에 과지출하고 채널을 덜 씁니다." },
-        { type: 'h2', content: 'ROI는 실제로 어디서 나오나' },
-        { type: 'p', content: "직관에 반하는 진실 — 가장 싼 포맷이 최고의 회수를 줍니다. 알림톡·친구톡 발송은 몇 센트이고 이미 당신을 아는 사람에게 가므로, 재참여 캠페인 — 윈백, 생일 쿠폰, 웨이팅 알림, “주문 준비됐어요” — 에 먼저 쓰는 것이 좋습니다. 반면 비즈보드 디스플레이 광고는 우리를 모르는 사람의 관심을 두고 경쟁하는 신규 고객용 지출이라, 효과를 판단하려면 예산이 더 필요합니다. 예산이 빠듯하면 디스플레이 광고는 통째로 건너뛰고 전부 채널 기반 재참여에 넣으세요." },
-        { type: 'h2', content: '획득 vs 유지: 카카오톡은 유지 채널' },
-        { type: 'p', content: "가장 흔한 실수는 카카오톡을 손님 획득 기계로 취급하는 것입니다. 아닙니다 — 강점은 이미 당신을 아는 사람에게, 그들이 실제로 하루를 보내는 곳에서 도달하는 것. 미국 한인 비즈니스의 승리 구조 — 구글·메타 (와 로컬 SEO) 로 신규 손님 획득, 그다음 카카오톡 채널로 포섭, 그다음 저비용 채널 메시지로 유지·재활성화. 카카오톡은 고리를 닫지, 열지 않습니다." },
-        { type: 'h2', content: '대행사가 더하는 가치 — 그리고 건너뛸 때' },
-        { type: 'p', content: "좋은 대행사는 구축에서 수수료 값을 합니다 — 채널·비즈메시지 계정 승인, 이중언어 템플릿 디자인과 카카오 승인, 발송이 자동으로 트리거되도록 채널을 POS·예약 시스템에 연결. 이건 정말 어렵고 한 번 값을 치를 가치가 있습니다. 하지만 지속 발송 — 주간 브로드캐스트, 시즌 프로모션 — 은 셋업 후 자체 운영 가능합니다. 단일 매장이라면 고정 범위 구축 + 자체 운영이 대부분 발송 버튼 누르는 비용을 청구하는 월 $1,500 리테이너를 이깁니다." },
-        { type: 'h2', content: '단순한 ROI 계산' },
-        { type: 'p', content: "귀속을 과도하게 생각하지 마세요. 각 캠페인에 고유 코드나 추적 링크를 넣고, 귀속 매출을 총비용 (메시지비 + 대행 수수료) 으로 나누세요. $200 생일 쿠폰 캠페인이 $1,800 사용 방문을 견인하면 9배 — 계속하세요. $600 비즈보드 한 달이 추적 가능 매출 $400을 견인하면 중단하세요. 이 계산을 한 분기 동안 매월 돌리면, 싸고 거래성 있는 발송이 프로그램을 지탱하고 비싼 디스플레이 광고는 거의 그렇지 않다는 걸 금방 알게 됩니다." },
-        { type: 'tip', content: "프로 팁 — ROI 최고의 카카오톡 “광고”는 광고가 아닙니다 — 손님이 이미 원했던 거래에 얹히는 자동 알림톡 (예약 확인, 주문 준비 알림). 1센트가 들고, 80% 이상 오픈율을 얻고, 만족스러운 상호작용의 바로 그 순간에 브랜드를 재노출합니다. 디스플레이에 1달러 쓰기 전에 이 플로우들을 먼저 구축하세요." },
-        { type: 'cta', content: "ZOE LUMOS는 미국 한인 비즈니스를 위해 카카오톡 채널과 광고를 셋업합니다 — 이중언어 템플릿, 카카오 승인, POS·예약 연동, ROI에 맞춘 재참여 플레이북. 고정 범위 구축, 월 리테이너 함정 없음. 무료 30분 스코핑 상담. zoelumos.com." },
+        { type: 'h2', content: '카카오톡 광고에는 어떤 종류가 있나요?' },
+        { type: 'ul', content: '', items: [
+          '채널 메시지: 우리 채널을 추가한 친구에게 보내는 소식과 쿠폰입니다. 가장 적은 돈으로 시작할 수 있습니다.',
+          '브랜드 메시지: 마케팅 수신에 동의한 손님이라면 채널 친구가 아니어도 보낼 수 있습니다. 비즈니스 채널만 쓸 수 있고, 카카오모먼트에서는 아직 일부 계정에만 열려 있습니다.',
+          '알림톡: 예약 확인, 결제, 배송 같은 정보 메시지입니다. 광고는 넣을 수 없습니다.',
+          '디스플레이 광고: 친구 탭과 채팅 탭에 나오는 배너와 동영상입니다. 우리를 모르는 사람에게 보입니다.',
+        ] },
+        { type: 'h2', content: '메시지는 한 달에 얼마나 드나요?' },
+        { type: 'p', content: '채널 친구 수 × 발송 횟수 × 단가로 계산합니다. 친구가 500명이고 한 달에 두 번 전체 발송하면 500 × 2 × 15원, 15,000원입니다. 친구가 5,000명이면 150,000원입니다. 부가세는 따로 더합니다. 금액이 작아 보여도 자주 보내면 차단이 늘어나니, 손님에게 쓸모 있는 소식이 있을 때만 보내세요.' },
+        { type: 'p', content: '알림톡은 보통 발송 대행 업체를 통해 쓰고 업체마다 단가가 다릅니다. 견적을 받을 때 건당 요금 말고도 월 기본료, 템플릿 등록비, 문자로 대신 보낼 때의 요금을 같이 물어보세요.' },
+        { type: 'h2', content: '미국에서 배너 광고를 하면 얼마가 드나요?' },
+        { type: 'p', content: '미국은 Kakao Global DSP에서 달러로 입찰합니다. 예산이 300달러이고 CPM이 10달러면 30,000번 보입니다. CPM이 5달러면 60,000번입니다. 실제 CPM은 지역과 대상, 경쟁에 따라 달라서 미리 알 수 없습니다. 첫 달은 시험 기간으로 잡고 우리 숫자를 확인하는 편이 안전합니다.' },
+        { type: 'h2', content: '광고비만큼 돌아왔는지 어떻게 아나요?' },
+        { type: 'p', content: '메시지마다 다른 쿠폰 번호를 넣거나 표시가 붙은 링크를 쓰세요. 그 번호와 링크로 들어온 매출에서 원가를 빼고, 남은 돈을 비용과 비교합니다. 예를 들어 메시지에 30,000원을 쓰고 쿠폰 매출이 400,000원, 원가가 60%라면 남는 돈은 160,000원입니다. 여기서 30,000원을 뺀 130,000원이 이 메시지로 번 돈입니다. 이해를 돕기 위한 예시 숫자입니다.' },
+        { type: 'h2', content: '예산이 적다면 어디부터 써야 하나요?' },
+        { type: 'p', content: '단골이 있는 가게라면 채널 메시지부터입니다. 이미 우리를 아는 사람에게 가고 단가가 낮습니다. 새로 연 가게라서 채널 친구가 없다면 메시지를 보낼 대상이 없습니다. 이때는 구글 지도와 검색으로 손님을 먼저 모으고, 매장과 홈페이지에서 채널 추가를 권하세요. 배너 광고는 그다음입니다.' },
+        { type: 'tip', content: '견적서에 "카카오톡 광고 월 얼마"라고만 적혀 있다면 메시지인지 배너인지, 광고비와 수수료가 각각 얼마인지 나눠 달라고 하세요. 종류에 따라 단가가 전혀 다릅니다.' },
+        { type: 'h2', content: '대행사가 필요한가요?' },
+        { type: 'p', content: '채널 메시지는 직접 보낼 수 있습니다. 미국 배너 광고도 직접 집행할 수 있지만 계정 승인과 소재 제작에 시간이 듭니다. 맡기고 싶다면 카카오가 공개한 공식 대행사 목록을 먼저 확인하세요. 고르는 기준은 카카오톡 광고 대행사 글에 따로 정리했습니다.' },
+        { type: 'cta', content: '우리 가게에는 메시지와 배너 중 무엇이 맞는지, 한 달 예산을 얼마로 시작하면 좋을지 같이 계산해 드립니다. 채널과 한국어 페이지, 클릭 측정까지 준비해 드립니다. 첫 상담은 무료입니다.' },
+      ],
+      en: [
+        { type: 'intro', content: 'The cost of KakaoTalk advertising depends on the format. Messages to your own channel friends cost 15 to 20 KRW each. Display ads in the United States are bid from $3 per 1,000 views. Every price here was checked in Kakao\'s own guides on December 26, 2026.' },
+        { type: 'stats', content: 'Prices Kakao publishes (Korean prices before VAT)', items: [
+          '15 KRW|Channel message to all friends|each',
+          '20 KRW|Targeted channel message|each',
+          '20–30 KRW|Brand message|each; 30 KRW for non-friends is a promotional rate',
+          '$3–150|US display ads|bid per 1,000 views',
+        ] },
+        { type: 'h2', content: 'What kinds of KakaoTalk ads are there?' },
+        { type: 'ul', content: '', items: [
+          'Channel messages: news and coupons for people who added your channel. The cheapest way to start.',
+          'Brand messages: for customers who agreed to receive marketing, even if they are not channel friends. Business channels only, and in Kakao Moment still limited to some accounts.',
+          'AlimTalk: booking, payment and delivery information. No promotions.',
+          'Display ads: banners and video in the Friends and Chats tabs, seen by people who do not know you yet.',
+        ] },
+        { type: 'h2', content: 'What do messages cost per month?' },
+        { type: 'p', content: 'Multiply channel friends by the number of sends and the price. With 500 friends and two messages a month, that is 500 × 2 × 15 KRW, or 15,000 KRW. With 5,000 friends it is 150,000 KRW, plus VAT. The amounts are small, but frequent messages lead people to block you, so send one only when it is useful to them.' },
+        { type: 'p', content: 'AlimTalk is usually sent through a messaging provider, and prices differ. When you ask for a quote, include the monthly base fee, template registration, and the price when a message falls back to SMS.' },
+        { type: 'h2', content: 'What do banner ads cost in the US?' },
+        { type: 'p', content: 'You bid in dollars on Kakao Global DSP. A $300 budget at a $10 CPM gives 30,000 views; at $5 it gives 60,000. The real CPM depends on area, audience and competition, and nobody can tell you in advance. Treat the first month as a test and learn your own numbers.' },
+        { type: 'h2', content: 'How do I know whether it paid off?' },
+        { type: 'p', content: 'Use a different coupon code or a tagged link in each message. Take the sales from that code, subtract your cost of goods, and compare what is left with what you spent. Say a message costs 30,000 KRW, the coupon brings 400,000 KRW in sales, and your costs are 60%. You keep 160,000 KRW, and after the message fee the gain is 130,000 KRW. These numbers are only an example.' },
+        { type: 'h2', content: 'Where should a small budget go first?' },
+        { type: 'p', content: 'If you have regular customers, start with channel messages. They reach people who know you, at a low price. A new shop has no channel friends to write to yet. In that case win customers through Google Maps and search first, and invite them to add your channel in the shop and on your website. Banner ads come after that.' },
+        { type: 'tip', content: 'If a quote only says "KakaoTalk ads, monthly fee", ask whether it means messages or banners, and how much is ad spend and how much is the fee. The unit prices are completely different.' },
+        { type: 'h2', content: 'Do I need an agency?' },
+        { type: 'p', content: 'You can send channel messages yourself. You can also run US banner ads yourself, though account approval and creative take time. If you prefer to hire someone, check Kakao\'s published list of official agencies first. Our guide to choosing a KakaoTalk advertising agency covers the questions to ask.' },
+        { type: 'cta', content: 'We can work out with you whether messages or banners fit your business and what a sensible first month costs, and prepare the channel, the Korean page and the click tracking. The first consultation is free, in English or Korean.' },
       ],
     },
   },

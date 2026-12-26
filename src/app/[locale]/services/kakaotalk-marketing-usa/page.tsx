@@ -60,30 +60,30 @@ const COPY = {
     h1Lead: 'KakaoTalk advertising agency',
     h1Sub: 'marketing that pays for itself.',
     intro:
-      'Zoe Lumos is a bilingual KakaoTalk advertising agency that sets up and runs KakaoTalk paid ad services for Korean-American businesses across the US — Channel marketing, alimtalk/friendtalk automation, Biz Board ads, and bilingual creative. We wire it into your POS or booking system so messages go out automatically. Each message costs pennies and goes to people who already know you, so we start there and add paid ads once the Channel works.',
+      'Zoe Lumos sets up KakaoTalk Channels, automatic messages and paid ads for Korean-American businesses across the US, in Korean and English. We connect the channel to your website and booking system. Messages to people who already added your channel cost 15 to 20 KRW each, so we start there and add paid ads once the channel works.',
     whatTitle: 'What our KakaoTalk paid ad services set up',
     whatItems: [
       'KakaoTalk Channel + bizmessage account — registration and Kakao approval handled for you',
       'Alimtalk (transactional) — reservation confirmations, order-ready alerts, waitlist updates',
-      'Friendtalk (marketing) — promotions, new-menu announcements, birthday and win-back coupons',
+      'Channel messages (marketing) — promotions, new-menu announcements, birthday and win-back coupons',
       'POS / booking integration — Toast, Square, Yelp/OpenTable webhooks so sends trigger automatically',
       'Bilingual templates (Korean + English) — written and submitted for Kakao approval',
-      'Biz Board display ads — set up and managed only when the ROI math supports it',
+      'US display ads on Kakao Global DSP — set up only when the numbers support it',
       'Measurement — unique codes and tracked links so every campaign reports revenue per send',
     ],
     qaTitle: 'KakaoTalk advertising — straight answers',
     qa: [
       {
         q: 'How much does KakaoTalk advertising cost?',
-        a: 'For a US Korean business, Channel messages (alimtalk/friendtalk) run roughly $0.007–$0.015 per send. Biz Board display ads are bid-based and need a few hundred dollars/month to test. A small business can start with a total of $300–$1,500/month. A managed KakaoTalk advertising agency campaign adds $500–$2,000/month on top of media spend.',
+        a: 'Kakao charges 15 KRW per message to all your channel friends and 20 KRW for a targeted message, before VAT. US display ads are bought per 1,000 views, with bids from $3 to $150. AlimTalk prices depend on the messaging provider. If you want us to manage campaigns, that adds $500–$2,000/month on top of ad spend.',
       },
       {
         q: 'Can a US business run KakaoTalk ads?',
-        a: 'Yes. A US-based business can register a KakaoTalk Channel and bizmessage account and run alimtalk, friendtalk, and Biz Board ads, but the signup and approval flow is Korean-language and assumes a Korean business context. As a KakaoTalk advertising agency we handle the account registration, Kakao approval, and bilingual template submission on your behalf so you do not need a Korean entity or fluent Korean to get live.',
+        a: 'Yes. US businesses can open a KakaoTalk Channel, apply for the business badge, and run display ads on Kakao Global DSP, Kakao\'s ad platform for North America and Japan. You do not need a Korean company. Kakao also publishes a list of official agencies for these ads. We are not on that list: we prepare your channel, Korean landing page, creative and tracking, and tell you when an official agency is the better choice.',
       },
       {
         q: 'What is a KakaoTalk Channel and how is it different from ads?',
-        a: 'A KakaoTalk Channel is your business profile inside KakaoTalk — the owned audience of customers who added you, which you reach for free or for pennies through alimtalk and friendtalk. Ads (Biz Board) are paid placements that put your brand in front of people who are not yet your followers. Channel marketing is retention and re-engagement; ads are acquisition. Most US Korean businesses get the best return by building the Channel first, then layering paid ads on top.',
+        a: 'A KakaoTalk Channel is your business profile inside KakaoTalk. Customers add it, ask questions there and receive your messages. Ads are paid placements shown to people who have not added you yet. A business with regular customers usually starts with the channel and adds ads later.',
       },
       {
         q: 'Is KakaoTalk advertising worth it vs Google or Meta ads?',
@@ -116,30 +116,30 @@ const COPY = {
     h1Lead: '카카오톡 광고 대행,',
     h1Sub: '본전을 뽑는 방식.',
     intro:
-      'ZOE LUMOS는 미국 전역 한인 비즈니스를 위한 카카오톡 광고 대행·채널 마케팅을 셋업·운영합니다 — 채널, 알림톡/친구톡 자동화, 비즈보드 광고, 이중언어 크리에이티브. POS·예약 시스템에 연결해 메시지가 자동 발송되게 합니다. 메시지는 한 건에 몇 센트이고 이미 우리를 아는 고객에게 가므로 여기서 시작하고, 채널이 자리 잡으면 유료 광고를 더합니다.',
+      'ZOE LUMOS는 미국 한인 비즈니스의 카카오톡 채널, 자동 메시지, 유료 광고를 한국어와 영어로 준비해 드립니다. 채널을 홈페이지와 예약 시스템에 연결합니다. 이미 채널을 추가한 손님에게 보내는 메시지는 건당 15~20원이라 여기서 시작하고, 채널이 자리 잡으면 유료 광고를 더합니다.',
     whatTitle: '카카오톡 채널 마케팅 셋업 항목',
     whatItems: [
       '카카오톡 채널 + 비즈메시지 계정 — 등록과 카카오 승인 대행',
       '알림톡 (거래성) — 예약 확인, 주문 준비 알림, 웨이팅 업데이트',
-      '친구톡 (마케팅) — 프로모션, 신메뉴 공지, 생일·윈백 쿠폰',
+      '채널 메시지 (마케팅) — 프로모션, 신메뉴 공지, 생일 쿠폰, 오래 안 오신 손님께 보내는 쿠폰',
       'POS·예약 연동 — Toast, Square, Yelp/OpenTable 웹훅으로 자동 발송',
       '이중언어 템플릿 (한국어 + 영어) — 작성 및 카카오 승인 제출',
-      '비즈보드 디스플레이 광고 — ROI가 맞을 때만 셋업·운영',
+      '미국 디스플레이 광고(Kakao Global DSP) — 숫자가 맞을 때만 준비',
       '측정 — 고유 코드·추적 링크로 캠페인마다 발송당 매출 리포트',
     ],
     qaTitle: '카카오톡 광고 — 솔직한 답변',
     qa: [
       {
         q: '카카오톡 광고 대행 비용은? (미국 한인 비즈니스 기준)',
-        a: '채널 메시지(알림톡/친구톡)는 발송당 약 $0.007–$0.015. 비즈보드 디스플레이 광고는 입찰 기반으로 테스트에 월 수백 달러 필요. 소규모 업체는 월 총 $300–$1,500 정도로 시작할 수 있습니다. 관리형 카카오톡 광고 대행 캠페인은 매체비 위에 월 $500–$2,000 추가.',
+        a: '채널 친구 전체에게 보내는 메시지는 건당 15원, 대상을 골라 보내면 건당 20원이고 부가세는 따로입니다. 미국 디스플레이 광고는 노출 1,000회 단위로 3달러부터 150달러까지 입찰합니다. 알림톡 단가는 발송 업체마다 다릅니다. 캠페인 운영까지 맡기시면 광고비와 별도로 월 $500–$2,000가 추가됩니다.',
       },
       {
         q: '미국 비즈니스도 카카오톡 광고를 집행할 수 있나요?',
-        a: '네. 미국에 있는 비즈니스도 카카오톡 채널·비즈메시지 계정을 등록하고 알림톡·친구톡·비즈보드 광고를 집행할 수 있습니다. 다만 가입과 승인 절차가 한국어 기반이고 한국 사업자 환경을 전제로 합니다. 저희가 카카오톡 광고 대행사로서 계정 등록, 카카오 승인, 이중언어 템플릿 제출을 대신 처리하므로 한국 법인이나 유창한 한국어 없이도 시작할 수 있습니다.',
+        a: '네. 미국 사업자도 채널을 만들고 비즈니스 인증을 신청하고, 북미와 일본용 광고 플랫폼인 Kakao Global DSP에서 디스플레이 광고를 할 수 있습니다. 한국 법인은 필요 없습니다. 카카오는 이 광고의 공식 대행사 목록을 공개하고 있고, 저희는 그 목록에 있는 업체가 아닙니다. 저희는 채널, 한국어 페이지, 광고 소재, 문의 측정을 준비하고, 공식 대행사가 더 맞는 경우에는 그렇게 말씀드립니다.',
       },
       {
         q: '카카오톡 채널과 광고는 어떻게 다른가요?',
-        a: '카카오톡 채널은 카카오톡 안의 비즈니스 프로필 — 당신을 추가한 고객이라는 자기 소유 오디언스이며, 알림톡·친구톡으로 무료 또는 몇 센트에 도달합니다. 광고(비즈보드)는 아직 팔로워가 아닌 사람에게 브랜드를 노출하는 유료 지면입니다. 채널 마케팅은 유지·재참여, 광고는 신규 획득. 대부분 미국 한인 비즈니스는 채널을 먼저 키우고 그 위에 유료 광고를 얹을 때 가장 높은 회수를 봅니다.',
+        a: '카카오톡 채널은 카카오톡 안에 있는 업체 페이지입니다. 손님이 추가하고, 문의하고, 소식을 받습니다. 광고는 아직 채널을 추가하지 않은 사람에게 돈을 내고 보여 주는 것입니다. 단골이 있는 업체라면 보통 채널부터 시작하고 광고는 나중에 더합니다.',
       },
       {
         q: '구글·메타 광고 대비 카카오톡 광고가 할 가치가 있나요?',

@@ -176,6 +176,9 @@ export const PILLARS = {
     posts: [
       'kakaotalk-channel-us-korean-business',
       'kakaotalk-account-without-korean-phone-2026',
+      'kakaotalk-business-channel-cost-documents-2026',
+      'kakaotalk-second-account-one-phone-2026',
+      'kakaotalk-foreigner-registration-number-verification-2026',
       'kakaotalk-channel-vs-instagram-korean-business',
       'kakaotalk-channel-automation-korean-restaurants',
       'kakaotalk-advertising-agency-usa-guide-2026',
@@ -207,6 +210,7 @@ export const PILLARS = {
     pillarUrl: '/ai-consulting',
     pillarSlug: 'ai-consulting-korean-small-business-decision-guide-2026',
     posts: [
+      'chatgpt-ads-cost-how-to-start-clinics-2026',
       'ai-in-clinics-what-to-use-and-avoid-2026',
       'what-ai-consulting-includes-advice-vs-build-2026',
       'why-chatgpt-does-not-mention-your-business-2026',
@@ -344,6 +348,9 @@ export const POST_TO_PILLAR: Record<string, PillarKey> = {
 
   // 2026-05-12 — 10000X impressions push (6 new bilingual posts)
   'kakaotalk-advertising-agency-usa-guide-2026': 'kakaotalk-marketing',
+  'kakaotalk-second-account-one-phone-2026': 'kakaotalk-marketing',
+  'kakaotalk-foreigner-registration-number-verification-2026': 'kakaotalk-marketing',
+  'kakaotalk-business-channel-cost-documents-2026': 'kakaotalk-marketing',
   'korean-salon-spa-local-seo-new-jersey-2026': 'beauty-wellness',
   'google-business-profile-multi-location-korean-franchise-2026': 'kakaotalk-marketing',
   'yelp-optimization-korean-restaurant-no-ads-2026': 'restaurant-marketing',
@@ -351,6 +358,7 @@ export const POST_TO_PILLAR: Record<string, PillarKey> = {
   'korean-food-truck-catering-website-guide-2026': 'restaurant-marketing',
 
   // 2026-05-13 — AI services cluster (5 new posts + 2 pre-existing moved here)
+  'chatgpt-ads-cost-how-to-start-clinics-2026': 'ai-services',
   'ai-in-clinics-what-to-use-and-avoid-2026': 'ai-services',
   'what-ai-consulting-includes-advice-vs-build-2026': 'ai-services',
   'why-chatgpt-does-not-mention-your-business-2026': 'ai-services',

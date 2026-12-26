@@ -76,16 +76,16 @@ const SECTIONS: ChecklistSection[] = [
         ko: 'SMS를 받을 수 있는 실제 미국 휴대폰 번호 (실물 SIM 또는 eSIM — Google Voice·TextNow 등 인터넷 번호는 거부되는 경우 많음)',
       },
       {
-        en: 'An email address you control (used as backup verification and account recovery)',
-        ko: '본인이 관리하는 이메일 주소 (보조 인증·계정 복구용)',
+        en: 'An email address you control (for logging in to your Kakao Account; it does not replace phone verification)',
+        ko: '본인이 관리하는 이메일 주소 (카카오계정 로그인용이며, 전화번호 인증을 대신하지는 않음)',
       },
       {
         en: 'KakaoTalk app installed from the App Store or Google Play',
         ko: '앱스토어 또는 구글플레이에서 카카오톡 앱 설치',
       },
       {
-        en: 'For a business Channel: US business registration docs — LLC certificate (or sole-proprietor trade name), EIN letter, business address proof',
-        ko: '비즈니스 채널용: 미국 사업자 서류 — LLC 설립 증명서(또는 개인사업자 상호), EIN 안내문, 사업장 주소 증빙',
+        en: 'For a business Channel: a copy of the applicant\'s passport and your US business registration (employees also need proof of employment; clinics, their license)',
+        ko: '비즈니스 채널용: 신청자 여권 사본과 미국 사업자등록증 (직원이 신청하면 재직 증명서, 병원은 면허 서류 추가)',
       },
       {
         en: 'For a business Channel: a square logo/profile image and a short Korean + English greeting text',
@@ -105,7 +105,7 @@ const SECTIONS: ChecklistSection[] = [
       { en: 'Enter your 10-digit US number with no spaces, dashes, or leading zero (e.g. 2135550147)', ko: '공백·하이픈·앞자리 0 없이 미국 번호 10자리 입력 (예: 2135550147)' },
       { en: 'Enter the 4–6 digit SMS code before it expires (wait the full 60s before tapping resend)', ko: '문자로 온 4–6자리 인증번호를 만료 전에 입력 (재전송은 60초 꽉 채운 뒤 한 번만)' },
       { en: 'Set password, display name, and profile photo', ko: '비밀번호·표시 이름·프로필 사진 설정' },
-      { en: 'Register an email (or KakaoMail) as backup verification — your lifeline if you change numbers', ko: '이메일(또는 카카오메일)을 보조 인증으로 등록 — 번호가 바뀌어도 계정을 지키는 안전장치' },
+      { en: 'Add an email address to your Kakao Account so you can log in on other devices', ko: '카카오계정에 이메일을 등록 — 다른 기기에서 로그인할 때 사용' },
       { en: 'Already have a Korean account? Do NOT sign up again — back up chats first, then Settings → Account → Change Phone Number and re-verify with +1', ko: '한국 계정이 이미 있다면 새로 가입 금지 — 대화 백업 먼저, 그 다음 설정 → 계정 → 전화번호 변경에서 +1 번호로 재인증' },
     ],
   },
@@ -115,13 +115,13 @@ const SECTIONS: ChecklistSection[] = [
       { en: 'Confirm +1 country code and no leading zero', ko: '+1 국가 코드와 앞자리 0 제거 재확인' },
       { en: 'Check carrier spam / blocked-message filters and whitelist short codes', ko: '통신사 스팸·수신 차단 필터 확인, 단축번호 발신 허용' },
       { en: 'Switch from VoIP/landline to a real cellular number', ko: 'VoIP·유선 번호 대신 실제 휴대폰 번호로 시도' },
-      { en: '"Too many attempts"? Wait 30–60 minutes instead of hammering resend', ko: '"시도 횟수 초과"가 뜨면 재전송 연타 대신 30–60분 대기' },
-      { en: 'Still stuck: use the email / KakaoMail verification path — it needs no SMS at all', ko: '그래도 안 되면 SMS가 전혀 필요 없는 이메일/카카오메일 인증으로 전환' },
+      { en: '"Too many attempts"? The block lasts 24 hours and Kakao does not lift it early, so stop and try again the next day', ko: '"시도 횟수 초과"가 뜨면 24시간 제한 — 카카오도 미리 풀어 주지 않으니 다음 날 다시 시도' },
+      { en: 'Still no text? Choose verification by phone call. Email cannot replace SMS or call verification', ko: '그래도 문자가 안 오면 전화로 인증받기 선택 — 이메일로는 대신할 수 없음' },
       { en: '"Number already in use"? It is linked to your old account — re-verify that account instead of creating a new one', ko: '"이미 사용 중인 번호"라면 예전 계정에 연결된 것 — 새 계정 대신 기존 계정을 재인증' },
     ],
   },
   {
-    title: { en: '3. Create your business Channel (~20 min)', ko: '3. 비즈니스 채널 만들기 (~20분)' },
+    title: { en: '3. Create your Channel (~20 min) and apply for the business badge', ko: '3. 채널 만들기 (~20분)와 비즈니스 인증 신청' },
     intro: {
       en: 'Free to create and operate. You only pay for paid broadcasts or ads.',
       ko: '생성·운영은 무료입니다. 비용은 유료 단체 메시지나 광고를 쓸 때만 발생합니다.',
@@ -130,7 +130,7 @@ const SECTIONS: ChecklistSection[] = [
       { en: 'On a desktop browser, go to center-pf.kakao.com and log in with the same Kakao account', ko: '데스크탑 브라우저에서 center-pf.kakao.com 접속, 같은 카카오 계정으로 로그인' },
       { en: 'Click 채널 만들기 (Create Channel) and choose the business profile type that matches your operation', ko: '채널 만들기 클릭, 운영 형태에 맞는 비즈니스 프로필 유형 선택' },
       { en: 'Enter your business name (Korean and/or English) and upload the profile image', ko: '비즈니스 이름(한글·영문) 입력, 프로필 이미지 업로드' },
-      { en: 'Submit US business verification: LLC certificate / trade name, EIN letter, address proof (processes in 1–3 business days)', ko: '미국 사업자 인증 제출: LLC 증명서/상호, EIN 안내문, 주소 증빙 (영업일 1–3일 내 처리)' },
+      { en: 'Apply for the business channel through Kakao\'s inquiry form: applicant\'s passport copy and business registration (review takes 3–5 business days)', ko: '카카오 문의 양식으로 비즈니스 채널 전환 신청: 신청자 여권 사본, 사업자등록증 (심사 영업일 3~5일)' },
       { en: 'Set a Korean + English welcome greeting (shown to every new follower)', ko: '한·영 환영 인사말 설정 (새 친구 추가 시 자동 표시)' },
       { en: 'Configure business hours and an off-hours auto-reply', ko: '영업시간과 영업시간 외 자동 응답 설정' },
       { en: 'Generate your Channel URL and search ID (pf.kakao.com/_xxxxx) for sharing', ko: '공유용 채널 URL·검색 ID (pf.kakao.com/_xxxxx) 생성' },
@@ -144,7 +144,7 @@ const SECTIONS: ChecklistSection[] = [
       { en: 'Add the Kakao icon to your site footer next to Instagram/Facebook', ko: '사이트 푸터에 인스타그램·페이스북 옆 카카오 아이콘 추가' },
       { en: 'Prepare quick-reply templates for your 10 most common questions (hours, menu, parking, booking…)', ko: '자주 묻는 질문 10개에 대한 빠른 답장 템플릿 준비 (영업시간, 메뉴, 주차, 예약 등)' },
       { en: 'Assign who answers Channel chats during business hours (target: under 5-minute replies)', ko: '영업시간 중 채널 응답 담당자 지정 (목표: 5분 내 답장)' },
-      { en: 'Broadcast cadence: 1–2 per week maximum — spam is the fastest way to lose followers', ko: '단체 메시지는 주 1–2회 이내 — 스팸은 친구를 잃는 가장 빠른 길' },
+      { en: 'Send news once or twice a month to start, and less often if people block the channel', ko: '단체 메시지는 한 달에 한두 번으로 시작 — 차단이 늘면 횟수 줄이기' },
       { en: 'After each sale or visit, send a thank-you message with a direct Google-review link', ko: '거래·방문 후 감사 메시지와 구글 리뷰 직링크 발송 루틴 만들기' },
     ],
   },
@@ -174,8 +174,8 @@ export default function KakaoChecklistPage({ params }: { params: { locale: strin
       ? '한국 번호 없이, 미국 전화번호만으로 카카오톡 계정과 비즈니스 채널을 만드는 전 과정. 인쇄해서 하나씩 체크하며 따라 하세요.'
       : 'Everything needed to create a KakaoTalk account and business Channel from the US — no Korean phone number. Print it and check items off as you go.',
     directAnswer: isKo
-      ? '2026년 현재 카카오톡 계정과 비즈니스 채널은 한국 번호 없이 미국 번호(+1)만으로 만들 수 있습니다. 개인 계정은 SMS 인증 약 10분, 비즈니스 채널은 center-pf.kakao.com에서 미국 사업자 서류(LLC·EIN)로 약 20분이면 완료됩니다. 아래 체크리스트가 준비물부터 웹사이트 연동까지 전 과정을 다룹니다.'
-      : 'As of 2026, you can create both a KakaoTalk account and a business Channel using only a US (+1) phone number — no Korean number required. The personal account takes about 10 minutes via SMS verification; the business Channel takes about 20 minutes at center-pf.kakao.com using your US business documents (LLC, EIN). The checklist below covers the whole process, from prerequisites to website integration.',
+      ? '2026년 현재 카카오톡 계정과 비즈니스 채널은 한국 번호 없이 미국 번호(+1)만으로 만들 수 있습니다. 개인 계정은 SMS 인증 약 10분, 일반 채널은 center-pf.kakao.com에서 약 20분이면 만듭니다. 비즈니스 인증은 여권 사본과 사업자등록증을 내고 영업일 3~5일 심사를 받습니다. 아래 체크리스트가 준비물부터 웹사이트 연동까지 전 과정을 다룹니다.'
+      : 'As of 2026, you can create both a KakaoTalk account and a business Channel using only a US (+1) phone number — no Korean number required. The personal account takes about 10 minutes via SMS verification; a regular Channel takes about 20 minutes at center-pf.kakao.com. The business badge needs a passport copy, your business registration and a review of 3–5 business days. The checklist below covers the whole process, from prerequisites to website integration.',
     sourcesTitle: isKo ? '자세한 설명이 필요하면' : 'Need the full walkthrough?',
     sourceAccount: isKo
       ? '전화번호 없이 카카오톡 계정 만들기 (풀 가이드)'

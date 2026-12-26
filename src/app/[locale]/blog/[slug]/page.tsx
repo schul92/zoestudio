@@ -221,6 +221,8 @@ const AUTO_LINK_TARGETS: Array<{ term: string; href: string }> = [
   { term: 'AI consulting', href: '/ai-consulting' },
   { term: 'AI 검색', href: '/ai-search-optimization' },
   { term: 'AI search', href: '/ai-search-optimization' },
+  { term: 'ChatGPT 광고', href: '/blog/chatgpt-ads-cost-how-to-start-clinics-2026' },
+  { term: 'ChatGPT ads', href: '/blog/chatgpt-ads-cost-how-to-start-clinics-2026' },
   { term: 'ChatGPT', href: '/ai-search-optimization' },
   { term: '네이버 플레이스', href: '/naver-marketing' },
   { term: 'Naver Place', href: '/naver-marketing' },
@@ -228,6 +230,16 @@ const AUTO_LINK_TARGETS: Array<{ term: string; href: string }> = [
   { term: '홈페이지 제작', href: '/웹사이트-제작' },
   { term: '구글 광고', href: '/광고대행' },
   { term: 'Google Ads', href: '/광고대행' },
+  { term: '전화번호 없이 카카오톡 계정 만들기', href: '/blog/kakaotalk-account-without-korean-phone-2026' },
+  { term: 'KakaoTalk sign up without a Korean number', href: '/blog/kakaotalk-account-without-korean-phone-2026' },
+  { term: '부계정', href: '/blog/kakaotalk-second-account-one-phone-2026' },
+  { term: 'second account', href: '/blog/kakaotalk-second-account-one-phone-2026' },
+  { term: '외국인등록번호', href: '/blog/kakaotalk-foreigner-registration-number-verification-2026' },
+  { term: 'foreigner registration number', href: '/blog/kakaotalk-foreigner-registration-number-verification-2026' },
+  { term: '비즈니스 채널', href: '/blog/kakaotalk-business-channel-cost-documents-2026' },
+  { term: 'business channel', href: '/blog/kakaotalk-business-channel-cost-documents-2026' },
+  { term: '카카오톡 광고', href: '/blog/kakaotalk-advertising-agency-usa-guide-2026' },
+  { term: 'KakaoTalk advertising', href: '/blog/kakaotalk-advertising-agency-usa-guide-2026' },
   { term: '카카오톡 채널', href: '/kakaotalk-marketing-guide' },
   { term: 'KakaoTalk Channel', href: '/kakaotalk-marketing-guide' },
   // Bergen County terms first: they are the exact queries the Englewood page
@@ -260,15 +272,17 @@ function findTermIndex(content: string, term: string): number {
  * so the renderer can hyperlink exactly that occurrence. Tracked per post via
  * a local Set; capped at 3 links per post. Server-side only — no client JS.
  */
-function computeAutoLinks(sections: BlogSection[], prefix: string): Map<number, AutoLink> {
+function computeAutoLinks(sections: BlogSection[], prefix: string, slug: string): Map<number, AutoLink> {
   const usedTerms = new Set<string>()
+  // Never link a post to itself, and link each page once per post.
+  const usedHrefs = new Set<string>([`/blog/${slug}`])
   const links = new Map<number, AutoLink>()
   const MAX_LINKS = 3
   sections.forEach((section, i) => {
     if (links.size >= MAX_LINKS) return
     if (section.type !== 'p' || !section.content) return
     for (const { term, href } of AUTO_LINK_TARGETS) {
-      if (usedTerms.has(term)) continue
+      if (usedTerms.has(term) || usedHrefs.has(href)) continue
       const idx = findTermIndex(section.content, term)
       if (idx === -1) continue
       links.set(i, {
@@ -278,6 +292,7 @@ function computeAutoLinks(sections: BlogSection[], prefix: string): Map<number, 
         after: section.content.slice(idx + term.length),
       })
       usedTerms.add(term)
+      usedHrefs.add(href)
       break // at most one auto-link per paragraph
     }
   })
@@ -602,7 +617,7 @@ export default function BlogPostPage({
     rawPillarNavHref === `${prefix}/blog/${post.slug}` ? null : rawPillarNavHref
 
   // ─── Body enrichment (server-side, computed once per render) ────────────────
-  const autoLinks = computeAutoLinks(sections, prefix)
+  const autoLinks = computeAutoLinks(sections, prefix, post.slug)
   const midCtaIndex = Math.floor(sections.length / 2)
   const showToc = post.readTime >= 8
   const tocHeadings = showToc
