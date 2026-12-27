@@ -45,6 +45,138 @@ export interface BlogPost {
 }
 
 const allBlogPosts: BlogPost[] = [
+  // 2026-12-27 — Naver passport verification for foreigners. Read today: NAVER press releases 2026-06-09 (Korean seq 10034359, English seq 10034413) and the etnews report of 2026-06-04. help.naver.com refused automated fetches, so no help-centre menu names or sign-up screens are quoted.
+  {
+    slug: "naver-passport-verification-foreigners-2026",
+    date: "2026-12-27",
+    updatedDate: "2026-12-27",
+    readTime: 7,
+    category: { en: "Guide", ko: "가이드" },
+    title: {
+      en: "Naver Passport Verification for Foreigners (2026): Book and Pay Without a Korean Phone Number",
+      ko: "외국인 네이버 가입과 여권 인증 2026: 한국 휴대폰 번호 없이 예약 · 결제하는 법",
+    },
+    metaDescription: {
+      en: "Since June 2026, foreigners with a passport issued outside Korea can verify on Naver without a Korean number and book, order and pay on Naver Map. Who qualifies, how, and limits.",
+      ko: "2026년 6월부터 해외에서 발급된 여권을 가진 외국인은 한국 휴대폰 번호 없이 네이버 지도에서 예약 · 주문 · 결제를 할 수 있습니다. 대상, 순서, 안 되는 것과 병원이 준비할 것을 네이버 발표로 정리했습니다.",
+    },
+    author: "Steve Song",
+    image: "/blog/naver-passport-verification-foreigners-2026.jpg",
+    sources: [
+      { label: { en: "NAVER press release: Passport verification for foreigners (Korean, June 9, 2026)", ko: "네이버 보도자료: 외국인 '여권 인증' 도입 (2026년 6월 9일)" }, url: "https://www.navercorp.com/media/pressReleasesDetail?seq=10034359" },
+      { label: { en: "NAVER press release: Passport Verification for foreign visitors (English, June 9, 2026)", ko: "네이버 영문 보도자료: 외국인 방문객 여권 인증 (2026년 6월 9일)" }, url: "https://www.navercorp.com/en/media/pressReleasesDetail?seq=10034413" },
+      { label: { en: "etnews: Naver identity verification by passport (Korean, June 4, 2026)", ko: "전자신문: 여권으로 네이버 본인인증 된다 (2026년 6월 4일)" }, url: "https://m.etnews.com/20260604000276" },
+    ],
+    faq: [
+      {
+        q: { en: "Can foreigners verify a Naver account without a Korean phone number?", ko: "외국인도 한국 휴대폰 번호 없이 네이버 인증을 할 수 있나요?" },
+        a: {
+          en: "Yes, since June 4, 2026. Any foreigner with a passport issued outside Korea can use Naver's Passport Verification on a smartphone. It needs no Korean number and no call to customer support. It currently covers bookings, orders and payments on Naver Map.",
+          ko: "네. 2026년 6월 4일부터 해외에서 발급된 여권을 가진 외국인은 스마트폰으로 네이버 여권 인증을 할 수 있습니다. 한국 번호도 고객센터 연락도 필요 없습니다. 지금은 네이버 지도의 예약, 주문, 결제에 적용됩니다.",
+        },
+      },
+      {
+        q: { en: "Can a Korean-American with a US passport use it?", ko: "미국 여권을 가진 한인 교포도 쓸 수 있나요?" },
+        a: {
+          en: "Naver says the service is for foreigners holding a passport issued outside Korea, so a US passport holder fits that description. Naver does not list Korean citizens living abroad with a Korean passport as eligible.",
+          ko: "네이버는 해외에서 발급된 여권을 가진 외국인이 대상이라고 안내하므로 미국 여권 소지자는 여기에 해당합니다. 한국 여권을 가진 재외국민은 대상으로 적혀 있지 않습니다.",
+        },
+      },
+      {
+        q: { en: "Does passport verification work for Naver Pay and Webtoon too?", ko: "네이버페이나 웹툰에서도 여권 인증이 되나요?" },
+        a: {
+          en: "At launch it applied to Naver Map bookings, orders and payments. Naver said it would add services in phases, and etnews reported plans for Naver Pay, Naver Webtoon and Chzzk. Check Naver's notices for what has been added since.",
+          ko: "처음에는 네이버 지도의 예약, 주문, 결제에 적용됐습니다. 네이버는 적용 서비스를 단계적으로 늘리겠다고 했고, 전자신문은 네이버페이, 네이버웹툰, 치지직으로 넓힐 계획이라고 보도했습니다. 그 뒤에 추가된 서비스는 네이버 공지로 확인하세요.",
+        },
+      },
+    ],
+    sections: {
+      ko: [
+        { type: "intro", content: "해외에서 발급된 여권을 가진 외국인은 2026년 6월부터 한국 휴대폰 번호 없이 여권으로 네이버 본인 인증을 할 수 있습니다. 인증을 마치면 네이버 지도에서 식당과 병원 예약, 주문, 결제를 쓸 수 있습니다. 네이버 아이디를 만드는 일과 여권 인증은 서로 다른 단계이고, 여권 인증은 지금 네이버 지도의 여행 관련 서비스에 먼저 적용되어 있습니다." },
+        { type: "h2", content: "무엇이 바뀌었나요?" },
+        { type: "p", content: "네이버는 2026년 6월 9일 보도자료에서 6월 4일부터 외국인 '여권 인증'을 도입했다고 밝혔습니다. 그전에는 네이버에서 예약이나 결제를 하려면 아이핀이나 본인 이름으로 개통한 한국 휴대폰으로 인증해야 했습니다. 아이핀은 인터넷에서 주민등록번호 대신 쓰는 본인 확인 수단입니다. 한국 번호가 없는 여행객이나 해외에 사는 외국인은 이 단계를 넘기 어려웠습니다." },
+        { type: "p", content: "전자신문 보도에 따르면 네이버에 가입한 뒤 예약과 결제를 쓰려면 '실명회원'으로 바꿔야 했고, 이때 한국 번호가 필요했습니다. 여권 인증은 이 전환을 여권 하나로 할 수 있게 만든 것입니다. 네이버는 고객센터에 따로 연락할 필요도 없다고 설명했습니다." },
+        { type: "h2", content: "누가 쓸 수 있나요?" },
+        { type: "p", content: "네이버는 \"해외에서 발급된 여권을 보유한 외국인이라면 누구나\" 쓸 수 있다고 안내합니다. 미국 여권을 가진 한인 교포나 한국을 찾는 외국인 관광객이 여기에 해당합니다. 보도자료에는 나이 제한이나 나라 목록이 따로 적혀 있지 않습니다. 한국 여권을 가진 재외국민은 이 서비스의 대상으로 적혀 있지 않으니, 이 경우에는 기존 본인 인증 방법을 확인해야 합니다." },
+        { type: "h2", content: "네이버 아이디를 만들고 여권 인증을 하는 순서는?" },
+        { type: "ul", content: "세 단계로 나누어 보면 쉽습니다.", items: [
+          "아이디 만들기: 네이버 회원가입으로 아이디를 먼저 만듭니다. 가입과 본인 인증은 별개의 절차입니다.",
+          "여권 인증: 네이버 지도에서 예약, 주문, 결제처럼 본인 확인이 필요한 단계에서 여권으로 인증합니다. 네이버는 스마트폰만으로 끝난다고 밝혔습니다.",
+          "예약과 결제: 인증을 마친 아이디로 식당이나 병원 같은 가게를 예약하고 결제합니다.",
+        ] },
+        { type: "p", content: "화면 이름과 메뉴 위치는 바뀔 수 있습니다. 가입과 인증 화면에 나오는 안내를 그대로 따르고, 메뉴가 달라 보이면 네이버 고객센터 도움말에서 '여권 인증'을 검색해 보세요. 이 글은 네이버가 공개한 보도자료를 기준으로 썼습니다." },
+        { type: "h2", content: "여권 인증은 어떤 방식으로 확인하나요?" },
+        { type: "p", content: "네이버는 여러 단계의 확인을 거쳐 신뢰성과 안전성을 높였다고 설명합니다. 전자신문 보도에 따르면 여권이 진짜인지 확인하고 얼굴 인증을 합니다. 여기에는 레그테크 기업 유스비의 비대면 본인 확인(eKYC) 기술이 쓰였습니다. eKYC는 직접 만나지 않고 온라인으로 신분을 확인하는 방식입니다. 사진이나 영상 속 얼굴로는 통과하지 못하게 막는 확인도 들어 있다고 합니다." },
+        { type: "tip", content: "실제 여권과 카메라가 잘 되는 스마트폰을 준비하세요. 여권 사진이나 인증 화면을 다른 사람에게 보내지 말고, \"대신 인증해 주겠다\"는 제안은 받지 마세요. 본인 인증은 본인이 직접 해야 합니다." },
+        { type: "h2", content: "어떤 서비스에서 쓸 수 있나요?" },
+        { type: "p", content: "처음 적용된 곳은 네이버 지도의 예약, 주문, 결제 같은 여행 관련 서비스입니다. 네이버는 적용 서비스를 단계적으로 늘리고 언어 지원도 강화하겠다고 밝혔습니다. 전자신문은 네이버페이, 네이버웹툰, 스트리밍 서비스 치지직처럼 결제가 필요한 서비스로 넓힐 계획이라고 전했습니다. 그 뒤에 어느 서비스가 추가됐는지는 네이버 공지로 확인하는 것이 정확합니다." },
+        { type: "h2", content: "여권 인증으로 해결되지 않는 것은?" },
+        { type: "p", content: "여권 인증은 본인 확인 방법을 하나 더 만든 것입니다. 한국 휴대폰 번호를 만들어 주지는 않습니다. 그래서 한국 번호로 문자를 받아야 하는 다른 서비스는 그대로일 수 있습니다. 또 발표에서 말하는 대상은 네이버 지도의 여행 관련 서비스입니다. 다른 서비스에서 인증을 요구할 때는 여권 인증이 보이지 않을 수 있습니다. 한국에 오래 사는 외국인이라면 외국인등록증과 본인 명의 휴대폰으로 인증하는 기존 방법도 있습니다." },
+        { type: "h2", content: "카카오톡 본인인증과는 무엇이 다른가요?" },
+        { type: "p", content: "카카오톡은 외국 번호로 가입해 대화할 수 있지만, 본인확인이 필요한 기능은 본인 명의 한국 휴대폰으로 확인합니다. 그래서 해외에 사는 외국인은 카카오톡에서도 같은 벽을 만납니다. 네이버의 여권 인증은 이 벽을 네이버 지도의 예약과 결제에서 먼저 낮춘 것입니다. 두 서비스의 인증 방식은 서로 다르니, 한쪽에서 인증했다고 다른 쪽까지 풀리지는 않습니다." },
+        { type: "h2", content: "한국 여행 전에 미리 해 두면 좋은 것은?" },
+        { type: "ul", content: "현지에서 급하게 하면 인증 화면에서 시간을 쓰게 됩니다. 출국 전에 집에서 해 두세요.", items: [
+          "네이버 아이디 만들기: 여행 전에 아이디를 만들고 로그인이 되는지 확인합니다.",
+          "여권 유효기간 확인: 인증에 쓸 여권이 만료되지 않았는지 봅니다. 여권을 새로 받았다면 새 여권으로 인증합니다.",
+          "예약할 곳 찾아 두기: 가고 싶은 식당이나 병원을 네이버 지도에 저장하고, 예약 버튼이 있는지 미리 봅니다. 예약 버튼이 없다면 전화나 이메일로 연락해야 합니다.",
+          "결제 수단 확인: 예약에 선결제가 필요한 가게도 있습니다. 결제 단계에서 쓸 수 있는 수단을 예약 화면에서 확인하세요.",
+        ] },
+        { type: "h2", content: "해외에 사는 교포와 외국인에게는 무엇이 달라지나요?" },
+        { type: "p", content: "한국에 잠깐 들르는 동안 식당이나 병원을 네이버 지도로 예약하려던 사람에게 가장 큰 변화입니다. 예전에는 예약 화면의 인증 단계에서 막히는 경우가 많았습니다. 이제는 미국이나 다른 나라에 살면서 한국 방문 일정에 맞춰 미리 예약하고 결제할 수 있습니다. 네이버는 방한 외국인을 위해 해외 계정으로 로그인하는 방법도 넓히고 있다고 밝혔습니다." },
+        { type: "h2", content: "외국인 환자를 받는 병원은 무엇을 준비하면 좋을까요?" },
+        { type: "p", content: "보도에 따르면 이번 기능은 식당과 병원 같은 가게의 네이버 지도 예약에 쓰입니다. 외국인 환자가 예약 버튼까지 오려면 네이버 플레이스 정보가 정확해야 합니다. 네이버 플레이스는 네이버 지도와 검색 결과에 뜨는 업체 정보 화면입니다." },
+        { type: "ul", content: "", items: [
+          "네이버 예약 연결: 네이버 예약을 연결하지 않았다면 플레이스에서 바로 예약할 수 없습니다. 전화로만 받는 병원이라면 외국인 환자는 이 단계에서 멈추기 쉽습니다.",
+          "진료 시간, 주소, 휴진일: 여행 일정에 맞춰 오는 환자에게는 이 정보가 가장 중요합니다. 명절이나 연말 휴진도 미리 올려 두세요.",
+          "영어 연락 창구 하나: 이메일이나 홈페이지의 영어 문의 폼을 함께 적어 두세요. 인증이 막혀도 연락할 길이 남습니다.",
+          "의료광고 기준: 외국인용 안내라도 환자 후기, 전후 사진, 할인 가격으로 끌어들이는 문구는 의료법 56조에 걸릴 수 있습니다. 한국어 안내와 같은 기준으로 씁니다.",
+        ] },
+        { type: "cta", content: "외국인 환자가 네이버 지도에서 우리 병원을 찾고 예약까지 마칠 수 있는지 궁금하신가요? ZOE LUMOS가 네이버 플레이스와 영어 페이지를 외국인 환자 입장에서 점검해 드립니다. 첫 상담은 무료입니다." },
+      ],
+      en: [
+        { type: "intro", content: "Since June 2026, foreigners with a passport issued outside Korea can verify their identity on Naver with that passport, without a Korean phone number. Once verified, they can book restaurants and clinics, order and pay on Naver Map. Creating a Naver ID and passport verification are separate steps, and passport verification currently applies first to Naver Map's travel services." },
+        { type: "h2", content: "What changed?" },
+        { type: "p", content: "In a press release on June 9, 2026, NAVER said it introduced Passport Verification for foreigners on June 4. Before that, booking or paying on Naver required verification through i-PIN or a Korean phone line registered in your own name. i-PIN is an online identity method used in place of a Korean resident registration number. Travelers and foreigners living abroad without a Korean number found it hard to get past that step." },
+        { type: "p", content: "According to etnews, users who signed up for Naver had to convert to a real-name member before they could book or pay, and that conversion needed a Korean number. Passport Verification lets a passport do that job. NAVER also said there is no need to contact customer support." },
+        { type: "h2", content: "Who can use it?" },
+        { type: "p", content: "NAVER says any foreigner holding a passport issued outside Korea can use it. That includes a Korean-American with a US passport and foreign tourists visiting Korea. The press release lists no age limit and no country list. Korean citizens living abroad with a Korean passport are not named as eligible, so they should check the existing verification methods." },
+        { type: "h2", content: "How do I create a Naver ID and verify with a passport?" },
+        { type: "ul", content: "It is easiest to think of it in three steps.", items: [
+          "Create the ID: sign up for a Naver account first. Signing up and identity verification are separate.",
+          "Verify with your passport: when Naver Map asks you to confirm your identity for a booking, order or payment, choose passport verification. NAVER says it can be done on a smartphone alone.",
+          "Book and pay: use the verified ID to book and pay at places such as restaurants and clinics.",
+        ] },
+        { type: "p", content: "Screen names and menus can change. Follow the instructions shown on the sign-up and verification screens, and if the menus look different, search Naver's Help Center for passport verification. This guide is based on NAVER's published press releases." },
+        { type: "h2", content: "How does Naver check the passport?" },
+        { type: "p", content: "NAVER says the process uses several verification steps to make it reliable and safe. etnews reported that it checks whether the passport is genuine and verifies your face. It uses eKYC technology from the regtech company Useb. eKYC means confirming someone's identity online without meeting in person. The report says it also includes a check that rejects faces shown in photos or videos." },
+        { type: "tip", content: "Have your actual passport and a phone with a working camera ready. Do not send photos of your passport or the verification screen to anyone, and turn down any offer to verify for you. Identity verification has to be done by you." },
+        { type: "h2", content: "Which services does it work with?" },
+        { type: "p", content: "It launched on Naver Map's travel services: bookings, orders and payments. NAVER said it would expand the supported services in phases and add language support. etnews reported plans to extend it to services that involve payment, such as Naver Pay, Naver Webtoon and the streaming service Chzzk. Check Naver's notices for what has been added since." },
+        { type: "h2", content: "What does passport verification not solve?" },
+        { type: "p", content: "Passport verification adds one more way to confirm who you are. It does not give you a Korean phone number, so other services that send a text to a Korean number may work as before. The announcement also covers Naver Map's travel services, so the passport option may not appear when another service asks you to verify. Foreigners who live in Korea long term can still verify with a residence card and a phone line in their own name." },
+        { type: "h2", content: "How is this different from KakaoTalk verification?" },
+        { type: "p", content: "KakaoTalk lets you sign up and chat with a foreign number, but features that confirm your identity check a Korean phone line in your own name. Foreigners abroad hit the same wall there. Naver's Passport Verification lowers that wall first for bookings and payments on Naver Map. The two services verify in different ways, so verifying on one does not unlock the other." },
+        { type: "h2", content: "What should I set up before a trip to Korea?" },
+        { type: "ul", content: "Doing it in a hurry on arrival means time spent on verification screens. Do it at home before you leave.", items: [
+          "Create your Naver ID: make the account before the trip and confirm you can log in.",
+          "Check your passport's expiry: make sure the passport you will verify with is still valid. If you have a new passport, verify with the new one.",
+          "Find the places you want to book: save restaurants or clinics on Naver Map and check whether they have a booking button. If not, you will need to call or email.",
+          "Check payment: some places ask you to pay when you book. Look at the payment options on the booking screen.",
+        ] },
+        { type: "h2", content: "What changes for Korean-Americans and foreigners abroad?" },
+        { type: "p", content: "The biggest change is for people who want to book a restaurant or clinic on Naver Map during a short trip to Korea. Many used to get stuck at the verification step on the booking screen. Now they can book and pay ahead of the trip from the US or anywhere else. NAVER also said it is widening global login options for visitors." },
+        { type: "h2", content: "What should clinics that see foreign patients prepare?" },
+        { type: "p", content: "According to the reports, the feature is used for Naver Map bookings at places such as restaurants and clinics. For a foreign patient to reach the booking button, your Naver Place listing has to be accurate. Naver Place is the business profile that appears on Naver Map and in Naver search results." },
+        { type: "ul", content: "", items: [
+          "Connect Naver Booking: without it, patients cannot book straight from your Place listing. If you only take phone bookings, foreign patients are likely to stop there.",
+          "Hours, address and closed days: these matter most to patients planning around a trip. Post holiday closures early.",
+          "One English contact route: list an email address or an English contact form on your website. Patients still have a way in if verification fails.",
+          "Medical advertising rules: even pages for foreign patients must avoid patient reviews, before-and-after photos and discount prices used as bait, which can break Article 56 of Korea's Medical Service Act. Use the same standard as your Korean pages.",
+        ] },
+        { type: "cta", content: "Not sure whether a foreign patient can find your clinic on Naver Map and finish a booking? ZOE LUMOS will review your Naver Place listing and English pages from a foreign patient's point of view. The first consultation is free." },
+      ],
+    },
+  },
   // 2026-12-26 — chosen from 90 days of Search Console queries and checked against Kakao Help, the Kakao Business guides and OpenAI Help the same day.
   {
     slug: "chatgpt-ads-cost-how-to-start-clinics-2026",

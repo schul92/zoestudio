@@ -56,6 +56,7 @@ export const PILLARS = {
       'korea-us-two-markets-naver-google-2026',
       'naver-seo-from-usa-korean-business',
       'naver-vs-google-korean-business-usa',
+      'naver-passport-verification-foreigners-2026',
     ],
   },
   'bilingual-seo': {
@@ -256,6 +257,7 @@ export const POST_TO_PILLAR: Record<string, PillarKey> = {
   'clinic-consultation-button-naver-talktalk-kakao-channel-phone-2026': 'clinic-marketing',
   'naver-seo-from-usa-korean-business': 'naver-marketing',
   'naver-marketing-glossary-2026': 'naver-marketing',
+  'naver-passport-verification-foreigners-2026': 'naver-marketing',
   'naver-blog-vs-website-blog-clinic-2026': 'naver-marketing',
   'naver-search-advisor-registration-guide-2026': 'naver-marketing',
   'naver-place-ranking-clinic-medical-law-2026': 'naver-marketing',
