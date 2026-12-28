@@ -94,14 +94,14 @@ const projects = [
     en: {
       title: 'Seoul Choice Dental',
       category: 'Dental Clinic / New Website · Seoul, Korea',
-      description: 'New website for a dental clinic near Dangsan and Mullae stations in Yeongdeungpo, Seoul, launched November 2026: 19 treatment pages, 132 pages in Korean, English, Japanese and Chinese, live opening-hours status, and Naver and Google search setup with Dentist structured data.',
-      services: ['Website Design', '4 Languages', 'Naver & Google SEO', 'Dentist Schema'],
+      description: 'New website for a dental clinic near Dangsan and Mullae stations in Yeongdeungpo, Seoul, launched November 2026: 19 treatment pages, 132 pages in Korean, English, Japanese and Chinese, live opening-hours status, and Naver and Google search setup with Dentist structured data. Since launch we also make its 3D YouTube Shorts and run its articles, card news, Naver Place and ads.',
+      services: ['Website Design', '4 Languages', '3D Shorts & Reels', 'Naver & Google Ads'],
     },
     ko: {
       title: '서울초이스치과의원',
       category: '치과의원 / 홈페이지 리뉴얼 · 서울 영등포',
-      description: '서울 영등포구 당산역·문래역 인근 치과의원 홈페이지를 새로 만들어 2026년 11월에 오픈했습니다. 진료별 안내 19개, 한국어·영어·일본어·중국어 4개 국어 132페이지, 실시간 진료 상태 표시, 네이버·구글 검색 등록과 치과 구조화 데이터까지.',
-      services: ['웹사이트 디자인', '4개 국어', '네이버·구글 SEO', '치과 구조화 데이터'],
+      description: '서울 영등포구 당산역·문래역 인근 치과의원 홈페이지를 새로 만들어 2026년 11월에 오픈했습니다. 진료별 안내 19개, 한국어·영어·일본어·중국어 4개 국어 132페이지, 실시간 진료 상태 표시, 네이버·구글 검색 등록과 치과 구조화 데이터까지. 오픈한 뒤에는 3D 유튜브 쇼츠, 블로그, 카드뉴스, 네이버 플레이스와 광고도 맡고 있습니다.',
+      services: ['웹사이트 디자인', '4개 국어', '3D 쇼츠 · 릴스', '네이버·구글 광고'],
     },
   },
   {

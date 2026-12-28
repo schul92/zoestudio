@@ -8,6 +8,7 @@ import AiConsultingBand from '@/components/sections/AiConsultingBand'
 import HomeContactStrip from '@/components/sections/HomeContactStrip'
 import TrustRibbon from '@/components/sections/TrustRibbon'
 import NewLaunch from '@/components/sections/NewLaunch'
+import ClinicScope from '@/components/sections/ClinicScope'
 import CaseScroll from '@/components/sections/CaseScroll'
 import AtAGlance, { atAGlanceFaqSchema } from '@/components/sections/AtAGlance'
 import { seoConfig, structuredData } from '@/config/seo'
@@ -290,6 +291,7 @@ export default function Home({ params }: { params: { locale: string } }) {
         <HomeContactStrip locale={locale} />
         <TrustRibbon locale={locale} />
         <NewLaunch locale={locale} />
+        <ClinicScope locale={locale} />
         <Services locale={locale} />
         <SelectedWork locale={locale} sectionNumber="02" skipNew />
         <AtAGlance locale={locale} />

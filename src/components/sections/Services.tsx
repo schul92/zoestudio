@@ -60,6 +60,8 @@ export default function Services({ locale = 'en' }: { locale?: string }) {
       blurb: t.services.socialMedia.description,
       tags: t.services.socialMedia.features.slice(0, 4),
     },
+    { no: '08', href: `${prefix}/video-production`, title: isKo ? '영상 제작 · 유튜브 쇼츠' : 'Video & YouTube Shorts' },
+    { no: '09', href: `${prefix}/video-production`, title: isKo ? '3D 모션그래픽 주문 제작' : 'Custom 3D motion graphics' },
   ]
 
   const enterprise = [

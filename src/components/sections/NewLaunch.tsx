@@ -61,12 +61,12 @@ const NEW_LAUNCHES: Launch[] = [
       ko: '서울 영등포 · 치과의원 · 2026년 11월 오픈',
     },
     body: {
-      en: 'A new website for a dental clinic near Dangsan and Mullae stations in Seoul: a tooth-chart home screen for picking treatments, live opening status, 19 treatment pages, and Korean, English, Japanese and Chinese versions.',
-      ko: '당산역·문래역 인근 치과의원 홈페이지를 새로 만들었습니다. 치아 그림에서 진료를 고르는 첫 화면, 실시간 진료 상태, 진료별 안내 19개, 한국어·영어·일본어·중국어 4개 국어까지.',
+      en: 'A new website for a dental clinic near Dangsan and Mullae stations in Seoul: a tooth-chart home screen for picking treatments, live opening status, 19 treatment pages, and Korean, English, Japanese and Chinese versions. We still run its videos, articles and ads.',
+      ko: '당산역·문래역 인근 치과의원 홈페이지를 새로 만들었습니다. 치아 그림에서 진료를 고르는 첫 화면, 실시간 진료 상태, 진료별 안내 19개, 한국어·영어·일본어·중국어 4개 국어까지. 지금도 영상, 블로그, 광고를 맡고 있습니다.',
     },
     chips: {
-      en: ['4 languages · 132 pages', '19 treatment pages', 'Naver & Google search setup'],
-      ko: ['4개 국어 · 132페이지', '진료 안내 19개', '네이버·구글 검색 등록'],
+      en: ['4 languages · 132 pages', '19 treatment pages', '3D YouTube Shorts', 'Naver & Google ads'],
+      ko: ['4개 국어 · 132페이지', '진료 안내 19개', '3D 유튜브 쇼츠', '네이버·구글 광고'],
     },
     url: 'https://www.seoulchoicedent.com/',
     caseStudy: 'seoul-dental-clinic-website-case-study',

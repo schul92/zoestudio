@@ -28,6 +28,7 @@ export default function Footer({ locale = 'en' }: { locale?: string }) {
         [isKo ? '미국 진출 기업 홈페이지' : 'US launch for Korean brands', isKo ? US_LAUNCH_PATHS.ko : US_LAUNCH_PATHS.en],
         [isKo ? 'AWS · API 연동 · 대시보드' : 'AWS, APIs & dashboards', isKo ? AWS_PATHS.ko : AWS_PATHS.en],
         [isKo ? '웹사이트 제작' : 'Website design', isKo ? '/ko/웹사이트-제작' : '/웹사이트-제작'],
+        [isKo ? '영상 · 3D 모션그래픽' : 'Video & 3D motion graphics', `${prefix}/video-production`],
         [isKo ? '네이버 마케팅' : 'Naver marketing', isKo ? '/ko/naver-marketing' : '/naver-marketing'],
         [isKo ? 'AI 검색 최적화' : 'AI search (GEO)', isKo ? '/ko/ai-search-optimization' : '/ai-search-optimization'],
         [isKo ? '구글 광고대행' : 'Google Ads', isKo ? '/ko/광고대행' : '/광고대행'],

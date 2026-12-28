@@ -10,7 +10,7 @@ import { AWS_PATHS, LOGISTICS_PATHS, ENTERPRISE_UPDATED } from '@/data/enterpris
 import { STATE_SLUG_PAIRS } from '@/lib/stateSlugs'
 
 // Last real content change for non-blog pages; bump it when page copy changes (not on every build).
-const CONTENT_UPDATED = '2026-12-24'
+const CONTENT_UPDATED = '2026-12-27'
 const LOCAL_LANDINGS_UPDATED = '2026-09-30'
 
 export default function sitemap(): MetadataRoute.Sitemap {
@@ -66,6 +66,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     '/naver-marketing',
     '/ai-consulting',
     '/ai-search-optimization',
+    '/video-production',
     '/korean-dental-website-study-2026',
     '/clinic-website-marketing-guide',
     '/bilingual-seo-guide',

@@ -386,6 +386,21 @@ export const structuredData = {
     {
       "@context": "https://schema.org",
       "@type": "Service",
+      "name": "Video Production, YouTube Shorts and 3D Motion Graphics",
+      "description": "YouTube Shorts, Instagram Reels and custom 3D motion graphics for clinics and businesses, from script and 3D scenes to voice and captions, in Korean and English.",
+      "serviceType": "Video production",
+      "provider": {
+        "@id": "https://www.zoelumos.com/#organization"
+      },
+      "url": "https://www.zoelumos.com/video-production",
+      "areaServed": [
+        { "@type": "Country", "name": "United States" },
+        { "@type": "Country", "name": "South Korea" }
+      ]
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "Service",
       "name": "Bilingual SEO for Korean-American Businesses",
       "description": "Korean-English bilingual SEO including hreflang setup, schema markup, Korean review acquisition, Naver Webmaster registration, and Generative Engine Optimization (GEO) for ChatGPT, Claude, Perplexity, and Google AI Overviews.",
       "serviceType": "Search Engine Optimization",

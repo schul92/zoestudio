@@ -25,8 +25,8 @@ export async function generateMetadata({
       ? '서비스: AI 컨설팅 · 홈페이지 제작 · 광고 · 네이버 · SEO | 조이루모스'
       : 'Services: AI Consulting, Websites, Ads, Naver & SEO | ZOE LUMOS',
     description: isKo
-      ? '한국 · 미국 병원과 B2B 기업, 한인 비즈니스를 위한 AI 컨설팅 · 자문, 홈페이지 제작 · 관리, 구글 광고, 네이버 마케팅, SEO, 쇼핑몰. 한영 이중언어, 계정은 100% 고객 명의. 무료 상담.'
-      : 'AI consulting, websites, Google Ads, Naver marketing and SEO for clinics, B2B companies and Korean-American businesses in the US and Korea. Bilingual; you own every account.',
+      ? '한국 · 미국 병원과 B2B 기업, 한인 비즈니스를 위한 AI 컨설팅 · 자문, 홈페이지 제작 · 관리, 영상 · 유튜브 쇼츠 · 3D 모션그래픽, 구글 광고, 네이버 마케팅, SEO. 한영 이중언어, 계정은 100% 고객 명의. 무료 상담.'
+      : 'AI consulting, websites, video and 3D motion graphics, ads, Naver marketing and SEO for clinics, B2B companies and Korean-American businesses in the US and Korea. Bilingual; you own every account.',
     keywords: isKo
       ? '한인 마케팅 서비스, 웹사이트 제작, 구글 광고대행, 한인 SEO, 카카오톡 마케팅, 네이버 마케팅, 네이버 플레이스, 미국 한인 디지털 마케팅, 홈페이지 제작 유지보수'
       : 'Korean marketing services, website design, Google Ads agency, Korean SEO, KakaoTalk marketing, Naver marketing, Korean American digital marketing',
@@ -117,6 +117,14 @@ export default function ServicesHub({ params }: { params: { locale: string } }) 
         : 'Ad management that does not burn budget. Conversion tracking, negative keywords, monthly ROI reports — and you own the ad account.',
     },
     {
+      href: `${p}/video-production`,
+      kicker: isKo ? '유튜브 쇼츠 · 릴스 · 3D' : 'YouTube Shorts, reels & 3D',
+      title: isKo ? '영상 제작 · 3D 모션그래픽 주문 제작' : 'Video production & custom 3D motion graphics',
+      body: isKo
+        ? '유튜브 쇼츠와 인스타그램 릴스, 제품과 시술 과정을 보여주는 3D 모션그래픽을 만듭니다. 대본, 3D 장면, 목소리, 자막까지 한 팀이 합니다.'
+        : 'YouTube Shorts, Instagram Reels and 3D motion graphics that show how a product or procedure works. Script, 3D scenes, voice and captions from one team.',
+    },
+    {
       href: isKo ? '/ko/naver-marketing' : '/naver-marketing',
       kicker: isKo ? '네이버 플레이스 · 블로그 · 검색광고' : 'Naver Place, blog & search ads',
       title: isKo ? '네이버 마케팅' : 'Naver marketing for clinics and brands selling in Korea',
@@ -204,8 +212,8 @@ export default function ServicesHub({ params }: { params: { locale: string } }) 
           </h1>
           <p className="mt-8 text-graphite text-lg md:text-xl max-w-2xl leading-[1.7]">
             {isKo
-              ? 'AI 자문과 구축, 웹사이트 제작과 유지보수부터 구글 광고, SEO, 카카오톡 마케팅까지. 한영 이중언어로 처음부터 끝까지. 계정과 도메인 소유권은 언제나 고객님께 있습니다.'
-              : 'From AI consulting, website design and maintenance to Google Ads, SEO, and KakaoTalk marketing — bilingual from start to finish. You always own your accounts and your domain.'}
+              ? 'AI 자문과 구축, 웹사이트 제작과 유지보수부터 영상 제작, 구글 광고, SEO, 카카오톡 마케팅까지. 한영 이중언어로 처음부터 끝까지. 계정과 도메인 소유권은 언제나 고객님께 있습니다.'
+              : 'From AI consulting, website design and maintenance to video, Google Ads, SEO, and KakaoTalk marketing — bilingual from start to finish. You always own your accounts and your domain.'}
           </p>
         </section>
 

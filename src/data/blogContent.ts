@@ -10186,7 +10186,7 @@ const allBlogPosts: BlogPost[] = [
   {
     slug: 'seoul-dental-clinic-website-case-study',
     date: '2026-11-06',
-    updatedDate: '2026-11-06',
+    updatedDate: '2026-12-27',
     readTime: 9,
     category: { en: 'Case Study', ko: '케이스 스터디' },
     title: {
@@ -10321,6 +10321,17 @@ const allBlogPosts: BlogPost[] = [
           'Four clinic blog posts to start, each opening with a key-points summary: choosing a dentist in Mullae-dong, why dentists use microscopes, what to ask at an implant consultation, and whether to extract or save a tooth',
         ] },
         { type: 'p', content: 'Search visibility does not appear on launch day. Naver and Google usually take a few weeks to crawl new pages and settle rankings. We will update this post as impressions and inquiries change.' },
+        { type: 'h2', content: 'After launch: what we run for the clinic now' },
+        { type: 'p', content: 'The website was the start. As of December 2026 we also handle the clinic’s videos, articles and ads, and the director checks medical content before it is published.' },
+        { type: 'ul', content: 'What we do for Seoul Choice Dental', items: [
+          '3D shorts and reels: more than 50 made, 23 of them public on the clinic’s YouTube Shorts page as of December 27, 2026',
+          'Card news for Instagram and Facebook, drawn to match each article',
+          'Articles for the clinic’s own Naver blog and for the website',
+          'Naver Place listing, Place ads and Powerlink search ads',
+          'Google search ads for the area around the clinic',
+          'Naver Place positions recorded automatically every day',
+          'A private dashboard where the director sees the content calendar, approves videos and checks ad numbers',
+        ] },
         { type: 'h2', content: 'Checklist before you rebuild a dental website' },
         { type: 'ul', content: 'Check these on your current site first', items: [
           'Does the structured data for search engines still contain template placeholder text or outdated information?',
@@ -10377,6 +10388,17 @@ const allBlogPosts: BlogPost[] = [
           '병원 블로그 4편으로 시작, 모두 "이 글의 요점"으로 시작: 「문래동에서 치과를 고를 때 미리 확인할 것」, 「치과에서 현미경을 쓰는 이유」, 「임플란트 상담 때 확인할 것」, 「이 치아, 뽑아야 할까요?」',
         ] },
         { type: 'p', content: '검색 노출은 오픈하자마자 생기지 않습니다. 네이버와 구글이 새 페이지를 수집하고 순위를 정하는 데 보통 몇 주가 걸립니다. 노출과 문의가 어떻게 바뀌는지는 이 글에 이어서 업데이트하겠습니다.' },
+        { type: 'h2', content: '오픈한 뒤: 지금 맡고 있는 일' },
+        { type: 'p', content: '홈페이지는 시작이었습니다. 2026년 12월 현재 병원의 영상, 글, 광고도 함께 맡고 있고, 의료 내용은 원장님이 확인한 뒤 내보냅니다.' },
+        { type: 'ul', content: '서울초이스치과의원에서 하는 일', items: [
+          '3D 쇼츠 · 릴스: 50편 넘게 제작, 그중 23편을 병원 유튜브 쇼츠에 공개 (2026년 12월 27일 기준)',
+          '블로그 글에 맞춰 그린 인스타그램 · 페이스북 카드뉴스',
+          '병원 네이버 블로그와 홈페이지 칼럼',
+          '네이버 플레이스 관리, 플레이스 광고, 파워링크 검색광고',
+          '병원 주변 지역에 맞춘 구글 검색광고',
+          '네이버 플레이스 순위를 날마다 자동으로 기록',
+          '원장님이 게시 일정, 영상 확인, 광고 숫자를 한곳에서 보는 전용 관리자 화면',
+        ] },
         { type: 'h2', content: '치과 홈페이지 리뉴얼 전 체크리스트' },
         { type: 'ul', content: '지금 홈페이지에서 먼저 확인해 보세요', items: [
           '검색엔진용 병원 정보(구조화 데이터)에 템플릿 예시 문구나 사실과 다른 정보가 남아 있지 않은가',

@@ -117,13 +117,19 @@ export const KNOWLEDGE = `
 - Kona Coffee Donut — Waikiki, Hawaii cafe
 - Mochinut NY & NJ — 9 locations managed from one site
 
+## Video and 3D motion graphics
+- YouTube Shorts, Instagram Reels, custom 3D motion graphics, website video and ad cuts, made to order in Korean or
+  English: script, 3D scenes, voice and captions. No filming needed. There is no list price: it is quoted per project
+  by length, number of 3D scenes and number of videos. Page: /video-production (KO: /ko/video-production)
 ## Industries we build for
 Specialty: doctors and medical/dental practices, medical-device companies, and B2B companies
 (B2B websites, customer portals, system and data integrations). Current medical work: EndoPia
 (FDA 510(k) medical-device U.S. launch site, live) and Seoul Choice Dental (서울초이스치과의원,
 a dental clinic in Yeongdeungpo, Seoul, Korea; launched November 2026 at
 https://www.seoulchoicedent.com with 132 pages in Korean, English, Japanese and Chinese and
-19 treatment pages; case study: /ko/blog/seoul-dental-clinic-website-case-study); and TopSkin Clinic Med Spa,
+19 treatment pages; since launch we also make its 3D YouTube Shorts and card news, write its Naver blog and
+site articles, and run its Naver Place, Naver ads and Google Ads; case study:
+/ko/blog/seoul-dental-clinic-website-case-study); and TopSkin Clinic Med Spa,
 a K-beauty med spa in Duluth, Georgia, launched November 2026 at https://www.topskinclinicmedspa.com
 with 36 pages in English, Korean and Vietnamese, 6 treatment pages by skin concern and the clinic's
 own before-and-after photos; case study: /blog/med-spa-website-case-study-duluth-ga).
