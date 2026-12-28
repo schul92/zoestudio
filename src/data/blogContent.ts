@@ -45,6 +45,131 @@ export interface BlogPost {
 }
 
 const allBlogPosts: BlogPost[] = [
+  // 2026-12-28 — https "Not secure" warning for clinic websites (data). Read today: Chrome Help 95617 (en+ko), CA/B Forum ballot SC-081v3, Let's Encrypt "From 90 to 45" (2025-12-02), MDN Mixed content. Study number: https 268/556 = 48.2%.
+  {
+    slug: "clinic-website-not-secure-warning-https-certificate-fix-2026",
+    date: "2026-12-28",
+    updatedDate: "2026-12-28",
+    readTime: 7,
+    category: { en: "Industry Guide", ko: "업종별 가이드" },
+    title: {
+      en: "Why Your Clinic Website Shows \"Not Secure\" and How to Fix the https Certificate, Step by Step (2026)",
+      ko: "병원 홈페이지 주소창에 \"주의 요함\"이 뜨는 이유와 https 인증서 고치는 순서 (2026)",
+    },
+    metaDescription: {
+      en: "A \"Not secure\" label means your clinic site has no working https. Why it appears, what 556 Korean dental sites showed, and the fix order to give your vendor.",
+      ko: "주소창의 \"주의 요함\" · \"안전하지 않음\"은 https가 제대로 작동하지 않는다는 뜻입니다. 원인, 전국 치과 556곳 조사 결과, 업체에 요청할 수리 순서를 정리했습니다.",
+    },
+    author: "Steve Song",
+    image: "/blog/clinic-website-not-secure-warning-https-certificate-fix-2026.jpg",
+    sources: [
+      { label: { en: "Google Chrome Help: Check if a site's connection is secure", ko: "Chrome 고객센터: 사이트 연결이 안전한지 확인하기" }, url: "https://support.google.com/chrome/answer/95617?hl=ko" },
+      { label: { en: "CA/Browser Forum: Ballot SC-081v3, reducing certificate validity periods (April 2025)", ko: "CA/Browser Forum: 인증서 유효기간 단축 결의 SC-081v3 (2025년 4월)" }, url: "https://cabforum.org/2025/04/11/ballot-sc081v3-introduce-schedule-of-reducing-validity-and-data-reuse-periods/" },
+      { label: { en: "Let's Encrypt: Decreasing certificate lifetimes to 45 days (December 2, 2025)", ko: "Let's Encrypt: 인증서 유효기간 45일로 단축 (2025년 12월 2일)" }, url: "https://letsencrypt.org/2025/12/02/from-90-to-45" },
+      { label: { en: "MDN Web Docs: Mixed content", ko: "MDN Web Docs: 혼합 콘텐츠(Mixed content)" }, url: "https://developer.mozilla.org/en-US/docs/Web/Security/Mixed_content" },
+    ],
+    faq: [
+      {
+        q: { en: "What does \"Not secure\" in the address bar mean for a clinic website?", ko: "병원 홈페이지 주소창에 \"주의 요함\"이 뜨면 무슨 뜻인가요?" },
+        a: {
+          en: "It means the page does not use a private (https) connection, so what a patient types into a booking or contact form is not protected on the way to your server. Chrome's help page says the site owner must fix it by securing the site with HTTPS.",
+          ko: "그 페이지가 암호화된 연결(https)을 쓰지 않는다는 뜻입니다. 환자가 예약 · 상담 양식에 적은 내용이 보호되지 않은 채 전송됩니다. Chrome 고객센터는 사이트 운영자가 HTTPS를 적용해야 해결된다고 안내합니다.",
+        },
+      },
+      {
+        q: { en: "Does an https certificate cost money?", ko: "https 인증서는 돈이 드나요?" },
+        a: {
+          en: "Not necessarily. Let's Encrypt issues certificates for free, and most hosting companies can install and renew them automatically. Some hosts charge a small fee for setting it up. Paid certificates exist, but the browser shows the same lock for both.",
+          ko: "꼭 그렇지는 않습니다. Let's Encrypt는 인증서를 무료로 발급하고, 대부분의 호스팅 업체가 설치와 갱신을 자동으로 해 줍니다. 설정 비용을 조금 받는 곳도 있습니다. 유료 인증서도 있지만 브라우저에는 똑같이 정상으로 표시됩니다.",
+        },
+      },
+      {
+        q: { en: "We installed a certificate once. Why did the warning come back?", ko: "인증서를 한 번 달았는데 왜 경고가 다시 떴나요?" },
+        a: {
+          en: "Usually the certificate expired and was not renewed automatically, or a new image or script was added with an http address. Certificate lifetimes are getting shorter every year until 2029, so renewal needs to run automatically.",
+          ko: "대개 인증서 기간이 끝났는데 자동 갱신이 안 됐거나, 새로 올린 사진이나 스크립트 주소가 http로 되어 있는 경우입니다. 인증서 유효기간은 2029년까지 계속 짧아지므로 갱신은 자동으로 돌아가도록 설정해 두어야 합니다.",
+        },
+      },
+    ],
+    sections: {
+      ko: [
+        { type: "intro", content: "주소창에 \"주의 요함\"이나 \"안전하지 않음\"이 뜨는 것은 홈페이지가 https(암호화된 연결)로 열리지 않거나, 인증서가 만료됐거나, 페이지 안에 http 주소가 섞여 있기 때문입니다. 고치는 순서는 인증서 설치, http에서 https로 자동 전환, 섞인 주소 정리, 자동 갱신 확인입니다. 대부분 호스팅 업체에서 하루 안에 끝낼 수 있는 일입니다." },
+        { type: "h2", content: "\"주의 요함\"은 정확히 무슨 뜻인가요?" },
+        { type: "p", content: "https는 환자의 휴대폰과 병원 홈페이지 사이에 오가는 내용을 암호화하는 방식입니다. 이걸 가능하게 하는 파일을 인증서(SSL/TLS 인증서)라고 부릅니다. 인증서가 없거나 문제가 있으면 브라우저가 주소창에 경고를 띄웁니다. Chrome 고객센터는 이 표시를 \"안전하지 않음\"이라고 설명하고, 사이트가 비공개 연결을 쓰지 않는다는 뜻이며 사이트 운영자가 HTTPS를 적용해야 해결된다고 안내합니다. 컴퓨터 화면에서는 같은 경고가 \"주의 요함\"으로 보이기도 합니다." },
+        { type: "p", content: "병원에는 이 경고가 특히 불리합니다. 예약 양식이나 상담 신청 칸에 이름과 전화번호, 증상을 적는 환자는 주소창의 경고를 보고 망설이게 됩니다. 인증서가 아예 잘못된 경우에는 Chrome이 \"연결이 비공개로 설정되어 있지 않습니다\"라는 전체 화면 경고를 띄워서, 환자가 홈페이지 내용을 보기도 전에 뒤로 가기를 누르게 됩니다." },
+        { type: "h2", content: "우리나라 치과 홈페이지는 얼마나 https를 쓰고 있나요?" },
+        { type: "p", content: "전국 치과 홈페이지 조사 2026에서 정리 후 남은 치과 홈페이지 556곳 중 https로 열리거나 https로 자동 전환되는 곳은 268곳, 48.2%였습니다. 절반이 넘는 치과 홈페이지가 환자에게 경고를 보여 줄 수 있는 상태라는 뜻입니다. 같은 조사에서 휴대폰 화면 설정(viewport)은 87.4%가 갖추고 있었으니, https는 기본 항목 가운데 빠진 곳이 유난히 많은 항목입니다." },
+        { type: "h2", content: "경고가 뜨는 원인은 보통 무엇인가요?" },
+        { type: "ul", content: "", items: [
+          "인증서가 아예 없음: 홈페이지가 http로만 열립니다. 오래된 홈페이지에서 가장 흔합니다.",
+          "인증서는 있는데 자동 전환이 없음: https로 들어오면 괜찮지만, 네이버나 명함에 적힌 http 주소로 들어오면 경고가 뜹니다.",
+          "인증서 만료: 처음에는 잘 되다가 어느 날 갑자기 전체 화면 경고가 뜹니다. 갱신을 사람이 손으로 하던 경우에 자주 생깁니다.",
+          "주소 불일치: www가 붙은 주소에는 인증서가 있는데 www가 없는 주소에는 없는 경우처럼, 인증서가 덮는 주소와 실제 주소가 다릅니다.",
+          "혼합 콘텐츠(mixed content): 페이지는 https인데 그 안의 사진, 글꼴, 스크립트, 예약 위젯 주소가 http로 되어 있습니다. MDN 문서에 따르면 브라우저는 사진 · 영상 · 음성은 https로 바꿔서 불러오려 하고, 스크립트나 iframe 같은 나머지는 막아 버립니다. 그래서 예약 창이나 지도가 안 보이는 일이 생깁니다.",
+        ] },
+        { type: "h2", content: "어떤 순서로 고치면 되나요?" },
+        { type: "ul", content: "", items: [
+          "1단계, 인증서 설치: 호스팅 업체 관리 화면이나 업체 담당자에게 인증서 설치를 요청합니다. Let's Encrypt 같은 무료 인증서로도 충분하며, 브라우저에는 유료 인증서와 똑같이 정상으로 표시됩니다.",
+          "2단계, 주소 전체 확인: www가 있는 주소와 없는 주소, 영문 페이지 같은 하위 주소까지 인증서가 덮는지 확인합니다.",
+          "3단계, 자동 전환(301 리디렉션): http로 들어온 사람을 https 주소로 자동으로 보내도록 설정합니다. 301 리디렉션은 \"이 주소는 영구히 옮겼다\"고 검색엔진에 알려 주는 방식입니다.",
+          "4단계, 섞인 주소 정리: 페이지 안의 사진, 글꼴, 스크립트, 예약 · 지도 위젯 주소를 https로 바꿉니다. 예전 게시판 글에 붙어 있는 사진도 확인합니다.",
+          "5단계, 바깥에 적힌 주소 수정: 네이버 플레이스, 구글 비즈니스 프로필, 인스타그램 소개란, 카카오톡 채널에 적힌 홈페이지 주소를 https로 바꿉니다.",
+          "6단계, 검색 도구에 알리기: 구글 서치 콘솔과 네이버 서치어드바이저에 https 주소를 등록하고 사이트맵을 다시 제출합니다. 서치 콘솔은 구글이, 서치어드바이저는 네이버가 운영하는 무료 홈페이지 관리 도구입니다.",
+        ] },
+        { type: "h2", content: "한 번 달면 끝인가요?" },
+        { type: "p", content: "아닙니다. 인증서에는 유효기간이 있고, 그 기간이 해마다 짧아지고 있습니다. 브라우저와 인증 기관이 모인 CA/Browser Forum은 2025년 4월에 인증서 최대 유효기간을 398일에서 단계적으로 줄여 2029년 3월에는 47일로 만드는 안을 통과시켰습니다. 줄이는 일정은 2026년 3월에 시작됐습니다." },
+        { type: "p", content: "무료 인증서를 많이 쓰는 Let's Encrypt도 지금 90일인 기본 유효기간을 2027년 2월 10일부터 64일로, 2028년 2월 16일부터 45일로 줄인다고 발표했습니다. 이제 1년에 한 번 담당자가 손으로 갱신하는 방식으로는 버틸 수 없습니다. 호스팅에서 자동 갱신이 켜져 있는지, 갱신이 실패하면 누가 알림을 받는지 꼭 확인하세요." },
+        { type: "tip", content: "업체에 이렇게 요청하면 오해가 적습니다. \"인증서 설치와 자동 갱신, www 포함 모든 주소 적용, http에서 https로 301 자동 전환, 페이지 안 http 주소 정리를 해 주시고, 인증서 만료일과 갱신 실패 시 알림 받는 사람을 알려 주세요.\"" },
+        { type: "h2", content: "고친 뒤에는 어떻게 확인하나요?" },
+        { type: "ul", content: "", items: [
+          "휴대폰과 컴퓨터에서 홈페이지 주소를 http://로 직접 입력해 봅니다. 자동으로 https 주소로 바뀌고 경고가 없으면 됩니다.",
+          "www를 붙인 주소와 뺀 주소를 둘 다 열어 봅니다.",
+          "예약, 상담 신청, 지도, 영상이 있는 페이지를 하나씩 열어서 빠진 부분이 없는지 봅니다.",
+          "주소창 왼쪽 아이콘을 눌러 \"연결이 안전함\"이 나오는지, 인증서 정보에서 만료일이 언제인지 확인합니다.",
+        ] },
+        { type: "p", content: "https는 홈페이지의 기본 6가지 중 하나일 뿐입니다. 제목, 검색 설명문, H1, 구조화 데이터까지 함께 점검하면 환자가 검색 결과에서 병원을 보는 첫인상이 훨씬 정돈됩니다." },
+        { type: "cta", content: "우리 병원 홈페이지에 경고가 뜨는지, 인증서가 언제 만료되는지 궁금하신가요? ZOE LUMOS가 https 설정과 자동 갱신, 섞인 주소까지 확인해서 고칠 목록을 정리해 드립니다. 첫 상담은 무료입니다." },
+      ],
+      en: [
+        { type: "intro", content: "A \"Not secure\" label in the address bar appears when your website does not open over https (an encrypted connection), its certificate has expired, or the page mixes in http addresses. The fix order is: install a certificate, redirect http to https automatically, clean up mixed addresses, and confirm automatic renewal. With most hosting companies this is a job of a day or less." },
+        { type: "h2", content: "What exactly does \"Not secure\" mean?" },
+        { type: "p", content: "https encrypts what travels between a patient's phone and your clinic website. The file that makes this work is called a certificate (an SSL/TLS certificate). When it is missing or broken, the browser shows a warning in the address bar. Chrome's help page describes the \"Not secure\" label as meaning the site doesn't use a private connection, and says the site owner must secure the site with HTTPS to resolve it." },
+        { type: "p", content: "For a clinic this warning is especially costly. A patient about to type a name, phone number and symptoms into a booking or consultation form will hesitate when the address bar says the page is not secure. If the certificate is badly wrong, Chrome shows a full-page \"Your connection is not private\" error, and the patient presses back before seeing anything on your site." },
+        { type: "h2", content: "How many Korean dental websites use https?" },
+        { type: "p", content: "In the Korean Dental Website Study 2026, 268 of the 556 dental websites counted after cleaning, or 48.2%, opened over https or redirected to it. That means more than half of dental websites can show patients a warning. In the same study 87.4% had a mobile viewport setting, so https is the basic item that is missing unusually often." },
+        { type: "h2", content: "What usually causes the warning?" },
+        { type: "ul", content: "", items: [
+          "No certificate at all: the site opens only over http. This is most common on older websites.",
+          "A certificate but no redirect: the https address works, but anyone arriving from an http address on Naver or a business card sees the warning.",
+          "An expired certificate: everything worked, then one day a full-page warning appears. This often happens when renewal was done by hand.",
+          "A name mismatch: the certificate covers the www address but not the address without www, or the other way round.",
+          "Mixed content: the page is https, but photos, fonts, scripts or a booking widget inside it load from http. According to MDN, browsers try to upgrade images, video and audio to https and block other types such as scripts and iframes. That is how a booking window or map quietly disappears.",
+        ] },
+        { type: "h2", content: "In what order should it be fixed?" },
+        { type: "ul", content: "", items: [
+          "Step 1, install a certificate: ask your hosting company or vendor. A free certificate such as Let's Encrypt is enough, and the browser treats it the same as a paid one.",
+          "Step 2, check every address: make sure the certificate covers the www and non-www addresses and any subdomains, such as an English site.",
+          "Step 3, redirect automatically (301 redirect): send anyone who arrives on http to the https address. A 301 redirect tells search engines the address has moved permanently.",
+          "Step 4, clean up mixed addresses: change photo, font, script, booking and map widget addresses inside the pages to https. Check images attached to old board posts too.",
+          "Step 5, update addresses elsewhere: change the website address on Naver Place, Google Business Profile, your Instagram bio and KakaoTalk Channel to https.",
+          "Step 6, tell the search tools: register the https address in Google Search Console and Naver Search Advisor and resubmit the sitemap. Both are free site management tools, run by Google and Naver.",
+        ] },
+        { type: "h2", content: "Is it done once it is installed?" },
+        { type: "p", content: "No. Certificates expire, and their maximum lifetime is shrinking every year. In April 2025 the CA/Browser Forum, the group of browsers and certificate authorities, passed a ballot that cuts the maximum certificate lifetime from 398 days in steps, starting in March 2026 and ending at 47 days in March 2029." },
+        { type: "p", content: "Let's Encrypt, which issues many of the free certificates, announced that its default 90-day lifetime will drop to 64 days on February 10, 2027 and to 45 days on February 16, 2028. A staff member renewing by hand once a year will no longer work. Check that automatic renewal is on in your hosting and who gets the alert when a renewal fails." },
+        { type: "tip", content: "Ask your vendor in these words to avoid confusion: \"Please install a certificate with automatic renewal, cover every address including www, set a 301 redirect from http to https, and replace http addresses inside the pages. Then tell us the expiry date and who is alerted if renewal fails.\"" },
+        { type: "h2", content: "How do I check after the fix?" },
+        { type: "ul", content: "", items: [
+          "Type your address with http:// on a phone and a computer. It should switch to https on its own with no warning.",
+          "Open both the www and the non-www address.",
+          "Open the pages with booking, consultation forms, maps and video one by one and look for anything missing.",
+          "Click the icon at the left of the address bar to confirm the connection is secure, and look up the expiry date in the certificate details.",
+        ] },
+        { type: "p", content: "https is only one of a website's six basics. Checking the title, meta description, H1 and structured data at the same time makes the first impression patients get from search results much cleaner." },
+        { type: "cta", content: "Want to know whether your clinic website shows a warning, or when its certificate expires? ZOE LUMOS will check your https setup, automatic renewal and mixed addresses and give you a clear list of fixes. The first consultation is free." },
+      ],
+    },
+  },
   // 2026-12-27 — Naver passport verification for foreigners. Read today: NAVER press releases 2026-06-09 (Korean seq 10034359, English seq 10034413) and the etnews report of 2026-06-04. help.naver.com refused automated fetches, so no help-centre menu names or sign-up screens are quoted.
   {
     slug: "naver-passport-verification-foreigners-2026",

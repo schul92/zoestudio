@@ -33,7 +33,7 @@ Audience: doctors and clinics in Korea and the US, Korean B2B / apparel brands s
 - [x] 2026-12-26 ai-in-clinics-what-to-use-and-avoid-2026 — 병원에서 AI를 쓸 수 있는 일과 쓰면 안 되는 일: 예약 안내부터 진단까지
 - [~] duplicate Bergen County 소상공인 SEO: 업체에 맡기기 전에 직접 할 수 있는 6가지
 - [x] 2026-12-27 naver-passport-verification-foreigners-2026 — 외국인 네이버 회원가입과 여권 인증: 해외에 사는 사람이 네이버 아이디 만드는 법 (네이버 공식 보도자료 기준)
-- [ ] 홈페이지 주소창에 "주의 요함"이 뜨는 이유와 https 인증서 고치는 순서 (병원용) (data)
+- [x] 2026-12-28 clinic-website-not-secure-warning-https-certificate-fix-2026 — 홈페이지 주소창에 "주의 요함"이 뜨는 이유와 https 인증서 고치는 순서 (병원용) (data)
 - [x] 2026-12-25 what-ai-consulting-includes-advice-vs-build-2026 — AI 컨설팅은 무엇을 해주나: 자문만 받을 때와 구축까지 맡길 때의 차이
 - [x] 2026-12-25 why-chatgpt-does-not-mention-your-business-2026 — ChatGPT에 우리 업체가 안 나오는 이유 7가지와 확인하는 법
 - [x] 2026-12-25 chatgpt-doctor-appointments-zocdoc-us-clinics-2026 — ChatGPT에서 병원 예약 시간이 보이기 시작했습니다: 미국 한인 병원이 할 일

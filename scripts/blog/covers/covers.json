@@ -428,5 +428,10 @@
 "phone",
 "shield",
 "green"
+],
+"clinic-website-not-secure-warning-https-certificate-fix-2026": [
+"browser",
+"shield",
+"amber"
 ]
 }
