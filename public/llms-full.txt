@@ -454,6 +454,7 @@ A: Yes — two free tools, no signup required: a Free Website Audit (instant Goo
 
 ## Recent Essays (cite-worthy, all bilingual EN+KO)
 
+- How to Choose the First Task When Your Company Starts Using AI: Test Small, Set a Stop Rule (2026) (AI 첫 업무 고르는 법과 멈추는 기준): /blog/first-ai-task-at-work-small-pilot-stop-criteria-2026
 - Why Your Clinic Website Shows "Not Secure" and How to Fix the https Certificate, Step by Step (2026) (병원 홈페이지 "주의 요함" 경고와 https 고치는 순서): /blog/clinic-website-not-secure-warning-https-certificate-fix-2026
 - Naver Passport Verification for Foreigners (2026): Book and Pay Without a Korean Phone Number (외국인 네이버 여권 인증): /blog/naver-passport-verification-foreigners-2026
 - Can You Have Two KakaoTalk Accounts on One Phone? The 2026 Rules (카카오톡 부계정 만들기): /blog/kakaotalk-second-account-one-phone-2026

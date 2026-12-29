@@ -45,6 +45,144 @@ export interface BlogPost {
 }
 
 const allBlogPosts: BlogPost[] = [
+  // 2026-12-29 — Choosing the first AI task at work, testing small, and when to stop. Read today: OpenAI business guide "Identifying and scaling AI use cases" (three friction areas, six primitives, 600+ use cases, impact/effort quadrant), NIST AI RMF 1.0 Core (MAP informs an initial go/no-go decision; MANAGE 2.4 supersede/disengage/deactivate). Census BTOS 24.7% (late Nov 2026) is already on the site.
+  {
+    slug: "first-ai-task-at-work-small-pilot-stop-criteria-2026",
+    date: "2026-12-29",
+    updatedDate: "2026-12-29",
+    readTime: 8,
+    category: { en: "AI Consulting", ko: "AI 컨설팅" },
+    title: {
+      en: "How to Choose the First Task When Your Company Starts Using AI: Test Small, Set a Stop Rule (2026)",
+      ko: "회사에 AI를 도입할 때 첫 업무를 고르는 법: 작게 시험하고 멈추는 기준 (2026)",
+    },
+    metaDescription: {
+      en: "Pick a first AI task that repeats often, is easy to check and easy to undo. How to score candidates, run a 50-case test, and write the rule for stopping.",
+      ko: "AI 첫 업무는 자주 반복되고, 맞고 틀림을 바로 알 수 있고, 되돌리기 쉬운 일로 고르세요. 후보 고르는 표, 50건 시험 방법, 멈추는 기준을 정리했습니다.",
+    },
+    author: "Steve Song",
+    image: "/blog/first-ai-task-at-work-small-pilot-stop-criteria-2026.jpg",
+    sources: [
+      { label: { en: "OpenAI: Identifying and scaling AI use cases", ko: "OpenAI: 업무에서 AI 활용처를 찾고 넓히는 법 (기업용 가이드)" }, url: "https://openai.com/business/guides-and-resources/identifying-and-scaling-ai-use-cases/" },
+      { label: { en: "NIST AI Risk Management Framework 1.0: the core functions (Govern, Map, Measure, Manage)", ko: "미국 NIST AI 위험관리 프레임워크 1.0: 핵심 기능 (Govern, Map, Measure, Manage)" }, url: "https://airc.nist.gov/airmf-resources/airmf/5-sec-core/" },
+      { label: { en: "U.S. Census Bureau: Business Trends and Outlook Survey data", ko: "미국 인구조사국: 기업 동향 조사(BTOS) 자료" }, url: "https://www.census.gov/hfp/btos/data" },
+    ],
+    faq: [
+      {
+        q: { en: "What is a good first AI task for a small company?", ko: "작은 회사가 AI로 처음 해 볼 만한 일은 무엇인가요?" },
+        a: {
+          en: "A task that happens many times a month, where a staff member can tell right away whether the result is correct, and where a mistake is easy to fix. Sorting website inquiries, drafting replies to common questions and summarizing meetings are typical examples.",
+          ko: "한 달에 여러 번 반복되고, 결과가 맞는지 담당자가 바로 알 수 있고, 틀려도 쉽게 고칠 수 있는 일입니다. 홈페이지 문의 분류, 자주 받는 질문의 답장 초안, 회의 요약이 대표적입니다.",
+        },
+      },
+      {
+        q: { en: "How long should an AI pilot run?", ko: "AI 시험은 얼마나 해 봐야 하나요?" },
+        a: {
+          en: "Long enough to cover a realistic sample of your own work. Many small teams start with about 50 past cases, which can be checked in a few days. Write down the end date and the pass mark before you start.",
+          ko: "우리 회사의 실제 업무를 충분히 담을 만큼이면 됩니다. 작은 팀은 지난 자료 50건 정도로 시작하는 경우가 많고, 며칠이면 확인할 수 있습니다. 끝나는 날짜와 통과 기준을 시작 전에 적어 두세요.",
+        },
+      },
+      {
+        q: { en: "When should we stop an AI project?", ko: "AI 시험은 언제 멈춰야 하나요?" },
+        a: {
+          en: "When it misses the accuracy or time bar you wrote down, when staff spend longer checking than they saved, or when it would need data you decided must not leave the company. Stopping on a written rule is a normal outcome of a test.",
+          ko: "미리 적어 둔 정확도나 시간 기준에 못 미칠 때, 확인하는 시간이 줄어든 시간보다 길 때, 회사 밖으로 내보내지 않기로 한 자료가 필요해질 때입니다. 정해 둔 기준에 따라 멈추는 것도 시험의 정상적인 결과입니다.",
+        },
+      },
+    ],
+    sections: {
+      ko: [
+        { type: "intro", content: "회사에 AI를 처음 들일 때는 한 달에 자주 반복되고, 결과가 맞는지 담당자가 바로 알 수 있고, 틀려도 쉽게 되돌릴 수 있는 업무 하나로 시작하세요. 지난 자료 50건 정도로 시험하고, 시작하기 전에 \"이 숫자에 못 미치면 멈춘다\"는 기준을 적어 둡니다. 첫 업무는 효과가 가장 큰 일보다 확인하기 쉬운 일이 낫습니다." },
+        { type: "p", content: "미국 인구조사국이 2026년 11월 하순 기업들에게 물었을 때, 최근 2주 안에 업무에 AI를 썼다고 답한 곳은 24.7%였습니다. 아직 시작하지 않은 회사가 더 많습니다. 서두를 필요는 없지만, 처음 고르는 업무가 나머지를 좌우합니다. 첫 시험이 흐지부지 끝나면 직원들은 \"AI는 우리 회사엔 안 맞는다\"고 기억합니다." },
+        { type: "h2", content: "후보 업무는 어디서 찾나요?" },
+        { type: "p", content: "OpenAI는 600건이 넘는 고객사 사례를 살펴본 기업용 가이드에서, AI가 도움이 되는 곳을 세 가지로 묶었습니다. 반복적이고 가치가 낮은 일, 특정 기술을 가진 사람에게 일이 몰리는 병목, 그리고 어디서부터 시작할지 막막한 일입니다. 같은 가이드는 대부분의 활용 사례가 여섯 종류에 들어간다고 정리합니다. 글 작성, 조사, 코딩, 데이터 분석, 아이디어와 전략, 자동화입니다." },
+        { type: "p", content: "이 틀로 우리 회사를 보면 후보가 금방 나옵니다. 직원들에게 \"지난주에 가장 지루했던 일\"과 \"남에게 물어봐야 해서 기다렸던 일\"을 하나씩 적어 달라고 하세요. 30분이면 10개 넘는 후보가 모입니다." },
+        { type: "ul", content: "", items: [
+          "병원: 진료 시간·주차·서류 문의 답장 초안, 내부 규정 문서 찾기, 직원 교육 자료 정리",
+          "B2B 회사: 메일로 온 견적 요청 분류, 제품 사양서 요약, 영문·국문 제안서 번역 초안",
+          "공통: 회의록 요약, 홈페이지 문의를 담당자별로 나누기, 월간 보고서 초안",
+        ] },
+        { type: "h2", content: "후보 중 첫 업무는 어떻게 고르나요?" },
+        { type: "p", content: "OpenAI 가이드는 각 후보를 \"회사에 주는 가치\"와 \"드는 노력\" 두 가지로 점수 매기는 사분면 표를 권합니다. 가치가 크고 노력이 적은 일이 먼저이고, 노력은 크고 가치는 작은 일은 미뤄 둡니다. 여기에 첫 시험용으로 세 가지 질문을 더하면 고르기가 쉬워집니다." },
+        { type: "ul", content: "", items: [
+          "자주 하나요? 한 달에 수십 건 이상이면 시험할 자료가 충분하고, 줄어든 시간도 눈에 보입니다.",
+          "맞고 틀림을 바로 알 수 있나요? 담당자가 결과를 보고 몇 초 안에 판단할 수 있어야 합니다.",
+          "틀려도 되돌릴 수 있나요? 고객에게 나가기 전에 사람이 한 번 보는 구조라면 실수가 밖으로 새지 않습니다.",
+        ] },
+        { type: "p", content: "세 질문에 모두 \"예\"인 일이 첫 업무입니다. 하나라도 \"아니오\"라면 두 번째나 세 번째로 미루세요. 예를 들어 고객 문의에 AI가 직접 답하는 일은 효과는 커 보여도, 틀린 답이 곧바로 나가므로 첫 업무로는 맞지 않습니다. 같은 일을 \"AI가 초안을 쓰고 직원이 보낸다\"로 바꾸면 첫 업무가 될 수 있습니다." },
+        { type: "h2", content: "병원은 무엇을 빼고 시작해야 하나요?" },
+        { type: "p", content: "진단, 처방, 치료 방법 판단처럼 의료인이 해야 하는 일은 후보에서 뺍니다. 환자 이름, 연락처, 진료 기록이 들어가는 일도 첫 시험에는 넣지 않는 편이 안전합니다. 미국 병원이라면 HIPAA, 한국 병원이라면 개인정보 보호법을 먼저 확인해야 하기 때문입니다. 환자 정보 없이 할 수 있는 안내와 내부 문서 업무부터 시작하세요." },
+        { type: "h2", content: "작게 시험하는 방법은?" },
+        { type: "ul", content: "", items: [
+          "자료: 지난달 실제 사례 50건을 모읍니다. 쉬운 것만 고르지 말고 있는 그대로 가져옵니다.",
+          "비교 기준: 지금 사람이 한 건에 몇 분 걸리는지 먼저 재 둡니다.",
+          "실행: AI가 50건을 처리하고, 평소 그 일을 하던 담당자가 맞음·고침·틀림으로 표시합니다.",
+          "기록: 고치는 데 걸린 시간도 함께 적습니다. 확인 시간까지 더해야 실제로 줄어든 시간이 나옵니다.",
+          "기간: 끝나는 날짜를 정합니다. 길어도 2~3주 안에 결론을 내는 편이 좋습니다.",
+        ] },
+        { type: "h2", content: "언제 멈춰야 하나요?" },
+        { type: "p", content: "멈추는 기준은 시험 전에 적어야 합니다. 결과를 본 뒤에 정하면 기준이 결과에 맞춰 바뀝니다. 미국 표준기술연구소(NIST)의 AI 위험관리 프레임워크도 같은 생각을 담고 있습니다. 쓰임새와 상황을 먼저 파악한 뒤 진행할지 말지 처음 결정을 내리고, 쓰기 시작한 뒤에도 의도와 다르게 움직이는 AI를 대체하거나 끌 수 있는 방법과 책임자를 정해 두라고 합니다." },
+        { type: "ul", content: "", items: [
+          "정확도: 예를 들어 50건 중 맞음과 간단한 고침이 합쳐 45건 미만이면 멈춥니다.",
+          "시간: 확인과 수정까지 더한 시간이 지금보다 줄지 않으면 멈춥니다.",
+          "자료: 쓸 만한 결과를 내려면 내보내지 않기로 한 정보가 필요하다면 멈춥니다.",
+          "사람: 담당자가 결과를 믿지 못해 처음부터 다시 하고 있다면 멈추고 이유를 묻습니다.",
+          "책임자: AI를 끄는 결정을 누가 내리는지 한 사람의 이름을 적어 둡니다.",
+        ] },
+        { type: "p", content: "숫자는 업무마다 다르게 잡으세요. 답장 초안은 조금 고쳐도 되지만, 금액이나 수량을 옮기는 일은 더 높은 기준이 필요합니다. 기준을 넘으면 같은 업무를 실제로 한 달 써 보고, 그다음에 두 번째 업무를 고릅니다." },
+        { type: "tip", content: "시험 결과가 기준에 못 미쳤다면 그 업무를 기록해 두세요. 6개월 뒤 도구가 바뀌었을 때 같은 50건으로 다시 시험하면, 나아졌는지 숫자로 바로 비교할 수 있습니다." },
+        { type: "h2", content: "시작 전에 정할 것 한 장" },
+        { type: "p", content: "업무 이름, 시험할 50건, 지금 걸리는 시간, 통과 기준, 멈추는 기준, 끝나는 날짜, 결정하는 사람. 이 일곱 줄을 한 장에 적으면 시험 준비가 끝납니다. 직원들이 개인 계정으로 AI를 쓰고 있다면, 회사용 계정과 넣으면 안 되는 자료 목록도 같은 장에 적어 두세요." },
+        { type: "p", content: "조이루모스는 병원과 B2B 회사의 AI 도입 자문과 구축을 한국어와 영어로 진행합니다. 첫 업무를 고르고 시험 기준을 함께 정하는 일부터 맡을 수 있습니다." },
+        { type: "cta", content: "후보 업무 몇 개를 적어 보내 주세요. 어느 것을 먼저 시험할지, 멈추는 기준은 어떻게 잡을지 함께 정해 드리겠습니다." },
+      ],
+      en: [
+        { type: "intro", content: "When a company first brings in AI, start with one task that repeats often, where a staff member can tell at a glance whether the result is right, and where a mistake is easy to undo. Test it on about 50 past cases, and write down before you start the number below which you will stop. For the first task, easy to check beats biggest payoff." },
+        { type: "p", content: "When the U.S. Census Bureau asked businesses in late November 2026, 24.7% said they had used AI in their work in the previous two weeks. Most companies have not started. There is no rush, but the first task you choose shapes everything after it. If the first test fizzles out, staff remember it as proof that AI does not fit the company." },
+        { type: "h2", content: "Where do you find candidate tasks?" },
+        { type: "p", content: "In a business guide based on more than 600 customer use cases, OpenAI groups the places where AI helps into three kinds of friction: repetitive, low-value tasks; skill bottlenecks, where work piles up behind the few people who can do it; and ambiguity, where it is hard to know where to begin. The same guide says most use cases fall into six types: content creation, research, coding, data analysis, ideation and strategy, and automation." },
+        { type: "p", content: "Looked at this way, candidates show up quickly. Ask each person to write down the most tedious task of last week and one thing they had to wait on someone else for. In half an hour you will have more than ten candidates." },
+        { type: "ul", content: "", items: [
+          "Clinics: draft replies to questions about hours, parking and paperwork; find answers in internal policy documents; organize staff training material",
+          "B2B companies: sort quote requests that arrive by email; summarize product specifications; draft Korean and English translations of proposals",
+          "Everyone: meeting summaries, routing website inquiries to the right person, first drafts of monthly reports",
+        ] },
+        { type: "h2", content: "How do you pick the first one?" },
+        { type: "p", content: "The OpenAI guide suggests a simple quadrant that scores each candidate on value to the company and the effort it takes. High value and low effort go first. High effort and low value can wait. For a first test, three more questions make the choice easier." },
+        { type: "ul", content: "", items: [
+          "Does it happen often? Dozens of cases a month give you enough material to test, and the time saved is visible.",
+          "Can someone tell right away if it is correct? The person in charge should be able to judge a result in seconds.",
+          "Can a mistake be undone? If a person looks at the result before it reaches a customer, errors stay inside.",
+        ] },
+        { type: "p", content: "A task with three yeses is your first task. If any answer is no, move it to second or third place. Letting AI answer customers directly may look like the biggest win, but a wrong answer goes straight out, so it is a poor first task. Rewrite the same job as \"AI drafts, staff send\" and it can qualify." },
+        { type: "h2", content: "What should a clinic leave out at the start?" },
+        { type: "p", content: "Take diagnosis, prescribing and treatment decisions off the list; those belong to clinicians. It is also safer to keep anything with patient names, contact details or records out of the first test, because a U.S. clinic must check HIPAA first and a Korean clinic the Personal Information Protection Act. Begin with information and internal documents that need no patient data." },
+        { type: "h2", content: "How do you run a small test?" },
+        { type: "ul", content: "", items: [
+          "Material: gather 50 real cases from last month. Take them as they come, not just the easy ones.",
+          "Baseline: time how many minutes a person takes per case today.",
+          "Run: let the AI handle all 50, and have the person who normally does the work mark each one correct, fixed or wrong.",
+          "Record: note how long the fixes took. Only with checking time included do you see the real saving.",
+          "Deadline: set an end date. Two to three weeks at most is usually enough to decide.",
+        ] },
+        { type: "h2", content: "When should you stop?" },
+        { type: "p", content: "Write the stop rule before the test. If you set it after seeing the results, the rule bends to fit them. The AI Risk Management Framework from the U.S. National Institute of Standards and Technology (NIST) reflects the same idea: understand the purpose and setting first, then make an initial go/no-go decision, and once the system is in use, have mechanisms and named responsibilities to supersede or switch off AI that behaves differently from what was intended." },
+        { type: "ul", content: "", items: [
+          "Accuracy: for example, stop if fewer than 45 of 50 are correct or need only a small fix.",
+          "Time: stop if checking and fixing take as long as doing the work by hand.",
+          "Data: stop if useful results would require information you decided must stay inside.",
+          "People: if staff redo the work from scratch because they do not trust the output, stop and ask why.",
+          "Owner: write down the one person who decides to switch it off.",
+        ] },
+        { type: "p", content: "Set the numbers for each task. A reply draft can take a light edit, while copying amounts or quantities needs a higher bar. If the task passes, use it for real for a month, then pick the second task." },
+        { type: "tip", content: "If a test falls short, keep the 50 cases. When the tools change six months later, rerun the same set and you can compare the numbers directly." },
+        { type: "h2", content: "One page to settle before you start" },
+        { type: "p", content: "Task name, the 50 test cases, current time per case, pass mark, stop rule, end date and decision owner. Seven lines on one page and the test is ready. If staff already use AI on personal accounts, add the company account and the list of data that must not be pasted in." },
+        { type: "p", content: "ZOE LUMOS advises clinics and B2B companies on adopting AI and builds the tools, in Korean and English. We can start with choosing the first task and setting the test rules together." },
+        { type: "cta", content: "Send us a few candidate tasks. We will help you decide which to test first and how to set the stop rule." },
+      ],
+    },
+  },
   // 2026-12-28 — https "Not secure" warning for clinic websites (data). Read today: Chrome Help 95617 (en+ko), CA/B Forum ballot SC-081v3, Let's Encrypt "From 90 to 45" (2025-12-02), MDN Mixed content. Study number: https 268/556 = 48.2%.
   {
     slug: "clinic-website-not-secure-warning-https-certificate-fix-2026",
