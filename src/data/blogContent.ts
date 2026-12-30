@@ -45,6 +45,138 @@ export interface BlogPost {
 }
 
 const allBlogPosts: BlogPost[] = [
+  // 2026-12-30 — Preparing for Korea's AI voucher (AI바우처) before the next call. Read today: MSIT/MOTIR/MSS joint AX notice 2026-03-19 PDF (11 programs, 4,230억; AI 통합 바우처 718억 NIPA·KDATA; AI바우처 via NIPA 사업관리시스템), BSIA repost of the 2026 AI바우처 공모 안내 (130 projects: 일반80·AI반도체20·소상공인20·글로벌10; max 2억; 수요 중소·중견기업·의료기관·소상공인; 공급 국내 AI 솔루션 기업, consortium; 3/16–3/30 15:00; 2026.5–11; 1차 공급기업 Pool 988개), etnews 2026-03-19 (AI 바우처 252억, 625.46억 for four vouchers). Self-pay ratio not verified, so not stated.
+  {
+    slug: "ai-voucher-korea-how-to-prepare-clinics-smes-2026",
+    date: "2026-12-30",
+    updatedDate: "2026-12-30",
+    readTime: 8,
+    category: { en: "AI Consulting", ko: "AI 컨설팅" },
+    title: {
+      en: "How to Prepare for Korea's AI Voucher Program: What Clinics and Small Firms Should Do Before the Next Call (2026)",
+      ko: "AI 바우처 지원사업 준비하기: 병원과 중소기업이 다음 공고 전에 챙길 것 (2026)",
+    },
+    metaDescription: {
+      en: "Korea's AI voucher pays up to KRW 200 million per project for AI tools. Who qualified in 2026, how the two-week window worked, and what to prepare before the next call.",
+      ko: "AI 바우처는 AI 솔루션 구매비를 과제당 최대 2억 원까지 지원합니다. 2026년 공고로 본 신청 자격, 2주뿐인 접수 기간, 다음 공고 전에 준비할 것을 정리했습니다.",
+    },
+    author: "Steve Song",
+    image: "/blog/ai-voucher-korea-how-to-prepare-clinics-smes-2026.jpg",
+    sources: [
+      { label: { en: "MSIT, MOTIR and MSS: 2026 joint notice of major AX programs (March 19, 2026, PDF, Korean)", ko: "과기정통부·산업부·중기부: 2026년도 주요 AX 사업 통합공고 (2026년 3월 19일, PDF)" }, url: "https://www.motir.go.kr/attach/down/aa4abe331409819421ff269b271f06a6/d09d2fde25ce6f1576725ad9e330c55b/debc2e19d8870bf491bf5e73464259e8" },
+      { label: { en: "BSIA repost: 2026 AI Voucher program call (NIPA, Korean)", ko: "부산기술창업투자원: 2026년 AI바우처 지원사업 공모 안내 (NIPA 공고 게시)" }, url: "https://www.bsia.or.kr/board?mcode=an021&pno=7&cdesc=bd_idx&casc=desc&pcon=3&bd_idx=583" },
+      { label: { en: "Electronic Times: KRW 62.5 billion in vouchers for AI adoption (March 19, 2026, Korean)", ko: "전자신문: 625억원 규모 바우처로 기업 'AI 도입·AX' 지원한다 (2026년 3월 19일)" }, url: "https://m.etnews.com/20260319000418" },
+    ],
+    faq: [
+      {
+        q: { en: "Can we still apply for the 2026 AI voucher?", ko: "2026년 AI 바우처는 지금 신청할 수 있나요?" },
+        a: {
+          en: "No. The 2026 call took applications from March 16 to March 30, 2026, at 3 p.m., and the funded projects run from May to November. The realistic target is the next call, so check the notices on the NIPA site early in the year.",
+          ko: "아닙니다. 2026년 접수는 3월 16일부터 3월 30일 오후 3시까지였고, 선정된 과제는 5월부터 11월까지 진행됩니다. 지금은 다음 공고를 목표로 준비하고, 연초부터 NIPA 공지를 확인하는 편이 현실적입니다.",
+        },
+      },
+      {
+        q: { en: "Can a hospital or clinic apply?", ko: "병원이나 의원도 신청할 수 있나요?" },
+        a: {
+          en: "In 2026, yes. The call listed small and mid-sized companies, medical institutions and small business owners as eligible buyers. A clinic applies together with a Korean AI solution company from the supplier pool, not alone.",
+          ko: "2026년 공고에서는 가능했습니다. 수요기업으로 중소·중견기업, 의료기관, 소상공인 등이 적혀 있었습니다. 병원 혼자 신청하는 것이 아니라 공급기업 목록에 있는 국내 AI 솔루션 기업과 함께 신청합니다.",
+        },
+      },
+      {
+        q: { en: "Does the government pay the whole cost?", ko: "비용은 정부가 전부 내 주나요?" },
+        a: {
+          en: "Do not plan on it. Support is capped at about KRW 200 million per project and can be adjusted after review. Read the track guide in the next call for the share the companies must cover, and budget for running costs after the project ends.",
+          ko: "그렇게 계획하지 마세요. 지원은 과제당 최대 2억 원이고, 선정 뒤 심의에서 조정될 수 있습니다. 기업이 부담할 몫은 다음 공고의 분과별 안내서에서 확인하고, 사업이 끝난 뒤 들어갈 이용료도 미리 예산에 넣어 두세요.",
+        },
+      },
+    ],
+    sections: {
+      ko: [
+        { type: "intro", content: "AI 바우처는 과학기술정보통신부와 정보통신산업진흥원(NIPA)이 기업의 AI 솔루션 구매비를 과제당 최대 2억 원까지 지원하는 사업입니다. 2026년에는 중소·중견기업, 의료기관, 소상공인이 국내 AI 솔루션 기업과 짝을 지어 3월 16일부터 30일까지 단 2주 동안 신청했습니다. 다음 공고를 노린다면 공고가 나오기 전에 도입할 업무, 함께할 공급기업, 우리 회사가 낼 예산을 미리 정해 두어야 합니다." },
+        { type: "h2", content: "AI 바우처는 어떤 사업인가요?" },
+        { type: "p", content: "AI를 쓰고 싶은 회사를 수요기업, AI 솔루션을 파는 회사를 공급기업이라고 부릅니다. 정부는 수요기업에 AI 솔루션을 살 수 있는 바우처를 주고, 공급기업에는 판매한 솔루션 대금을 지급합니다. 쉽게 말해 정부가 쿠폰을 주고, 그 쿠폰으로 등록된 회사의 AI 서비스를 사는 구조입니다." },
+        { type: "p", content: "2026년 공고는 모두 130개 내외의 과제를 뽑았습니다. 일반분과 80개, AI반도체분과 20개, 소상공인분과 20개, 글로벌분과 10개입니다. 전자신문 보도에 따르면 AI 바우처 예산은 252억 원이었습니다. 선정된 과제는 2026년 5월부터 11월까지 약 7개월 동안 진행됩니다." },
+        { type: "h2", content: "AI 통합 바우처와는 무엇이 다른가요?" },
+        { type: "p", content: "이름이 비슷해서 헷갈리기 쉽습니다. 과기정통부, 산업통상부, 중소벤처기업부는 2026년 3월 19일 주요 AX 사업을 한 번에 묶어 통합공고를 냈습니다. AX는 AI 전환, 즉 업무에 AI를 들이는 일을 말합니다. 통합공고에는 모두 11개 사업, 4,230억 원 규모가 들어 있었습니다. 그중 AI 통합 바우처가 718억 원이고, 그 안에 네 가지 바우처가 있습니다." },
+        { type: "ul", content: "", items: [
+          "AI 바우처: AI 솔루션 구매 지원. NIPA 사업관리시스템에서 신청합니다.",
+          "클라우드 바우처: 클라우드 이용료 지원. 클라우드 서비스 지원 포털에서 신청합니다.",
+          "데이터 바우처: 데이터 구매와 가공 지원. 한국데이터산업진흥원 사업관리시스템에서 신청합니다.",
+          "AX 원스톱 바우처: AI, 클라우드, 데이터를 묶어 지원. NIPA 사업관리시스템에서 신청합니다.",
+        ] },
+        { type: "p", content: "신청하는 사이트와 접수 기간이 바우처마다 다릅니다. 우리 회사에 필요한 것이 AI 프로그램인지, 서버 비용인지, 학습시킬 데이터인지부터 정해야 맞는 바우처를 고를 수 있습니다." },
+        { type: "h2", content: "병원도 신청할 수 있나요?" },
+        { type: "p", content: "2026년 공고에는 수요기업으로 중소·중견기업, 의료기관, 소상공인 등이 적혀 있었습니다. 병원과 의원도 대상이었다는 뜻입니다. 다만 병원은 고를 업무를 더 조심해야 합니다. 진단이나 치료 판단에 쓰는 AI는 의료기기 허가 문제가 따로 생깁니다. 예약 안내, 문의 응대 초안, 내부 문서 정리처럼 진료 판단과 떨어진 업무가 준비하기 쉽습니다." },
+        { type: "p", content: "환자 이름, 연락처, 진료 기록이 AI로 넘어가는 구조라면 개인정보 보호법도 함께 따져야 합니다. 공급기업에 데이터가 어디에 저장되는지, 사업이 끝나면 데이터를 어떻게 돌려받는지 신청 전에 물어보세요." },
+        { type: "h2", content: "공급기업은 아무 회사나 되나요?" },
+        { type: "p", content: "아닙니다. 2026년 공고는 공급기업을 국내 AI 솔루션 기업으로 정했고, 수요기업과 공급기업이 컨소시엄을 만들어 함께 신청하게 했습니다. 컨소시엄은 같이 신청하는 한 팀이라는 뜻입니다. 공급기업은 미리 모집해 목록(Pool)을 만들었고, 1차 공급기업 목록에만 988개 회사가 올라 있었습니다." },
+        { type: "p", content: "그래서 해외 AI 서비스를 그대로 바우처로 사는 것은 생각하기 어렵습니다. 쓰고 싶은 해외 도구가 있다면, 국내 공급기업이 그 도구를 포함한 솔루션을 제안할 수 있는지 다음 공고의 안내서로 확인해야 합니다." },
+        { type: "h2", content: "다음 공고 전에 무엇을 준비하나요?" },
+        { type: "p", content: "2026년 접수 기간은 2주였습니다. 공고를 보고 나서 업무를 고르고 업체를 찾기 시작하면 시간이 모자랍니다. 아래 다섯 가지는 공고 전에 끝내 둘 수 있습니다." },
+        { type: "ul", content: "", items: [
+          "도입할 업무 하나: \"AI를 써 보고 싶다\"가 아니라 \"전화 예약 문의 답장 초안\"처럼 구체적으로 적습니다.",
+          "지금의 숫자: 그 업무가 한 달에 몇 건인지, 한 건에 몇 분 걸리는지 재 둡니다. 성과를 보여 줄 기준이 됩니다.",
+          "공급기업 후보 두세 곳: 데모를 보고, 같은 업무로 견적을 받아 비교합니다.",
+          "우리 몫의 예산: 정부 지원금 밖의 비용은 기업이 냅니다. 비율은 분과별 공모안내서에서 확인하고 미리 잡아 둡니다.",
+          "내부 담당자: 5월부터 11월까지 공급기업과 회의하고 결과를 확인할 직원 한 명을 정합니다.",
+        ] },
+        { type: "tip", content: "공급기업과 이야기할 때 \"바우처가 끝난 12월부터는 한 달에 얼마인가요?\"를 꼭 물어보세요. 지원 기간에는 무료처럼 느껴져도, 그 뒤 이용료가 감당되지 않으면 7개월 뒤에 다시 원래대로 돌아갑니다." },
+        { type: "h2", content: "공고 일정은 언제쯤 나오나요?" },
+        { type: "p", content: "2026년에는 공급기업 모집이 먼저 있었고, 수요기업 접수는 3월 16일에 시작해 3월 30일 오후 3시에 끝났습니다. 3월 19일에 세 부처 통합공고가 나왔고, 3월 25일에는 공동 설명회가 열렸습니다. 다음 해 일정은 그해 공고를 봐야 알 수 있지만, 연초부터 NIPA 사업공고 게시판을 확인하는 습관을 들이면 놓칠 일이 줄어듭니다." },
+        { type: "h2", content: "신청할 때 무엇을 조심해야 하나요?" },
+        { type: "ul", content: "", items: [
+          "지원 금액은 확정이 아닙니다. 최대 2억 원이지만 선정 뒤 사업비 심의에서 과제별로 달라질 수 있습니다.",
+          "계약서에 결과물 소유를 적습니다. 학습시킨 데이터와 설정을 사업이 끝난 뒤 우리가 계속 쓸 수 있는지 확인합니다.",
+          "성과를 숫자로 남깁니다. 처음 잰 건수와 시간을 사업이 끝날 때 다시 재면, 계속 쓸지 판단하기 쉽습니다.",
+          "공고 원문을 직접 읽습니다. 블로그나 업체 안내는 요약이라 조건이 빠져 있을 수 있습니다.",
+        ] },
+        { type: "p", content: "조이루모스는 미국 법인(ZOE STUDIO LLC)이라 이 사업의 공급기업으로 참여하지 않습니다. 대신 신청 전에 도입할 업무를 고르고, 공급기업 제안서와 견적을 비교하는 자문을 한국어와 영어로 진행합니다." },
+        { type: "cta", content: "AI로 바꾸고 싶은 업무를 적어 보내 주세요. 바우처에 맞는 업무인지, 공급기업에게 무엇을 물어야 하는지 함께 정리해 드리겠습니다." },
+      ],
+      en: [
+        { type: "intro", content: "Korea's AI voucher is a program run by the Ministry of Science and ICT and the National IT Industry Promotion Agency (NIPA) that pays up to KRW 200 million per project toward buying AI solutions. In 2026, small and mid-sized companies, medical institutions and small business owners applied together with a Korean AI solution company during a two-week window, March 16 to 30. If you are aiming for the next call, decide on the task, the supplier and your own budget before the notice comes out." },
+        { type: "h2", content: "What is the AI voucher?" },
+        { type: "p", content: "The company that wants to use AI is called the demand company, and the company that sells the AI solution is the supplier. The government gives the demand company a voucher for buying an AI solution and pays the supplier for what it sold. Put simply, the government hands you a coupon, and you spend it on an AI service from a registered company." },
+        { type: "p", content: "The 2026 call selected about 130 projects: 80 in the general track, 20 in AI semiconductors, 20 for small business owners and 10 in the global track. According to the Electronic Times, the AI voucher budget was KRW 25.2 billion. Selected projects run for about seven months, from May to November 2026." },
+        { type: "h2", content: "How is it different from the integrated AI voucher?" },
+        { type: "p", content: "The names are easy to mix up. On March 19, 2026, the Ministry of Science and ICT, the trade and industry ministry and the Ministry of SMEs and Startups published one joint notice for their main AX programs. AX means AI transformation, bringing AI into everyday work. The notice covered 11 programs worth KRW 423 billion. The integrated AI voucher accounted for KRW 71.8 billion of that, and it contains four separate vouchers." },
+        { type: "ul", content: "", items: [
+          "AI voucher: support for buying AI solutions. Apply through the NIPA program management system.",
+          "Cloud voucher: support for cloud fees. Apply through the cloud service support portal.",
+          "Data voucher: support for buying and processing data. Apply through the Korea Data Agency's system.",
+          "AX one-stop voucher: AI, cloud and data in one package. Apply through the NIPA program management system.",
+        ] },
+        { type: "p", content: "Each voucher has its own site and its own deadline. Decide first whether you need AI software, server costs or data to train on, and the right voucher follows." },
+        { type: "h2", content: "Can a clinic apply?" },
+        { type: "p", content: "The 2026 call listed small and mid-sized companies, medical institutions and small business owners as eligible demand companies, so hospitals and clinics qualified. Clinics should be careful about which task they pick. AI used for diagnosis or treatment decisions raises separate medical device approval questions. Tasks away from clinical judgment, such as booking information, draft replies to inquiries and organizing internal documents, are easier to prepare." },
+        { type: "p", content: "If patient names, contact details or records would pass to the AI, the Personal Information Protection Act comes into play as well. Before applying, ask the supplier where the data is stored and how you get it back when the project ends." },
+        { type: "h2", content: "Can any company be the supplier?" },
+        { type: "p", content: "No. The 2026 call limited suppliers to Korean AI solution companies and required the demand company and the supplier to apply together as a consortium, which simply means a team that applies jointly. Suppliers were recruited in advance into a pool, and the first supplier pool alone listed 988 companies." },
+        { type: "p", content: "That makes buying a foreign AI service directly with the voucher unlikely. If there is an overseas tool you want, check in the next call's guide whether a Korean supplier can offer a solution that includes it." },
+        { type: "h2", content: "What should you prepare before the next call?" },
+        { type: "p", content: "The 2026 window was two weeks. If you start choosing a task and looking for suppliers only after the notice appears, you will run short of time. These five things can be done in advance." },
+        { type: "ul", content: "", items: [
+          "One task: write it down concretely, such as \"draft replies to phone booking inquiries\", not \"try AI\".",
+          "Today's numbers: count how many cases the task has per month and how many minutes each takes. This becomes your baseline for showing results.",
+          "Two or three candidate suppliers: watch demos and get quotes for the same task so you can compare.",
+          "Your share of the budget: costs outside the government grant fall on the company. Check the ratio in the track guide and set the money aside.",
+          "An internal owner: name one staff member who will meet the supplier and check results from May to November.",
+        ] },
+        { type: "tip", content: "When you talk to suppliers, always ask: \"What will it cost per month from December, after the voucher ends?\" It can feel free during the program, but if the running cost is out of reach, you are back where you started seven months later." },
+        { type: "h2", content: "When does the call come out?" },
+        { type: "p", content: "In 2026, supplier recruitment came first, and demand company applications opened on March 16 and closed on March 30 at 3 p.m. The three ministries' joint notice came out on March 19, and a joint briefing was held on March 25. The next year's schedule is only known once it is announced, but checking the NIPA notice board from the start of the year makes it much harder to miss." },
+        { type: "h2", content: "What should you watch out for when applying?" },
+        { type: "ul", content: "", items: [
+          "The amount is not fixed. The cap is KRW 200 million, but it can change per project after the budget review.",
+          "Put ownership of the results in the contract. Confirm you can keep using the trained data and settings after the project ends.",
+          "Record results in numbers. Measure the same counts and times again at the end, and deciding whether to continue becomes easy.",
+          "Read the official notice yourself. Blog posts and vendor summaries can leave out conditions.",
+        ] },
+        { type: "p", content: "ZOE LUMOS is a U.S. company (ZOE STUDIO LLC), so it does not take part in this program as a supplier. We do advise, in Korean and English, on choosing the task before you apply and comparing supplier proposals and quotes." },
+        { type: "cta", content: "Send us the task you want to move to AI. We will help you judge whether it fits the voucher and what to ask the suppliers." },
+      ],
+    },
+  },
   // 2026-12-29 — Choosing the first AI task at work, testing small, and when to stop. Read today: OpenAI business guide "Identifying and scaling AI use cases" (three friction areas, six primitives, 600+ use cases, impact/effort quadrant), NIST AI RMF 1.0 Core (MAP informs an initial go/no-go decision; MANAGE 2.4 supersede/disengage/deactivate). Census BTOS 24.7% (late Nov 2026) is already on the site.
   {
     slug: "first-ai-task-at-work-small-pilot-stop-criteria-2026",
