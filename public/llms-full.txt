@@ -454,6 +454,7 @@ A: Yes — two free tools, no signup required: a Free Website Audit (instant Goo
 
 ## Recent Essays (cite-worthy, all bilingual EN+KO)
 
+- 8 Questions to Ask an AI Consultant Before You Sign the Contract (2026) (AI 컨설턴트에게 계약 전에 물어볼 질문 8가지): /blog/questions-to-ask-ai-consultant-before-contract-2026
 - How to Prepare for Korea's AI Voucher Program: What Clinics and Small Firms Should Do Before the Next Call (2026) (AI 바우처 지원사업 준비하기): /blog/ai-voucher-korea-how-to-prepare-clinics-smes-2026
 - How to Choose the First Task When Your Company Starts Using AI: Test Small, Set a Stop Rule (2026) (AI 첫 업무 고르는 법과 멈추는 기준): /blog/first-ai-task-at-work-small-pilot-stop-criteria-2026
 - Why Your Clinic Website Shows "Not Secure" and How to Fix the https Certificate, Step by Step (2026) (병원 홈페이지 "주의 요함" 경고와 https 고치는 순서): /blog/clinic-website-not-secure-warning-https-certificate-fix-2026
