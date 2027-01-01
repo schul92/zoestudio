@@ -14,6 +14,37 @@ export const SHORTS: { id: string; youtube: string; title: L }[] = [
   { id: 'directions', youtube: 'https://www.youtube.com/shorts/sLzifU9P8Po', title: { en: 'How to walk to the clinic', ko: '역에서 병원까지 오시는 길' } },
 ]
 
+// Reels for two other clients, cut from posts that are already public on their Instagram (checked 2027-01-01).
+// No view counts or results here. The clinic clips keep the "Illustration. Individual results vary" line in the picture.
+export const REELS: { client: string; place: L; body: L; clips: { id: string; url: string; title: L }[] }[] = [
+  {
+    client: 'TopSkin Clinic Med Spa',
+    place: { en: 'Duluth, Georgia', ko: '조지아 덜루스' },
+    body: {
+      en: 'Each reel explains one treatment question with a simple 3D model, so nobody has to look at a real procedure.',
+      ko: '시술 질문 하나를 단순한 3D 모형으로 설명합니다. 실제 시술 장면을 보여주지 않아도 이해할 수 있습니다.',
+    },
+    clips: [
+      { id: 'skin-mattress', url: 'https://www.instagram.com/reel/Dhf6NEAoCyh/', title: { en: 'Why skin sags, shown with a mattress', ko: '피부가 처지는 이유, 매트리스로 보기' } },
+      { id: 'sculptra-filler', url: 'https://www.instagram.com/reel/Dhinsy3KzXy/', title: { en: 'Sculptra or filler?', ko: '스컬트라와 필러, 무엇이 다를까' } },
+      { id: 'ultherapy-threads', url: 'https://www.instagram.com/reel/DhlscqvBgrs/', title: { en: 'Ultherapy or threads?', ko: '울쎄라와 실리프팅, 무엇이 다를까' } },
+    ],
+  },
+  {
+    client: 'Kona Coffee Donut',
+    place: { en: 'Waikiki, Hawaii', ko: '하와이 와이키키' },
+    body: {
+      en: 'The menu becomes a short game. Will the tower fall? How many go down? The answer comes at the end.',
+      ko: '메뉴를 짧은 게임으로 만들었습니다. 탑이 무너질까, 몇 개가 쓰러질까. 답은 마지막에 나옵니다.',
+    },
+    clips: [
+      { id: 'mochi-tower', url: 'https://www.instagram.com/reel/DgkxPNRhY_E/', title: { en: 'How tall can a mochi donut tower get?', ko: '모찌도넛, 몇 개까지 쌓일까' } },
+      { id: 'mochi-bowling', url: 'https://www.instagram.com/reel/DhWOn1oqBQV/', title: { en: 'One mochi donut, ten corn dogs', ko: '모찌도넛으로 콘도그 볼링' } },
+      { id: 'bingsu-drop', url: 'https://www.instagram.com/reel/DgS06slPPn5/', title: { en: 'Drop the mochi, get your shaved ice', ko: '모찌가 떨어진 자리가 내 빙수' } },
+    ],
+  },
+]
+
 export const CLINIC_SCOPE: { name: L; body: L }[] = [
   {
     name: { en: 'Website', ko: '홈페이지' },

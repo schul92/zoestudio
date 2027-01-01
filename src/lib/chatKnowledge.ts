@@ -120,7 +120,8 @@ export const KNOWLEDGE = `
 ## Video and 3D motion graphics
 - YouTube Shorts, Instagram Reels, custom 3D motion graphics, website video and ad cuts, made to order in Korean or
   English: script, 3D scenes, voice and captions. No filming needed. There is no list price: it is quoted per project
-  by length, number of 3D scenes and number of videos. Page: /video-production (KO: /ko/video-production)
+  by length, number of 3D scenes and number of videos. Samples on the page: Seoul Choice Dental (3D shorts), TopSkin Clinic
+  Med Spa (3D treatment explainers), Kona Coffee Donut (3D menu games). Page: /video-production (KO: /ko/video-production)
 ## Industries we build for
 Specialty: doctors and medical/dental practices, medical-device companies, and B2B companies
 (B2B websites, customer portals, system and data integrations). Current medical work: EndoPia

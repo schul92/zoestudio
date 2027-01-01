@@ -2,7 +2,8 @@ import Link from 'next/link'
 import HeaderWrapper from '@/components/layout/HeaderWrapper'
 import Footer from '@/components/layout/Footer'
 import { ScopeList, ShortsTrio } from '@/components/sections/ClinicScope'
-import { VIDEO_PATH } from '@/data/clinicScope'
+import VideoLoop from '@/components/ui/VideoLoop'
+import { REELS, VIDEO_PATH } from '@/data/clinicScope'
 import { SITE_URL } from '@/lib/siteUrl'
 
 export const VIDEO_META = {
@@ -23,6 +24,8 @@ const COPY = {
     lead: 'We make short videos, reels and custom 3D motion graphics for clinics and businesses. Script, 3D scenes, voice and captions come from one team, ready for YouTube, Instagram, your website or an ad.',
     cta: 'Ask about a video',
     note: 'YouTube Shorts we made for Seoul Choice Dental in Seoul. Tap one to watch it with sound.',
+    reelsTitle: 'A clinic and a cafe need different videos.',
+    reelsNote: 'Reels we made for these two clients. Tap one to watch it on Instagram.',
     doTitle: 'What you can order',
     do: [
       ['YouTube Shorts and Instagram Reels', 'Vertical videos that answer one question at a time. Order one, or a series that shares the same look and character.'],
@@ -60,6 +63,8 @@ const COPY = {
     lead: '병원과 기업의 짧은 영상, 릴스, 3D 모션그래픽을 만듭니다. 대본, 3D 장면, 목소리, 자막까지 한 팀이 하고, 유튜브와 인스타그램, 홈페이지, 광고에 바로 쓸 수 있게 드립니다.',
     cta: '영상 제작 문의',
     note: '서울초이스치과의원에 만들어 드린 유튜브 쇼츠입니다. 누르면 소리와 함께 볼 수 있습니다.',
+    reelsTitle: '병원 영상과 카페 영상은 달라야 합니다.',
+    reelsNote: '두 곳에 만들어 드린 릴스입니다. 누르면 인스타그램에서 볼 수 있습니다.',
     doTitle: '이런 영상을 만듭니다',
     do: [
       ['유튜브 쇼츠 · 인스타그램 릴스', '질문 하나에 답하는 세로 영상입니다. 한 편만, 또는 같은 캐릭터와 분위기로 이어지는 시리즈로 주문하실 수 있습니다.'],
@@ -129,6 +134,31 @@ export default function VideoPage({ locale }: { locale: 'en' | 'ko' }) {
               <p className="mt-6 text-[13px] text-ash md:mt-10 md:text-center [word-break:keep-all]">{t.note}</p>
             </div>
           </div>
+        </section>
+
+        <section className="container-edge border-t border-hairline py-16">
+          <h2 className={`${h2} !mb-5`}>{t.reelsTitle}</h2>
+          <p className={`${body} max-w-2xl`}>{t.reelsNote}</p>
+          {REELS.map((r) => (
+            <div key={r.client} className="mt-12 grid gap-x-12 gap-y-7 md:mt-16 lg:grid-cols-12">
+              <div className="lg:col-span-4">
+                <h3 className="text-[1.35rem] font-medium leading-snug text-ink">{r.client}</h3>
+                <p className="mt-1.5 text-[14px] text-ash">{r.place[locale]}</p>
+                <p className={`${body} mt-5 max-w-md`}>{r.body[locale]}</p>
+              </div>
+              {/* Phones: swipe sideways at a size you can read. Wider screens: three in a row. */}
+              <ul className="min-w-0 pb-2 max-sm:-mx-6 max-sm:flex max-sm:snap-x max-sm:snap-mandatory max-sm:scroll-px-6 max-sm:gap-4 max-sm:overflow-x-auto max-sm:px-6 [scrollbar-width:none] [&::-webkit-scrollbar]:hidden sm:grid sm:grid-cols-3 sm:gap-5 lg:col-span-8">
+                {r.clips.map((c) => (
+                  <li key={c.id} className="min-w-0 max-sm:w-[62%] max-sm:shrink-0 max-sm:snap-start">
+                    <a href={c.url} target="_blank" rel="noopener" className="group block">
+                      <VideoLoop src={`/shorts/${c.id}.mp4`} poster={`/shorts/${c.id}.jpg`} label={c.title[locale]} className="block aspect-[9/16] h-auto w-full rounded-[18px] object-cover transition-transform duration-500 ease-out group-hover:-translate-y-1.5 motion-reduce:transition-none" />
+                      <span className="mt-3.5 block text-[15px] leading-snug text-graphite group-hover:text-ink [word-break:keep-all]">{c.title[locale]}</span>
+                    </a>
+                  </li>
+                ))}
+              </ul>
+            </div>
+          ))}
         </section>
 
         <section className="container-edge border-t border-hairline py-16">
