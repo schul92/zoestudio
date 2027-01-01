@@ -47,8 +47,8 @@ Audience: doctors and clinics in Korea and the US, Korean B2B / apparel brands s
 - [x] 2026-12-31 dental-clinic-marketing-cost-per-month-2027 — 치과 · 병원 마케팅 비용, 한 달에 얼마가 맞을까 (미국)
 - [x] 2026-12-31 korean-marketing-agency-usa-how-to-choose-2027 — 미국 한인 마케팅 회사 고르는 기준 7가지
 - [x] 2026-12-31 foreign-patients-korea-us-patients-clinic-website-2027 — 성형외과 · 피부과 · 치과 외국인 환자 유치 등록과 홈페이지에 표시할 내용 (미국 환자)
-- [ ] 서울 치과 홈페이지 제작 비용: 견적이 다른 이유와 항목별 확인표
-- [ ] 치과 홈페이지는 몇 년마다 새로 만들어야 하나: 고쳐 쓸 때와 다시 만들 때
+- [~] duplicate 서울 치과 홈페이지 제작 비용: 견적이 다른 이유와 항목별 확인표
+- [x] 2027-01-01 dental-website-rebuild-or-fix-how-many-years-2027 — 치과 홈페이지는 몇 년마다 새로 만들어야 하나: 고쳐 쓸 때와 다시 만들 때
 - [ ] 환자 정보를 ChatGPT에 넣어도 되나: 미국 HIPAA · BAA와 한국 개인정보 보호법
 - [ ] 미국에서 병원 개원할 때 홈페이지는 언제 만들어야 하나: 개원 6개월 일정표
 - [ ] 홈페이지 업체를 바꿀 때 받아야 할 것: 도메인 · 호스팅 · 소스 · 분석 계정
