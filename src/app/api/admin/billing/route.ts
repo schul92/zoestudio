@@ -90,7 +90,42 @@ type OneTimePayment = {
   status: 'paid' | 'processing' | 'refunded'
   /** What we actually kept: amount minus any refunds. */
   netCents: number
-  paidAt: number
+  /** null when we know the money came in but not on which day. */
+  paidAt: number | null
+  /** Set for money that never went through Stripe: 'zelle', 'check', 'bank'. */
+  via?: ManualVia
+  note?: string
+}
+
+type ManualVia = 'zelle' | 'check' | 'bank'
+
+/**
+ * Money that reached us outside Stripe (Zelle, a paper check, a bank transfer).
+ * Stripe is the only store we have, so each payment is one metadata entry on the
+ * Customer:
+ *
+ *   zl_manual_<n> = "<cents>|<unix seconds, or 0 if unknown>|<via>|<what it paid for>"
+ */
+function manualPayments(c: Stripe.Customer): OneTimePayment[] {
+  return Object.entries(c.metadata ?? {}).flatMap(([key, value]) => {
+    if (!key.startsWith('zl_manual_')) return []
+    const [cents, at, via, ...note] = value.split('|')
+    const amount = Number(cents)
+    if (!Number.isInteger(amount) || amount <= 0) return []
+    return [
+      {
+        sessionId: `${c.id}:${key}`,
+        clientName: c.name || c.email || '—',
+        clientEmail: c.email ?? null,
+        amountCents: amount,
+        status: 'paid' as const,
+        netCents: amount,
+        paidAt: Number(at) || null,
+        via: via === 'zelle' || via === 'check' ? via : ('bank' as const),
+        note: note.join('|') || undefined,
+      },
+    ]
+  })
 }
 
 /** Normalize any recurring interval to a monthly-equivalent amount for MRR. */
@@ -240,12 +275,13 @@ export async function GET() {
   let oneTimeReceivedCents = 0
   let oneTimeProcessingCents = 0
   try {
-    const [products, sessions, charges] = await Promise.all([
+    const [products, sessions, charges, customers] = await Promise.all([
       billingProducts(),
       s.checkout.sessions.list({ limit: 100, expand: ['data.customer'] }).autoPagingToArray({ limit: 1000 }),
       // Sessions never learn about refunds — the charge ledger does. Keyed by
       // PaymentIntent so each one-time session can find its refund state.
       s.charges.list({ limit: 100 }).autoPagingToArray({ limit: 1000 }),
+      s.customers.list({ limit: 100 }).autoPagingToArray({ limit: 1000 }),
     ])
 
     const refundedByIntent = new Map<string, number>()
@@ -271,7 +307,10 @@ export async function GET() {
       return cs.customer_details?.email ?? null
     }
 
-    oneTimePayments = completed
+    const manual = customers.flatMap(manualPayments)
+    for (const m of manual) oneTimeReceivedCents += m.netCents
+
+    const checkouts: OneTimePayment[] = completed
       .filter((cs) => cs.mode === 'payment')
       .map((cs) => {
         const amount = cs.amount_total ?? 0
@@ -298,7 +337,9 @@ export async function GET() {
           paidAt: cs.created,
         }
       })
-      .sort((a, b) => b.paidAt - a.paidAt)
+
+    // An unknown date sorts last.
+    oneTimePayments = [...checkouts, ...manual].sort((a, b) => (b.paidAt ?? 0) - (a.paidAt ?? 0))
 
     const productIds = new Set(products.map((p) => p.id))
     const prices = (

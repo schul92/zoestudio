@@ -72,7 +72,12 @@ type OneTimePayment = {
   status: 'paid' | 'processing' | 'refunded'
   netCents?: number
   paidAt: number | string | null
+  /** Set when the money came in outside Stripe. */
+  via?: 'zelle' | 'check' | 'bank'
+  note?: string
 }
+
+const VIA_LABEL = { zelle: 'Zelle', check: 'Check', bank: 'Bank transfer' } as const
 
 type BillingData = {
   testMode: boolean
@@ -494,7 +499,7 @@ function OneTimeTable({ payments }: { payments: OneTimePayment[] }) {
             <tr key={p.sessionId} className="border-b border-white/5 text-zinc-300 hover:bg-white/[0.02]">
               <td className="py-3 pr-3">
                 <div className="font-medium text-zinc-100">{p.clientName}</div>
-                <div className="text-xs text-zinc-500">{p.clientEmail}</div>
+                <div className="text-xs text-zinc-500">{p.note ?? p.clientEmail}</div>
               </td>
               <td className="py-3 pr-3 tabular-nums">
                 {p.status === 'refunded' ? (
@@ -507,7 +512,7 @@ function OneTimeTable({ payments }: { payments: OneTimePayment[] }) {
               <td className="py-3 pr-3">
                 {p.status === 'paid' ? (
                   <span className="inline-flex items-center rounded-full border border-emerald-500/30 bg-emerald-500/15 px-2 py-0.5 text-[11px] font-medium text-emerald-300">
-                    Paid
+                    {p.via ? `Paid · ${VIA_LABEL[p.via]}` : 'Paid'}
                   </span>
                 ) : p.status === 'refunded' ? (
                   <span className="inline-flex items-center rounded-full border border-zinc-500/30 bg-zinc-500/15 px-2 py-0.5 text-[11px] font-medium text-zinc-400">
@@ -876,6 +881,7 @@ export default function BillingPage() {
         <Card title="One-time payments">
           <p className="mb-4 -mt-1 text-xs text-zinc-500">
             Single charges — builds, migrations, one-off work. These create no subscription and do not count toward MRR.
+            Checks and Zelle are entered by hand.
           </p>
           <OneTimeTable payments={oneTime} />
         </Card>
