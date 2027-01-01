@@ -88,8 +88,8 @@ const allBlogPosts: BlogPost[] = [
         { type: "bars", content: "홈페이지 556곳 중 갖춘 비율 (%)", items: [
           "휴대폰 화면 설정|87.4",
           "검색 설명문|71.0",
-          "누르면 걸리는 전화번호|63.8|highlight",
-          "https 보안 주소|48.2|highlight",
+          "누르면 걸리는 전화번호|63.8",
+          "https 보안 주소|48.2",
           "네이버 서치어드바이저 확인 태그|39.0",
           "카카오톡 채널 링크|36.3",
         ] },
@@ -135,8 +135,8 @@ const allBlogPosts: BlogPost[] = [
         { type: "bars", content: "Share of 556 dental websites that have each item (%)", items: [
           "Mobile screen setting|87.4",
           "Search description|71.0",
-          "Tap-to-call phone number|63.8|highlight",
-          "Secure https address|48.2|highlight",
+          "Tap-to-call phone number|63.8",
+          "Secure https address|48.2",
           "Naver Search Advisor tag|39.0",
           "KakaoTalk Channel link|36.3",
         ] },
@@ -228,10 +228,10 @@ const allBlogPosts: BlogPost[] = [
         ] },
         { type: "p", content: "가장 헷갈리는 부분은 셋째와 넷째입니다. \"월 2,000달러\"라는 견적이 관리비만인지, 광고비까지 합친 금액인지에 따라 전혀 다른 제안이 됩니다. 견적서를 받으면 이 두 줄을 먼저 나눠 달라고 하세요." },
         { type: "h2", content: "미국 대행사는 병원에 얼마를 받나요?" },
-        { type: "stats", content: "미국 치과 대행사 관리비, 월 기준 (Redefine Web 안내, 광고비 별도)", items: [
-          "$1,500~3,000|1인 치과|원장 한 명",
-          "$2,500~5,000|성장 중인 1개 지점|직원과 체어를 늘리는 단계",
-          "$5,000~15,000|여러 지점|소규모 그룹 포함",
+        { type: "ul", content: "미국 치과 대행사 관리비 (Redefine Web 안내, 광고비 별도)", items: [
+          "1인 치과: 월 1,500~3,000달러",
+          "키우는 중인 지점 하나: 월 2,500~5,000달러",
+          "여러 지점이나 소규모 그룹: 월 5,000~15,000달러",
         ] },
         { type: "p", content: "이 숫자는 치과 마케팅을 파는 미국 업체가 2026년 12월에 고쳐 올린 안내에서 가져왔습니다. 파는 쪽의 자료라서 그대로 믿기보다 기준점으로만 쓰세요. 같은 글의 질문 답변 부분에는 월 1,500~6,000달러라고 적혀 있어 범위가 서로 다르기도 합니다." },
         { type: "p", content: "가격을 아예 공개하는 곳도 있습니다. 메드스파를 상대하는 Growigami는 광고, 검색, 고객 관리 같은 일을 하나씩 나눠 하나에 월 1,999달러를 받고, 최소 3개월을 조건으로 겁니다. 일을 하나씩 사는 방식이라 처음 맡기는 병원이 비교하기 쉽습니다." },
@@ -278,10 +278,10 @@ const allBlogPosts: BlogPost[] = [
         ] },
         { type: "p", content: "The third and fourth lines cause the most confusion. A quote of $2,000 a month means something very different if it includes ad spend. Ask for those two lines to be separated first." },
         { type: "h2", content: "What do US agencies charge practices?" },
-        { type: "stats", content: "US dental agency fees per month (Redefine Web guide, ad spend not included)", items: [
-          "$1,500–3,000|Solo practice|One dentist",
-          "$2,500–5,000|Growing single location|Adding staff and chairs",
-          "$5,000–15,000|Several locations|Includes small groups",
+        { type: "ul", content: "US dental agency fees (Redefine Web guide, ad spend not included)", items: [
+          "Solo practice: $1,500 to $3,000 a month",
+          "Growing single location: $2,500 to $5,000 a month",
+          "Several locations or a small group: $5,000 to $15,000 a month",
         ] },
         { type: "p", content: "These figures come from a guide that a US dental marketing company updated in December 2026. It is written by a seller, so treat it as a reference point. The same article's FAQ gives $1,500 to $6,000 a month, which does not match its own table." },
         { type: "p", content: "Some firms publish a fixed price. Growigami, which works with med spas, sells ads, search and client follow-up one at a time for $1,999 a month each, with a three-month minimum. Buying one thing at a time makes a first comparison easier." },
