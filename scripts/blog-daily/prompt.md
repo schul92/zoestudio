@@ -10,14 +10,14 @@ You are writing ONE new blog post for zoelumos.com (repo in the current director
    fact, leave it out.
 3. Write the post as a new object in the array right after the line `const allBlogPosts: BlogPost[] = [` in
    src/data/blogContent.ts, in the same shape as the existing posts (see the BlogPost interface at the top):
-   slug (kebab-case English, ends with -2026), date and updatedDate = today (America/New_York, YYYY-MM-DD), readTime,
+   slug (kebab-case English, ends with the current year, e.g. -2027; put the same year in the title), date and updatedDate = today (America/New_York, YYYY-MM-DD), readTime,
    category {en,ko} (reuse an existing category), title {en,ko}, metaDescription {en,ko} (each about 150 chars),
    author "Steve Song", image "/blog/<slug>.jpg", sources (2 to 5 items: { label: {en,ko}, url }, primary or official pages
    you actually opened and read today; the page shows them as links under the article), faq (3 items, en+ko), sections {ko:[...], en:[...]}.
    EVERY section object must have a `content` string (use "" for a list without a heading). Allowed types: intro, h2, p,
    ul, tip, cta. Korean first: write the ko version for business owners who are not technical (plain words, short
    sentences), keep the SEO terms (e.g. 네이버 플레이스, GA4, hreflang, 구조화 데이터) and explain each once. The en version
-   says the same thing in natural English. 900–1,400 Korean words. The intro answers the question in the title directly in 2 or 3 sentences that
+   says the same thing in natural English. 900–1,400 Korean words. Write for the person who pays (clinic owner, brand or B2B owner): say what to check, what it costs when a source gives a price, and what to do first. The intro answers the question in the title directly in 2 or 3 sentences that
    make sense on their own (search engines and AI assistants quote them). Use question-style h2 headings where natural. End with one cta section.
 4. Rules: Korean medical-ad law 56조 (no patient reviews, before/after, prices as bait, "best", "전문" except licensed
    specialists). No pages about specific clients except Seoul Choice Dental and TopSkin Clinic, and only facts already on
