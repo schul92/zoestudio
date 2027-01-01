@@ -455,6 +455,7 @@ A: Yes — two free tools, no signup required: a Free Website Audit (instant Goo
 
 ## Recent Essays (cite-worthy, all bilingual EN+KO)
 
+- Can Staff Put Patient Information into ChatGPT? HIPAA, BAAs and Korea's Privacy Act (2027) (환자 정보를 ChatGPT에 넣어도 되나: HIPAA · BAA와 개인정보 보호법): /blog/patient-data-chatgpt-hipaa-baa-korea-privacy-law-2027
 - How Often Should a Dental Website Be Rebuilt? When to Fix It and When to Start Over (2027) (치과 홈페이지 교체 주기: 고쳐 쓸 때와 다시 만들 때): /blog/dental-website-rebuild-or-fix-how-many-years-2027
 - How to Get More New Dental Patients: Fix These 5 Leaks Before You Buy More Ads (2027) (치과 신환 늘리는 방법: 새는 곳 5군데): /blog/how-to-get-more-new-dental-patients-2027
 - How Much Should a Dental or Medical Practice Spend on Marketing per Month? (2027) (치과 · 병원 마케팅 비용, 한 달 예산 짜는 법): /blog/dental-clinic-marketing-cost-per-month-2027

@@ -216,6 +216,7 @@ export const PILLARS = {
     pillarUrl: '/ai-consulting',
     pillarSlug: 'ai-consulting-korean-small-business-decision-guide-2026',
     posts: [
+      'patient-data-chatgpt-hipaa-baa-korea-privacy-law-2027',
       'chatgpt-ads-cost-how-to-start-clinics-2026',
       'ai-in-clinics-what-to-use-and-avoid-2026',
       'what-ai-consulting-includes-advice-vs-build-2026',
@@ -371,6 +372,7 @@ export const POST_TO_PILLAR: Record<string, PillarKey> = {
   'korean-food-truck-catering-website-guide-2026': 'restaurant-marketing',
 
   // 2026-05-13 — AI services cluster (5 new posts + 2 pre-existing moved here)
+  'patient-data-chatgpt-hipaa-baa-korea-privacy-law-2027': 'ai-services',
   'chatgpt-ads-cost-how-to-start-clinics-2026': 'ai-services',
   'ai-in-clinics-what-to-use-and-avoid-2026': 'ai-services',
   'what-ai-consulting-includes-advice-vs-build-2026': 'ai-services',
