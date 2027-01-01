@@ -10603,20 +10603,25 @@ const allBlogPosts: BlogPost[] = [
   {
     slug: "naver-ads-conversion-tracking-naver-analytics-2026",
     date: "2026-11-15",
-    updatedDate: "2026-11-15",
-    readTime: 9,
+    updatedDate: "2027-01-01",
+    readTime: 10,
     category: {
       "en": "Naver Marketing",
       "ko": "네이버 마케팅"
     },
     title: {
-      "en": "Running Naver Ads but Can't See Results? Check Naver Analytics and Conversion Tracking on Your Website (2026 Guide)",
-      "ko": "네이버 광고는 하는데 추적이 안 된다면: 홈페이지에 네이버 애널리틱스 · 전환추적을 달았나요? (2026 설치 가이드)"
+      "en": "Naver Analytics and Naver Ads Conversion Tracking: Setup Guide",
+      "ko": "네이버 애널리틱스 · 전환추적 설치 가이드: 광고 성과 보는 법"
     },
     metaDescription: {
-      "en": "If your Naver ad reports show clicks but no bookings or inquiries, the tracking code is probably missing. What Naver Analytics and conversion tracking (formerly Premium Log Analysis) do, what changed in March 2026, which conversions to set up for clinics and shops, and how to install and check them.",
-      "ko": "네이버 광고 보고서에 클릭만 있고 예약 · 문의가 0이라면 홈페이지에 추적 장치가 없을 가능성이 큽니다. 네이버 애널리틱스와 전환추적(옛 프리미엄 로그분석)의 차이, 2026년 3월에 바뀐 점, 병원 · 쇼핑몰이 잡아야 할 전환, 설치와 확인 방법을 정리했습니다."
+      "en": "Naver Analytics counts visitors; conversion tracking shows which Power Link ads bring bookings. What each does, what changed in 2026 and how to install both.",
+      "ko": "네이버 애널리틱스는 방문자를, 전환추적은 파워링크 광고가 만든 예약 · 문의를 셉니다. 둘의 차이, 2026년에 바뀐 점, 병원 · 쇼핑몰이 잡아야 할 전환, 설치 순서와 제대로 달렸는지 확인하는 방법까지 정리했습니다."
     },
+    sources: [
+      { label: { en: "Naver conversion tracking guide: wcs.trans script (common script, conversion types, NaPm FAQ)", ko: "네이버 전환추적 가이드: wcs.trans 스크립트 (공통 스크립트, 전환 종류, NaPm FAQ)" }, url: "https://naver.github.io/conversion-tracking/pages/01_script_guide_wcstrans/" },
+      { label: { en: "Naver conversion tracking guide: Naver Analytics installation", ko: "네이버 전환추적 가이드: 네이버 애널리틱스 설치" }, url: "https://naver.github.io/conversion-tracking/pages/07_naver_analytics_guide/" },
+      { label: { en: "1point: Naver Power Link bids, daily budget and placement (Nov 2026)", ko: "1point: 네이버 파워링크 입찰가 · 하루 예산 · 노출 위치 (2026년 11월)" }, url: "https://1point.kr/blog/insights/naver-powerlink/" },
+    ],
     author: "Steve Song",
     image: "/blog/naver-ads-conversion-tracking-naver-analytics-2026.jpg",
     howto: {
@@ -10722,12 +10727,26 @@ const allBlogPosts: BlogPost[] = [
           "en": "Probably yes. Since the March 2026 ad-center overhaul the automatic link between ad accounts and Naver Analytics is gone. Naver asks advertisers to register the site again and install the script; older data does not carry over.",
           "ko": "대부분 다시 해야 합니다. 2026년 3월 광고주센터 개편 뒤로 광고 계정과 네이버 애널리틱스의 자동 연결이 끊겼습니다. 네이버는 사이트를 다시 등록하고 스크립트를 새로 설치하라고 안내하고, 그전 데이터는 넘어오지 않습니다."
         }
+      },
+      {
+        "q": {
+          "en": "Where do I see whether my Power Link ads bring bookings?",
+          "ko": "파워링크 광고로 예약이 몇 건 들어왔는지는 어디서 보나요?"
+        },
+        "a": {
+          "en": "In the Naver Ads report, by campaign and keyword, once conversion tracking is installed and shows In use. Power Link charges per click, so the report tells you clicks and cost either way; only the conversion script adds the bookings and inquiries.",
+          "ko": "전환추적을 설치해 '사용중'이 된 뒤, 네이버 광고 보고서에서 캠페인 · 키워드별로 봅니다. 파워링크는 클릭당 과금이라 클릭 수와 비용은 늘 보이지만, 예약 · 문의 건수는 전환 스크립트가 있어야 나옵니다."
+        }
       }
     ],
     sections: {
       "ko": [
         {
           "type": "intro",
+          "content": "네이버 애널리틱스는 홈페이지에 몇 명이 어떤 검색어로 들어와 어느 페이지를 봤는지 보여 주는 네이버의 무료 방문자 분석 도구입니다. 파워링크 같은 네이버 광고가 실제 예약 · 문의로 이어졌는지 알려면 여기에 광고 전환추적 스크립트를 예약 · 문의 완료 페이지에 따로 달아야 합니다. 두 코드가 모두 있어야 '광고비 얼마에 예약 몇 건'이 보입니다."
+        },
+        {
+          "type": "p",
           "content": "\"네이버 광고는 매달 하는데, 그래서 예약이 몇 건 늘었는지 모르겠어요.\" 병원 원장님과 브랜드 대표님께 가장 자주 듣는 말입니다. 그럴 때 저희가 먼저 묻는 질문은 하나입니다. 홈페이지에 네이버 애널리틱스, 그러니까 추적 장치를 달아 두셨나요?"
         },
         {
@@ -10747,7 +10766,7 @@ const allBlogPosts: BlogPost[] = [
         },
         {
           "type": "h2",
-          "content": "추적 장치는 두 가지입니다. 둘 다 있어야 합니다"
+          "content": "네이버 애널리틱스와 전환추적은 뭐가 다른가요?"
         },
         {
           "type": "p",
@@ -10756,6 +10775,22 @@ const allBlogPosts: BlogPost[] = [
         {
           "type": "p",
           "content": "전환추적(예전 이름은 프리미엄 로그분석)은 광고 영수증입니다. 광고를 클릭한 사람이 예약 완료 · 문의 · 구매까지 했는지를 광고별 · 키워드별로 셉니다. 이게 있어야 '이 키워드는 돈만 쓰고 예약이 없다'를 알 수 있습니다. 네이버 안내에 따르면 둘은 서로를 대신하지 못해서 두 코드를 모두 달아야 합니다."
+        },
+        {
+          "type": "p",
+          "content": "네이버 설치 가이드는 광고 전환 스크립트가 이미 있는 사이트라도 네이버 애널리틱스용 스크립트를 추가로 설치하라고 안내합니다. 두 코드를 함께 달면 한 페이지에서 방문 기록이 두 번 잡히는데, 사이트 ID가 서로 달라서 생기는 정상적인 모습입니다."
+        },
+        {
+          "type": "h2",
+          "content": "파워링크 광고 성과는 어디서 어떻게 보나요?"
+        },
+        {
+          "type": "p",
+          "content": "파워링크는 네이버 검색 결과 위쪽에 뜨는 검색광고입니다. 광고 분석 업체의 정리에 따르면 PC 통합검색에 최대 10개, 모바일 통합검색에 최대 5개가 나오고, 노출은 무료이며 클릭할 때만 비용이 나갑니다. 최소 입찰가는 70원이고 부가세는 따로 붙습니다."
+        },
+        {
+          "type": "p",
+          "content": "그래서 광고 보고서에는 노출 · 클릭 · 비용이 늘 찍힙니다. 하지만 클릭한 사람이 예약까지 했는지는 전환추적이 달린 뒤에야 캠페인 · 키워드별로 나옵니다. 같은 자료에 따르면 순위를 가늠하던 품질지수는 2026년 7월 29일로 제공이 끝났고, 광고 연관지수 · 클릭 기대지수라는 두 가지 최적화 지수로 바뀌었습니다. 이 지수도 클릭 가능성을 보여 줄 뿐이라, 예약으로 이어졌는지는 결국 전환 데이터로 판단해야 합니다."
         },
         {
           "type": "h2",
@@ -10843,6 +10878,10 @@ const allBlogPosts: BlogPost[] = [
       "en": [
         {
           "type": "intro",
+          "content": "Naver Analytics is Naver's free visitor analytics tool: it shows how many people reached your website, which searches brought them and which pages they read. To see whether Naver ads such as Power Link turn into bookings or inquiries, you also need Naver's conversion tracking script on your booking and inquiry completion pages. With both codes in place, you can finally read your results as ad spend versus bookings."
+        },
+        {
+          "type": "p",
           "content": "\"We pay for Naver ads every month, but we have no idea how many bookings they bring.\" We hear this from clinic directors and brand owners all the time. Our first question is always the same: is Naver Analytics, the tracking code, actually installed on your website?"
         },
         {
@@ -10862,7 +10901,7 @@ const allBlogPosts: BlogPost[] = [
         },
         {
           "type": "h2",
-          "content": "There are two tracking tools, and you need both"
+          "content": "What is the difference between Naver Analytics and conversion tracking?"
         },
         {
           "type": "p",
@@ -10871,6 +10910,22 @@ const allBlogPosts: BlogPost[] = [
         {
           "type": "p",
           "content": "Conversion tracking (formerly Premium Log Analysis) is the receipt for your ads. It counts, per ad and per keyword, whether someone who clicked went on to book, inquire or buy. That's how you find keywords that spend money and bring nothing. Naver's guidance is that neither replaces the other, so both scripts are needed."
+        },
+        {
+          "type": "p",
+          "content": "Naver's installation guide says that a site already running the ad conversion script still needs the Naver Analytics script added on top. With both in place you will see two page-view logs per page. That is normal, because each code reports to a different site ID."
+        },
+        {
+          "type": "h2",
+          "content": "How do you see Power Link ad results?"
+        },
+        {
+          "type": "p",
+          "content": "Power Link is Naver's search ad, shown near the top of search results. According to one ad analytics firm's summary, up to 10 ads appear on PC search and up to 5 on mobile. Impressions are free and you pay only when someone clicks. The minimum bid is 70 won, plus VAT."
+        },
+        {
+          "type": "p",
+          "content": "That is why every ad report shows impressions, clicks and cost. Whether those clicks became bookings only appears, by campaign and keyword, after conversion tracking is live. The same source notes that the quality index advertisers used to watch was retired on July 29, 2026 and replaced by two optimization scores, ad relevance and expected clicks. Those scores predict clicks, so you still need conversion data to know whether a keyword brings patients or customers."
         },
         {
           "type": "h2",
