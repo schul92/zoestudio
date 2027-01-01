@@ -1,5 +1,5 @@
 # Daily blog topic queue (zoelumos.com)
-One post a day, top unchecked line first. The bot ticks the line and adds the date and slug. Steve can reorder or add lines.
+Two posts a day, top unchecked line first. The bot ticks the line and adds the date and slug. Steve can reorder or add lines.
 Order since 2027-01-01: two questions clinic owners and other buyers really type, then one AI topic (AI is more than half of the work, Steve, 2026-12-24).
 Audience: doctors and clinics in Korea and the US, Korean B2B / apparel brands selling in the US, Korean-American small businesses.
 

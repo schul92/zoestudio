@@ -1,5 +1,5 @@
 #!/bin/zsh
-# Daily zoelumos.com blog: Claude writes one bilingual post in a separate clone, the runner type-checks it, renders the 3D
+# Twice-daily zoelumos.com blog: Claude writes one bilingual post per run in a separate clone, the runner type-checks it, renders the 3D
 # cover (text card if that fails), commits to main, waits for the live page, then pings IndexNow. launchd: com.zoelumos.zoelumos-daily-blog.
 # Log: ~/Library/Logs/zoelumos-daily-blog.log. Nothing is pushed when any check fails.
 set -u
@@ -11,7 +11,9 @@ mkdir -p $HOME/.cache
 if ! mkdir $LOCK 2>/dev/null; then [[ -n $(find $LOCK -maxdepth 0 -mmin +120 2>/dev/null) ]] && rmdir $LOCK && mkdir $LOCK || exit 0; fi
 trap 'rmdir $LOCK 2>/dev/null' EXIT
 TODAY=$(TZ=America/New_York date +%F)
-[[ -f $HOME/.cache/zoelumos-daily-blog.last && $(cat $HOME/.cache/zoelumos-daily-blog.last) == $TODAY ]] && exit 0
+MAX=2; N=0 # posts per New York day; the file holds "<date> <count>"
+read -r LASTDAY LASTN < $HOME/.cache/zoelumos-daily-blog.last 2>/dev/null && [[ $LASTDAY == $TODAY ]] && N=${LASTN:-1}
+(( N >= MAX )) && exit 0
 
 [[ -d $W/.git ]] || git clone -q https://github.com/schul92/zoestudio.git $W || { log "clone failed"; exit 1; }
 cd $W && git fetch -q origin main && git checkout -q main && git reset -q --hard origin/main || { log "git sync failed"; exit 1; }
@@ -44,7 +46,7 @@ git add -A && git -c commit.gpgsign=false commit -q -m "blog(daily): $TITLE
 Written and checked by the daily blog runner (scripts/blog-daily).
 
 Co-Authored-By: Claude <noreply@anthropic.com>" && { git push -q origin main || { git pull -q --rebase origin main && git push -q origin main; }; } || { log "push failed"; exit 1; }
-print -r -- $TODAY > $HOME/.cache/zoelumos-daily-blog.last
+print -r -- "$TODAY $((N + 1))" > $HOME/.cache/zoelumos-daily-blog.last
 log "pushed $SLUG ($TITLE)"
 for i in {1..40}; do c=$(curl -s -o /dev/null -w '%{http_code}' $SITE/ko/blog/$SLUG); [[ $c == 200 ]] && break; sleep 20; done
 log "live /ko/blog/$SLUG -> $c"
