@@ -23,11 +23,11 @@ export async function generateMetadata({
 
   return {
     title: isKo
-      ? '무료 도구 — 웹사이트 감사 & 비용 계산기 | ZOE LUMOS'
-      : 'Free Tools — Website Audit & Cost Estimator | Zoe Lumos',
+      ? '무료 도구: 홈페이지 점검, 비용 계산기 | ZOE LUMOS'
+      : 'Free Tools: Website Check and Cost Estimator | Zoe Lumos',
     description: isKo
-      ? '한인 비즈니스를 위한 무료 도구 모음. 실시간 웹사이트 감사, 제작 비용 계산기 — 가입 없이 바로 사용하세요.'
-      : 'Free tools for Korean-American businesses. Instant website audit, project cost estimator — use them right now, no signup.',
+      ? '한인 비즈니스를 위한 무료 도구 모음. 홈페이지 점검과 제작 비용 계산기를 가입 없이 바로 사용하세요.'
+      : 'Free tools for Korean-American businesses. Check your website and estimate a project, no signup.',
     alternates: {
       canonical: url,
       languages: {
@@ -40,8 +40,8 @@ export async function generateMetadata({
       images: [ogImage(isKo ? '무료 도구' : 'Free Tools')],
       title: isKo ? '무료 도구' : 'Free Tools',
       description: isKo
-        ? '실시간 웹사이트 감사와 제작 비용 계산기 — 한인 비즈니스를 위한 무료 도구.'
-        : 'Instant website audit and cost estimator — free tools for Korean-American businesses.',
+        ? '홈페이지 점검과 제작 비용 계산기 — 한인 비즈니스를 위한 무료 도구.'
+        : 'Instant website check and cost estimator — free tools for Korean-American businesses.',
       url,
       siteName: 'ZOE LUMOS',
       locale: isKo ? 'ko_KR' : 'en_US',
@@ -62,9 +62,9 @@ const copy = {
       {
         href: '/audit',
         num: '01',
-        name: 'Website Audit',
-        desc: "Enter your URL, get Google's real Lighthouse scores — Performance, SEO, Accessibility, Best Practices — in 30 seconds, benchmarked against zoelumos.com.",
-        cta: 'Audit my site',
+        name: 'Website Check',
+        desc: 'Type your address and see how it compares with 556 dental websites we checked: padlock, phone screen, search title, tap to call, and whether ChatGPT search can read it.',
+        cta: 'Check my site',
       },
       {
         href: '/tools/website-cost-estimator',
@@ -88,9 +88,9 @@ const copy = {
       {
         href: '/audit',
         num: '01',
-        name: '웹사이트 감사',
-        desc: 'URL을 입력하면 구글 Lighthouse 실제 점수 — 성능, SEO, 접근성, 모범 사례 — 를 30초 만에. zoelumos.com과 비교해 보여드립니다.',
-        cta: '내 사이트 감사하기',
+        name: '홈페이지 점검',
+        desc: '주소를 넣으면 직접 조사한 치과 556곳과 비교해 드립니다. 자물쇠, 휴대폰 화면, 검색 제목, 눌러서 전화, ChatGPT 검색이 읽을 수 있는지까지 봅니다.',
+        cta: '내 홈페이지 점검하기',
       },
       {
         href: '/tools/website-cost-estimator',

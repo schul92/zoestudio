@@ -216,6 +216,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   // Audit tool (both locales)
   sitemapEntries.push({
     url: `${baseUrl}/audit`,
+    lastModified: new Date('2027-01-02'),
     alternates: {
       languages: {
         'x-default': `${baseUrl}/audit`,
@@ -226,6 +227,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   })
   sitemapEntries.push({
     url: `${baseUrl}/ko/audit`,
+    lastModified: new Date('2027-01-02'),
     alternates: {
       languages: {
         'x-default': `${baseUrl}/audit`,

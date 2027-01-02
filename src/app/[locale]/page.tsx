@@ -5,6 +5,7 @@ import Footer from '@/components/layout/Footer'
 import HeroNew from '@/components/HeroNew'
 import LightStory from '@/components/home/LightStory'
 import AiConsultingBand from '@/components/sections/AiConsultingBand'
+import SiteCheckBand from '@/components/sitecheck/SiteCheckBand'
 import HomeContactStrip from '@/components/sections/HomeContactStrip'
 import TrustRibbon from '@/components/sections/TrustRibbon'
 import NewLaunch from '@/components/sections/NewLaunch'
@@ -286,6 +287,7 @@ export default function Home({ params }: { params: { locale: string } }) {
       <HeaderWrapper locale={locale} />
       <main className="min-h-screen relative overflow-x-clip">
         <HeroNew locale={locale} />
+        <SiteCheckBand locale={locale} />
         <LightStory locale={locale} />
         <AiConsultingBand locale={locale} />
         <HomeContactStrip locale={locale} />

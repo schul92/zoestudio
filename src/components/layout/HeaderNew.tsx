@@ -140,7 +140,7 @@ export default function HeaderNew({ locale = 'en' }: { locale?: string }) {
               href={`${prefix}/audit`}
               className="hidden md:inline-flex items-center rounded-full bg-ink text-white text-[13px] font-semibold px-4 py-2 hover:bg-graphite transition-colors"
             >
-              {ko ? '무료 진단' : 'Free audit'}
+              {ko ? '무료 점검' : 'Free check'}
             </Link>
             <button
               ref={toggleRef}
@@ -180,7 +180,7 @@ export default function HeaderNew({ locale = 'en' }: { locale?: string }) {
             ))}
           </nav>
           <div className="zl-mi flex flex-col gap-3" style={{ '--i': 9 } as CSSProperties}>
-            <Link href={`${prefix}/audit`} onClick={() => setMenuOpen(false)} className="btn-ink justify-center">{ko ? '무료 진단 받기' : 'Get a free audit'}</Link>
+            <Link href={`${prefix}/audit`} onClick={() => setMenuOpen(false)} className="btn-ink justify-center">{ko ? '무료 홈페이지 점검' : 'Free website check'}</Link>
             <Link href={otherLocaleHref} onClick={() => setMenuOpen(false)} className="text-center text-[15px] text-link py-3">{ko ? 'English' : '한국어'}</Link>
           </div>
         </div>

@@ -1,3 +1,5 @@
+import CheckForm from '@/components/sitecheck/CheckForm'
+import { SITE_CHECK } from '@/data/siteCheck'
 import { Fragment } from 'react'
 import { Metadata } from 'next'
 import { notFound } from 'next/navigation'
@@ -955,6 +957,22 @@ export default function BlogPostPage({
             </div>
           </div>
         </section>
+
+        {/* Posts about clinic sites, websites, Naver and search: let the reader try their own address */}
+        {['/industries/clinic-websites', '/naver-marketing', '/englewood-nj-seo', '/웹사이트-제작'].includes(moneyPage) && (
+          <section className="hair-top" aria-labelledby="post-check-title">
+            <div className="container-edge grid items-center gap-8 py-16 md:py-20 lg:grid-cols-12 lg:gap-16">
+              <div className="lg:col-span-6">
+                <p className="text-[15px] font-semibold text-gold">{SITE_CHECK[locale].band.kicker}</p>
+                <h2 id="post-check-title" className="mt-3 font-display text-display text-ink text-balance [word-break:keep-all]">{SITE_CHECK[locale].h1.join(' ')}</h2>
+              </div>
+              <div className="lg:col-span-6">
+                <CheckForm locale={locale} id="post-check-url" />
+                <p className="mt-4 text-[15px] leading-[1.6] text-ash [word-break:keep-all]">{SITE_CHECK[locale].lead}</p>
+              </div>
+            </div>
+          </section>
+        )}
 
         {/* Bottom CTA — editorial ivory, headline keyed to the pillar money page */}
         <section className="hair-top hair-bottom bg-bone">
