@@ -6,8 +6,12 @@ import CheckForm from './CheckForm'
 import StudyDots from './StudyDots'
 import { EXTRA, FOUND, PASS, PRIORITY, SITE_CHECK } from '@/data/siteCheck'
 import { BASICS, type CheckId, type SiteResult, type State } from '@/lib/siteCheck/types'
-import { loadDraft, saveDraft } from '@/lib/leadCapture'
+import { draftToContact, saveSite } from '@/lib/tools/client'
+import { HUB, TOOL, toolHref, type ToolId } from '@/data/tools'
 import { trackGAEvent } from '@/utils/analytics'
+
+/** A missing check that one of our other tools fixes or explains. */
+const FIX_TOOL: Partial<Record<CheckId, ToolId>> = { jsonld: 'schema', clinic: 'schema', aibot: 'crawler' }
 
 const Mark = ({ s, t }: { s: State; t: { ok: string; missing: string } }) => (
   <span className="sc-mark" data-s={s}>
@@ -39,6 +43,7 @@ export default function SiteCheck({ locale }: { locale: 'en' | 'ko' }) {
       if (me !== turn.current) return
       if (res.ok) {
         setR(d); setBusy(false)
+        saveSite({ host: d.host, url: d.url, name: d.facts.name, phone: d.facts.phone, address: d.facts.address })
         trackGAEvent('site_check_complete', { category: 'tool', value: d.basics })
         if (scroll) requestAnimationFrame(() => out.current?.scrollIntoView({ behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth', block: 'start' }))
         return
@@ -67,12 +72,11 @@ export default function SiteCheck({ locale }: { locale: 'en' | 'ko' }) {
     if (navigator.share && matchMedia('(pointer: coarse)').matches) { try { await navigator.share({ title: `${r!.host} · ${t.crumb[1]}`, url: link }) } catch { /* closed the sheet */ } return }
     try { await navigator.clipboard.writeText(link); setCopied(true) } catch { prompt(t.share, link) }
   }
-  // Puts the result into the contact form unless the visitor already has an unsent message there.
   const consult = () => {
     trackGAEvent('site_check_contact', { category: 'tool' })
-    const d = loadDraft<{ message: string }>('home_contact')
-    if (!d?.message || d.message.startsWith(t.draft('', []).split('\n')[0])) saveDraft('home_contact', { ...(d ?? {}), message: t.draft(r!.host, missing.map((k) => t.rows[k].todo)) })
+    draftToContact(t.draft(r!.host, missing.map((k) => t.rows[k].todo)))
   }
+  const toolLink = (k: CheckId) => (r!.checks[k] !== 'ok' && FIX_TOOL[k] ? <Link href={toolHref(locale, FIX_TOOL[k]!)} className="btn-ghost !min-h-0 !px-0 !py-1">{TOOL[FIX_TOOL[k]!][locale].name} ›</Link> : null)
 
   const row = (k: CheckId, i: number) => {
     const s = r!.checks[k], pass = PASS[k]
@@ -85,6 +89,7 @@ export default function SiteCheck({ locale }: { locale: 'en' | 'ko' }) {
             {pass && <p className="text-[13px] tabular-nums text-ash">{t.of(pass.pct)}</p>}
           </div>
           {s !== 'ok' && why(k) && <p className="mt-1 text-[15px] leading-[1.6] text-graphite [word-break:keep-all]">{why(k)}</p>}
+          {toolLink(k)}
           {pass && <div className="sc-bar" aria-hidden><i style={{ width: `${pass.pct}%` }} /></div>}
         </div>
       </li>
@@ -164,6 +169,7 @@ export default function SiteCheck({ locale }: { locale: 'en' | 'ko' }) {
                         <h2 className="text-[19px] font-semibold tracking-[-0.02em] text-ink [word-break:keep-all]">{t.wordsTitle}</h2>
                         <ul className="mt-3">{r.words.map((w) => <li key={w.word} className="border-b border-hairline py-3 text-[15px]"><b className="font-semibold text-ink">{w.word}</b><span className="ml-3 break-words text-graphite">{w.context}</span></li>)}</ul>
                         <p className="mt-3 text-[13px] leading-[1.6] text-ash [word-break:keep-all]">{t.wordsNote}</p>
+                        <Link href={toolHref(locale, 'ad')} className="btn-ghost !px-0">{TOOL.ad[locale].name} ›</Link>
                       </div>
                     )}
                   </div>
@@ -174,7 +180,7 @@ export default function SiteCheck({ locale }: { locale: 'en' | 'ko' }) {
                 {missing.length > 0 && <h2 className={h2}>{t.fixTitle}</h2>}
                 {missing.length ? (
                   <ol className="mt-6 grid gap-x-12 gap-y-7 md:grid-cols-3">
-                    {missing.slice(0, 3).map((k) => <li key={k}><p className="text-[17px] font-semibold tracking-[-0.02em] text-ink [word-break:keep-all]">{t.rows[k].todo}</p><p className="mt-2 text-[15px] leading-[1.65] text-graphite [word-break:keep-all]">{t.rows[k].fix}</p></li>)}
+                    {missing.slice(0, 3).map((k) => <li key={k}><p className="text-[17px] font-semibold tracking-[-0.02em] text-ink [word-break:keep-all]">{t.rows[k].todo}</p><p className="mt-2 text-[15px] leading-[1.65] text-graphite [word-break:keep-all]">{t.rows[k].fix}</p>{toolLink(k)}</li>)}
                   </ol>
                 ) : <p className="max-w-2xl text-body-lg text-graphite [word-break:keep-all]">{t.fixNone}</p>}
                 <div className="mt-10 flex flex-wrap items-center gap-x-6 gap-y-3">
@@ -194,7 +200,7 @@ export default function SiteCheck({ locale }: { locale: 'en' | 'ko' }) {
           <div className="lg:col-span-5">
             <h2 className={h2}>{t.howTitle}</h2>
             <p className="mt-5 leading-[1.75] text-graphite [word-break:keep-all]">{t.how}</p>
-            <Link href={`${p}/korean-dental-website-study-2026`} className="btn-ghost mt-3">{t.studyLink} ›</Link>
+            <p className="mt-3 flex flex-wrap gap-x-7"><Link href={`${p}/korean-dental-website-study-2026`} className="btn-ghost">{t.studyLink} ›</Link><Link href={`${p}/tools`} className="btn-ghost">{HUB[locale].all} ›</Link></p>
           </div>
           <div className="lg:col-span-7">
             <h2 className={h2}>{t.faqTitle}</h2>

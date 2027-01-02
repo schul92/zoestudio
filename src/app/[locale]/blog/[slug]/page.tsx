@@ -214,6 +214,19 @@ const KAKAO_MAGNET_SLUGS = new Set([
 // Each keyword links at most once per post; max 3 auto-links per post total.
 const AUTO_LINK_TARGETS: Array<{ term: string; href: string }> = [
   { term: '전국 치과 홈페이지 조사 2026', href: '/korean-dental-website-study-2026' },
+  // Free tools: a post that names a tool exactly gets a link to it (the daily writer is told these names).
+  { term: '무료 홈페이지 점검', href: '/audit' },
+  { term: 'free website check', href: '/audit' },
+  { term: 'AI 검색 로봇 확인 도구', href: '/tools/ai-crawler-check' },
+  { term: 'AI crawler check tool', href: '/tools/ai-crawler-check' },
+  { term: '병원 정보표 만들기 도구', href: '/tools/clinic-schema-generator' },
+  { term: 'clinic schema generator', href: '/tools/clinic-schema-generator' },
+  { term: '의료광고 문구 점검 도구', href: '/tools/medical-ad-checker' },
+  { term: 'Korean medical ad checker', href: '/tools/medical-ad-checker' },
+  { term: '신환 1명당 광고비 계산기', href: '/tools/patient-cost-calculator' },
+  { term: 'cost per new patient calculator', href: '/tools/patient-cost-calculator' },
+  { term: '반복 업무 비용 계산기', href: '/tools/task-cost-calculator' },
+  { term: 'repeated task cost calculator', href: '/tools/task-cost-calculator' },
   { term: 'Korean Dental Website Study 2026', href: '/korean-dental-website-study-2026' },
   { term: '치과 홈페이지', href: '/industries/치과-홈페이지-제작' },
   { term: '병원 홈페이지', href: '/industries/병원-홈페이지-제작' },

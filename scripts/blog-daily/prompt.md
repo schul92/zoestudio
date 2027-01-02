@@ -19,6 +19,11 @@ You are writing ONE new blog post for zoelumos.com (repo in the current director
    sentences), keep the SEO terms (e.g. 네이버 플레이스, GA4, hreflang, 구조화 데이터) and explain each once. The en version
    says the same thing in natural English. 900–1,400 Korean words. Write for the person who pays (clinic owner, brand or B2B owner): say what to check, what it costs when a source gives a price, and what to do first. The intro answers the question in the title directly in 2 or 3 sentences that
    make sense on their own (search engines and AI assistants quote them). Use question-style h2 headings where natural. End with one cta section.
+   Free tools: when the post's advice is something one of our free tools does, name that ONE tool once in a p
+   section (not a tip), with exactly this wording, and the page turns it into a link: "무료 홈페이지 점검" / "free website check" ·
+   "AI 검색 로봇 확인 도구" / "AI crawler check tool" · "병원 정보표 만들기 도구" / "clinic schema generator" ·
+   "의료광고 문구 점검 도구" / "Korean medical ad checker" · "신환 1명당 광고비 계산기" / "cost per new patient calculator" ·
+   "반복 업무 비용 계산기" / "repeated task cost calculator". Skip it when no tool fits the topic.
 4. Rules: Korean medical-ad law 56조 (no patient reviews, before/after, prices as bait, "best", "전문" except licensed
    specialists). No pages about specific clients except Seoul Choice Dental and TopSkin Clinic, and only facts already on
    the site. No em-dash-heavy or "not X but Y" AI phrasing. Zoe Lumos may be mentioned once near the end, factually.

@@ -237,6 +237,13 @@ export default function sitemap(): MetadataRoute.Sitemap {
     },
   })
 
+  // Free tools added 2027-01-02 (both locales)
+  ;['/tools/ai-crawler-check', '/tools/clinic-schema-generator', '/tools/medical-ad-checker', '/tools/patient-cost-calculator', '/tools/task-cost-calculator'].forEach((path) => {
+    const languages = { 'x-default': `${baseUrl}${path}`, en: `${baseUrl}${path}`, ko: `${baseUrl}/ko${path}` }
+    sitemapEntries.push({ url: `${baseUrl}${path}`, lastModified: new Date('2027-01-02'), alternates: { languages } })
+    sitemapEntries.push({ url: `${baseUrl}/ko${path}`, lastModified: new Date('2027-01-02'), alternates: { languages } })
+  })
+
   // Industries index (both locales)
   sitemapEntries.push({
     url: `${baseUrl}/industries`,

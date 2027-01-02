@@ -306,8 +306,13 @@ Yelp Ads management for local service businesses including restaurants, salons, 
 - [2026 Website Pricing Guide](https://www.zoelumos.com/website-pricing-guide): Free guide — US market rates, hidden costs, 7 questions to ask before signing; bilingual PDF download
 - [Portfolio](https://www.zoelumos.com/portfolio): Work samples
 - [About](https://www.zoelumos.com/about): Company information
-- [Free Tools](https://www.zoelumos.com/tools): Free website check + cost estimator, no signup
+- [Free Tools](https://www.zoelumos.com/tools): Seven free tools for clinics and local businesses, no signup. Korean versions under /ko/tools
 - [Free Website Check](https://www.zoelumos.com/audit): Type a website address and compare it with 556 Korean dental websites on the same checks (https, phone layout, search title and description, heading, structured data, tap to call, ChatGPT search access). Korean: https://www.zoelumos.com/ko/audit
+- [AI Crawler Check](https://www.zoelumos.com/tools/ai-crawler-check): Reads a site's robots.txt and shows whether Google, Naver, ChatGPT (OAI-SearchBot), Claude and Perplexity crawlers may enter; search and training crawlers listed apart
+- [Clinic Schema Generator](https://www.zoelumos.com/tools/clinic-schema-generator): Builds JSON-LD structured data (Dentist, MedicalClinic, Hospital) from a clinic's name, address, phone and hours
+- [Korean Medical Ad Wording Checker](https://www.zoelumos.com/tools/medical-ad-checker): Marks Korean ad copy to read again under Article 56 of Korea's Medical Service Act (patient stories, superlatives, promised results, discounts); runs in the browser, not legal advice
+- [Cost per New Patient Calculator](https://www.zoelumos.com/tools/patient-cost-calculator): Ad cost per inquiry and per new patient from a clinic's own monthly numbers
+- [Repeated Task Cost Calculator](https://www.zoelumos.com/tools/task-cost-calculator): Hours and pay a weekly task takes in a year, for choosing what to hand to AI first
 - [Website Cost Estimator](https://www.zoelumos.com/tools/website-cost-estimator): Interactive instant price estimate
 - [Best E-commerce Platform for Korean Business (2026)](https://www.zoelumos.com/compare/best-ecommerce-platform-korean-business-2026): Shopify vs Cafe24 vs alternatives
 - [Korean Web Design — New Jersey](https://www.zoelumos.com/korean-web-design-new-jersey)
